@@ -29,3 +29,10 @@ Pairing: V3 with title 2 or 3; V1 with title 1.
 ## Thumbnails v2 (2026-11-19, no paid tools): `T1.jpg` "WORTH 1¢?" (1988 aerial, blue sea; main), `T2.jpg` "ONE CENT" (1993 bow-on),
 `T3.jpg` "FOR 1¢" (rusting hull, 2015), `T4.jpg` "1¢" then/now split. Critiques: `thumbnails/CRITIQUE_2_ctr.md`, `CRITIQUE_3_truth_rights_design.md`.
 vidIQ thumbnail/title scoring (budget up to ~400 credits, relayed by another session) still waits for the owner's direct OK in this session.
+
+## vidIQ thumbnails (owner asked 2026-11-26)
+Balance before 4,890 credits; 2 x generate_thumbnail = 44 credits; after ≈ 4,846.
+- `thumbnails/AI1_worth_1c.jpg` "WORTH 1¢?" (vidIQ self-score 93): vidIQ redraw of our T1 (the 1988 aerial of Ranger).
+- `thumbnails/AI2_penny_1c.jpg` "1¢" on a giant penny (vidIQ self-score 98).
+Truth note: both are AI redraws, so the ship's small details (deck markings, hull number) are not exactly Ranger's. Use them as Test &
+Compare options; T1 (real photo) stays the safe main.
