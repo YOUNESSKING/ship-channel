@@ -1,0 +1,381 @@
+{
+ "key": "c01",
+ "title": "SBR test 3-min · Hook",
+ "words": "../build/words.json",
+ "audio_offset": 0.0,
+ "clips_dir": "../../full/segments",
+ "duration": 62.723,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c01_open.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.67",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s10.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "USS SAMUEL B. ROBERTS · OFF BOSTON, JUNE 1944"
+  },
+  {
+   "id": "s03",
+   "start": "t6.33",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c07_s09.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP SEA, NOT THE WRECK"
+  },
+  {
+   "id": "s04",
+   "start": "t8.22",
+   "sfx": false,
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "clip": {
+    "file": "p_c02_s26.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "2022 DIVES",
+    "text": "BROKEN IN TWO",
+    "at": "@broken"
+   },
+   "tag": "JOHN C. BUTLER-CLASS PLAN · 1944"
+  },
+  {
+   "id": "s05",
+   "start": "t10.36",
+   "sfx": false,
+   "template": "number_clip",
+   "variant": "right",
+   "clip": {
+    "file": "p_c01_s13.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "HULL NUMBER",
+    "number": "413",
+    "number_at": "@four"
+   },
+   "tag": "USS SAMUEL B. ROBERTS · OCT 1944"
+  },
+  {
+   "id": "s06",
+   "start": "t13.50",
+   "sfx": false,
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "clip": {
+    "file": "p_c03_s03.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "2022 DIVES",
+    "text": "DEPTH CHARGES STILL IN THE RACKS",
+    "at": "@still"
+   },
+   "tag": "JOHN C. BUTLER-CLASS PLAN · 1944"
+  },
+  {
+   "id": "s07",
+   "start": "t16.27",
+   "sfx": false,
+   "template": "number_clip",
+   "variant": "strike_swap",
+   "clip": {
+    "file": "f_c07_s29.mp4",
+    "push": null
+   },
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP SEA, NOT THE WRECK",
+   "params": {
+    "lead1": "HER TORPEDO LAUNCHER",
+    "lead2": "THE TORPEDOES",
+    "old": "3",
+    "new": "GONE",
+    "show_at": "@torpedo",
+    "swap_at": "@The",
+    "strike_at": "@gone"
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t21.25",
+   "sfx": false,
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, 2026",
+   "template": "anim_gauge",
+   "variant": "meter",
+   "params": {
+    "kicker": "Depth of the *wreck*",
+    "value": 22600,
+    "label": "FEET DOWN (APPROX.)",
+    "unit": "ft",
+    "decimals": 0,
+    "max": 23000,
+    "count_at": "@deepest",
+    "dur": 1.0
+   },
+   "bg_clip": {
+    "file": "b_c01_s05.mp4",
+    "show": 0.8
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t23.96",
+   "sfx": false,
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, 2026",
+   "template": "anim_gauge",
+   "variant": "bars",
+   "params": {
+    "kicker": "Depth, *feet*",
+    "unit": "ft",
+    "decimals": 0,
+    "max": 23000,
+    "items": [
+     {
+      "label": "SAMUEL B. ROBERTS",
+      "value": 22600,
+      "at": 0.05,
+      "count_at": 0.05,
+      "dur": 0.3
+     },
+     {
+      "label": "TITANIC",
+      "value": 12500,
+      "at": "@Titanic",
+      "count_at": "@Titanic",
+      "dur": 0.8,
+      "hero": true
+     }
+    ],
+    "note": "nearly twice as deep"
+   },
+   "bg_clip": {
+    "file": "b_c01_s06.mp4",
+    "show": 0.8
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t27.20",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c02_s24.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "U.S. NAVY FILM · SHELL SPLASHES, BATTLE OFF SAMAR, 25 OCT 1944"
+  },
+  {
+   "id": "s11",
+   "start": "t29.53",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s15.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "USS ST. LO EXPLODES · OFF SAMAR · 25 OCT 1944"
+  },
+  {
+   "id": "s12",
+   "start": "t30.81",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c01_where.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t32.15",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s14.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "LAUNCHED · HOUSTON, 20 JAN 1944"
+  },
+  {
+   "id": "s14",
+   "start": "t34.43",
+   "sfx": false,
+   "template": "timeline_bar",
+   "variant": "top",
+   "clip": {
+    "file": "p_c02_s25.mp4",
+    "push": null
+   },
+   "tag": "USS FANSHAW BAY UNDER FIRE · OFF SAMAR · 25 OCT 1944",
+   "params": {
+    "span": [
+     1941,
+     1945
+    ],
+    "ticks": [
+     1941,
+     1942,
+     1943,
+     1944,
+     1945
+    ],
+    "from": 1941,
+    "mark": 1944.82,
+    "label": "25 OCT 1944",
+    "at": "@October-0.2"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t37.61",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c02_s13.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "JAPANESE CENTER FORCE · BRUNEI, 22 OCT 1944"
+  },
+  {
+   "id": "s16",
+   "start": "t40.21",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c02_s21.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "YAMATO · OFF SAMAR · 25 OCT 1944"
+  },
+  {
+   "id": "s17",
+   "start": "t42.35",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c04_s15.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · GUN CREW, LEYTE GULF, OCT 1944"
+  },
+  {
+   "id": "s18",
+   "start": "t45.69",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c07_deep.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t49.20",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c04_s22.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "JAPANESE HEAVY CRUISER HAGURO · 1936"
+  },
+  {
+   "id": "s20",
+   "start": "t52.14",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c04_s24.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "HEAVY CRUISER CHOKAI · 1939"
+  },
+  {
+   "id": "s21",
+   "start": "t54.87",
+   "sfx": false,
+   "template": "text_card",
+   "variant": "line",
+   "card": true,
+   "card_bg": true,
+   "clip": {
+    "file": "p_c04_s27.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "THE TORPEDO HIT ON CHOKAI",
+    "text": "DISPUTED",
+    "at": "@never",
+    "kicker_at": 0.15
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t58.29",
+   "sfx": false,
+   "template": "number_clip",
+   "variant": "center_bars",
+   "clip": {
+    "file": "f_c07_s43.mp4",
+    "push": null
+   },
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP SEA, NOT THE WRECK",
+   "params": {
+    "kicker": "REMEMBER",
+    "number": "3",
+    "unit": "torpedoes",
+    "number_at": "@three",
+    "subline": "the key to this story",
+    "subline_at": "@key"
+   }
+  }
+ ]
+}

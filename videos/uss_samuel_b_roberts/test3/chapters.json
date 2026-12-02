@@ -1,0 +1,24 @@
+{
+ "duration": 181.597,
+ "fps": 30,
+ "chapters": [
+  {
+   "key": "c01",
+   "title": "Hook",
+   "start": 0.0,
+   "voice_end": 62.273,
+   "words": 170,
+   "end": 62.723,
+   "duration": 62.723
+  },
+  {
+   "key": "c02",
+   "title": "Taffy Three",
+   "start": 62.723,
+   "voice_end": 180.597,
+   "words": 292,
+   "end": 181.597,
+   "duration": 118.874
+  }
+ ]
+}

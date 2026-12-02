@@ -34,7 +34,7 @@ PHON_FIX.update(json.load(open(os.path.join(HERE, "phon_fix.json"))) if os.path.
 # hook: the approved test-v4 phrase splits and pauses (speed None = SPEED, else the question speed). The SS United States
 # sentences of paragraph 5 are read from the narration file (they will be re-written after 12 November), so they are not here.
 HOOK = []
-CHAPTERS = [("c01", "Hook", "Almost four miles under"), ("c02", "Taffy Three", "Dawn, on the twenty-fifth")]
+CHAPTERS = [("c01", "Hook", "Almost twenty-three thousand feet"), ("c02", "Taffy Three", "Dawn, on the twenty-fifth")]
 SPLIT = lambda p: [s.strip() for s in re.findall(r"[^.?!]+[.?!]+[\"”]?(?:\s|$)", p + " ") if s.strip()]
 
 paras = [p.strip() for p in open(NARR).read().split("\n\n") if p.strip()]
