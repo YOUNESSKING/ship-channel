@@ -50,3 +50,4 @@ Full study with the final, critic-checked DO / DON'T lists: `research/FORGOTTEN_
 - Hold the answer until the last act; no ship résumé up front.
 - Never repeat the same harbour/cluster within ~3 months; vary title and thumbnail templates.
 - Judge a video on day 7–14 Studio data, not day 1.
+- Script and hook gate (owner 2026-12-02): `research/SCRIPT_HOOK_STUDY.md` §7. A problem that exists today in line 1, 4 shocks in 45 s, the title as a question by 1:00, 3+ plants paid off later, a reversal every 2–3 min, no résumé blocks, answer at 75–90%.
