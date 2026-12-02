@@ -94,25 +94,52 @@ Facts only from our fact sheet. No claim that the 2022 cameras saw the 40 ft hol
 
 What changed: it opens on a scene with a picture (the lights find her), stacks 4 concrete shocks, delays "deepest wreck ever" as a record, kills the obvious answer ("it isn't just the battle"), adds a dispute, and plants the torpedoes (payoff: the empty launcher on the wreck + the Chokai doubt).
 
-## 7. Script gate for every new video (add to the hook-approval step)
+## 7. Top-20 study (added 2026-12-02): what all 20 of their best videos do
+
+Data: the 20 most-viewed videos (93K-1.16M), full transcripts in `ff_top20/transcripts/`, analyses in `ff_top20/analysis_A.md`, `analysis_B.md`, `analysis_C.md` (+ Olympia and Texas above). Thumbnails: `ff_top20/THUMBS_top20.md`. Visuals: `ff_top20/VISUALS_watch.md`. Credits for this part: 145 (video list 5, 18 transcripts 90, 2 watches 50).
+
+| Measure | Their top 20 | Our SBR v2 |
+|---|---|---|
+| Line 1 | A present-day scene/problem, a paradox number, a shared memory proven wrong, or a rule to break. **Never** background. | A fact ("23,000 ft under... a ship that charged battleships"). |
+| Title promise spoken | 0:11-0:46 (19 of 20); latest 1:20 | ~0:08, with the answer itself ("deepest wreck ever found") |
+| "Most people know X. Almost nobody knows Y." | ~12 of 20 hooks | No |
+| Roadmap of the answer in the hook ("It comes down to the condition, the oil, and a decision") | Most "why" videos | No |
+| Twist / reversal | **every 0.7-1.4 min**, announced out loud ("here's where it gets strange", "Not X, not Y, but Z", "survived X, then Y") | 2 real twists in 15 min |
+| Set-ups paid off later | Every video. Mostly an object or image that returns (the coconut, the bathtub, the hammer blow, "alone in the dark"); a literal "remember/hold on to" only in 4 | None |
+| Answer lands at | 68-93% (short videos ~70%) | The record at 0:08, the wreck at 85% |
+| Last line | Repeats the hook's image, often word for word; flat statement (a question in only 1-2) | A debate question |
+| Résumé block | 1-3 min right after the hook in ~14 of 20. **Their weakest part every time** (all 3 analysts agree) | 1.5 min chapter ("The Little Ship") |
+| Pace | 146-175 wpm | 154 wpm (fine) |
+| Subscribe call | Almost never; "where are you watching from" after the hook in ~11 of 20; none at all in 4 | At the end |
+
+What they get wrong, which we can beat:
+1. **The résumé after the hook.** Their biggest weakness; skip it. Backstory only in pieces, each one explaining the present problem or setting up a payoff.
+2. **Facts.** Their "7 deepest" says the Yamato sank the Roberts (it was the Kongo); they contradict themselves on the Utah salvage (1943 vs 1944, 37° vs 38°). Comments punish this; our 3-checker fact sheet is our edge.
+3. **Long restating endings** (2.5-4.5 min in single-ship videos). Ours: ≤ 45 s.
+4. **Filler items in lists** (duplicate Kaga/Akagi entries).
+
+Formats that win for them (pick ours from these, with ships they have not done): "Why is X still there", "Why can't you visit X", "Why X can never be raised", "Why America can't save X", "Where are all N of class X now", and countdown lists ("The 7 deepest..."). Note: they already covered the Roberts as #1 of "7 deepest" (93K), paired with the Johnston.
+
+## 8. Script gate for every new video (replaces the first version; owner-approved 2026-12-02)
 
 A script is not sent to the owner until it passes all of these:
 
-1. **Topic:** famous ship + a problem, ban, mystery or fight that exists **today**. Title format "Why ... Can't / Can Never / Why Can't You ...". No "Where is X now".
-2. **Line 1:** a present-tense problem or a scene with a picture in it. Not a date, not a résumé.
-3. **0-45 s:** at least 4 concrete shocks (numbers, objects, quotes), one per sentence.
-4. **By 0:15-1:00:** the title spoken as a question, then "It isn't X..." + a stranger promised answer.
-5. **Plants:** at least 3 "remember this" details, each paid off 2+ minutes later. List them in the script header with their payoff times.
-6. **Reversals:** a "looked like a happy ending / it wasn't" or "here's the twist" beat every 2-3 min. List them.
-7. **No résumé blocks:** every backstory paragraph must explain the present-day problem or set up a plant. Specs only when they land a point ("an eighth of an inch thick").
-8. **One villain or dilemma** named in the first 3 minutes.
-9. **Answer at 75-90%**, then a "Because..." recap.
-10. **Ending:** a callback image from the hook + a one-line moral, ≤ 45 s. Comment ask at the end or at the first emotional peak, never inside the hook.
-11. **Voice:** talk to the viewer ("you"), plain words, 2-3 "Think about that" beats. Sentences short, but not all fragments.
+1. **Topic:** a famous ship + a problem, ban, mystery or fight that exists **today**. Title from the winning formats in §7. No "where is X now" unless the "now" is surprising.
+2. **Line 1:** a present-tense scene/problem, a paradox number, or a belief the video will break. Never a date or a résumé.
+3. **0-45 s:** at least 5 concrete shocks (numbers, objects, quotes), one per sentence.
+4. **By 0:45:** the title spoken as a question, then "Most people know X. Almost nobody knows Y." or "It isn't X..." + a roadmap of the answer in 2-3 nouns, one of them strange.
+5. **Set-ups:** at least 4 objects, images or roadmap items paid off 2+ min later. At most 2 literal "remember this". List them in the script header with their payoff times.
+6. **Twists:** one every ~1 min, never a gap over 2 min. Use their types: "survived X, then Y", "could have / should have, but", "Not X, not Y, but Z", false happy ending ("It looked like a happy ending. It wasn't."). List them with times.
+7. **No résumé block.** Specs only when they land a point. Every backstory paragraph explains the present problem or sets up a payoff.
+8. **A villain, a blocker or a dilemma** named in the first 2 minutes; the answer escalates "first... second... and underneath even that".
+9. **Answer at 70-90%**, then a short "Because... because..." recap.
+10. **Ending ≤ 45 s:** the closing question (channel rule) comes before the last line; the last line repeats the hook's image.
+11. **Voice:** talk to the viewer ("you"), plain words, 2-3 "Think about that" beats; short sentences but not all fragments; 150-165 wpm.
+12. **Facts:** every claim on the fact sheet; extra care on the claims competitors get wrong.
 
-## 8. Retention data (owner will send)
+## 9. Retention data (owner will send)
 
 When the Studio retention graphs arrive, mark for each video:
 - % still watching at 0:30, 1:00, 3:00, and the average view duration;
 - every drop steeper than the curve around it, with the timestamp and the line of narration at that moment.
-Then check each drop against §5: résumé blocks, an answer given too early, no open loop. Add the findings here as §9.
+Then check each drop against §5: résumé blocks, an answer given too early, no open loop. Add the findings here as §10.
