@@ -112,3 +112,4 @@ upload reply: **https://gofile.io/d/fxwCBlSe**
   11 big beats >= +1 LU over speech, 94 cues within 3 frames; blackdetect 0; `FINAL_SHEET_v2.jpg` looked at. (mix_full.py still writes the
   `_v1` file name: the v2 file is that output renamed.)
 - Delivered: **https://gofile.io/d/ai2odVrH** (master v2 + both critiques + CHANGES_v2 + upload kit PDF + thumbnails V1-V4; every md5 checked).
+- Re-uploaded 2026-12-02 (owner asked): https://gofile.io/d/utqr2BhT (same files, every md5 checked).
