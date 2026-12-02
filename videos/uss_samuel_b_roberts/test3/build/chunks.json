@@ -1,0 +1,513 @@
+{
+ "voice": "archive (bm_fable 0.40 + am_michael 0.40 + bm_lewis 0.20)",
+ "style_md5": "c9ce4988",
+ "speed": 0.92,
+ "question_speed": 0.8522,
+ "duration": 180.414,
+ "chunks": [
+  {
+   "text": "Almost four miles under the Philippine Sea, a small American warship is sitting on a slope, in total darkness.",
+   "start": 0.35,
+   "end": 7.387,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "6e3d0d91d0a0.wav"
+  },
+  {
+   "text": "Her hull is broken in two.",
+   "start": 7.687,
+   "end": 9.521,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "2af4c8086293.wav"
+  },
+  {
+   "text": "Her number, four one three, is still on her bow.",
+   "start": 9.821,
+   "end": 12.666,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "b4ea8ee1b713.wav"
+  },
+  {
+   "text": "Her depth charges are still in their racks.",
+   "start": 12.966,
+   "end": 15.433,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "845de626c592.wav"
+  },
+  {
+   "text": "And her torpedo launcher is still on deck.",
+   "start": 15.733,
+   "end": 18.17,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "65ec4716bdfe.wav"
+  },
+  {
+   "text": "The torpedoes are gone.",
+   "start": 18.47,
+   "end": 20.118,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "d1a1222fcf0c.wav"
+  },
+  {
+   "text": "She is the deepest shipwreck ever found.",
+   "start": 20.718,
+   "end": 23.122,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "510f0f4ab928.wav"
+  },
+  {
+   "text": "Nearly twice as deep as the Titanic.",
+   "start": 23.422,
+   "end": 26.071,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "7b68b292968b.wav"
+  },
+  {
+   "text": "But that is not the strange part.",
+   "start": 26.671,
+   "end": 28.696,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.92,
+   "file": "08e8aef47c7b.wav"
+  },
+  {
+   "text": "The strange part is how she got there.",
+   "start": 28.996,
+   "end": 31.313,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.92,
+   "file": "edbda4172bd8.wav"
+  },
+  {
+   "text": "She was built to chase submarines.",
+   "start": 31.613,
+   "end": 33.597,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.92,
+   "file": "771b89bcce2f.wav"
+  },
+  {
+   "text": "And on one October morning in nineteen forty-four, her captain turned her straight at a fleet led by the biggest battleship ever built, and told his crew not to expect to survive.",
+   "start": 33.897,
+   "end": 44.553,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.92,
+   "file": "b499a7c76200.wav"
+  },
+  {
+   "text": "So how does a ship like that end up four miles down?",
+   "start": 45.153,
+   "end": 48.364,
+   "chapter": "c01",
+   "para": 3,
+   "speed": 0.8522,
+   "file": "29915639ec9b.wav"
+  },
+  {
+   "text": "Most people who know her story know one thing.",
+   "start": 48.664,
+   "end": 51.305,
+   "chapter": "c01",
+   "para": 3,
+   "speed": 0.92,
+   "file": "6be4dd18d45e.wav"
+  },
+  {
+   "text": "Her torpedoes hit a Japanese cruiser.",
+   "start": 51.605,
+   "end": 54.036,
+   "chapter": "c01",
+   "para": 3,
+   "speed": 0.92,
+   "file": "76e39f757f8e.wav"
+  },
+  {
+   "text": "Almost nobody knows that it may never have happened.",
+   "start": 54.336,
+   "end": 57.455,
+   "chapter": "c01",
+   "para": 3,
+   "speed": 0.92,
+   "file": "a9d55d28bd3d.wav"
+  },
+  {
+   "text": "Remember those three torpedoes.",
+   "start": 57.755,
+   "end": 59.725,
+   "chapter": "c01",
+   "para": 3,
+   "speed": 0.92,
+   "file": "8865cf539962.wav"
+  },
+  {
+   "text": "They are the key to this story.",
+   "start": 60.025,
+   "end": 61.619,
+   "chapter": "c01",
+   "para": 3,
+   "speed": 0.92,
+   "file": "2dee6c45cc51.wav"
+  },
+  {
+   "text": "Dawn, on the twenty-fifth of October, nineteen forty-four.",
+   "start": 62.519,
+   "end": 66.199,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "a723cdb2dc73.wav"
+  },
+  {
+   "text": "Off the island of Samar, in the Philippines.",
+   "start": 66.499,
+   "end": 69.211,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "7228e59537f4.wav"
+  },
+  {
+   "text": "A small group of American ships is steaming off the coast.",
+   "start": 69.811,
+   "end": 73.185,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "11484771293c.wav"
+  },
+  {
+   "text": "Six small escort carriers.",
+   "start": 73.485,
+   "end": 75.288,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "7762ac655250.wav"
+  },
+  {
+   "text": "Three destroyers.",
+   "start": 75.588,
+   "end": 76.875,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "82f5cd3b7e26.wav"
+  },
+  {
+   "text": "Four destroyer escorts.",
+   "start": 77.175,
+   "end": 78.884,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "53ab5ede0587.wav"
+  },
+  {
+   "text": "Their call sign is Taffy Three.",
+   "start": 79.184,
+   "end": 81.209,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "409045e22aeb.wav"
+  },
+  {
+   "text": "Their job is to cover the troops landing on Leyte.",
+   "start": 81.509,
+   "end": 84.72,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "aa35fa2ac60b.wav"
+  },
+  {
+   "text": "Not to fight a fleet.",
+   "start": 85.02,
+   "end": 86.551,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "1ed03ef728cd.wav"
+  },
+  {
+   "text": "At about a quarter to seven, lookouts see masts on the northern horizon.",
+   "start": 87.151,
+   "end": 91.419,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "461eded7bb4a.wav"
+  },
+  {
+   "text": "Then the shapes of battleships.",
+   "start": 91.719,
+   "end": 93.59,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "cb76bfe8b34f.wav"
+  },
+  {
+   "text": "It is the Japanese Center Force.",
+   "start": 94.19,
+   "end": 96.418,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "4d024c8ed7f2.wav"
+  },
+  {
+   "text": "Four battleships.",
+   "start": 96.718,
+   "end": 97.921,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "1ee517ceeb88.wav"
+  },
+  {
+   "text": "Six heavy cruisers.",
+   "start": 98.221,
+   "end": 99.774,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "0e75d6df7c76.wav"
+  },
+  {
+   "text": "Eleven destroyers.",
+   "start": 100.074,
+   "end": 101.554,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "5e2accd0fdce.wav"
+  },
+  {
+   "text": "The American battleships that should have stopped them are far to the north, chasing a decoy.",
+   "start": 102.154,
+   "end": 107.051,
+   "chapter": "c02",
+   "para": 8,
+   "speed": 0.92,
+   "file": "85e0417636ff.wav"
+  },
+  {
+   "text": "Nobody stands in the way.",
+   "start": 107.351,
+   "end": 109.005,
+   "chapter": "c02",
+   "para": 8,
+   "speed": 0.92,
+   "file": "2e1ec65a28b9.wav"
+  },
+  {
+   "text": "Nobody, except the smallest ships in the group.",
+   "start": 109.305,
+   "end": 112.057,
+   "chapter": "c02",
+   "para": 8,
+   "speed": 0.92,
+   "file": "b0fe9263a74e.wav"
+  },
+  {
+   "text": "At the head of the Japanese line is the Yamato.",
+   "start": 112.657,
+   "end": 115.636,
+   "chapter": "c02",
+   "para": 9,
+   "speed": 0.92,
+   "file": "8d7f15fee125.wav"
+  },
+  {
+   "text": "Almost three times longer than the Samuel B.",
+   "start": 115.936,
+   "end": 118.42,
+   "chapter": "c02",
+   "para": 9,
+   "speed": 0.92,
+   "file": "5febd049b79c.wav"
+  },
+  {
+   "text": "Roberts.",
+   "start": 118.72,
+   "end": 119.562,
+   "chapter": "c02",
+   "para": 9,
+   "speed": 0.92,
+   "file": "1d6f1f3bc06a.wav"
+  },
+  {
+   "text": "About fifty times heavier.",
+   "start": 119.862,
+   "end": 121.517,
+   "chapter": "c02",
+   "para": 9,
+   "speed": 0.92,
+   "file": "b316150312d1.wav"
+  },
+  {
+   "text": "Her shells are eighteen inches wide.",
+   "start": 121.817,
+   "end": 124.029,
+   "chapter": "c02",
+   "para": 9,
+   "speed": 0.92,
+   "file": "1edcb5958bff.wav"
+  },
+  {
+   "text": "The Roberts' biggest guns are five inches.",
+   "start": 124.329,
+   "end": 127.012,
+   "chapter": "c02",
+   "para": 9,
+   "speed": 0.92,
+   "file": "65aad0e7e350.wav"
+  },
+  {
+   "text": "Think about that.",
+   "start": 127.612,
+   "end": 128.773,
+   "chapter": "c02",
+   "para": 10,
+   "speed": 0.92,
+   "file": "68b81e82de84.wav"
+  },
+  {
+   "text": "A ship built to chase submarines, against the largest battleship in the world.",
+   "start": 129.073,
+   "end": 133.75,
+   "chapter": "c02",
+   "para": 10,
+   "speed": 0.92,
+   "file": "094a337342d2.wav"
+  },
+  {
+   "text": "The admiral, Clifton Sprague, does the only things he can.",
+   "start": 134.35,
+   "end": 137.908,
+   "chapter": "c02",
+   "para": 11,
+   "speed": 0.92,
+   "file": "b1bd5ab0bb75.wav"
+  },
+  {
+   "text": "He runs.",
+   "start": 138.208,
+   "end": 139.072,
+   "chapter": "c02",
+   "para": 11,
+   "speed": 0.92,
+   "file": "999f6d5cffec.wav"
+  },
+  {
+   "text": "He makes smoke.",
+   "start": 139.372,
+   "end": 140.476,
+   "chapter": "c02",
+   "para": 11,
+   "speed": 0.92,
+   "file": "fd8b0c5d4a2a.wav"
+  },
+  {
+   "text": "And he sends his small ships to attack.",
+   "start": 140.776,
+   "end": 142.897,
+   "chapter": "c02",
+   "para": 11,
+   "speed": 0.92,
+   "file": "23edf1c67423.wav"
+  },
+  {
+   "text": "The captain of the Roberts is Robert Copeland.",
+   "start": 143.497,
+   "end": 146.241,
+   "chapter": "c02",
+   "para": 12,
+   "speed": 0.92,
+   "file": "d7944a6213c8.wav"
+  },
+  {
+   "text": "Not a career officer.",
+   "start": 146.541,
+   "end": 147.938,
+   "chapter": "c02",
+   "para": 12,
+   "speed": 0.92,
+   "file": "4491359f2994.wav"
+  },
+  {
+   "text": "A lawyer from Tacoma, Washington.",
+   "start": 148.238,
+   "end": 150.505,
+   "chapter": "c02",
+   "para": 12,
+   "speed": 0.92,
+   "file": "a999d1c601ed.wav"
+  },
+  {
+   "text": "His crew are newly inducted, many of them married, with an average of less than one year in the Navy.",
+   "start": 150.805,
+   "end": 156.876,
+   "chapter": "c02",
+   "para": 12,
+   "speed": 0.92,
+   "file": "4bd350c7baae.wav"
+  },
+  {
+   "text": "A month later, in his action report, Copeland wrote down what he told them that morning, over the loudspeaker.",
+   "start": 157.476,
+   "end": 163.882,
+   "chapter": "c02",
+   "para": 13,
+   "speed": 0.92,
+   "file": "f40d751f9471.wav"
+  },
+  {
+   "text": "A fight against overwhelming odds, from which survival could not be expected.",
+   "start": 164.182,
+   "end": 168.867,
+   "chapter": "c02",
+   "para": 13,
+   "speed": 0.92,
+   "file": "d87f41001ffd.wav"
+  },
+  {
+   "text": "During which, they would do what damage they could.",
+   "start": 169.167,
+   "end": 171.714,
+   "chapter": "c02",
+   "para": 13,
+   "speed": 0.92,
+   "file": "fc1511c3db3f.wav"
+  },
+  {
+   "text": "At around half past seven, the Roberts comes out of the smoke, at full speed, straight at a column of heavy cruisers.",
+   "start": 172.314,
+   "end": 179.414,
+   "chapter": "c02",
+   "para": 14,
+   "speed": 0.92,
+   "file": "265b2840220f.wav"
+  }
+ ]
+}
