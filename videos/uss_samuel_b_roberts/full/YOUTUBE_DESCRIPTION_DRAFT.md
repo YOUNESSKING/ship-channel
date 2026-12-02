@@ -5,7 +5,7 @@
 - Made for kids: No. Category: Education. Language: English.
 - Title (vidIQ 98): *This Tiny Warship Charged a Battleship Fleet. Now It's the Deepest Wreck Ever Found*. Alternatives in `script/TITLES_THUMBS.md`
   (97: *They Found Her 22,000 Feet Down. This Is How She Got There*; 93: *The Deepest Shipwreck Ever Found Was a Tiny Ship That Charged Battleships*).
-- Thumbnails (Test & Compare): `thumbnails/V1_22000_ft_down.jpg` (main), `V2_deepest_wreck.jpg`, `V3_they_charged.jpg`.
+- Thumbnails (Test & Compare): AI set (2026-12-02) `thumbnails/AI1_22000_ft_down.jpg` (main), `AI2_they_charged.jpg`, plus the real-photo `V1_22000_ft_down.jpg`. Alternatives: `AI3_deepest_wreck.jpg`, `V2`-`V4`. AI thumbnails are covered by the synthetic-content box.
 - Before publishing: search the news once more for a deeper shipwreck (the record stood on 20 Nov 2026; Guinness: "deepest shipwreck found to date").
 - Space the upload: 2-3 videos a week at most (USS Ranger and USS Nevada are queued too).
 
