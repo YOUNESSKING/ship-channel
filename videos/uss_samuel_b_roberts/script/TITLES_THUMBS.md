@@ -38,3 +38,4 @@ Artistic licence, all AI illustrations, NOT photos:
 - No words contradict the title. "22,000 FT" is a floor: she lies at about 22,500 ft.
 Test & Compare suggestion: AI1 vs AI2 vs V1 (real-photo).
 vidIQ credits: 3,462 → 3,352 (5 generations × 22 = 110). Session total so far: 30 + 110 = 140 of the ~400 allowed.
+Delivered on Gofile 2026-12-02: https://gofile.io/d/8Yg9DvZn (AI1-AI3 + sidebar strip, every md5 checked).
