@@ -35,8 +35,7 @@
     "file": "p_c01_s10.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "USS SAMUEL B. ROBERTS · OFF BOSTON, JUNE 1944"
+   "params": {}
   },
   {
    "id": "s03",
@@ -188,11 +187,10 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "f_c02_s24.mp4",
+    "file": "p_c01_s12.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "U.S. NAVY FILM · SHELL SPLASHES, BATTLE OFF SAMAR, 25 OCT 1944"
+   "params": {}
   },
   {
    "id": "s11",
@@ -204,8 +202,7 @@
     "file": "p_c01_s15.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "USS ST. LO EXPLODES · OFF SAMAR · 25 OCT 1944"
+   "params": {}
   },
   {
    "id": "s12",
@@ -229,8 +226,7 @@
     "file": "p_c01_s14.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "LAUNCHED · HOUSTON, 20 JAN 1944"
+   "params": {}
   },
   {
    "id": "s14",
@@ -271,8 +267,7 @@
     "file": "p_c02_s13.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "JAPANESE CENTER FORCE · BRUNEI, 22 OCT 1944"
+   "params": {}
   },
   {
    "id": "s16",
@@ -294,11 +289,10 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "f_c04_s15.mp4",
+    "file": "p_c08_s15.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · GUN CREW, LEYTE GULF, OCT 1944"
+   "params": {}
   },
   {
    "id": "s18",
@@ -322,8 +316,7 @@
     "file": "p_c04_s22.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "JAPANESE HEAVY CRUISER HAGURO · 1936"
+   "params": {}
   },
   {
    "id": "s20",

@@ -87,8 +87,7 @@
     "kicker": "ESCORT CARRIERS",
     "number": "6",
     "number_at": "@Six"
-   },
-   "tag": "USS WHITE PLAINS · 1944"
+   }
   },
   {
    "id": "s05",
@@ -104,8 +103,7 @@
     "kicker": "DESTROYERS",
     "number": "3",
     "number_at": "@Three"
-   },
-   "tag": "USS HOEL · 1943"
+   }
   },
   {
    "id": "s06",
@@ -121,8 +119,7 @@
     "kicker": "DESTROYER ESCORTS",
     "number": "4",
     "number_at": "@Four"
-   },
-   "tag": "USS JOHN C. BUTLER · 1945"
+   }
   },
   {
    "id": "s07",
@@ -197,8 +194,7 @@
     "file": "p_c03_s08.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "JAPANESE BATTLESHIPS · BRUNEI, OCT 1944"
+   "params": {}
   },
   {
    "id": "s13",
@@ -254,11 +250,10 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "f_c02_s31.mp4",
+    "file": "p_c01_s11.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · SMOKE SCREEN, LEYTE, OCT 1944"
+   "params": {}
   },
   {
    "id": "s17",
@@ -270,8 +265,7 @@
     "file": "p_c02_s32.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "DESTROYERS LAYING SMOKE · OFF SAMAR · 25 OCT 1944"
+   "params": {}
   },
   {
    "id": "s18",
@@ -313,7 +307,7 @@
    "template": "number_clip",
    "variant": "right",
    "clip": {
-    "file": "p_c02_s22.mp4",
+    "file": "p_c02_s23.mp4",
     "push": null
    },
    "params": {
@@ -321,8 +315,7 @@
     "number": "50×",
     "number_at": "@fifty",
     "unit": "heavier"
-   },
-   "tag": "YAMATO · SIBUYAN SEA, 24 OCT 1944"
+   }
   },
   {
    "id": "s21",
@@ -419,11 +412,10 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "f_c04_s02.mp4",
+    "file": "p_c02_s20.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · ESCORT CARRIERS UNDER ATTACK, OCT 1944"
+   "params": {}
   },
   {
    "id": "s27",
@@ -432,11 +424,10 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "f_c04_s25.mp4",
+    "file": "p_c01_s16.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · SMOKE SCREEN, LEYTE, OCT 1944"
+   "params": {}
   },
   {
    "id": "s28",
@@ -448,8 +439,7 @@
     "file": "p_c04_s08.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "USS HOEL · AUG 1944"
+   "params": {}
   },
   {
    "id": "s29",
@@ -643,8 +633,7 @@
     "file": "p_c01_s02.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "USS HEERMANN AND A DESTROYER ESCORT MAKE SMOKE · OFF SAMAR · 25 OCT 1944"
+   "params": {}
   },
   {
    "id": "s38",
@@ -669,7 +658,7 @@
     "push": null
    },
    "params": {},
-   "tag": "HEAVY CRUISER HAGURO · 1944"
+   "tag": "JAPANESE HEAVY CRUISER HAGURO"
   }
  ]
 }
