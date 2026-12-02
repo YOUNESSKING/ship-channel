@@ -1,0 +1,95 @@
+{
+ "chapter": "c02",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": "@twenty",
+   "role": "tick",
+   "note": "timeline callback lands"
+  },
+  {
+   "shot": "s04",
+   "at": "@Six",
+   "role": "pop",
+   "note": "6"
+  },
+  {
+   "shot": "s05",
+   "at": "@Three",
+   "role": "pop",
+   "note": "3"
+  },
+  {
+   "shot": "s06",
+   "at": "@Four",
+   "role": "pop",
+   "note": "4"
+  },
+  {
+   "shot": "s11",
+   "at": "@masts",
+   "role": "tick",
+   "note": "red ship icons appear"
+  },
+  {
+   "shot": "s14",
+   "at": "@Four",
+   "role": "pop",
+   "note": "Center Force card"
+  },
+  {
+   "shot": "s17",
+   "at": 0.4,
+   "role": "impact",
+   "note": "splashes by the smoke-layers"
+  },
+  {
+   "shot": "s19",
+   "at": "@three",
+   "role": "pop",
+   "note": "3x longer"
+  },
+  {
+   "shot": "s20",
+   "at": "@fifty",
+   "role": "pop",
+   "note": "50x heavier"
+  },
+  {
+   "shot": "s21",
+   "at": "@eighteen",
+   "role": "boom",
+   "note": "18 in guns"
+  },
+  {
+   "shot": "s22",
+   "at": "@five",
+   "role": "pop",
+   "note": "5 in"
+  },
+  {
+   "shot": "s26",
+   "at": 0.3,
+   "role": "impact",
+   "note": "Taffy 3 under fire"
+  },
+  {
+   "shot": "s34",
+   "at": "@told",
+   "role": "tick",
+   "note": "marker on the report"
+  },
+  {
+   "shot": "s35",
+   "at": "@survival",
+   "role": "hit",
+   "note": "the line: survival could not be expected"
+  },
+  {
+   "shot": "s39",
+   "at": "@cruisers",
+   "role": "boom",
+   "note": "heavy cruisers"
+  }
+ ]
+}

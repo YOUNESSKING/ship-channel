@@ -1,0 +1,72 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.0,
+   "role": "whoosh",
+   "note": "dive"
+  },
+  {
+   "shot": "s05",
+   "at": "@four",
+   "role": "pop",
+   "note": "413 lands"
+  },
+  {
+   "shot": "s07",
+   "at": "@gone",
+   "role": "pop",
+   "note": "torpedoes: GONE"
+  },
+  {
+   "shot": "s08",
+   "at": "@deepest",
+   "role": "pop",
+   "note": "gauge counts"
+  },
+  {
+   "shot": "s09",
+   "at": "@Titanic",
+   "role": "hit",
+   "note": "gauge hero bar lands: TITANIC",
+   "offset_after": 0.8
+  },
+  {
+   "shot": "s10",
+   "at": 0.25,
+   "role": "impact",
+   "note": "shells land beside a carrier"
+  },
+  {
+   "shot": "s11",
+   "at": 0.2,
+   "role": "explosion",
+   "note": "St. Lo blast"
+  },
+  {
+   "shot": "s14",
+   "at": "@nineteen",
+   "role": "tick",
+   "note": "timeline lands 25 OCT 1944"
+  },
+  {
+   "shot": "s16",
+   "at": "@battleship",
+   "role": "boom",
+   "note": "Yamato"
+  },
+  {
+   "shot": "s20",
+   "at": "@Japanese",
+   "role": "tick",
+   "note": "label: Chokai"
+  },
+  {
+   "shot": "s22",
+   "at": "@three",
+   "role": "pop",
+   "note": "3 torpedoes"
+  }
+ ]
+}

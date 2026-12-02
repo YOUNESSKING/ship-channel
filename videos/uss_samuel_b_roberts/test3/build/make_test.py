@@ -13,7 +13,13 @@ SEGDUR = {s['file']: s['dur'] for s in json.load(open(os.path.join(FULL, 'build'
 DOC = '../../footage/src/photos/nara_78682556_p14.jpg'
 OFF_SAMAR = 'OFF SAMAR · 25 OCT 1944'
 
-def photo(f, tag): return dict(template='clip_plain', variant='push', clip={'file': f, 'push': None}, params={}, tag=tag)
+# segments whose v2 caption is burned in (bottom left): never add a second label on top
+BAKED = {'p_c01_s02', 'p_c01_s10', 'p_c01_s11', 'p_c01_s12', 'p_c01_s14', 'p_c01_s15', 'p_c01_s16', 'p_c02_s06', 'p_c02_s07', 'p_c02_s08', 'p_c02_s13',
+         'p_c02_s18', 'p_c02_s19', 'p_c02_s20', 'p_c02_s22', 'p_c02_s23', 'p_c02_s32', 'p_c03_s08', 'p_c03_s11', 'p_c04_s03', 'p_c04_s08', 'p_c04_s11', 'p_c04_s22', 'p_c08_s15'}
+def photo(f, tag):
+    d = dict(template='clip_plain', variant='push', clip={'file': f, 'push': None}, params={})
+    if f[:-4] not in BAKED: d['tag'] = tag
+    return d
 def film(f, tag): return photo(f, tag)
 def mp(f): return dict(template='map_clip', variant='baked', clip={'file': f, 'push': None}, params={})
 def old(k, i, **chg):
@@ -49,7 +55,7 @@ SHOTS = {
         params={'lead1': 'HER TORPEDO LAUNCHER', 'lead2': 'THE TORPEDOES', 'old': '3', 'new': 'GONE', 'show_at': '@torpedo', 'swap_at': '@The', 'strike_at': '@gone'})),
   ('She is the deepest', old('c01', 's05')),
   ('Nearly twice', old('c01', 's06')),
-  ('But that is not', film('f_c02_s24.mp4', 'U.S. NAVY FILM · SHELL SPLASHES, BATTLE OFF SAMAR, 25 OCT 1944')),
+  ('But that is not', photo('p_c01_s12.mp4', '')),
   ('The strange part is', photo('p_c01_s15.mp4', 'USS ST. LO EXPLODES · ' + OFF_SAMAR)),
   ('how she got there', mp('m_c01_where.mp4')),
   ('She was built to chase', photo('p_c01_s14.mp4', 'LAUNCHED · HOUSTON, 20 JAN 1944')),
@@ -57,7 +63,7 @@ SHOTS = {
         params={'span': [1941, 1945], 'ticks': [1941, 1942, 1943, 1944, 1945], 'from': 1941, 'mark': 1944.82, 'label': '25 OCT 1944', 'at': '@October-0.2'})),
   ('her captain turned', photo('p_c02_s13.mp4', 'JAPANESE CENTER FORCE · BRUNEI, 22 OCT 1944')),
   ('the biggest battleship', photo('p_c02_s21.mp4', 'YAMATO · ' + OFF_SAMAR)),
-  ('and told his crew', film('f_c04_s15.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · GUN CREW, LEYTE GULF, OCT 1944')),
+  ('and told his crew', photo('p_c08_s15.mp4', '')),
   ('So how does', mp('m_c07_deep.mp4')),
   ('Most people who', photo('p_c04_s22.mp4', 'JAPANESE HEAVY CRUISER HAGURO · 1936')),
   ('Her torpedoes hit', photo('p_c04_s24.mp4', 'HEAVY CRUISER CHOKAI · 1939')),
@@ -70,9 +76,9 @@ SHOTS = {
         params={'span': [1941, 1945], 'ticks': [1941, 1942, 1943, 1944, 1945], 'from': 1944.3, 'mark': 1944.82, 'label': '25 OCT 1944', 'at': '@twenty-0.3', 'ghosts': [[1944.82, '']]})),
   ('Off the island', mp('m_c02_samar.mp4')),
   ('A small group', photo('b_c02_s03.mp4', 'USS KALININ BAY · TAFFY 3, 1944')),
-  ('Six small', old('c02', 's06', tag='USS WHITE PLAINS · 1944')),
-  ('Three destroyers', old('c02', 's07', tag='USS HOEL · 1943')),
-  ('Four destroyer', old('c02', 's08', tag='USS JOHN C. BUTLER · 1945')),
+  ('Six small', old('c02', 's06')),
+  ('Three destroyers', old('c02', 's07')),
+  ('Four destroyer', old('c02', 's08')),
   ('Their radio call', mp('m_c02_taffy.mp4')),
   ('Their job', film('f_c02_s09.mp4', 'U.S. NAVY FILM · CONVOY ENTERS LEYTE GULF, OCT 1944')),
   ('landing on Leyte', film('f_c02_s10.mp4', 'U.S. NAVY FILM · CONVOY ENTERS LEYTE GULF, OCT 1944')),
@@ -82,18 +88,18 @@ SHOTS = {
   ('It is the Japanese', lt('p_c02_s14.mp4', 'VICE ADMIRAL', 'TAKEO KURITA', '@Japanese')),
   ('Four battleships', old('c02', 's15', params={'text': '4 BATTLESHIPS · 6 HEAVY CRUISERS · 11 DESTROYERS'})),
   ('The American battleships', mp('m_c02_decoy.mp4')),
-  ('Nobody stands', film('f_c02_s31.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · SMOKE SCREEN, LEYTE, OCT 1944')),
+  ('Nobody stands', photo('p_c01_s11.mp4', '')),
   ('Nobody, except', photo('p_c02_s32.mp4', 'DESTROYERS LAYING SMOKE · ' + OFF_SAMAR)),
   ('At the head', photo('p_c03_s28.mp4', 'YAMATO · ' + OFF_SAMAR)),
   ('Almost three times', old('c02', 's29', params={'number': '3×', 'unit': 'longer', 'number_at': '@three'})),
-  ('About fifty', num('p_c02_s22.mp4', 'YAMATO VS ROBERTS', '50×', '@fifty', unit='heavier', tag='YAMATO · SIBUYAN SEA, 24 OCT 1944')),
+  ('About fifty', num('p_c02_s23.mp4', 'YAMATO VS ROBERTS', '50×', '@fifty', unit='heavier')),
   ('Her shells are', old('c02', 's28', params={'number': '18', 'number_at': '@eighteen'})),
   ('biggest guns are', old('c02', 's27')),
   ('Think about that', photo('p_c03_s25.mp4', 'USS JOHN C. BUTLER, HER SISTER SHIP · 1944')),
   ('against the largest', card('b_c08_s08.mp4', 'YAMATO CLASS', 'THE LARGEST BATTLESHIPS IN THE WORLD', '@largest')),
   ('The admiral', lt('p_c04_s01.mp4', 'REAR ADMIRAL', 'CLIFTON SPRAGUE', '@Clifton')),
-  ('He runs', film('f_c04_s02.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · ESCORT CARRIERS UNDER ATTACK, OCT 1944')),
-  ('He makes smoke', film('f_c04_s25.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · SMOKE SCREEN, LEYTE, OCT 1944')),
+  ('He runs', photo('p_c02_s20.mp4', '')),
+  ('He makes smoke', photo('p_c01_s16.mp4', '')),
   ('And he sends', photo('p_c04_s08.mp4', 'USS HOEL · AUG 1944')),
   ('The captain of', lt('p_c03_s21.mp4', 'LT CDR', 'ROBERT W. COPELAND', '@Robert')),
   ('Not a career', old('c03', 's22')),
@@ -108,7 +114,7 @@ SHOTS = {
         'boxes': [[0.313, 0.675, 0.905, 0.690]], 'at': '@During', 'line_dur': 2.0, 'move_at': 0.0, 'move': 0.6, 'zoom': 2.5})),
   ('At around half', photo('p_c01_s02.mp4', 'USS HEERMANN AND A DESTROYER ESCORT MAKE SMOKE · ' + OFF_SAMAR)),
   ('the Roberts comes', mp('m_c04_run.mp4')),
-  ('straight at a column', photo('p_c04_s20.mp4', 'HEAVY CRUISER HAGURO · 1944')),
+  ('straight at a column', photo('p_c04_s20.mp4', 'JAPANESE HEAVY CRUISER HAGURO')),
  ]}
 
 def find(phrase, i0):
