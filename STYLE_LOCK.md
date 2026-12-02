@@ -49,6 +49,20 @@ End changed or added.
     NARA end logo before any render.
   - Cards over film/photos must still read bright: if a background is dark (night film, dark maps), use a bright photo instead
     (blurred if it has its own text). Check the contact sheet for near-black cards, not only blackdetect.
+- **Visual tricks v2 (owner 2026-12-02, from the Forgotten Fleet study `research/ff_top20/VISUALS_watch.md`):**
+  - **Label on every archive shot**: place + date ("OFF SAMAR · 25 OCT 1944"), or ILLUSTRATIVE + what it is. Target ≥ 80 % of photo/film
+    shots (SBR v2 had 4 %).
+  - **Number card on every number the story turns on** (`number_clip`, ≥ 1 per minute in the first 5 min), on a moving background.
+  - **Timeline bar** (`timeline_bar`) whenever the script jumps in time; it comes back with `ghosts` every time the script returns to a date.
+  - **Chapter cards with dramatic names** ("The Order Nobody Wanted", not "The Duel").
+  - **Real documents when quoted** (`doc_quote`: PD action reports, war diaries, Navy press releases, the quoted line highlighted as it is
+    spoken). No 1940s newspapers unless the rights are checked (many are still in copyright).
+  - **1–2 explainer animations per video** for the central problem (`anim_xray` hull cutaway, `anim_gauge`, `anim_options`, map moves).
+  - **The ship today**: PD/CC "now" video (Navy/DVIDS, NOAA, NPS, Wikimedia CC BY drone) where it exists: aim 20–30 % of runtime when the
+    story is about the ship today; prefer topics that have it.
+  - **No paperwork shots**: when the script is about money, law or committees, show the damage, the ship, a number card or a document
+    highlight, never folders, offices or slides. Maps always move with the story (ships sail, shells fly), never a static map with a slow line.
+  - New blocks use the red accent #D9572B and white; no gold (the older blocks' gold accent is retinted by `anim_theme` only for anim_*).
 - Contact sheet (one frame every 10 s) looked at before delivery; blackdetect clean; `tools/film/check_clips.py --no-cuts`.
 
 ## 4. Sound (locked by the owner 2026-11-04/05/08; enforced by `tools/sound/check_sound_lock.py`)

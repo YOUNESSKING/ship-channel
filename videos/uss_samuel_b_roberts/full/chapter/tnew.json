@@ -1,0 +1,90 @@
+{
+ "key": "tnew",
+ "title": "SBR test: timeline + document",
+ "words": "../build/words.json",
+ "audio_offset": 295.78000000000003,
+ "clips_dir": "../segments",
+ "duration": 12.33,
+ "fade_out": 0.0,
+ "res": 720,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s13",
+   "start": "t0",
+   "sfx": false,
+   "template": "timeline_bar",
+   "variant": "top",
+   "clip": {
+    "file": "p_c04_s13.mp4"
+   },
+   "params": {
+    "span": [
+     1941,
+     1945
+    ],
+    "ticks": [
+     1941,
+     1942,
+     1943,
+     1944,
+     1945
+    ],
+    "mark": 1944.82,
+    "from": 1941.93,
+    "label": "25 OCT 1944",
+    "ghosts": [
+     [
+      1941.93,
+      "PEARL HARBOR"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t4.20",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/src/photos/nara_78682556_p14.jpg",
+    "boxes": [
+     [
+      0.136,
+      0.658,
+      0.905,
+      0.675
+     ],
+     [
+      0.136,
+      0.675,
+      0.305,
+      0.69
+     ]
+    ],
+    "at": "@overwhelming-0.35",
+    "kicker": "LT CDR R. W. COPELAND \u00b7 ACTION REPORT \u00b7 20 NOV 1944",
+    "move_at": 0.1,
+    "move": 1.3
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t9.18",
+   "sfx": false,
+   "tag": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 GUN CREW, LEYTE GULF, OCT 1944",
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c04_s15.mp4",
+    "push": null
+   },
+   "params": {}
+  }
+ ]
+}

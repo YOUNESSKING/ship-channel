@@ -565,3 +565,12 @@ Variants: `special_move`, `death_roll`, `bite_gauge`, `not_noticed`, `hides_eats
 | `thicken_at` | hides_eats: when the fish shoal thickens |
 | `glow_at` | hides_eats: when all rows glow |
 | `copies_at` | bite_gauge: times of the three copies of our bar |
+
+## timeline_bar (ship v5, 2026-12-02)
+Year bar at the top of a moving clip; the red marker travels `from` → `mark` and lands with a pulse; the date label writes in. `ghosts` keep earlier
+marks as hollow dots for callbacks. Params: span, mark, from, label, ticks, ghosts, at, move, push. Test: `videos/uss_samuel_b_roberts/full/chapter/tnew.json`.
+
+## doc_quote (ship v5, 2026-12-02)
+A real PD document page on its own blurred moving copy; the camera moves into the quoted line, a red-orange marker sweeps each line (word-synced
+with `at` / `line_at`), a white source kicker on top. Params: image, boxes ([x0,y0,x1,y1] page fractions), at, line_at, line_dur, zoom, move_at,
+move, kicker, color. Measure the boxes once on a downscaled page.
