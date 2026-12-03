@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Chokai short</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"SI";src:url("fonts/LiberationSerif-Italic.ttf") format("truetype");font-style:italic}
+html,body{margin:0;background:#0B0C0E;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Did Her Torpedo Hit Chokai? Visual Investigation scene (TREATMENT.md, FACTS.md). Canvas 2D, deterministic render(t).
+import { clamp, lerp, seg, eo } from '/core/lib.js';
+const W = 1920, H = 1080, cv = document.getElementById('c'), g = cv.getContext('2d');
+window.DUR = 5.78;   // short cut for shot 'swore one' (29.06-34.84): torpedoes 1.02, hit 2.02, Chokai 2.66, Japanese 3.65, disagree 4.75
+const COL = { ground: '#0B0C0E', panel: '#141619', hair: '#2E3238', text: '#ECEAE4', sec: '#8B9097', tick: '#4A4F57', red: '#FF4A2E', paper: '#E4E0D4', ink: '#1D1D1B' };
+const F = { head: (s) => `700 ${s}px IB`, mono: (s) => `400 ${s}px JM`, quote: (s) => `italic 400 ${s}px SI` };
+const T = { head: 0.0, date: 99, A: 0.0, cardA: 0.45, hl: 1.95, B: 2.55, circ: 2.62, lab: 3.0, C1: 3.6, C2: 99, strike: 4.65, links: 4.0, board: 99, known: 99, unres: 99, verdict: 4.75 };
+const load = (src) => new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = src; });
+const IMG = { roberts: await load('assets/roberts.jpg'), chokai: await load('assets/chokai.jpg') };
+await document.fonts.load(F.head(70)); await document.fonts.load(F.mono(20)); await document.fonts.load(F.quote(34));
+
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+const on = (t, a) => t >= a;
+const cutA = (t, a) => clamp((t - a) / 0.1);                       // cut in: <= 0.1 s opacity
+function flash(t, a) { const k = (t - a) / 0.12; if (k < 0 || k > 1) return; g.fillStyle = `rgba(255,255,255,${(0.55 * (1 - k)).toFixed(3)})`; g.fillRect(0, 0, W, H); }
+function tag(x, y, text, a = 1) { g.globalAlpha = a; g.fillStyle = COL.red; g.fillRect(x, y - 12, 6, 12); g.font = F.mono(17); g.fillStyle = COL.sec; g.fillText(text, x + 14, y); g.globalAlpha = 1; }
+// a photo filling a panel (cover), graded grey, slow push <= 1.06; returns panel-fraction -> screen map
+function photo(img, x, y, w, h, t, a0, a, focus = [0.5, 0.5]) {
+  const k = 1 + 0.06 * seg(t, a0, a0 + 6); const s = Math.max(w / img.width, h / img.height) * k;
+  const dw = img.width * s, dh = img.height * s, dx = x + (w - dw) * focus[0], dy = y + (h - dh) * focus[1];
+  g.save(); g.globalAlpha = a; g.fillStyle = COL.panel; g.fillRect(x, y, w, h); g.beginPath(); g.rect(x, y, w, h); g.clip();
+  g.filter = 'grayscale(1) contrast(1.22) brightness(0.94)'; g.drawImage(img, dx, dy, dw, dh); g.filter = 'none'; g.restore();
+  g.globalAlpha = a; g.strokeStyle = COL.hair; g.lineWidth = 1; g.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1); g.globalAlpha = 1;
+  return (u, v) => [dx + u * img.width * s, dy + v * img.height * s];
+}
+function card(x, y, w, h, a) { g.globalAlpha = a; g.fillStyle = COL.paper; g.fillRect(x, y, w, h); g.globalAlpha = 1; }
+function ellipseArc(cx, cy, rx, ry, k) { g.beginPath(); for (let i = 0; i <= 64 * k; i++) { const th = -Math.PI / 2 + (i / 64) * Math.PI * 2; const px = cx + rx * Math.cos(th), py = cy + ry * Math.sin(th); i ? g.lineTo(px, py) : g.moveTo(px, py); } g.stroke(); }
+function tickBadge(x, y, k) { g.fillStyle = COL.red; g.fillRect(x, y, 34, 34); g.strokeStyle = '#fff'; g.lineWidth = 4; g.beginPath(); const p = [[x + 8, y + 18], [x + 15, y + 25], [x + 27, y + 10]];
+  const n = k * 2; g.moveTo(...p[0]); if (n > 0) g.lineTo(lerp(p[0][0], p[1][0], Math.min(1, n)), lerp(p[0][1], p[1][1], Math.min(1, n))); if (n > 1) g.lineTo(lerp(p[1][0], p[2][0], n - 1), lerp(p[1][1], p[2][1], n - 1)); g.stroke(); }
+
+function desk(t) {
+  // 1 heading
+  const hA = cutA(t, T.head); g.globalAlpha = hA; g.fillStyle = COL.text; g.font = F.head(68); g.fillText('Did her torpedo hit ', 60, 150);
+  const w1 = g.measureText('Did her torpedo hit ').width; g.fillStyle = COL.red; g.fillText('Chokai?', 60 + w1, 150); g.globalAlpha = 1;
+  const wH = w1 + g.measureText('Chokai?').width; push('head', 'Did her torpedo hit Chokai?', 60, 92, 60 + wH, 166);
+  if (on(t, T.date)) { g.globalAlpha = cutA(t, T.date); g.font = F.mono(20); g.fillStyle = COL.sec; g.fillText('25 OCT 1944  ·  OFF SAMAR  ·  THE TORPEDO RUN', 62, 200); g.globalAlpha = 1; }
+  // 2 source A: the claim
+  let hlRect = null;
+  if (on(t, T.A)) { const a = cutA(t, T.A); tag(60, 286, 'photo · U.S. Navy', a); photo(IMG.roberts, 60, 300, 560, 300, t, T.A, a, [0.6, 0.55]); }
+  if (on(t, T.cardA)) { const a = cutA(t, T.cardA); tag(60, 636, 'DANFS · ship history', a); card(60, 650, 560, 190, a);
+    g.globalAlpha = a; g.font = F.quote(31); g.fillStyle = COL.ink;
+    const l1a = '“…', l1b = 'a torpedo hit', l1c = ' on one and', l2 = 'at least 40 gunfire hits', l3 = 'on a second.”';
+    const xa = 88, ya = 712; g.fillText(l1a, xa, ya); const wa = g.measureText(l1a).width, wb = g.measureText(l1b).width;
+    hlRect = [xa + wa - 2, ya - 28, wb + 4, 36];
+    const hk = eo(seg(t, T.hl, T.hl + 0.5)); if (hk > 0) { g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = 'rgba(255,74,46,0.6)'; g.fillRect(hlRect[0], hlRect[1], hlRect[2] * hk, hlRect[3]); g.restore(); }
+    g.fillStyle = COL.ink; g.fillText(l1b, xa + wa, ya); g.fillText(l1c, xa + wa + wb, ya); g.fillText(l2, xa, ya + 46); g.fillText(l3, xa, ya + 92); g.globalAlpha = 1;
+    const sk = eo(seg(t, T.strike, T.strike + 0.4)); if (sk > 0) { g.strokeStyle = COL.red; g.lineWidth = 4; g.beginPath(); g.moveTo(hlRect[0] - 4, ya - 10); g.lineTo(hlRect[0] - 4 + (hlRect[2] + 8) * sk, ya - 10); g.stroke(); }
+    push('quoteA', '“…a torpedo hit on one and at least 40 gunfire hits on a second.”', 60, 650, 620, 840); }
+  // 3 source B: the target
+  if (on(t, T.B)) { const a = cutA(t, T.B); tag(680, 286, 'photo · pre-war', a); const map = photo(IMG.chokai, 680, 300, 560, 300, t, T.B, a, [0.5, 0.6]);
+    const ck = eo(seg(t, T.circ, T.circ + 0.5)); if (ck > 0) { const [cx, cy] = map(0.56, 0.62); g.strokeStyle = COL.red; g.lineWidth = 2.5; ellipseArc(cx, cy, 150, 52, ck);
+      if (ck > 0.6) { const la = seg(t, T.lab, T.lab + 0.1); g.globalAlpha = la; g.beginPath(); g.moveTo(cx + 40, cy + 50); g.lineTo(cx + 90, cy + 120); g.stroke(); g.font = F.head(28); g.fillStyle = COL.text; g.fillText('CHOKAI', cx + 96, cy + 132); g.globalAlpha = 1; if (la >= 1) push('chokai', 'CHOKAI', cx + 96, cy + 104, cx + 230, cy + 138); } } }
+  // 4 source C: the record
+  let c1 = null;
+  if (on(t, T.C1)) { const a = cutA(t, T.C1); tag(1300, 286, 'modern account', a); card(1300, 300, 560, 150, a); g.globalAlpha = a; g.font = F.quote(33); g.fillStyle = COL.ink;
+    g.fillText('“Chokai was not hit', 1328, 362); g.fillText('by a torpedo.”', 1328, 410); g.globalAlpha = 1; c1 = [1300, 375]; push('c1', '“Chokai was not hit by a torpedo.”', 1300, 300, 1860, 450); }
+  if (on(t, T.C2)) { const a = cutA(t, T.C2); tag(1300, 516, 'Military Times · 2025', a); card(1300, 530, 560, 110, a); g.globalAlpha = a; g.font = F.head(30); g.fillStyle = COL.ink;
+    g.fillText('All three torpedoes missed.', 1328, 596); g.globalAlpha = 1; push('c2', 'All three torpedoes missed.', 1300, 530, 1860, 640); }
+  if (on(t, T.verdict)) { g.globalAlpha = cutA(t, T.verdict); g.strokeStyle = COL.red; g.lineWidth = 2; g.setLineDash([12, 9]); g.strokeRect(1300, 490, 560, 170); g.setLineDash([]);
+    g.font = F.head(104); g.fillStyle = COL.red; g.fillText('DISPUTED', 1326, 612); g.globalAlpha = 1; push('v', 'DISPUTED', 1326, 520, 1840, 620); }
+  if (hlRect && c1) { const lk = eo(seg(t, T.links, T.links + 0.6)); if (lk > 0) { g.strokeStyle = COL.red; g.lineWidth = 2; g.setLineDash([10, 8]);
+    const x0 = c1[0], y0 = c1[1], x1 = hlRect[0] + hlRect[2], y1 = hlRect[1] - 6; g.beginPath(); g.moveTo(x0, y0); g.lineTo(lerp(x0, x1, lk), lerp(y0, y1, lk)); g.stroke(); g.setLineDash([]); } }
+}
+function board(t) {
+  g.fillStyle = COL.text; g.font = F.head(44); g.fillText('Did her torpedo hit ', 60, 140); const w1 = g.measureText('Did her torpedo hit ').width; g.fillStyle = COL.red; g.fillText('Chokai?', 60 + w1, 140);
+  g.font = F.mono(20); g.fillStyle = COL.sec; g.fillText('KNOWN', 62, 290); g.fillText('UNRESOLVED', 1002, 290);
+  g.strokeStyle = COL.hair; g.lineWidth = 1; g.beginPath(); g.moveTo(940, 260); g.lineTo(940, 860); g.stroke();
+  const items = [['Three torpedoes fired at Chokai', T.known], ['A lookout reported a hit', T.known + 0.12]];
+  items.forEach(([s, a], i) => { if (!on(t, a)) return; const y = 360 + i * 110; g.globalAlpha = cutA(t, a); tickBadge(60, y - 28, seg(t, a, a + 0.25)); g.font = F.head(36); g.fillStyle = COL.text; g.fillText(s, 118, y); g.globalAlpha = 1; push('k' + i, s, 60, y - 34, 900, y + 8); });
+  if (on(t, T.unres)) { const a = cutA(t, T.unres); g.globalAlpha = a; g.strokeStyle = COL.red; g.lineWidth = 2; g.setLineDash([12, 9]); g.strokeRect(1000, 320, 860, 420); g.setLineDash([]);
+    g.font = F.head(40); g.fillStyle = COL.text; g.fillText('Did one hit?', 1040, 400); g.globalAlpha = 1; push('q', 'Did one hit?', 1040, 360, 1300, 410); }
+  if (on(t, T.verdict)) { g.globalAlpha = cutA(t, T.verdict); g.font = F.head(128); g.fillStyle = COL.red; g.fillText('DISPUTED', 1036, 620); g.globalAlpha = 1; push('v', 'DISPUTED', 1036, 520, 1760, 630); }
+  tag(60, 940, 'sources: DANFS · USS Samuel B. Roberts article · Military Times 2025');
+}
+window.render = (t) => {
+  TX = []; g.fillStyle = COL.ground; g.fillRect(0, 0, W, H);
+  if (t < T.board) desk(t); else board(t);
+  flash(t, T.head); flash(t, T.B); flash(t, T.C1); flash(t, T.verdict);
+  const f = clamp(t / 0.1) * (1 - seg(t, window.DUR - 0.3, window.DUR)); if (f < 1) { g.fillStyle = `rgba(11,12,14,${(1 - f).toFixed(3)})`; g.fillRect(0, 0, W, H); }
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [
+  ...Array.from({ length: 12 }, (_, i) => ({ t: i * 0.5, type: 'tick', acc: i % 4 === 0 })),
+  { t: T.A, type: 'shutter' }, { t: T.B, type: 'shutter' }, { t: T.cardA, type: 'paper' }, { t: T.C1, type: 'paper' }, { t: T.C2, type: 'paper' },
+  { t: T.circ, type: 'pencil' }, { t: T.strike, type: 'pencil' }, { t: T.board, type: 'shutter' }, { t: T.verdict, type: 'thump' },
+];
+window.render(0); window.READY = true;
+</script></body></html>

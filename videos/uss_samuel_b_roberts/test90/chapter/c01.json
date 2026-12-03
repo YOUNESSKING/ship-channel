@@ -146,66 +146,13 @@
    "id": "s04",
    "start": "t13.90",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "ANIMATION · DEPTHS TO SCALE, SHIPS ENLARGED",
-   "params": {
-    "scene": "depth3d",
-    "pins": [
-     {
-      "text": "<span style=\"font-size:60px;font-weight:700\">DEEPEST WRECK EVER FOUND</span>"
-     },
-     {
-      "text": "0 FT",
-      "cls": "depth"
-     },
-     {
-      "text": "TITANIC · 12,500 FT"
-     },
-     {
-      "text": "<i></i>SAMUEL B. ROBERTS · 22,621 FT"
-     },
-     {
-      "text": "<span style=\"font-size:120px;font-weight:700;color:#D9572B\">1.8×</span><div class=\"jo gold\">AS DEEP AS TITANIC</div>"
-     }
-    ],
-    "opts": {
-     "sink_end": 2.6,
-     "pull_at": 2.8,
-     "pins": [
-      {
-       "fixed": [
-        70,
-        70
-       ],
-       "at": 0.05
-      },
-      {
-       "counter": true,
-       "fixed": [
-        80,
-        560
-       ],
-       "at": 0.1
-      },
-      {
-       "kind": "ref",
-       "at": 1.2
-      },
-      {
-       "kind": "hero",
-       "at": 2.3
-      },
-      {
-       "fixed": [
-        70,
-        150
-       ],
-       "at": "@twice"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "l_depth.mp4",
+    "push": null
+   },
+   "params": {}
   },
   {
    "id": "s05",
@@ -272,30 +219,13 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_torp_side_c.mp4",
+    "file": "l_chokai.mp4",
     "push": null
    },
    "params": {}
   },
   {
    "id": "s10",
-   "start": "t31.06",
-   "sfx": false,
-   "template": "number_clip",
-   "variant": "right",
-   "clip": {
-    "file": "n_chokai.mp4",
-    "push": null
-   },
-   "params": {
-    "kicker": "THE TORPEDO HIT ON CHOKAI",
-    "number": "DISPUTED",
-    "number_at": "@disagree-0.6",
-    "size": 96
-   }
-  },
-  {
-   "id": "s11",
    "start": "t34.84",
    "sfx": false,
    "template": "kinetic",
@@ -317,7 +247,7 @@
    }
   },
   {
-   "id": "s12",
+   "id": "s11",
    "start": "t38.22",
    "sfx": false,
    "template": "clip_plain",
@@ -329,7 +259,7 @@
    "params": {}
   },
   {
-   "id": "s13",
+   "id": "s12",
    "start": "t42.20",
    "sfx": false,
    "template": "clip_plain",
@@ -341,7 +271,7 @@
    "params": {}
   },
   {
-   "id": "s14",
+   "id": "s13",
    "start": "t44.20",
    "sfx": false,
    "template": "kinetic",
@@ -362,41 +292,19 @@
    }
   },
   {
-   "id": "s15",
+   "id": "s14",
    "start": "t45.78",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "ANIMATION",
-   "params": {
-    "scene": "wreck",
-    "pins": [
-     {
-      "text": "<span style=\"font-size:64px;font-weight:700;color:#D9572B\">FOUR MILES DOWN</span>"
-     }
-    ],
-    "opts": {
-     "mode": "rest",
-     "cam0": -34,
-     "camv": 3.0,
-     "exposure": 1.9,
-     "beam": 0.85,
-     "key_dx": 14,
-     "key_y": 3,
-     "pins": [
-      {
-       "at": "@four",
-       "fixed": [
-        380,
-        300
-       ]
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "l_sonar.mp4",
+    "push": null
+   },
+   "params": {}
   },
   {
-   "id": "s16",
+   "id": "s15",
    "start": "t47.72",
    "sfx": false,
    "template": "three_scene",
@@ -514,7 +422,7 @@
    }
   },
   {
-   "id": "s17",
+   "id": "s16",
    "start": "t50.41",
    "sfx": false,
    "template": "clip_plain",
@@ -526,7 +434,7 @@
    "params": {}
   },
   {
-   "id": "s18",
+   "id": "s17",
    "start": "t52.59",
    "sfx": false,
    "template": "three_scene",
@@ -571,7 +479,7 @@
    }
   },
   {
-   "id": "s19",
+   "id": "s18",
    "start": "t57.91",
    "sfx": false,
    "template": "clip_plain",
@@ -583,7 +491,7 @@
    "params": {}
   },
   {
-   "id": "s20",
+   "id": "s19",
    "start": "t61.59",
    "sfx": false,
    "template": "number_clip",
@@ -600,7 +508,7 @@
    }
   },
   {
-   "id": "s21",
+   "id": "s20",
    "start": "t65.28",
    "sfx": false,
    "template": "three_scene",
@@ -818,7 +726,7 @@
    }
   },
   {
-   "id": "s22",
+   "id": "s21",
    "start": "t68.86",
    "sfx": false,
    "template": "clip_plain",
@@ -830,7 +738,7 @@
    "params": {}
   },
   {
-   "id": "s23",
+   "id": "s22",
    "start": "t71.34",
    "sfx": false,
    "template": "action_clip",
@@ -855,24 +763,19 @@
    }
   },
   {
-   "id": "s24",
+   "id": "s23",
    "start": "t73.41",
    "sfx": false,
-   "template": "number_clip",
-   "variant": "right",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
-    "file": "n_yamato3.mp4",
+    "file": "l_scale.mp4",
     "push": null
    },
-   "params": {
-    "kicker": "THE YAMATO",
-    "number": "3×",
-    "number_at": "@three",
-    "unit": "HER LENGTH"
-   }
+   "params": {}
   },
   {
-   "id": "s25",
+   "id": "s24",
    "start": "t76.18",
    "sfx": false,
    "template": "kinetic",
@@ -898,7 +801,7 @@
    }
   },
   {
-   "id": "s26",
+   "id": "s25",
    "start": "t82.09",
    "sfx": false,
    "template": "clip_plain",
@@ -910,7 +813,7 @@
    "params": {}
   },
   {
-   "id": "s27",
+   "id": "s26",
    "start": "t84.70",
    "sfx": false,
    "template": "doc_quote",
@@ -946,7 +849,7 @@
    }
   },
   {
-   "id": "s28",
+   "id": "s27",
    "start": "t89.98",
    "sfx": false,
    "template": "clip_plain",
@@ -958,7 +861,7 @@
    "params": {}
   },
   {
-   "id": "s29",
+   "id": "s28",
    "start": "t92.91",
    "sfx": false,
    "template": "clip_plain",
@@ -970,7 +873,7 @@
    "params": {}
   },
   {
-   "id": "s30",
+   "id": "s29",
    "start": "t96.54",
    "sfx": false,
    "template": "three_scene",
@@ -1118,7 +1021,7 @@
    }
   },
   {
-   "id": "s31",
+   "id": "s30",
    "start": "t100.16",
    "sfx": false,
    "template": "action_clip",
@@ -1139,7 +1042,7 @@
    }
   },
   {
-   "id": "s32",
+   "id": "s31",
    "start": "t101.64",
    "sfx": false,
    "template": "three_scene",
@@ -1349,7 +1252,7 @@
    }
   },
   {
-   "id": "s33",
+   "id": "s32",
    "start": "t104.16",
    "sfx": false,
    "template": "clip_plain",

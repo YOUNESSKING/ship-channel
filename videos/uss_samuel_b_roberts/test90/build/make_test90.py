@@ -49,25 +49,18 @@ SHOTS = [
  ('Her torpedo launcher', dict(template='doc_quote', variant='page', params={'image': '../../footage/src/photos/cm_John_C_Butler_class_destroyer_escort_outboard_pr.jpg', 'kicker': '1944 CLASS PLAN · TRIPLE TORPEDO MOUNT',
         'boxes': [[0.395, 0.625, 0.47, 0.675]], 'at': '@launcher', 'line_dur': 0.6, 'move_at': 0.0, 'move': 1.0, 'zoom': 3.6, 'color': 'rgba(217,87,43,.55)',
         'stamp': '3 TORPEDOES', 'stamp_at': '@All-0.4', 'strike_at': '@gone', 'stamp_new': 'GONE'})),
- ('She is the deepest', dict(template='three_scene', variant='scene', tag='ANIMATION · DEPTHS TO SCALE, SHIPS ENLARGED',
-        params={'scene': 'depth3d', 'pins': [{'text': '<span style="font-size:60px;font-weight:700">DEEPEST WRECK EVER FOUND</span>'}, {'text': '0 FT', 'cls': 'depth'},
-                 {'text': 'TITANIC · 12,500 FT'}, {'text': '<i></i>SAMUEL B. ROBERTS · 22,621 FT'}, {'text': '<span style="font-size:120px;font-weight:700;color:#D9572B">1.8×</span><div class="jo gold">AS DEEP AS TITANIC</div>'}],
-                'opts': {'sink_end': 2.6, 'pull_at': 2.8, 'pins': [{'fixed': [70, 70], 'at': 0.05}, {'counter': True, 'fixed': [80, 560], 'at': 0.1}, {'kind': 'ref', 'at': 1.2},
-                                                                  {'kind': 'hero', 'at': 2.3}, {'fixed': [70, 150], 'at': '@twice'}]}})),
+ ('She is the deepest', clip('l_depth.mp4')),                          # r19: Line-Art Cutaway (Lemo-Opuscar), lemo/sbr-depth
  ('She was built', clip('n_dc.mp4')),
  ('Yet one October', clip('f_c05_s09.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944')),
  ('she charged a fleet', dict(template='action_clip', variant='hits', clip={'file': 'n_fire_dd_bow.mp4', 'push': None},
         params={'hits': [{'at': '@fleet', 'origin': '42% 45%', 'punch': 1.09, 'shake': 6}]})),
  ('battleships and cruisers', clip('n_yamato2.mp4')),                 # real: Yamato off Samar, 25 Oct 1944 (the Goliath, on the word)
- ('swore one', clip('n_torp_side_c.mp4')),                         # critics r16: Chokai only once; a torpedo on "torpedoes hit"
- ('the cruiser Chokai', dict(num('n_chokai.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', '@disagree'), params={'kicker': 'THE TORPEDO HIT ON CHOKAI', 'number': 'DISPUTED', 'number_at': '@disagree-0.6', 'size': 96})),
+ ('swore one', clip('l_chokai.mp4')),                            # r19: Visual Investigation (Lemo-Opuscar), lemo/sbr-chokai-short
  ('So what did', dict(template='kinetic', variant='lines', clip={'file': 'n_roberts_boston.mp4', 'push': None}, params={'dim': .3, 'top': 70, 'lines': [{'text': 'WHAT DID SHE REALLY DO?', 'at': '@what', 'size': 76}]})),   # critics r17: text in the sky, not over the hull
   ('And why did', clip('n_copeland.mp4')),                             # the captain's face on the captain question (portrait: still)
  ('answers are', clip('n_doc1.mp4')),                                  # his own report (real)
  ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_fleet.mp4', 'push': None}, params={'dim': .7, 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese', 'size': 80}]})),
- ('and four miles', dict(template='three_scene', variant='scene', tag='ANIMATION',
-        params={'scene': 'wreck', 'pins': [{'text': '<span style="font-size:64px;font-weight:700;color:#D9572B">FOUR MILES DOWN</span>'}],      # critics r16: no 3rd depth count, no black frame: lit hull from frame 1
-                'opts': {'mode': 'rest', 'cam0': -34, 'camv': 3.0, 'exposure': 1.9, 'beam': 0.85, 'key_dx': 14, 'key_y': 3, 'pins': [{'at': '@four', 'fixed': [380, 300]}]}})),
+ ('and four miles', clip('l_sonar.mp4')),                     # r19: Radar Sweep (Lemo-Opuscar), lemo/sbr-sonar 4.3-6.5 s
  ('Dawn, off', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': 'OFF SAMAR<small>DAWN · 25 OCTOBER 1944</small>', 'cls': 'banner'}, {'text': 'SAMAR', 'cls': 'place'}, {'text': 'PHILIPPINE SEA', 'cls': 'place'},
                  {'text': '<b></b>TAFFY 3 · 6 SMALL CARRIERS', 'cls': 'sym us'}, {'text': INSET, 'cls': 'inset'}],
@@ -94,7 +87,7 @@ SHOTS = [
  ('them is the', clip('n_roberts.mp4')),                              # the real ship
  ('She has two', dict(template='action_clip', variant='hits', clip={'file': 'n_fire_5in.mp4', 'push': None},
         params={'hits': [{'at': '@five-0.1', 'origin': '72% 80%', 'punch': 1.1, 'shake': 7, 'flash': True}], 'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two'})),
- ('The Yamato is almost', dict(num('n_yamato3.mp4', 'THE YAMATO', '3×', '@three', unit='HER LENGTH'))),   # r18 script: size instead of a 2nd 'three torpedoes'
+ ('The Yamato is almost', clip('l_scale.mp4')),             # r19: Blueprint scale sheet (Lemo-Opuscar), lemo/sbr-scale
  ('Her captain, Robert', dict(template='kinetic', variant='lines', clip={'file': 'n_de_side.mp4', 'push': None},
         params={'dim': .55, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': '@reserve'}, {'text': 'PEACETIME LAWYER', 'at': '@practised', 'color': '#D9572B'}]})),
  ('Now he tells', clip('n_dd_wake.mp4')),                             # 'his crew' = a gun crew at sea
