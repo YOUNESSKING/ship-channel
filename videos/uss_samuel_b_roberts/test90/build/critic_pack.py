@@ -1,0 +1,41 @@
+"""Critic package: 1 fps frame sheets + BRIEF.md (narration with times, shot list with type/motion, screen-time split) into OUT."""
+import json, glob, os, subprocess, sys
+from collections import Counter
+from PIL import Image, ImageDraw
+HERE = os.path.dirname(os.path.abspath(__file__)); T = os.path.dirname(HERE)
+OUT = sys.argv[1]; os.makedirs(OUT + '/fr', exist_ok=True)
+for f in glob.glob(OUT + '/fr/*') + glob.glob(OUT + '/sheet_*'): os.remove(f)
+subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', os.path.join(T, 'uss_samuel_b_roberts_test90.mp4'), '-vf', 'fps=1,scale=480:270', OUT + '/fr/%03d.jpg'], check=True)
+fs = sorted(glob.glob(OUT + '/fr/*.jpg')); per = 20
+for s in range(0, len(fs), per):
+    g = fs[s:s + per]; im = Image.new('RGB', (5 * 480, 4 * 270), 'black'); d = ImageDraw.Draw(im)
+    for i, f in enumerate(g):
+        x, y = (i % 5) * 480, (i // 5) * 270; im.paste(Image.open(f), (x, y)); t = s + i
+        d.rectangle([x, y, x + 70, y + 18], fill='black'); d.text((x + 3, y + 3), f"{t // 60}:{t % 60:02d}", fill='yellow')
+    im.save(f'{OUT}/sheet_{s // per + 1:02d}_{s}s-{s + len(g) - 1}s.jpg', quality=78)
+W = json.load(open(os.path.join(HERE, 'words.json'))); segs = {j['file']: j for j in json.load(open(os.path.join(HERE, 'segs.json')))}
+ch = json.load(open(os.path.join(T, 'chapter', 'c01.json'))); sh = ch['shots']; st = [float(s['start'][1:]) for s in sh] + [ch['duration']]
+L = ['# Material for review: 90-second opening of a YouTube documentary (draft)', '',
+     'Channel: faceless naval-history documentaries (14-24 min), AI narration (~150 wpm), archive public-domain imagery only. Video: USS Samuel B. Roberts, "This Tiny Warship Charged a Battleship Fleet. Now It\'s the Deepest Wreck Ever Found". This file is the first 1:27. No film or photo of the Roberts in battle exists and no imagery of her wreck may be shown (copyright). Owner rule: where no footage of the real thing exists, stand-in film of OTHER US Navy ships may be used, always labelled "ILLUSTRATIVE"; the enemy is only shown with real Japanese photos. Portraits are held still on purpose (owner rule).',
+     'Sound (measured): -14.0 LUFS, true peak -1.6 dB; music bed under the voice; ~14 sound effects on key beats.', '', '## Narration with start times (s)', '']
+line = ''; t0 = None
+for x in W:
+    if t0 is None: t0 = x['start']
+    line += x['w'] + ' '
+    if x['w'].endswith(('.', '?')): L.append(f"- {t0:5.1f}  {line.strip()}"); line = ''; t0 = None
+L += ['', '## Shot list (start s, length s, type and motion, what it is)', '']
+cnt = Counter()
+for i, s in enumerate(sh):
+    a = st[i]; d = st[i + 1] - st[i]; f = (s.get('clip') or {}).get('file') or (s.get('bg_clip') or {}).get('file') or ''; tp = s['template']; j = segs.get(f)
+    if tp == 'doc_quote': kind, cat = 'document/plan page: camera moves into a detail, which is highlighted as it is spoken', 'document'
+    elif tp == 'anim_gauge': kind, cat = 'animated depth gauge over moving deep-sea film', 'graphic over film'
+    elif tp == 'hull_break': kind, cat = 'animated reconstruction: glowing line drawing of the ship (1944 class plan) lying on moving deep-sea film, splits in two on "broken"', 'graphic over film'
+    elif f.startswith('m_'): kind, cat = 'animated map', 'map'
+    elif j and j['kind'] == 'photo': kind, cat = ('still photo, held still' if j.get('move') == 'still' else 'still photo, slow push toward the ship'), 'still photo'
+    else: kind, cat = 'archive/NOAA film (moving)', 'film'
+    extra = {'text_card': ' + text card', 'number_clip': ' + number landing on its spoken word', 'timeline_bar': ' + animated timeline bar landing on 25 OCT 1944'}.get(tp, '')
+    what = (j or {}).get('label') or s.get('tag') or (s.get('params') or {}).get('kicker') or f
+    cnt[cat] += d; L.append(f"- {a:5.1f}  {d:4.1f}s  {kind}{extra} | {what}")
+tot = sum(cnt.values()); L += ['', 'Screen time by type: ' + ', '.join(f"{k} {v / tot * 100:.0f}%" for k, v in cnt.most_common()), '',
+                               'Frame sheets: sheet_NN_*.jpg, one frame per second, time stamped top-left (m:ss).']
+open(OUT + '/BRIEF.md', 'w').write('\n'.join(L) + '\n'); print(L[-3])

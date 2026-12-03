@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 87.388,
+ "duration": 86.597,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -27,51 +27,51 @@
   },
   {
    "id": "s02",
-   "start": "t3.59",
+   "start": "t3.65",
    "sfx": false,
-   "template": "text_card",
-   "variant": "line",
-   "card": true,
-   "card_bg": true,
+   "template": "hull_break",
+   "variant": "split",
    "clip": {
-    "file": "f_c07_s32.mp4",
+    "file": "n_deep.mp4",
     "push": null
    },
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, NOT THE WRECK",
    "params": {
-    "kicker": "2022 DIVES",
-    "text": "BROKEN IN TWO",
+    "image": "../assets/de_lineart.png",
+    "split": 0.3,
     "at": "@broken",
-    "kicker_at": 0.15
-   },
-   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, NOT THE WRECK"
+    "kicker": "2022 DIVES · ILLUSTRATIVE RECONSTRUCTION FROM THE 1944 CLASS PLAN",
+    "text": "BROKEN IN TWO"
+   }
   },
   {
    "id": "s03",
-   "start": "t6.95",
+   "start": "t9.06",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_de_side.mp4",
-    "push": null
-   },
-   "params": {}
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/src/photos/cm_John_C_Butler_class_destroyer_escort_outboard_pr.jpg",
+    "kicker": "JOHN C. BUTLER-CLASS PLAN, 1944 · TRIPLE TORPEDO MOUNT",
+    "boxes": [
+     [
+      0.395,
+      0.625,
+      0.47,
+      0.675
+     ]
+    ],
+    "at": "@launcher",
+    "line_dur": 0.6,
+    "move_at": 0.0,
+    "move": 1.1,
+    "zoom": 3.0,
+    "color": "rgba(217,87,43,.55)"
+   }
   },
   {
    "id": "s04",
-   "start": "t9.72",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_torp_tube.mp4",
-    "push": null
-   },
-   "params": {}
-  },
-  {
-   "id": "s05",
-   "start": "t14.81",
+   "start": "t14.15",
    "sfx": false,
    "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, 2026",
    "template": "anim_gauge",
@@ -83,7 +83,7 @@
     "unit": "ft",
     "decimals": 0,
     "max": 23000,
-    "count_at": "@deepest",
+    "count_at": "@She",
     "dur": 1.0
    },
    "bg_clip": {
@@ -92,8 +92,8 @@
    }
   },
   {
-   "id": "s06",
-   "start": "t17.51",
+   "id": "s05",
+   "start": "t16.86",
    "sfx": false,
    "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, 2026",
    "template": "anim_gauge",
@@ -128,20 +128,20 @@
    }
   },
   {
-   "id": "s07",
-   "start": "t20.76",
+   "id": "s06",
+   "start": "t20.10",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
+   "template": "map_clip",
+   "variant": "baked",
    "clip": {
-    "file": "n_sink.mp4",
+    "file": "m_c01_where.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s08",
-   "start": "t23.56",
+   "id": "s07",
+   "start": "t22.90",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -153,15 +153,16 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER IN HEAVY SEA, 1944"
   },
   {
-   "id": "s09",
-   "start": "t25.81",
+   "id": "s08",
+   "start": "t25.16",
    "sfx": false,
    "template": "timeline_bar",
    "variant": "top",
    "clip": {
-    "file": "n_dd_wake.mp4",
+    "file": "f_c05_s09.mp4",
     "push": null
    },
+   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944",
    "params": {
     "span": [
      1941,
@@ -181,51 +182,39 @@
    }
   },
   {
-   "id": "s10",
-   "start": "t28.89",
+   "id": "s09",
+   "start": "t28.24",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_bb_fire1.mp4",
+    "file": "n_yamato2.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t30.91",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_chokai_fire.mp4",
     "push": null
    },
    "params": {}
   },
   {
    "id": "s11",
-   "start": "t31.57",
-   "sfx": false,
-   "template": "map_clip",
-   "variant": "baked",
-   "clip": {
-    "file": "m_c07_deep.mp4",
-    "push": null
-   },
-   "params": {}
-  },
-  {
-   "id": "s12",
    "start": "t35.08",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_chokai.mp4",
-    "push": null
-   },
-   "params": {}
-  },
-  {
-   "id": "s13",
-   "start": "t39.25",
    "sfx": false,
    "template": "text_card",
    "variant": "line",
    "card": true,
    "card_bg": true,
    "clip": {
-    "file": "n_splash.mp4",
+    "file": "n_dd_guns.mp4",
     "push": null
    },
    "params": {
@@ -233,40 +222,36 @@
     "text": "DISPUTED",
     "at": "@never",
     "kicker_at": 0.15
-   },
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · NEAR MISSES, 1944"
-  },
-  {
-   "id": "s14",
-   "start": "t42.97",
-   "sfx": false,
-   "template": "timeline_bar",
-   "variant": "top",
-   "clip": {
-    "file": "n_de_far.mp4",
-    "push": null
-   },
-   "params": {
-    "span": [
-     1941,
-     1945
-    ],
-    "ticks": [
-     1941,
-     1942,
-     1943,
-     1944,
-     1945
-    ],
-    "from": 1944.3,
-    "mark": 1944.82,
-    "label": "25 OCT 1944",
-    "at": "@twenty-0.3"
    }
   },
   {
-   "id": "s15",
-   "start": "t46.73",
+   "id": "s12",
+   "start": "t38.50",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_de_side.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t42.18",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c03_s23.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "U.S. NAVY FILM · ESCORT CARRIER AT DAWN QUARTERS, LEYTE GULF, OCT 1944"
+  },
+  {
+   "id": "s14",
+   "start": "t45.94",
    "sfx": false,
    "template": "map_clip",
    "variant": "baked",
@@ -277,8 +262,8 @@
    "params": {}
   },
   {
-   "id": "s16",
-   "start": "t48.95",
+   "id": "s15",
+   "start": "t48.16",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -290,8 +275,8 @@
    "tag": "U.S. NAVY FILM · USS KITKUN BAY (TAFFY 3), MAY 1944"
   },
   {
-   "id": "s17",
-   "start": "t51.19",
+   "id": "s16",
+   "start": "t50.00",
    "sfx": false,
    "template": "map_clip",
    "variant": "baked",
@@ -302,8 +287,8 @@
    "params": {}
   },
   {
-   "id": "s18",
-   "start": "t53.04",
+   "id": "s17",
+   "start": "t52.24",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -318,8 +303,8 @@
    }
   },
   {
-   "id": "s19",
-   "start": "t56.21",
+   "id": "s18",
+   "start": "t55.42",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -330,13 +315,13 @@
    "params": {}
   },
   {
-   "id": "s20",
-   "start": "t59.89",
+   "id": "s19",
+   "start": "t59.10",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
    "clip": {
-    "file": "n_bb_fire2.mp4",
+    "file": "n_musashi.mp4",
     "push": null
    },
    "params": {
@@ -347,8 +332,8 @@
    }
   },
   {
-   "id": "s21",
-   "start": "t62.70",
+   "id": "s20",
+   "start": "t61.91",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -359,20 +344,8 @@
    "params": {}
   },
   {
-   "id": "s22",
-   "start": "t64.57",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_dd_guns.mp4",
-    "push": null
-   },
-   "params": {}
-  },
-  {
-   "id": "s23",
-   "start": "t67.88",
+   "id": "s21",
+   "start": "t67.09",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -383,44 +356,20 @@
    "params": {}
   },
   {
-   "id": "s24",
-   "start": "t69.78",
+   "id": "s22",
+   "start": "t68.99",
    "sfx": false,
-   "template": "doc_quote",
-   "variant": "page",
-   "params": {
-    "image": "../../footage/src/photos/nara_78682556_p14.jpg",
-    "kicker": "ACTION REPORT · 20 NOV 1944",
-    "boxes": [
-     [
-      0.539,
-      0.613,
-      0.905,
-      0.629
-     ],
-     [
-      0.136,
-      0.629,
-      0.49,
-      0.644
-     ]
-    ],
-    "line_at": [
-     "@crew",
-     "@loudspeaker"
-    ],
-    "line_dur": [
-     0.9,
-     1.0
-    ],
-    "move_at": 0.1,
-    "move": 1.2,
-    "zoom": 2.2
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_dd_wake.mp4",
+    "push": null
+   },
+   "params": {}
   },
   {
-   "id": "s25",
-   "start": "t73.08",
+   "id": "s23",
+   "start": "t72.28",
    "sfx": false,
    "template": "doc_quote",
    "variant": "page",
@@ -451,12 +400,12 @@
     ],
     "move_at": 0.0,
     "move": 0.5,
-    "zoom": 2.6
+    "zoom": 2.9
    }
   },
   {
-   "id": "s26",
-   "start": "t78.36",
+   "id": "s24",
+   "start": "t77.57",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -468,8 +417,8 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
   },
   {
-   "id": "s27",
-   "start": "t80.91",
+   "id": "s25",
+   "start": "t80.12",
    "sfx": false,
    "template": "map_clip",
    "variant": "baked",
@@ -480,13 +429,13 @@
    "params": {}
   },
   {
-   "id": "s28",
-   "start": "t83.98",
+   "id": "s26",
+   "start": "t83.19",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_torp_side.mp4",
+    "file": "n_torp_climax.mp4",
     "push": null
    },
    "params": {}

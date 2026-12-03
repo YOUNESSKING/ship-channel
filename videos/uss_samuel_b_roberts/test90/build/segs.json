@@ -88,14 +88,6 @@
   "label": "YAMATO OFF SAMAR, 25 OCT 1944"
  },
  {
-  "file": "n_roberts.mp4",
-  "kind": "photo",
-  "src": "cm_NH_96011.jpg",
-  "dur": 2.6,
-  "move": "in_s",
-  "label": "USS SAMUEL B. ROBERTS, OCTOBER 1944"
- },
- {
   "file": "n_copeland.mp4",
   "kind": "photo",
   "src": "cm_Robert_W_Copeland.jpg",
@@ -124,5 +116,93 @@
   "dur": 4.2,
   "crop": "700:356:10:4",
   "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER ESCORT AT SEA, 1944"
+ },
+ {
+  "file": "n_torp_gone.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 520.1,
+  "dur": 2.65,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+ },
+ {
+  "file": "n_torp_side_c.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 23.7,
+  "dur": 3.5,
+  "crop": "430:242:0:150",
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO LAUNCH, 1944"
+ },
+ {
+  "file": "n_yamato2.mp4",
+  "kind": "photo",
+  "src": "cm_80_G_378525.jpg",
+  "dur": 2.9,
+  "move": "in_s",
+  "label": "YAMATO AND A HEAVY CRUISER OFF SAMAR, 25 OCT 1944"
+ },
+ {
+  "file": "n_chokai_fire.mp4",
+  "kind": "photo",
+  "src": "cm_NH_73024.jpg",
+  "dur": 4.5,
+  "move": "in_s",
+  "focus": [
+   0.4,
+   0.55
+  ],
+  "label": "HEAVY CRUISER CHOKAI FIRING (PRE-WAR)"
+ },
+ {
+  "file": "n_roberts_boston.mp4",
+  "kind": "photo",
+  "src": "cm_NH_90603.jpg",
+  "dur": 3.8,
+  "move": "in_s",
+  "focus": [
+   0.43,
+   0.52
+  ],
+  "label": "USS SAMUEL B. ROBERTS, JUNE 1944"
+ },
+ {
+  "file": "n_musashi.mp4",
+  "kind": "photo",
+  "src": "cm_Musashi_battleship_in_1942.jpg",
+  "dur": 3.0,
+  "move": "in_s",
+  "focus": [
+   0.47,
+   0.52
+  ],
+  "label": "ILLUSTRATIVE \u00b7 YAMATO'S SISTER SHIP MUSASHI, 1942"
+ },
+ {
+  "file": "n_roberts.mp4",
+  "kind": "photo",
+  "src": "cm_NH_96011.jpg",
+  "dur": 5.4,
+  "move": "in_s",
+  "focus": [
+   0.74,
+   0.62
+  ],
+  "label": "USS SAMUEL B. ROBERTS, OCTOBER 1944"
+ },
+ {
+  "file": "n_torp_climax.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 520.3,
+  "dur": 3.5,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A TORPEDO LEAVES ITS TUBE, 1944"
+ },
+ {
+  "file": "n_deep.mp4",
+  "kind": "film",
+  "src": "noaa_29866.mp4",
+  "ss": 183.65,
+  "dur": 6.0
  }
 ]
