@@ -6,7 +6,7 @@ The original rulebooks are kept unchanged in `reference/battle-maps/` (HANDOVER,
 disagree, this file wins.
 
 ## Channel
-- Name: **Fleet's End** (@FleetsEnd). Logo (owner pick 2026-11-10): concept D "Last light", a black Essex-class carrier going down against a red-orange sun (#D9572B), white waterline and ring. Final files: `assets/brand/final/` (builder `assets/brand/make_vector_logo.py`). Wordmark: Anton, FLEET’S white + END red, tagline steel-blue. No gold/yellow.
+- Name: **Fleet's End** (@FleetsEnd). Logo (owner pick 2026-11-10): concept D "Last light", a black Essex-class carrier going down against a red-orange sun (#D9572B), white waterline and ring. Final files: `assets/brand/final/` (builder `assets/brand/make_vector_logo.py`). Wordmark: Anton, FLEET’S white + END red, tagline steel-blue. No gold/yellow. Video type (owner 2026-12-03, after A/B with Bebas Neue, Barlow Condensed, Roboto Slab): Oswald everywhere (headlines 700, labels and kickers 500); quotes stay in a document serif. Palette: navy #0B1A2C / #12304A, cyan line #9FDCF0, ice text #CFE8F2, steel #7FA6BA, brand red #D9572B for the one point of a shot, paper #F4F1EA.
 - Niche: ship history, "what happened to it" stories, mostly US Navy (public-domain imagery).
 - Format: 14–24 min long-form, 2–3 uploads a week max, never daily (inauthentic-content policy).
 - Faceless, AI narration. Tick YouTube's "altered or synthetic content" box: Yes.
