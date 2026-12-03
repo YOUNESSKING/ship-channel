@@ -25,3 +25,4 @@ Delivered r8: https://gofile.io/d/k0J6HPG4 (uss_samuel_b_roberts_test90.mp4, 96.
 
 Delivered r9 (owner asked): https://gofile.io/d/xfeSOOdu (sbr_test90_round9.mp4, md5 5615c954a4f02bc9b605a4554abade0d checked).
 Delivered r10 (first render, before the splash fix; owner asked): https://gofile.io/d/uhftChmy (sbr_test90_round10.mp4, md5 69c3492e7204c4698373ece2005ca192 checked).
+Delivered r11: https://gofile.io/d/9sk3MPUm (sbr_test90_round11.mp4, md5 3ff6d1086f144cc25778e3804e4cede4 checked).
