@@ -223,7 +223,7 @@
   "file": "n_doc1.mp4",
   "kind": "photo",
   "src": "nara_78682556_p01.jpg",
-  "dur": 4.2,
+  "dur": 3.9,
   "move": "in_s",
   "focus": [
    0.5,
@@ -270,5 +270,13 @@
    0.47
   ],
   "label": "JAPANESE BATTLESHIP YAMATO OFF SAMAR, 25 OCT 1944"
+ },
+ {
+  "file": "n_dd_wake2.mp4",
+  "kind": "film",
+  "src": "nara_76966.mp4",
+  "ss": 116.0,
+  "dur": 6.1,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER'S GUN CREW AT SEA, 1944"
  }
 ]

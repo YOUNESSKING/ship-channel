@@ -35,18 +35,18 @@ SHOTS = [
  ('She is the deepest', dict(template='depth_bars', variant='down',
         params={'bg': 'abyss', 'title': 'DEEPEST WRECK EVER FOUND', 'title_at': 0.05, 'max': 23000, 'unit': 'ft',
                 'items': [{"label": "TITANIC", "value": 12500, "at": "@twice", "dur": 0.8},
-                          {"label": "SAMUEL B. ROBERTS", "value": 22600, "at": 0.2, "dur": 1.3, "hero": True}],
-                'big': '1.8×', 'big_sub': 'AS DEEP AS TITANIC', 'big_at': '@deep'})),
+                          {"label": "SAMUEL B. ROBERTS", "value": 22600, "at": 0.0, "dur": 1.2, "hero": True}],
+                'big': '1.8×', 'big_sub': 'AS DEEP AS TITANIC', 'big_at': '@twice'})),
  ('She was built', clip('n_dc.mp4')),
  ('Yet one October', clip('f_c05_s09.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944')),
- ('she charged a fleet', clip('n_yamato2.mp4')),
+ ('she charged a fleet', dict(template='charge', variant='run', tag='ANIMATION', params={'n': 6, 'splash_at': ['@fleet', '@battleships', '@and', '@cruisers']})),
  ('swore one', clip('n_chokai_fire.mp4')),
  ('Japanese records', dict(num('n_chokai.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', '@disagree'), params={'kicker': 'THE TORPEDO HIT ON CHOKAI', 'number': 'DISPUTED', 'number_at': '@disagree-0.6', 'size': 96})),
- ('So what did', card('n_roberts_boston.mp4', 'USS SAMUEL B. ROBERTS', 'WHAT DID SHE REALLY DO?', '@really')),
+ ('So what did', card('n_roberts_boston.mp4', '', 'WHAT DID SHE REALLY DO?', '@really')),
   ('And why did', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
         'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@they', '@survive'], 'line_dur': [1.0, 0.4], 'move_at': 0.0, 'move': 0.6, 'zoom': 2.9})),   # tease, paid off at the quote
- ('answers are', clip('n_doc1.mp4')),                                  # "his own report"
- ('in Japanese records', clip('n_yamato3.mp4')),                       # "Japanese records"
+ ('answers are', dict(template='kinetic', variant='lines', clip={'file': 'n_doc1.mp4', 'push': None}, params={'kicker': 'THE ANSWERS', 'dim': .62,
+        'lines': [{'text': 'HIS OWN REPORT', 'at': '@report'}, {'text': 'JAPANESE RECORDS', 'at': '@Japanese'}]})),
  ('and four miles', dict(template='abyss', variant='descent', tag='ANIMATION', params={'to': 22600, 'count_at': 0.0, 'count_dur': 1.1, 'text': '4 MILES DOWN', 'text_at': '@down-0.1'})),
  ('Dawn, off', dict(template='lower_third', variant='kicker_line', clip={'file': 'm_c02_contact.mp4', 'push': None}, params={'kicker': 'DAWN · OFF SAMAR', 'text': 'THE PHILIPPINES', 'at': '@Samar'})),
  ('A group of small', clip('n_kitkun.mp4')),                         # real: Taffy 3 carrier deck, splashes on the horizon
@@ -57,8 +57,10 @@ SHOTS = [
         params={'from': [650, 375], 'to': ESC, 'at': '@stand', 'dur': 0.5, 'stagger': 0.08, 'dot_color': '#9ec9ff', 'stamp': '7 ESCORTS', 'stamp_at': '@seven', 'stamp_top': 40})),
  ('them is the', dict(num('n_roberts.mp4', '5-INCH GUNS', '2', '@two'), params={'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two', 'subline': '+ 3 TORPEDOES', 'subline_at': '@three-0.3', 'sub_size': 58})),
  ('Her captain, Robert', clip('n_copeland.mp4')),                   # portrait: still (owner)
-  ('A fight against', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
-        'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 2.9})),
+ ('tells his crew', clip('n_dd_wake.mp4')),
+  ('A fight against', dict(template='kinetic', variant='lines', clip={'file': 'n_dd_wake2.mp4', 'push': None}, params={'kicker': "COPELAND'S ACTION REPORT", 'dim': .6,
+        'lines': [{'text': 'A FIGHT AGAINST', 'at': '@fight-0.1'}, {'text': 'OVERWHELMING ODDS,', 'at': '@overwhelming'}, {'text': 'FROM WHICH SURVIVAL', 'at': '@from'},
+                  {'text': 'COULD NOT BE EXPECTED.', 'at': '@could', 'color': '#D9572B', 'size': 70}]})),
  ('through the smoke', clip('f_c04_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944')),
  ('She closes', dict(num('n_run2.mp4', 'CLOSES TO', '2', '@two', unit='mi'), params={'kicker': 'CLOSES TO', 'number': '2', 'number_at': '@two', 'unit': 'mi', 'size': 90, 'side': 'left'})),
  ('And she fires', clip('n_torp_end.mp4')),

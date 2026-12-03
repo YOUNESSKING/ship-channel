@@ -36,6 +36,8 @@ def build(ctx):
            '<div style="position:absolute;left:0;top:430px;width:1280px;height:290px;background:linear-gradient(180deg,#5d6870 0%,#2b343b 40%,#141a1f 100%)"></div>'
            f'<div id="{p}-sh" style="position:absolute;left:0;top:0;width:1280px;height:720px">{shimmer}</div>'
            '<div style="position:absolute;left:0;top:428px;width:1280px;height:3px;background:rgba(235,235,225,.35);filter:blur(1px)"></div>')
+    haze = ''.join(f'<div id="{p}-fog{k}" style="position:absolute;left:{-300 + k * 520}px;top:{360 + k * 14}px;width:900px;height:120px;border-radius:50%;'
+                   f'background:radial-gradient(ellipse,rgba(210,212,208,.42),rgba(210,212,208,0) 70%);filter:blur(14px)"></div>' for k in range(3))
     kick = ctx.p('kicker', '')
     big = (f'<div id="{p}-big" class="blk op0" style="left:80px;top:470px;width:600px;text-align:left">'
            + (f'<div class="jo gold">{rich(kick)}</div>' if kick else '') + f'<div class="cg" style="font-size:140px;color:#fff;line-height:1;text-shadow:0 3px 20px #000">{n}</div></div>')
@@ -47,9 +49,10 @@ def build(ctx):
         js.append(f"tl.fromTo('#{p}-s{k}',{{y:{hgt:.0f}}},{{y:{hgt * .55:.0f},duration:.5,ease:'power1.out',immediateRender:false}},{t:.3f});"    # masts first
                   f"tl.to('#{p}-s{k}',{{y:0,duration:.9,ease:'power2.out'}},{t + .5:.3f});"
                   f"tl.fromTo('#{p}-c{k}',{{opacity:0,y:8}},{{opacity:1,y:0,duration:.25,immediateRender:false}},{t + .7:.3f});")
+    js += [f"tl.fromTo('#{p}-fog{k}',{{x:0}},{{x:{90 - k * 60},duration:{ctx.dur:.3f},ease:'none',immediateRender:false}},{ctx.a:.3f});" for k in range(3)]
     nat = ctx.t(ctx.p('number_at'), at + n * sg + .3)
     js.append(f"tl.fromTo('#{p}-big',{{opacity:0,scale:1.3}},{{opacity:1,scale:1,duration:.35,ease:'power3.out',immediateRender:false,transformOrigin:'0 50%'}},{nat - .05:.3f});")
     ctx.js.append('\n'.join(js)); ctx.sfx('click', nat, .4)
     scene = (f'<div id="{p}-cam" class="clip" data-start="{ctx.a:.3f}" data-duration="{ctx.dur:.3f}" data-track-index="1" '
-             f'style="position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden">{sky}{ships}</div>')
+             f'style="position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden">{sky}{ships}{haze}</div>')
     return dict(html=scene + ctx.overlay(big, z=10))

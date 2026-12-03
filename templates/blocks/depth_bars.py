@@ -34,6 +34,6 @@ def build(ctx):
               f'<div class="jo" style="color:#fff;font-size:22px;margin-top:8px">{rich(ctx.p("big_sub", ""))}</div></div>')
         js.append(f"drop('#{p}-b',{ctx.t(ctx.p('big_at'), 2.5) - .1:.3f});")
     if title: js.append(f"write('#{p}-t',{ctx.t(ctx.p('title_at'), .1):.3f},.5);")
-    inner = ('<div style="position:absolute;left:0;top:0;width:1280px;height:720px;background:rgba(2,10,18,.55)"></div>' + surf + cols + tt + bg)
+    inner = (f'<div style="position:absolute;left:0;top:0;width:1280px;height:720px;background:rgba(2,10,18,{.15 if ctx.p("bg") == "abyss" else .55})"></div>' + surf + cols + tt + bg)
     ctx.js.append('\n'.join(js))
     return dict(html=(scene(ctx, floor=False, light=True, rise=1100) if ctx.p('bg') == 'abyss' else ctx.video((1.0, 1.06, '50% 70%'))) + ctx.overlay(inner))

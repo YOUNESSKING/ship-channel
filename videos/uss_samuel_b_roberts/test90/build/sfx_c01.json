@@ -32,12 +32,6 @@
    "note": "depth charge"
   },
   {
-   "shot": "s07",
-   "at": "@battleships",
-   "role": "boom",
-   "note": "Yamato"
-  },
-  {
    "shot": "s04",
    "at": "@twice",
    "role": "hit",
@@ -57,40 +51,40 @@
    "note": "WHAT DID SHE REALLY DO?"
   },
   {
-   "shot": "s14",
+   "shot": "s13",
    "at": "@down-0.1",
    "role": "boom",
    "note": "4 miles down"
   },
   {
-   "shot": "s17",
+   "shot": "s16",
    "at": "@Four",
    "role": "pop",
    "note": "4"
   },
   {
-   "shot": "s19",
+   "shot": "s18",
    "at": "@eighteen",
    "role": "boom",
    "note": "18 in"
   },
   {
-   "shot": "s20",
+   "shot": "s19",
    "at": "@seven",
    "role": "tick",
    "note": "7 escorts"
   },
   {
-   "shot": "s21",
+   "shot": "s20",
    "at": "@two",
    "role": "pop",
    "note": "2"
   },
   {
    "shot": "s23",
-   "at": "@survival",
+   "at": "@could",
    "role": "hit",
-   "note": "survival could not be expected"
+   "note": "could not be expected"
   },
   {
    "shot": "s25",
@@ -115,6 +109,12 @@
    "at": "@Japanese+0.4",
    "role": "explosion",
    "note": "Japanese guns turn on her"
+  },
+  {
+   "shot": "s07",
+   "at": "@battleships",
+   "role": "boom",
+   "note": "shells fall around her (animation)"
   }
  ]
 }
