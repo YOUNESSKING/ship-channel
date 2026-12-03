@@ -2,7 +2,7 @@
 <style>
 @font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
 @font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype")}
-html,body{margin:0;background:#18336B;overflow:hidden}canvas{display:block}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
 <script type="module">
 // Blueprint scale sheet under "The Yamato is almost three times her length." (shot s24, 2.77 s; Yamato 0.23, three 1.48).
@@ -10,36 +10,44 @@ html,body{margin:0;background:#18336B;overflow:hidden}canvas{display:block}
 import { clamp, lerp, seg, eo } from '/core/lib.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 window.DUR = 2.77;
-const LN = '#E7F0F9', T = { rob: 0.0, yam: 0.23, yamEnd: 1.35, ratio: 1.48 };
+const LN = '#CFE8F2',   // r21: navy + cyan, one palette with the 0:04 drawing
+     ACC = '#D9572B', T = { rob: 0.0, yam: 0.23, yamEnd: 1.35, ratio: 1.48 };
 const X0 = 150, PX = 1560 / 862;                                   // px per foot: Yamato fills 1,560 px
 const ship = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = 'de_lineart.png'; });
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
-const white = (() => { const c = document.createElement('canvas'); c.width = ship.width; c.height = ship.height; const x = c.getContext('2d'); x.drawImage(ship, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = LN; x.fillRect(0, 0, c.width, c.height); return c; })();
+const white = (() => { const c = document.createElement('canvas'); c.width = ship.width; c.height = ship.height; const x = c.getContext('2d'); x.drawImage(ship, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = '#9FDCF0'; x.fillRect(0, 0, c.width, c.height); return c; })();
 let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
 function dim(x0, x1, y, label, k, a = 1) {                         // a drafting dimension line with end ticks and arrows
   const xe = lerp(x0, x1, k); g.globalAlpha = a; g.strokeStyle = LN; g.lineWidth = 2; g.beginPath(); g.moveTo(x0, y - 14); g.lineTo(x0, y + 14); g.moveTo(x0, y); g.lineTo(xe, y);
-  if (k >= 1) { g.moveTo(x1, y - 14); g.lineTo(x1, y + 14); } g.stroke(); if (k >= 1) { g.font = '28px JM'; g.fillStyle = LN; const w = g.measureText(label).width; g.fillStyle = '#1f4386'; g.fillRect((x0 + x1) / 2 - w / 2 - 12, y - 18, w + 24, 36); g.fillStyle = LN; g.fillText(label, (x0 + x1) / 2 - w / 2, y + 10); } g.globalAlpha = 1;
+  if (k >= 1) { g.moveTo(x1, y - 14); g.lineTo(x1, y + 14); } g.stroke(); if (k >= 1) { g.font = '28px JM'; g.fillStyle = LN; const w = g.measureText(label).width; g.fillStyle = '#0F2740'; g.fillRect((x0 + x1) / 2 - w / 2 - 12, y - 18, w + 24, 36); g.fillStyle = LN; g.fillText(label, (x0 + x1) / 2 - w / 2, y + 10); } g.globalAlpha = 1;
 }
-function yamato(x, y, len, k) {                                     // schematic side outline: hull, tower, funnel, three turrets
-  const P = (u, v) => [x + u * len, y - v * len]; const pts = [[0, 0], [0.02, -0.035], [0.97, -0.035], [1.0, 0.012], [0.86, 0.016], [0.6, 0.017], [0.3, 0.016], [0.06, 0.014], [0, 0]];
-  g.save(); g.beginPath(); g.rect(x - 10, 0, len * k + 20, H); g.clip(); g.strokeStyle = LN; g.lineWidth = 2.5; g.beginPath(); pts.forEach(([u, v], i) => { const [px, py] = P(u, v); i ? g.lineTo(px, py) : g.moveTo(px, py); }); g.stroke();
-  const box = (u0, u1, v0, v1) => { const [a, b] = P(u0, v0), [c, d] = P(u1, v1); g.strokeRect(a, d, c - a, b - d); };
-  box(0.44, 0.52, 0.017, 0.095); box(0.455, 0.505, 0.095, 0.13); box(0.53, 0.58, 0.017, 0.07);      // tower, top, funnel
-  for (const u of [0.22, 0.31, 0.74]) { box(u, u + 0.06, 0.017, 0.035); const [a, b] = P(u + 0.06, 0.027); g.beginPath(); g.moveTo(a, b); g.lineTo(a + (u < 0.5 ? -1 : 1) * 0.05 * len, b - 4); g.stroke(); }
+function yamato(x, y, len, k) {                                     // schematic side profile (stern left, bow right): sheer and raised bow,
+  // stepped tower, raked funnel, three triple 46 cm turrets (two forward, B superfiring, one aft); proportions from published plans, not to detail
+  const P = (u, v) => [x + u * len, y - v * len];
+  const poly = (pts, close = true) => { g.beginPath(); pts.forEach(([u, v], i) => { const [px, py] = P(u, v); i ? g.lineTo(px, py) : g.moveTo(px, py); }); if (close) g.closePath(); g.stroke(); };
+  g.save(); g.beginPath(); g.rect(x - 10, 0, len * k + 20, H); g.clip(); g.strokeStyle = LN; g.lineWidth = 2.5; g.lineJoin = 'round';
+  poly([[0.0, 0.034], [0.25, 0.031], [0.55, 0.031], [0.80, 0.036], [0.93, 0.044], [1.0, 0.050], [0.985, 0.02], [0.96, 0.0], [0.06, 0.0], [0.02, 0.012]]);   // hull
+  poly([[0.505, 0.031], [0.505, 0.062], [0.515, 0.062], [0.515, 0.088], [0.525, 0.088], [0.525, 0.112], [0.533, 0.112], [0.533, 0.128], [0.575, 0.128], [0.575, 0.112], [0.585, 0.112], [0.585, 0.088], [0.60, 0.088], [0.60, 0.062], [0.625, 0.062], [0.625, 0.031]], false);   // tower
+  poly([[0.539, 0.128], [0.539, 0.137], [0.571, 0.137], [0.571, 0.128]], false); poly([[0.555, 0.137], [0.555, 0.16]], false);                            // rangefinder, mast
+  poly([[0.455, 0.031], [0.44, 0.098], [0.475, 0.098], [0.495, 0.031]], false);                                                                                // raked funnel
+  poly([[0.40, 0.031], [0.40, 0.05], [0.43, 0.05], [0.43, 0.031]], false);                                                                                     // after superstructure
+  const turret = (u, base, dir) => { const v0 = 0.031 + base; poly([[u - 0.026, v0], [u - 0.022, v0 + 0.014], [u + 0.022, v0 + 0.014], [u + 0.026, v0]]);
+    if (base) poly([[u - 0.02, 0.031], [u - 0.02, v0], [u + 0.02, v0], [u + 0.02, 0.031]], false); const [a, b] = P(u + dir * 0.022, v0 + 0.008); g.beginPath(); g.moveTo(a, b); g.lineTo(a + dir * 0.07 * len, b - 3); g.stroke(); };
+  turret(0.74, 0.0, 1); turret(0.675, 0.012, 1); turret(0.31, 0.004, -1);
   g.restore();
 }
 window.render = (t) => {
-  TX = []; const gr = g.createRadialGradient(800, 450, 100, 900, 500, 1300); gr.addColorStop(0, '#2A58A6'); gr.addColorStop(1, '#18336B'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
-  g.strokeStyle = 'rgba(231,240,249,0.09)'; g.lineWidth = 1; for (let x = 0; x < W; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); } for (let y = 0; y < H; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+  TX = []; const gr = g.createRadialGradient(800, 450, 100, 900, 500, 1300); gr.addColorStop(0, '#12304A'); gr.addColorStop(1, '#0B1A2C'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  g.strokeStyle = 'rgba(159,220,240,0.08)'; g.lineWidth = 1; for (let x = 0; x < W; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); } for (let y = 0; y < H; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
   g.font = '700 40px IB'; g.fillStyle = LN; g.fillText('TO ONE SCALE', X0, 110); g.font = '22px JM'; g.fillText('SCHEMATIC · 1 SQUARE = 22 FT', X0, 150); push('t', 'TO ONE SCALE', X0, 75, X0 + 330, 115);
   // Roberts: the real class plan, 306 ft
   const rl = 306 * PX, rh = rl * ship.height / ship.width; g.drawImage(white, X0, 470 - rh, rl, rh);
   g.font = '700 30px IB'; g.fillStyle = LN; g.fillText('SAMUEL B. ROBERTS', X0, 470 - rh - 20); push('r', 'SAMUEL B. ROBERTS', X0, 470 - rh - 50, X0 + 330, 470 - rh - 14);
   dim(X0, X0 + rl, 520, '306 FT', 1);
   // Yamato draws in on her name, 862 ft
-  const yk = eo(seg(t, T.yam, T.yamEnd)); if (yk > 0) { yamato(X0, 820, 862 * PX, yk); g.globalAlpha = seg(t, T.yam, T.yam + 0.1); g.font = '700 30px IB'; g.fillStyle = LN; g.fillText('YAMATO', X0, 690); g.globalAlpha = 1; push('y', 'YAMATO', X0, 660, X0 + 140, 696);
+  const yk = eo(seg(t, T.yam, T.yamEnd)); if (yk > 0) { yamato(X0, 860, 862 * PX, yk); g.globalAlpha = seg(t, T.yam, T.yam + 0.1); g.font = '700 30px IB'; g.fillStyle = LN; g.fillText('YAMATO', X0, 690); g.globalAlpha = 1; push('y', 'YAMATO', X0, 660, X0 + 140, 696);
     dim(X0, X0 + 862 * PX, 890, '862 FT', yk); }
-  const ra = seg(t, T.ratio, T.ratio + 0.1); if (ra > 0) { g.globalAlpha = ra; g.font = '700 150px IB'; g.fillStyle = '#ffffff'; g.fillText('≈ 3×', 1180, 470); g.globalAlpha = 1; push('x', '≈ 3×', 1180, 340, 1500, 480); }
+  const ra = seg(t, T.ratio, T.ratio + 0.1); if (ra > 0) { g.globalAlpha = ra; g.font = '700 150px IB'; g.fillStyle = ACC; g.fillText('≈ 3×', 1180, 470); g.globalAlpha = 1; push('x', '≈ 3×', 1180, 340, 1500, 480); }
 };
 window.TEXTS = (t) => { window.render(t); return TX; };
 window.EV = [{ t: T.yam, type: 'whoosh' }, { t: T.ratio, type: 'hit' }];

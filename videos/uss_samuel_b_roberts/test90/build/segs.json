@@ -336,5 +336,22 @@
    0.68
   ],
   "label": "USS HEERMANN AND A DESTROYER ESCORT LAY SMOKE, OFF SAMAR, 25 OCT 1944"
+ },
+ {
+  "file": "n_dennis.mp4",
+  "kind": "photo",
+  "src": "cm_80_G_287459.jpg",
+  "dur": 4.2,
+  "move": "in_s",
+  "label": "USS DENNIS, A DESTROYER ESCORT LIKE THE ROBERTS, MAKES SMOKE OFF SAMAR, 25 OCT 1944"
+ },
+ {
+  "file": "n_torp_side_c2.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 24.3,
+  "dur": 2.9,
+  "crop": "480:240:0:180",
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
  }
 ]

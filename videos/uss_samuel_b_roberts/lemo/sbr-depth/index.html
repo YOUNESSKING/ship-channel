@@ -2,7 +2,7 @@
 <style>
 @font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
 @font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype")}
-html,body{margin:0;background:#F6F5F0;overflow:hidden}canvas{display:block}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
 <script type="module">
 // Line-Art Cutaway: the depth comparison under "She is the deepest shipwreck ever found. Nearly twice as deep as the Titanic."
@@ -11,13 +11,13 @@ html,body{margin:0;background:#F6F5F0;overflow:hidden}canvas{display:block}
 import { clamp, lerp, seg, eo, eio } from '/core/lib.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 window.DUR = 5.96;
-const C = { paper: '#F6F5F0', ink: '#141414', graph: '#5A5955', g1: '#EDEDEA', g2: '#DCDCD8', g3: '#BCBCB8', acc: '#D9572B' };
+const C = { paper: '#0B1A2C', ink: '#CFE8F2', graph: '#7FA6BA', g1: '#12304A', g2: '#081525', g3: '#050D18', acc: '#D9572B' };   // r21: one palette with the 0:04 drawing (navy + cyan line, brand red)
 const T = { title: 0.12, draw: 0.25, label: 0.58, twice: 3.15, titanic: 3.0, bracket: 3.7, ratio: 4.2 };
 const SURF = 190, FLOOR = 880, AX = 190, FT = 22621, yOf = (ft) => SURF + (FLOOR - SURF) * ft / FT;
 const ship = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = 'de_lineart.png'; });
 await document.fonts.load('700 60px IB'); await document.fonts.load('20px JM');
 // the plan drawing in ink: the line art is pale blue on transparent; draw it black through an offscreen pass
-const inked = (() => { const c = document.createElement('canvas'); c.width = ship.width; c.height = ship.height; const x = c.getContext('2d'); x.drawImage(ship, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = C.ink; x.fillRect(0, 0, c.width, c.height); return c; })();
+const inked = (() => { const c = document.createElement('canvas'); c.width = ship.width; c.height = ship.height; const x = c.getContext('2d'); x.drawImage(ship, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = '#9FDCF0'; x.fillRect(0, 0, c.width, c.height); return c; })();
 let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
 function wreck(t, x, y, w) {     // two pieces on the floor, drawn left to right like a plotter pen
   const h = w * ship.height / ship.width, k = eo(seg(t, T.draw, T.draw + 1.0)); if (k <= 0) return;
@@ -29,7 +29,7 @@ function wreck(t, x, y, w) {     // two pieces on the floor, drawn left to right
 window.render = (t) => {
   TX = []; g.fillStyle = C.paper; g.fillRect(0, 0, W, H);
   const cam = 1 + 0.035 * eio(seg(t, 0, window.DUR));             // slow push toward the floor
-  g.save(); g.translate(1060, 760); g.scale(cam, cam); g.translate(-1060, -760);
+  g.save(); g.translate(190, 760); g.scale(cam, cam); g.translate(-190, -760);   // pivot on the axis so the depth labels stay on screen
   // water column: three greys that darken with depth, a hairline surface, the floor in a darker grey with hatching
   const gr = g.createLinearGradient(0, SURF, 0, FLOOR); gr.addColorStop(0, C.g1); gr.addColorStop(1, C.g2); g.fillStyle = gr; g.fillRect(0, SURF, W, FLOOR - SURF);
   g.strokeStyle = C.ink; g.lineWidth = 2; g.beginPath(); g.moveTo(0, SURF); g.lineTo(W, SURF); g.stroke();

@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Masts on the Horizon</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// r21 (critics r19: the 3D battleships were "identical grey cut-outs"): four distinct schematic profiles - Yamato, Nagato, Kongo,
+// Haruna - rise masts-first over a pale dawn band, dark silhouettes with a cold rim, in the navy palette of the 0:04 drawing.
+// Shot s17 (5.32 s): "sees" 0.12, "horizon" 1.32, "Japanese battleships" 2.27, "Four" 4.21. Profiles are schematic, not to detail.
+import { clamp, lerp, seg, eo, eio } from '/core/lib.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+window.DUR = 5.32;
+const HZ = 700, RIM = '#9FDCF0', ACC = '#D9572B';
+await document.fonts.load('700 60px IB'); await document.fonts.load('20px JM');
+// profiles in (u along the hull 0 stern .. 1 bow, v height / length); each part a polygon
+const hull = (sh) => [[0, 0.03], [0.5, 0.03], [0.85, 0.034], [1, 0.045], [0.97, 0], [0.04, 0]];
+const step = (u0, u1, v0, steps) => { const p = [[u0, v0]]; let a = u0, b = u1, v = v0; for (const [dv, inset] of steps) { p.push([a, v]); v += dv; p.push([a, v]); a += inset; b -= inset; p.push([a, v]); } p.push([b + 0, v]); steps.slice().reverse().forEach(([dv, inset]) => { p.push([b, v]); v -= dv; p.push([b, v]); b += inset; }); p.push([u1, v0]); return p; };
+const turret = (u, v, w = 0.05, h = 0.016) => [[u - w / 2, v], [u - w / 2 + 0.006, v + h], [u + w / 2 - 0.006, v + h], [u + w / 2, v]];
+const funnel = (u, w, h, rake) => [[u - w / 2, 0.03], [u - w / 2 - rake, 0.03 + h], [u + w / 2 - rake, 0.03 + h], [u + w / 2, 0.03]];
+const SHIPS = [
+  { name: 'Yamato', L: 520, parts: [hull(), step(0.50, 0.62, 0.03, [[0.035, 0.012], [0.03, 0.012], [0.025, 0.01], [0.015, 0.008]]), funnel(0.46, 0.04, 0.075, 0.02), turret(0.74, 0.03), turret(0.675, 0.042), turret(0.31, 0.034)], mast: [0.555, 0.17] },
+  { name: 'Nagato', L: 430, parts: [hull(), step(0.52, 0.60, 0.03, [[0.05, 0.01], [0.04, 0.01], [0.04, 0.008], [0.02, 0.006]]), funnel(0.47, 0.035, 0.07, 0.006), turret(0.78, 0.03, 0.045), turret(0.70, 0.042, 0.045), turret(0.30, 0.042, 0.045), turret(0.22, 0.03, 0.045)], mast: [0.56, 0.21] },
+  { name: 'Kongo', L: 400, parts: [hull(), step(0.56, 0.63, 0.03, [[0.05, 0.01], [0.05, 0.01], [0.035, 0.008]]), funnel(0.48, 0.03, 0.06, 0), funnel(0.40, 0.03, 0.06, 0), turret(0.80, 0.03, 0.04), turret(0.72, 0.04, 0.04), turret(0.25, 0.03, 0.04), turret(0.33, 0.04, 0.04)], mast: [0.595, 0.19] },
+  { name: 'Haruna', L: 400, parts: [hull(), step(0.56, 0.63, 0.03, [[0.055, 0.01], [0.045, 0.01], [0.03, 0.008]]), funnel(0.49, 0.03, 0.06, 0), funnel(0.41, 0.03, 0.06, 0), turret(0.80, 0.03, 0.04), turret(0.72, 0.04, 0.04), turret(0.25, 0.03, 0.04), turret(0.33, 0.04, 0.04)], mast: [0.595, 0.18] },
+];
+const LAY = [{ x: 40, s: 1.45, t0: 0.15 }, { x: 760, s: 1.15, t0: 0.85 }, { x: 1180, s: 1.0, t0: 1.55 }, { x: 1540, s: 0.86, t0: 2.25 }];
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function drawShip(sh, x, base, scale, a) {
+  const L = sh.L * scale, P = ([u, v]) => [x + u * L, base - v * L * 1.5];   // heights x1.5 so the profiles read on a phone (schematic)
+  g.save(); g.beginPath(); g.rect(0, 0, W, HZ); g.clip();               // below the horizon line nothing shows: the earth hides the hull
+  g.globalAlpha = a; g.fillStyle = '#07111d'; g.strokeStyle = RIM; g.lineWidth = 1.6; g.lineJoin = 'round';
+  for (const pts of sh.parts) { g.beginPath(); pts.forEach((p, i) => { const [px, py] = P(p); i ? g.lineTo(px, py) : g.moveTo(px, py); }); g.closePath(); g.fill(); g.stroke(); }
+  const [mx, my] = P(sh.mast), [mx0, my0] = P([sh.mast[0], 0.1]); g.beginPath(); g.moveTo(mx0, my0); g.lineTo(mx, my); g.stroke();
+  g.restore(); return P(sh.mast);
+}
+window.render = (t) => {
+  TX = [];
+  const cam = 1 + 0.04 * eio(seg(t, 0, window.DUR)); g.save(); g.translate(W / 2, HZ); g.scale(cam, cam); g.translate(-W / 2, -HZ);
+  const sky = g.createLinearGradient(0, 0, 0, HZ); sky.addColorStop(0, '#0B1A2C'); sky.addColorStop(0.62, '#20405A'); sky.addColorStop(0.9, '#8FA9B8'); sky.addColorStop(1, '#C9D6DA');
+  g.fillStyle = sky; g.fillRect(-100, -100, W + 200, HZ + 100);
+  const sea = g.createLinearGradient(0, HZ, 0, H); sea.addColorStop(0, '#3D5F74'); sea.addColorStop(0.25, '#132B40'); sea.addColorStop(1, '#07111d'); g.fillStyle = sea; g.fillRect(-100, HZ, W + 200, H);
+  g.strokeStyle = 'rgba(159,220,240,0.10)'; g.lineWidth = 1; for (let k = 0; k < 26; k++) { const y = HZ + 8 + k * k * 0.7; g.beginPath(); g.moveTo(-100, y); g.lineTo(W + 100, y); g.stroke(); }
+  const tops = [];
+  SHIPS.forEach((sh, i) => { const L = LAY[i], k = eo(seg(t, L.t0, L.t0 + 1.0)); const sink = (1 - k) * 0.26 * sh.L * L.s;   // masts first, then pagoda, then hull
+    tops.push([...drawShip(sh, L.x, HZ + sink + 2, L.s, 0.95), L.t0]); });
+  // haze on the horizon (in front of the far hulls)
+  const hz = g.createLinearGradient(0, HZ - 60, 0, HZ + 10); hz.addColorStop(0, 'rgba(201,214,218,0)'); hz.addColorStop(1, 'rgba(201,214,218,0.35)'); g.fillStyle = hz; g.fillRect(-100, HZ - 60, W + 200, 70);
+  // gun flashes once all four are up (the one warm element)
+  [[0, 3.05], [2, 3.4], [1, 3.75], [3, 4.0]].forEach(([i, tf]) => { const u = t - tf; if (u < 0 || u > 0.18) return; const L = LAY[i], sh = SHIPS[i], x = L.x + 0.72 * sh.L * L.s, y = HZ - 0.05 * sh.L * L.s;
+    const r = 18 + u * 160; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(255,236,200,${(1 - u / 0.18).toFixed(3)})`); gr.addColorStop(1, 'rgba(217,87,43,0)'); g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); });
+  g.restore();
+  // counts over the masts
+  tops.forEach(([x, y, t0], i) => { const a = seg(t, t0 + 0.35, t0 + 0.5); if (a <= 0) return; g.globalAlpha = a; g.fillStyle = '#E8F4FA'; g.font = '700 52px IB'; g.textAlign = 'center'; g.fillText(String(i + 1), x, y - 30); g.textAlign = 'left'; g.globalAlpha = 1; });
+  const ka = seg(t, 2.2, 2.35); if (ka > 0) { g.globalAlpha = ka; g.font = '26px JM'; g.fillStyle = '#9FB6C9'; g.fillText('JAPANESE BATTLESHIPS', 760, 150); g.globalAlpha = 1; push('k', 'JAPANESE BATTLESHIPS', 760, 124, 1160, 156); }
+  const fa = seg(t, 4.21, 4.31); if (fa > 0) { const sc = 1 + 0.25 * (1 - eo(seg(t, 4.21, 4.5))); g.save(); g.translate(960, 300); g.scale(sc, sc); g.globalAlpha = fa; g.font = '700 190px IB'; g.fillStyle = ACC; g.textAlign = 'center'; g.fillText('4', 0, 0); g.restore(); g.globalAlpha = 1; g.textAlign = 'left'; }
+  g.font = '18px JM'; g.fillStyle = 'rgba(159,182,201,0.85)'; g.fillText('ANIMATION · SCHEMATIC PROFILES', 60, 940);
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [0.15, 0.85, 1.55, 2.25].map((t) => ({ t, type: 'rise' })).concat([{ t: 4.21, type: 'hit' }]);
+window.render(0); window.READY = true;
+</script></body></html>

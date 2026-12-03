@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Four Miles Down (sonar, line art)</title>
+<style>
+@font-face{font-family:"InterL";src:url("fonts/Inter-Light.otf") format("opentype");font-weight:300}
+@font-face{font-family:"JBM";src:url("fonts/JBM-Light.ttf") format("truetype");font-weight:300}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Radar Sweep, 2D (r21, critics r19: "reveal the same broken line-art hull from 0:04 inside the sonar sweep"): black until the
+// side-scan passes; the 1944 class-plan drawing, in two pieces on the floor, lights up cold blue where the scan has been and fades
+// to echoes. Shot s14 "and four miles down" (1.94 s): four 0.28, down 0.94. Deterministic render(t).
+import { clamp, lerp, seg, eo } from '/core/lib.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+window.DUR = 1.94;
+const ECHO = [176, 220, 255], WARM = [242, 196, 141];
+const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${clamp(a).toFixed(3)})`;
+const ship = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = 'de_lineart.png'; });
+await document.fonts.load('300 66px InterL'); await document.fonts.load('300 17px JBM');
+const lit = (() => { const c = document.createElement('canvas'); c.width = ship.width; c.height = ship.height; const x = c.getContext('2d'); x.drawImage(ship, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = '#B8E2FF'; x.fillRect(0, 0, c.width, c.height); return c; })();
+// the wreck layer: two pieces on the floor (stern piece swung and settled lower), drawn once
+const wreck = (() => { const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); const w = 1500, h = w * ship.height / ship.width, X0 = 200, Y0 = 820;
+  x.save(); x.translate(X0 + w * 0.30, Y0); x.rotate(-0.09); x.drawImage(lit, 0, 0, ship.width * 0.30, ship.height, -w * 0.30 - 60, -h + 26, w * 0.30, h); x.restore();
+  x.save(); x.translate(X0 + w * 0.31, Y0); x.rotate(0.025); x.drawImage(lit, ship.width * 0.31, 0, ship.width * 0.69, ship.height, 40, -h, w * 0.69, h); x.restore(); return c; })();
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function scanWrite(txt, x, y, font, sp, col, a, k, eh) {
+  if (k <= 0) return 0; g.font = font; let w = 0; for (const ch of txt) w += g.measureText(ch).width + sp; const xe = x - 4 + (w + 8) * eo(k);
+  g.save(); g.beginPath(); g.rect(x - 6, y - eh * 1.1, xe - x + 6, eh * 1.6); g.clip(); g.fillStyle = rgba(col, a); let xx = x; for (const ch of txt) { g.fillText(ch, xx, y); xx += g.measureText(ch).width + sp; } g.restore();
+  if (k < 1) { g.fillStyle = rgba([235, 245, 255], Math.sin(Math.PI * k) * 0.9); g.fillRect(xe, y - eh * 1.05, 1.2, eh * 1.45); } return w;
+}
+window.render = (t) => {
+  TX = []; g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  const S = lerp(-60, 2000, eo(seg(t, 0.0, 1.55)));                       // the side-scan front, left to right
+  // floor echoes: contour arcs and range rings behind the front, decaying with distance behind it
+  g.save(); g.beginPath(); g.rect(0, 0, Math.max(0, S), H); g.clip();
+  for (let k = 0; k < 9; k++) { const r = 160 + k * 150; g.strokeStyle = rgba(ECHO, 0.12); g.lineWidth = 1; g.beginPath(); g.ellipse(980, 820, r, r * 0.22, 0, 0, Math.PI * 2); g.stroke(); }
+  for (let k = 0; k < 18; k++) { const y = 840 + k * 14; g.strokeStyle = rgba(ECHO, 0.05 + 0.02 * (k % 3)); g.beginPath(); g.moveTo(0, y + Math.sin(k) * 6); for (let x = 0; x <= W; x += 60) g.lineTo(x, y + Math.sin(x * 0.004 + k) * 6); g.stroke(); }
+  g.restore();
+  // the wreck: full echo where scanned, a bright band at the front, then a slow decay toward a steady echo
+  g.save(); g.beginPath(); g.rect(0, 0, Math.max(0, S), H); g.clip(); g.globalAlpha = 0.85; g.drawImage(wreck, 0, 0); g.restore();
+  const band = 90; g.save(); g.beginPath(); g.rect(S - band, 0, band, H); g.clip(); g.globalCompositeOperation = 'lighter'; g.globalAlpha = 0.9; g.drawImage(wreck, 0, 0); g.drawImage(wreck, 0, 0); g.restore();
+  if (S > -10 && S < W + 10) { const gr = g.createLinearGradient(S - 260, 0, S + 4, 0); gr.addColorStop(0, 'rgba(176,220,255,0)'); gr.addColorStop(0.92, 'rgba(176,220,255,0.10)'); gr.addColorStop(1, 'rgba(255,255,255,0.85)');
+    g.fillStyle = gr; g.fillRect(S - 260, 0, 264, H); }
+  // the break: a warm ring when the front has passed it
+  const bx = 200 + 1500 * 0.305, by = 770; const bk = seg(S, bx, bx + 300); if (bk > 0) { g.strokeStyle = rgba(WARM, 0.9 * bk); g.lineWidth = 2.5; g.beginPath(); g.arc(bx, by, 46 + 20 * (1 - bk), 0, Math.PI * 2); g.stroke();
+    g.strokeStyle = rgba(WARM, 0.7 * bk); g.lineWidth = 1; g.beginPath(); g.moveTo(bx, by + 46); g.lineTo(bx + 40, by + 120); g.stroke(); scanWrite('BROKEN IN TWO', bx + 50, by + 136, '300 20px JBM', 2.4, WARM, 1, seg(t, 0.9, 1.3), 16); }
+  const wT = scanWrite('Four miles down', 96, 150, '300 66px InterL', 0.5, [238, 242, 246], 1, seg(t, 0.2, 0.75), 52);
+  scanWrite('DEPTH  22,621 FT', 99, 196, '300 18px JBM', 2.4, [196, 206, 216], 1, seg(t, 0.55, 0.95), 14);
+  scanWrite('ANIMATION  ·  RECONSTRUCTION FROM THE 1944 CLASS PLAN', 99, 930, '300 14px JBM', 1.6, [150, 162, 176], 0.85, seg(t, 0.1, 0.6), 11);
+  if (t > 0.75) push('t', 'Four miles down', 96, 100, 96 + wT, 162);
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [{ t: 0.0, type: 'ping' }, { t: 0.95, type: 'ring' }];
+window.render(0); window.READY = true;
+</script></body></html>

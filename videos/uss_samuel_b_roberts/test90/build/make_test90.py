@@ -59,8 +59,8 @@ SHOTS = [
  ('So what did', dict(template='kinetic', variant='lines', clip={'file': 'n_roberts_boston.mp4', 'push': None}, params={'dim': .3, 'top': 70, 'lines': [{'text': 'WHAT DID SHE REALLY DO?', 'at': '@what', 'size': 76}]})),   # critics r17: text in the sky, not over the hull
   ('And why did', clip('n_copeland.mp4')),                             # the captain's face on the captain question (portrait: still)
  ('answers are', clip('n_doc1.mp4')),                                  # his own report (real)
- ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_fleet.mp4', 'push': None}, params={'dim': .7, 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese', 'size': 80}]})),
- ('and four miles', clip('l_sonar.mp4')),                     # r19: Radar Sweep (Lemo-Opuscar), lemo/sbr-sonar 4.3-6.5 s
+ ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_fleet.mp4', 'push': None}, params={'dim': .55, 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese', 'size': 80}]})),
+ ('and four miles', clip('l_sonar2.mp4')),                    # r21: 2D sonar sweep reveals the broken line-art hull, lemo/sbr-sonar2
  ('Dawn, off', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': 'OFF SAMAR<small>DAWN · 25 OCTOBER 1944</small>', 'cls': 'banner'}, {'text': 'SAMAR', 'cls': 'place'}, {'text': 'PHILIPPINE SEA', 'cls': 'place'},
                  {'text': '<b></b>TAFFY 3 · 6 SMALL CARRIERS', 'cls': 'sym us'}, {'text': INSET, 'cls': 'inset'}],
@@ -68,10 +68,7 @@ SHOTS = [
                              rings=[{'lon': T3[0], 'lat': T3[1], 'color': 0x3f8fe0, 'radius': 9, 'at': '@carriers'}],
                              pins=[{'fixed': [36, 64], 'at': 0}, {'lon': 125.0, 'lat': 12.1, 'at': 0.2}, {'lon': 126.75, 'lat': 12.35, 'at': 0.4}, {'lon': T3[0], 'lat': T3[1], 'at': '@carriers'}, {'fixed': [36, 480], 'at': 0.3}])})),
  ('A group of small', clip('n_kitkun.mp4')),                         # real: Taffy 3 carrier deck, splashes on the horizon
- ('sees masts', dict(template='three_scene', variant='scene', tag='ANIMATION',
-        params={'scene': 'horizon', 'pins': [{'text': f'<span style="font-size:44px;font-weight:700">{k}</span>'} for k in (1, 2, 3)] + [{'text': '<span style="font-size:44px;font-weight:700">4</span>'},
-                 {'text': '<div class="jo gold">JAPANESE BATTLESHIPS</div><div style="font-size:130px;font-weight:700;line-height:1">4</div>'}],
-                'opts': {'n': 4, 'at': 0.15, 'stagger': 0.85, 'number_at': '@Four', 'big_xy': [430, 40], 'pins': [{}, {}, {}, {}, {}]}})),
+ ('sees masts', clip('l_horizon.mp4')),                       # r21: four schematic silhouettes over a dawn band, lemo/sbr-horizon
  ('Led by the Yamato', clip('n_yamato.mp4')),
  ('Her shells are', num('n_musashi.mp4', "YAMATO'S SHELLS", '18', '@eighteen', unit='in')),
  ('and the carriers', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
@@ -89,12 +86,12 @@ SHOTS = [
         params={'hits': [{'at': '@five-0.1', 'origin': '72% 80%', 'punch': 1.1, 'shake': 7, 'flash': True}], 'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two'})),
  ('The Yamato is almost', clip('l_scale.mp4')),             # r19: Blueprint scale sheet (Lemo-Opuscar), lemo/sbr-scale
  ('Her captain, Robert', dict(template='kinetic', variant='lines', clip={'file': 'n_de_side.mp4', 'push': None},
-        params={'dim': .55, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': '@reserve'}, {'text': 'PEACETIME LAWYER', 'at': '@practised', 'color': '#D9572B'}]})),
+        params={'dim': .42, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': 0.2}, {'text': 'PEACETIME LAWYER', 'at': '@practised', 'color': '#D9572B'}]})),
  ('Now he tells', clip('n_dd_wake.mp4')),                             # 'his crew' = a gun crew at sea
  ('A fight against', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
         'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 3.05})),
  ('The escorts lay', clip('n_smoke.mp4')),                             # real: Heermann and a DE laying smoke off Samar
- ('Then the Roberts', clip('n_de_far.mp4')),                          # a destroyer escort at speed (illustrative, label burned in)
+ ('Then the Roberts', clip('n_dennis.mp4')),                         # r21: real - USS Dennis (a DE like her) makes smoke off Samar, 80-G-287459
  ('She closes', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': '<div class="jo gold">CLOSES TO</div><div style="font-size:96px;font-weight:700;line-height:1">2 <i style="font-size:60px">mi</i></div>'}, {'text': '<i></i>SAMUEL B. ROBERTS'}, {'text': 'HEAVY CRUISERS', 'cls': 'c'}],
                 'opts': {**FILM, 'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.14, 'lat': 11.76, 'alt': 4, 'look': [126.02, 11.94], 'fov': 36}, {'t': 3.7, 'lon': 126.12, 'lat': 11.79, 'alt': 3.2, 'look': [126.02, 11.945], 'fov': 33}],
@@ -103,8 +100,8 @@ SHOTS = [
                                    {'lon': 126.06, 'lat': 11.95, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 63}],
                          'tracks': [{'pts': [[126.07, 11.83], [126.04, 11.9]], 't0': 0, 'dur': 3.7, 'color': 0x9ec9ff}],
                          'pins': [{'fixed': [80, 470], 'at': '@two'}, {'lon': 126.06, 'lat': 11.86, 'y': 0.4, 'at': 0.2}, {'lon': 126.02, 'lat': 11.985, 'y': 0.5, 'at': 0.3}]}})),
- ('And she fires', dict(template='action_clip', variant='hits', clip={'file': 'n_torp_side_t.mp4', 'push': None},
-        params={'hits': [{'at': 0.3, 'origin': '30% 80%', 'punch': 1.08, 'shake': 5}]})),
+ ('And she fires', dict(template='action_clip', variant='hits', clip={'file': 'n_torp_side_c2.mp4', 'push': None},
+        params={'hits': [{'at': 0.6, 'origin': '75% 55%', 'punch': 1.08, 'shake': 5}]})),
  ('torpedoes Now', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': '<span style="font-size:64px;font-weight:700">3 TORPEDOES</span>'}],
                 'opts': {**FILM, 'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.11, 'lat': 11.81, 'alt': 3.4, 'look': [126.02, 11.94], 'fov': 36}, {'t': 4.6, 'lon': 126.1, 'lat': 11.83, 'alt': 2.8, 'look': [126.02, 11.945], 'fov': 33}],
