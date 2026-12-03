@@ -34,3 +34,4 @@ Delivered r12 (real firing film cut on the flash, report highlight restored): ht
 Delivered r15 (all animation in 3D, satellite maps): https://gofile.io/d/7qQHibzM (md5 22f35d373127f65e3164bd48b9b416ad checked). Known bug: depth counter ends at 21,821 (fixed in r16).
 Delivered r16 (documentary-style maps after the WW2-doc study; 2D hull break; depth counter 22,621): https://gofile.io/d/n3YtvpZN (sbr_test90_round16_docmaps.mp4, md5 200955312e7d7df65691ac4702e06c73 checked).
 Delivered r17 (r16 critic fixes; grey-dawn horizon): https://gofile.io/d/7LpxeWmL (sbr_test90_round17.mp4, md5 e65b1100b99e6059c55a09200a41fcdd checked).
+Delivered r18 (new middle script, horizon/wreck/text fixes, 106 s): https://gofile.io/d/0wBvV3uZ (sbr_test90_round18.mp4, md5 606c3a075e83104baec683bd9592e2f6 checked).
