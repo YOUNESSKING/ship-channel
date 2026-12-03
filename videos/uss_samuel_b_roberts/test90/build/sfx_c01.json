@@ -52,57 +52,57 @@
   },
   {
    "shot": "s09",
-   "at": "@back",
+   "at": "@don't",
    "role": "hit",
    "note": "DISPUTED"
   },
   {
-   "shot": "s16",
-   "at": "@masts",
-   "role": "tick",
-   "note": "red ships appear"
-  },
-  {
-   "shot": "s17",
+   "shot": "s15",
    "at": "@Four",
    "role": "pop",
    "note": "4"
   },
   {
-   "shot": "s19",
+   "shot": "s17",
    "at": "@eighteen",
    "role": "boom",
    "note": "18 in"
   },
   {
-   "shot": "s20",
+   "shot": "s18",
    "at": "@two",
    "role": "pop",
    "note": "2"
   },
   {
-   "shot": "s21",
+   "shot": "s19",
    "at": "@three",
    "role": "pop",
    "note": "3"
   },
   {
-   "shot": "s24",
+   "shot": "s22",
    "at": "@survival",
    "role": "hit",
    "note": "survival could not be expected"
   },
   {
-   "shot": "s27",
-   "at": "@fires",
-   "role": "whoosh",
-   "note": "tracks run"
+   "shot": "s24",
+   "at": "@two",
+   "role": "tick",
+   "note": "2 mi"
   },
   {
-   "shot": "s28",
-   "at": 0.5,
+   "shot": "s25",
+   "at": 0.75,
    "role": "impact",
    "note": "torpedo leaves the tube"
+  },
+  {
+   "shot": "s26",
+   "at": 0.15,
+   "role": "whoosh",
+   "note": "tracks run"
   }
  ]
 }

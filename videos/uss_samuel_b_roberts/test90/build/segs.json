@@ -5,7 +5,7 @@
   "src": "nara_76161.mp4",
   "ss": 517.5,
   "dur": 5.4,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · TORPEDO TEST LAUNCH, 1944"
  },
  {
   "file": "n_torp_side.mp4",
@@ -13,7 +13,7 @@
   "src": "nara_76161.mp4",
   "ss": 23.4,
   "dur": 3.8,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · TORPEDO TEST LAUNCH, 1944"
  },
  {
   "file": "n_de_side.mp4",
@@ -22,7 +22,7 @@
   "ss": 68.2,
   "dur": 4.2,
   "crop": "700:356:10:4",
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER ESCORT AT SEA, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, 1944"
  },
  {
   "file": "n_dd_wake.mp4",
@@ -30,7 +30,7 @@
   "src": "nara_76966.mp4",
   "ss": 110.0,
   "dur": 4.5,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER AT SPEED, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER'S GUN CREW AT SEA, 1944"
  },
  {
   "file": "n_bb_fire1.mp4",
@@ -38,7 +38,7 @@
   "src": "nara_78299.mp4",
   "ss": 36.0,
   "dur": 4.0,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A U.S. BATTLESHIP FIRES, 1945"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A U.S. BATTLESHIP FIRES, 1945"
  },
  {
   "file": "n_bb_fire2.mp4",
@@ -46,7 +46,7 @@
   "src": "nara_78299.mp4",
   "ss": 60.0,
   "dur": 4.0,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A U.S. BATTLESHIP FIRES, 1945"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A U.S. BATTLESHIP FIRES, 1945"
  },
  {
   "file": "n_dd_guns.mp4",
@@ -54,7 +54,7 @@
   "src": "nara_76116.mp4",
   "ss": 285.0,
   "dur": 4.0,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 DESTROYER GUNS FIRING, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · DESTROYER GUNS FIRING, 1944"
  },
  {
   "file": "n_splash.mp4",
@@ -75,7 +75,7 @@
   "file": "n_fleet.mp4",
   "kind": "photo",
   "src": "cm_NH_63435.jpg",
-  "dur": 3.6,
+  "dur": 5.9,
   "move": "in_s",
   "label": "JAPANESE CENTER FORCE, 22 OCT 1944"
  },
@@ -98,7 +98,7 @@
   "ss": 308.2,
   "dur": 2.9,
   "grade": "none",
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A JAPANESE SUBMARINE GOES DOWN STERN FIRST, 1946"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE GOES DOWN STERN FIRST, 1946"
  },
  {
   "file": "n_de_far.mp4",
@@ -107,7 +107,7 @@
   "ss": 76.0,
   "dur": 4.2,
   "crop": "700:356:10:4",
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER ESCORT AT SEA, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, 1944"
  },
  {
   "file": "n_torp_gone.mp4",
@@ -115,7 +115,7 @@
   "src": "nara_76161.mp4",
   "ss": 520.1,
   "dur": 2.65,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · TORPEDO TEST LAUNCH, 1944"
  },
  {
   "file": "n_torp_side_c.mp4",
@@ -124,13 +124,13 @@
   "ss": 23.7,
   "dur": 3.5,
   "crop": "430:242:0:150",
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO LAUNCH, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · TORPEDO LAUNCH, 1944"
  },
  {
   "file": "n_yamato2.mp4",
   "kind": "photo",
   "src": "cm_80_G_378525.jpg",
-  "dur": 2.9,
+  "dur": 3.5,
   "move": "in_s",
   "label": "YAMATO AND A HEAVY CRUISER OFF SAMAR, 25 OCT 1944"
  },
@@ -168,7 +168,7 @@
    0.47,
    0.52
   ],
-  "label": "ILLUSTRATIVE \u00b7 YAMATO'S SISTER SHIP MUSASHI, 1942"
+  "label": "ILLUSTRATIVE · YAMATO'S SISTER SHIP MUSASHI, 1942"
  },
  {
   "file": "n_roberts.mp4",
@@ -188,7 +188,7 @@
   "src": "nara_76161.mp4",
   "ss": 520.3,
   "dur": 3.5,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A TORPEDO LEAVES ITS TUBE, 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO LEAVES ITS TUBE, 1944"
  },
  {
   "file": "n_deep.mp4",
@@ -204,7 +204,7 @@
   "ss": 326.3,
   "dur": 2.6,
   "grade": "none",
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 DEPTH-CHARGE ATTACK ON A SUBMARINE, ULITHI, NOV 1944"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · DEPTH-CHARGE ATTACK ON A SUBMARINE, ULITHI, NOV 1944"
  },
  {
   "file": "n_deep2.mp4",
@@ -237,8 +237,8 @@
   "file": "n_torp_end.mp4",
   "kind": "film",
   "src": "nara_76161.mp4",
-  "ss": 520.6,
-  "dur": 2.4,
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A TORPEDO LEAVES ITS TUBE, 1944"
+  "ss": 521.6,
+  "dur": 2.7,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO LEAVES ITS TUBE, 1944"
  }
 ]

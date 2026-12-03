@@ -30,6 +30,7 @@ def build(ctx):
     ox, oy = L + bx, T + h * .9   # pivot of the stern piece: the bottom of the break
     js = f"""tl.fromTo('#{p}-hull',{{opacity:0}},{{opacity:1,duration:.6,ease:'power1.out'}},{ctx.a + .1:.3f});
 drop('#{p}-k',{ctx.a + .2:.3f});
+tl.fromTo('#{p}-hull',{{y:-18,scale:1.0}},{{y:22,scale:1.035,duration:{ctx.dur:.3f},ease:'none',immediateRender:false}},{ctx.a:.3f});
 tl.to('#{p}-st',{{x:-46,y:26,rotation:-6,transformOrigin:'{bx:.0f}px {h * .9:.0f}px',duration:1.1,ease:'power2.out'}},{at:.3f});
 tl.to('#{p}-bw',{{x:10,y:12,rotation:1.8,transformOrigin:'{bx:.0f}px {h * .9:.0f}px',duration:1.3,ease:'power2.out'}},{at + .05:.3f});
 tl.fromTo('#{p}-puff',{{opacity:0,scale:.4}},{{opacity:1,scale:1.4,duration:.7,ease:'power2.out'}},{at:.3f});

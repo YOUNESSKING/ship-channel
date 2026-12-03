@@ -38,109 +38,115 @@
  {
   "i": 6,
   "start": 22.108,
-  "text": "Yet one October morning in nineteen forty-four, she charged a fleet of battleships.",
-  "heard": "Yet one October morning in 1944, she charged a fleet of battleships."
+  "text": "Yet one October morning in nineteen forty-four, she charged a fleet of battleships and cruisers.",
+  "heard": "Yet one October morning in 1944, she charged a fleet of battleships and cruisers."
  },
  {
   "i": 7,
-  "start": 27.978,
+  "start": 28.597,
   "text": "Her crew swore one of her torpedoes hit a Japanese cruiser.",
   "heard": "her crew swore one of her torpedoes hit a Japanese cruiser."
  },
  {
   "i": 8,
-  "start": 32.153,
+  "start": 32.772,
   "text": "Japanese records don't back it up.",
   "heard": "Japanese records don't back it up."
  },
  {
   "i": 9,
-  "start": 34.769,
+  "start": 35.388,
   "text": "So what did this tiny ship really do that morning?",
   "heard": "So what did this tiny ship really do that morning?"
  },
  {
   "i": 10,
-  "start": 38.145,
+  "start": 38.764,
   "text": "And how did she end up four miles down?",
   "heard": "And how did she end up four miles down?"
  },
  {
   "i": 11,
-  "start": 40.888,
+  "start": 41.507,
   "text": "Her captain's own report tells us.",
   "heard": "Her captain's own report tells us."
  },
  {
   "i": 12,
-  "start": 43.507,
+  "start": 44.126,
   "text": "Dawn, the twenty-fifth of October, nineteen forty-four.",
   "heard": "Dawn, 25th October 1944"
  },
  {
   "i": 13,
-  "start": 47.27,
+  "start": 47.889,
   "text": "Off Samar, in the Philippines, a group of small American carriers sees masts on the horizon.",
   "heard": "Off Samar in the Philippines, a group of small American carriers sees masts on the horizon."
  },
  {
   "i": 14,
-  "start": 53.571,
+  "start": 54.19,
   "text": "Japanese battleships.",
   "heard": "Japanese battleships."
  },
  {
   "i": 15,
-  "start": 55.513,
+  "start": 56.132,
   "text": "Four of them.",
   "heard": "Four of them."
  },
  {
   "i": 16,
-  "start": 56.749,
+  "start": 57.368,
   "text": "Led by the Yamato, the biggest battleship ever built.",
   "heard": "Led by the Yamato, the biggest battleship ever built."
  },
  {
   "i": 17,
-  "start": 60.426,
+  "start": 61.045,
   "text": "Her shells are eighteen inches wide.",
   "heard": "Her shells are 18 inches wide."
  },
  {
   "i": 18,
-  "start": 63.238,
+  "start": 63.857,
   "text": "The Samuel B Roberts has two five-inch guns, and three torpedoes.",
   "heard": "The Samuel B. Roberts has two 5-inch guns and three torpedoes."
  },
  {
   "i": 19,
-  "start": 67.767,
+  "start": 68.386,
   "text": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect.",
   "heard": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect."
  },
  {
   "i": 20,
-  "start": 72.962,
+  "start": 73.581,
   "text": "A fight against overwhelming odds, from which survival could not be expected.",
   "heard": "a fight against overwhelming odds from which survival could not be expected."
  },
  {
   "i": 21,
-  "start": 78.246,
+  "start": 78.865,
   "text": "She comes out of the smoke at full speed.",
   "heard": "She comes out of the smoke at full speed."
  },
  {
   "i": 22,
-  "start": 80.794,
-  "text": "She closes to two miles of a heavy cruiser.",
-  "heard": "She closes to two miles of a heavy cruiser."
+  "start": 81.413,
+  "text": "She closes to two miles of the Japanese heavy cruisers.",
+  "heard": "She closes to two miles of the Japanese heavy cruisers."
  },
  {
   "i": 23,
-  "start": 83.865,
+  "start": 85.032,
   "text": "And she fires all three torpedoes.",
   "heard": "and she fires all three torpedoes."
+ },
+ {
+  "i": 24,
+  "start": 87.62,
+  "text": "Did one of them hit?",
+  "heard": "Did one of them hit?"
  }
 ]

@@ -67,7 +67,7 @@ def build(ctx):
         html_extra.append(f'<div id="ovs-{p}" class="clip ov" data-start="{ctx.a:.3f}" data-duration="{ctx.dur:.3f}" data-track-index="4" style="z-index:21;">{ov_s}</div>')
         js.append(f"drop('#{p}-sb',{sa - .1:.3f});")
         if sk is not None:
-            kt = ctx.t(sk); js.append(f"tl.to('#{p}-sl',{{scaleX:1,duration:.3,ease:'power2.out'}},{kt - .1:.3f});tl.to('#{p}-s',{{opacity:.55,duration:.3}},{kt + .15:.3f});")
+            kt = ctx.t(sk); js.append(f"tl.to('#{p}-sl',{{scaleX:1,duration:.3,ease:'power2.out'}},{kt - .1:.3f});tl.to('#{p}-s',{{opacity:.3,duration:.3}},{kt + .15:.3f});")
             if nw: js.append(f"tl.fromTo('#{p}-sn',{{opacity:0,y:10}},{{opacity:1,y:0,duration:.4,ease:'power2.out',immediateRender:false}},{kt + .2:.3f});")
     ctx.js.append('\n'.join(js))
     ctx.sfx('marker', ctx.t(ctx.p('at'), 1.6), .35)
