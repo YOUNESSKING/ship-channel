@@ -48,7 +48,7 @@
    "shot": "s07",
    "at": "@battleships",
    "role": "boom",
-   "note": "shells fall around her (animation)"
+   "note": "destroyer fires (film)"
   },
   {
    "shot": "s10",
@@ -81,37 +81,43 @@
    "note": "7 escorts"
   },
   {
-   "shot": "s21",
+   "shot": "s22",
    "at": "@two",
-   "role": "pop",
-   "note": "2"
+   "role": "explosion",
+   "note": "5-inch guns fire on \"two\""
   },
   {
-   "shot": "s25",
-   "at": "@could",
+   "shot": "s23",
+   "at": "@three",
+   "role": "impact",
+   "note": "torpedo fired on \"three\""
+  },
+  {
+   "shot": "s26",
+   "at": "@survival",
    "role": "hit",
-   "note": "could not be expected"
+   "note": "survival could not be expected"
   },
   {
-   "shot": "s27",
+   "shot": "s28",
    "at": "@two",
    "role": "tick",
    "note": "2 mi"
   },
   {
-   "shot": "s28",
+   "shot": "s29",
    "at": 0.25,
    "role": "impact",
    "note": "torpedo leaves the tube"
   },
   {
-   "shot": "s29",
+   "shot": "s30",
    "at": 0.0,
    "role": "whoosh",
    "note": "tracks run"
   },
   {
-   "shot": "s30",
+   "shot": "s31",
    "at": 0.1,
    "role": "explosion",
    "note": "shells straddle (real photo)"

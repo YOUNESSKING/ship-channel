@@ -291,5 +291,30 @@
    0.34
   ],
   "label": "JAPANESE SHELLS STRADDLE USS FANSHAW BAY (TAFFY 3), OFF SAMAR, 25 OCT 1944"
+ },
+ {
+  "file": "n_fire_dd_bow.mp4",
+  "kind": "film",
+  "src": "nara_76116.mp4",
+  "ss": 319.11,
+  "dur": 3.9,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER FIRES ON THE RUN, 1944"
+ },
+ {
+  "file": "n_fire_5in.mp4",
+  "kind": "film",
+  "src": "nara_77117.mp4",
+  "ss": 223.18,
+  "dur": 1.8,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · 5-INCH GUNS FIRING, 1944",
+  "crop": "700:330:10:22"
+ },
+ {
+  "file": "n_torp_launch.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 24.32,
+  "dur": 2.2,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO IS FIRED, 1944"
  }
 ]

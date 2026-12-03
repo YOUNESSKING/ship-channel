@@ -130,16 +130,20 @@
    "id": "s07",
    "start": "t25.35",
    "sfx": false,
-   "template": "charge",
-   "variant": "run",
-   "tag": "ANIMATION",
+   "template": "action_clip",
+   "variant": "hits",
+   "clip": {
+    "file": "n_fire_dd_bow.mp4",
+    "push": null
+   },
    "params": {
-    "n": 6,
-    "splash_at": [
-     "@fleet",
-     "@battleships",
-     "@and",
-     "@cruisers"
+    "hits": [
+     {
+      "at": "@battleships",
+      "origin": "42% 45%",
+      "punch": 1.09,
+      "shake": 6
+     }
     ]
    }
   },
@@ -477,23 +481,65 @@
    "id": "s21",
    "start": "t68.86",
    "sfx": false,
-   "template": "number_clip",
-   "variant": "right",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
     "file": "n_roberts.mp4",
     "push": null
    },
-   "params": {
-    "kicker": "5-INCH GUNS",
-    "number": "2",
-    "number_at": "@two",
-    "subline": "+ 3 TORPEDOES",
-    "subline_at": "@three-0.3",
-    "sub_size": 58
-   }
+   "params": {}
   },
   {
    "id": "s22",
+   "start": "t71.34",
+   "sfx": false,
+   "template": "action_clip",
+   "variant": "hits",
+   "clip": {
+    "file": "n_fire_5in.mp4",
+    "push": null
+   },
+   "params": {
+    "hits": [
+     {
+      "at": "@two",
+      "origin": "72% 80%",
+      "punch": 1.1,
+      "shake": 7,
+      "flash": true
+     }
+    ],
+    "kicker": "5-INCH GUNS",
+    "number": "2",
+    "number_at": "@two"
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t72.80",
+   "sfx": false,
+   "template": "action_clip",
+   "variant": "hits",
+   "clip": {
+    "file": "n_torp_launch.mp4",
+    "push": null
+   },
+   "params": {
+    "hits": [
+     {
+      "at": "@three",
+      "origin": "55% 62%",
+      "punch": 1.07,
+      "shake": 4
+     }
+    ],
+    "kicker": "TORPEDOES",
+    "number": "3",
+    "number_at": "@three"
+   }
+  },
+  {
+   "id": "s24",
    "start": "t74.64",
    "sfx": false,
    "template": "clip_plain",
@@ -505,7 +551,7 @@
    "params": {}
   },
   {
-   "id": "s23",
+   "id": "s25",
    "start": "t76.46",
    "sfx": false,
    "template": "clip_plain",
@@ -517,58 +563,43 @@
    "params": {}
   },
   {
-   "id": "s24",
+   "id": "s26",
    "start": "t78.65",
    "sfx": false,
-   "template": "kinetic",
-   "variant": "lines",
-   "clip": {
-    "file": "n_de_far.mp4",
-    "push": null
-   },
+   "template": "doc_quote",
+   "variant": "page",
    "params": {
-    "kicker": "COPELAND'S ACTION REPORT",
-    "dim": 0.55,
-    "lines": [
-     {
-      "text": "A FIGHT AGAINST",
-      "at": "@fight-0.1"
-     },
-     {
-      "text": "OVERWHELMING ODDS,",
-      "at": "@overwhelming"
-     }
-    ]
+    "image": "../../footage/src/photos/nara_78682556_p14.jpg",
+    "kicker": "LT CDR R. W. COPELAND · ACTION REPORT",
+    "boxes": [
+     [
+      0.136,
+      0.658,
+      0.905,
+      0.675
+     ],
+     [
+      0.136,
+      0.675,
+      0.305,
+      0.69
+     ]
+    ],
+    "line_at": [
+     "@fight",
+     "@be"
+    ],
+    "line_dur": [
+     2.7,
+     0.6
+    ],
+    "move_at": 0.0,
+    "move": 0.5,
+    "zoom": 2.9
    }
   },
   {
-   "id": "s25",
-   "start": "t80.67",
-   "sfx": false,
-   "template": "kinetic",
-   "variant": "lines",
-   "clip": {
-    "file": "f_c05_s24.mp4",
-    "push": null
-   },
-   "params": {
-    "dim": 0.5,
-    "lines": [
-     {
-      "text": "FROM WHICH SURVIVAL",
-      "at": 0.05
-     },
-     {
-      "text": "COULD NOT BE EXPECTED.",
-      "at": "@could",
-      "color": "#D9572B",
-      "size": 76
-     }
-    ]
-   }
-  },
-  {
-   "id": "s26",
+   "id": "s27",
    "start": "t84.54",
    "sfx": false,
    "template": "clip_plain",
@@ -581,7 +612,7 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
   },
   {
-   "id": "s27",
+   "id": "s28",
    "start": "t87.18",
    "sfx": false,
    "template": "number_clip",
@@ -600,19 +631,28 @@
    }
   },
   {
-   "id": "s28",
+   "id": "s29",
    "start": "t90.80",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
+   "template": "action_clip",
+   "variant": "hits",
    "clip": {
     "file": "n_torp_end.mp4",
     "push": null
    },
-   "params": {}
+   "params": {
+    "hits": [
+     {
+      "at": 0.25,
+      "origin": "30% 80%",
+      "punch": 1.08,
+      "shake": 5
+     }
+    ]
+   }
   },
   {
-   "id": "s29",
+   "id": "s30",
    "start": "t92.28",
    "sfx": false,
    "template": "map_tracks",
@@ -721,7 +761,7 @@
    }
   },
   {
-   "id": "s30",
+   "id": "s31",
    "start": "t94.81",
    "sfx": false,
    "template": "clip_plain",
