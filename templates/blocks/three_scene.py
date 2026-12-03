@@ -10,7 +10,7 @@ from .common import rich
 META = dict(name='three_scene', about='A Three.js scene module (templates/lib/scenes/<scene>.js) rendered seek-safe in this shot, with HTML pins.',
   variants=['scene'],
   params={'scene': 'module name in templates/lib/scenes', 'opts': 'JSON options passed to setup()', 'pins': 'list of {"text","cls"} HTML labels (scene positions them)',
-          'grade': 'CSS filter on the canvas (default none)'})
+          'grade': 'CSS filter on the canvas (default none)', 'files': '{"NAME": path} images; "{NAME}" in pin text becomes its src ("{SAT}" = the map image)'})
 LONG_OK = ('scene',)
 LIB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib')
 ROOT = os.path.dirname(os.path.dirname(LIB))
@@ -32,6 +32,10 @@ def build(ctx):
         if isinstance(o, list): return [tres(v) for v in o]
         return o
     opts = tres(opts)
+    subs = {'{SAT}': './assets/lib3d/maps/' + opts['map'] + '/sat.jpg'} if opts.get('map') else {}
+    for k, path in (ctx.p('files') or {}).items(): subs['{' + k + '}'] = ctx.asset(ctx.B.resolve(path))   # images used inside pins
+    for pi in pins:
+        for a, b in subs.items(): pi['text'] = pi['text'].replace(a, b)
     key = f'three-{p}'
     pin_html = ''.join(f'<div id="{p}-pin{k}" class="pin3d {pi.get("cls", "")}" style="position:absolute;left:0;top:0;opacity:0;white-space:nowrap">{pi["text"]}</div>'
                        for k, pi in enumerate(pins))

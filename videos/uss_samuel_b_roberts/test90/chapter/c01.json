@@ -36,6 +36,10 @@
      }
     ],
     "opts": {
+     "film": {
+      "grain": 0.07,
+      "vignette": 0.55
+     },
      "map": "philippine_sea",
      "exag": 7,
      "sea": 0.42,
@@ -408,137 +412,108 @@
     "scene": "map_flight",
     "pins": [
      {
-      "text": "<div class=\"jo gold\">DAWN · 25 OCT 1944</div><div style=\"font-size:54px;font-weight:700\">OFF SAMAR</div>",
-      "cls": "big"
+      "text": "OFF SAMAR<small>DAWN · 25 OCTOBER 1944</small>",
+      "cls": "banner"
      },
      {
       "text": "SAMAR",
-      "cls": "c"
+      "cls": "place"
      },
      {
-      "text": "<i></i>TAFFY 3 · 6 SMALL CARRIERS"
+      "text": "PHILIPPINE SEA",
+      "cls": "place"
+     },
+     {
+      "text": "<b></b>TAFFY 3 · 6 SMALL CARRIERS",
+      "cls": "sym us"
+     },
+     {
+      "text": "<div style=\"width:100%;height:100%;background:url({SAT}) center/cover\"></div><span style=\"left:88px;top:40px;width:42px;height:32px\"></span>",
+      "cls": "inset"
      }
     ],
     "opts": {
      "map": "philippine_sea",
-     "exag": 1.6,
-     "sea": 0.55,
-     "seaColor": 4163245,
-     "exposure": 1.5,
-     "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
-     "sun": {
-      "az": 95,
-      "el": 9
-     },
+     "exag": 3,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
      "fog": [
-      11118490,
+      5596527,
       0.0009
      ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.75) contrast(1.1)",
+     "film": {
+      "grain": 0.08,
+      "vignette": 0.7
+     },
      "keys": [
       {
        "t": 0,
-       "lon": 126.45,
-       "lat": 11.35,
-       "alt": 18,
+       "lon": 126.75,
+       "lat": 9.4,
+       "alt": 330,
        "look": [
-        125.85,
-        11.8
+        125.75,
+        12.05
        ],
-       "fov": 40
+       "fov": 36
       },
       {
        "t": 4.8,
-       "lon": 126.36,
-       "lat": 11.45,
-       "alt": 12,
+       "lon": 126.55,
+       "lat": 10.6,
+       "alt": 135,
        "look": [
-        125.9,
-        11.78
+        125.8,
+        11.98
        ],
-       "fov": 36
+       "fov": 33
       }
      ],
-     "ships": [
+     "rings": [
       {
-       "lon": 126.085,
-       "lat": 11.72,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 30,
-       "at": 0
-      },
-      {
-       "lon": 126.0675,
-       "lat": 11.746,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 31,
-       "at": 0
-      },
-      {
-       "lon": 126.0325,
-       "lat": 11.746,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 32,
-       "at": 0
-      },
-      {
-       "lon": 126.015,
-       "lat": 11.72,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 33,
-       "at": 0
-      },
-      {
-       "lon": 126.0325,
-       "lat": 11.694,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 34,
-       "at": 0
-      },
-      {
-       "lon": 126.0675,
-       "lat": 11.694,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 35,
-       "at": 0
+       "lon": 126.1,
+       "lat": 11.7,
+       "color": 4165600,
+       "radius": 9,
+       "at": "@carriers"
       }
      ],
      "pins": [
       {
        "fixed": [
-        70,
-        520
+        36,
+        34
        ],
-       "at": 0.1
+       "at": 0
       },
       {
-       "lon": 125.1,
-       "lat": 11.9,
-       "y": 3,
-       "at": 0.3
+       "lon": 125.0,
+       "lat": 12.1,
+       "at": 0.2
       },
       {
-       "lon": 126.05,
-       "lat": 11.76,
-       "y": 1.5,
+       "lon": 126.75,
+       "lat": 12.35,
+       "at": 0.4
+      },
+      {
+       "lon": 126.1,
+       "lat": 11.7,
        "at": "@carriers"
+      },
+      {
+       "fixed": [
+        36,
+        480
+       ],
+       "at": 0.3
       }
      ]
     }
@@ -635,271 +610,208 @@
    "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.",
    "params": {
     "scene": "map_flight",
+    "files": {
+     "KURITA": "/home/user/ship-channel/videos/uss_samuel_b_roberts/footage/src/photos/cm_Takeo_Kurita.jpg"
+    },
     "pins": [
      {
-      "text": "<span style=\"font-size:64px;font-weight:700\">7 ESCORTS</span>"
+      "text": "BATTLE OFF SAMAR<small>CA. 06:45 · 25 OCTOBER 1944</small>",
+      "cls": "banner"
      },
      {
-      "text": "<i></i>JAPANESE FLEET"
+      "text": "<b></b>CENTRE FORCE",
+      "cls": "sym jp"
      },
      {
-      "text": "TAFFY 3",
-      "cls": "c"
+      "text": "<img src=\"{KURITA}\"><div>VADM T. KURITA<small>4 BATTLESHIPS · 6 HEAVY CRUISERS</small></div>",
+      "cls": "badge"
+     },
+     {
+      "text": "<b></b>TAFFY 3",
+      "cls": "sym us"
+     },
+     {
+      "text": "<b></b>",
+      "cls": "sym us esc"
+     },
+     {
+      "text": "<b></b>",
+      "cls": "sym us esc"
+     },
+     {
+      "text": "<b></b>",
+      "cls": "sym us esc"
+     },
+     {
+      "text": "<b></b>",
+      "cls": "sym us esc"
+     },
+     {
+      "text": "<b></b>",
+      "cls": "sym us esc"
+     },
+     {
+      "text": "<b></b>",
+      "cls": "sym us esc"
+     },
+     {
+      "text": "<b></b>",
+      "cls": "sym us esc"
+     },
+     {
+      "text": "7 ESCORTS<small>3 DESTROYERS · 4 DESTROYER ESCORTS</small>",
+      "cls": "big7"
      }
     ],
     "opts": {
      "map": "philippine_sea",
-     "exag": 1.6,
-     "sea": 0.55,
-     "seaColor": 4163245,
-     "exposure": 1.5,
-     "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
-     "sun": {
-      "az": 95,
-      "el": 9
-     },
+     "exag": 3,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
      "fog": [
-      11118490,
+      5596527,
       0.0009
      ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.75) contrast(1.1)",
+     "film": {
+      "grain": 0.08,
+      "vignette": 0.7
+     },
      "keys": [
       {
        "t": 0,
-       "lon": 126.3,
-       "lat": 11.45,
-       "alt": 12,
+       "lon": 126.6,
+       "lat": 10.5,
+       "alt": 140,
        "look": [
-        125.97,
-        11.86
+        125.78,
+        12.02
        ],
-       "fov": 38
+       "fov": 33
       },
       {
        "t": 3.6,
-       "lon": 126.26,
-       "lat": 11.5,
-       "alt": 10,
+       "lon": 126.5,
+       "lat": 10.75,
+       "alt": 105,
        "look": [
-        125.97,
-        11.86
+        125.85,
+        11.95
        ],
-       "fov": 35
+       "fov": 31
       }
      ],
-     "ships": [
+     "dashed": [
       {
-       "lon": 126.085,
-       "lat": 11.72,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 30,
-       "at": 0
-      },
+       "pts": [
+        [
+         124.35,
+         12.62
+        ],
+        [
+         124.9,
+         12.72
+        ],
+        [
+         125.45,
+         12.45
+        ],
+        [
+         125.75,
+         12.1
+        ],
+        [
+         125.88,
+         11.9
+        ]
+       ],
+       "t0": 0,
+       "dur": 0.9,
+       "color": 16734758,
+       "dash": 3,
+       "gap": 1.6,
+       "width": 1.5
+      }
+     ],
+     "rings": [
       {
-       "lon": 126.0675,
-       "lat": 11.746,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 31,
-       "at": 0
-      },
-      {
-       "lon": 126.0325,
-       "lat": 11.746,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 32,
-       "at": 0
-      },
-      {
-       "lon": 126.015,
-       "lat": 11.72,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 33,
-       "at": 0
-      },
-      {
-       "lon": 126.0325,
-       "lat": 11.694,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 34,
-       "at": 0
-      },
-      {
-       "lon": 126.0675,
-       "lat": 11.694,
-       "heading": 90,
-       "kind": "cruiser",
-       "scale": 9,
-       "color": 14015456,
-       "seed": 35,
-       "at": 0
-      },
-      {
-       "lon": 125.86,
-       "lat": 12.02,
-       "heading": -35,
-       "kind": "battleship",
-       "scale": 12,
-       "color": 9186076,
-       "seed": 50,
-       "at": 0
-      },
-      {
-       "lon": 125.895,
-       "lat": 11.995,
-       "heading": -35,
-       "kind": "battleship",
-       "scale": 12,
-       "color": 9186076,
-       "seed": 51,
-       "at": 0
-      },
-      {
-       "lon": 125.93,
-       "lat": 11.97,
-       "heading": -35,
-       "kind": "battleship",
-       "scale": 12,
-       "color": 9186076,
-       "seed": 52,
-       "at": 0
-      },
-      {
-       "lon": 125.965,
-       "lat": 11.945,
-       "heading": -35,
-       "kind": "battleship",
-       "scale": 12,
-       "color": 9186076,
-       "seed": 53,
-       "at": 0
-      },
-      {
-       "lon": 126.0,
-       "lat": 11.92,
-       "heading": -35,
-       "kind": "cruiser",
-       "scale": 12,
-       "color": 9186076,
-       "seed": 54,
-       "at": 0
-      },
-      {
-       "lon": 126.035,
-       "lat": 11.895,
-       "heading": -35,
-       "kind": "cruiser",
-       "scale": 12,
-       "color": 9186076,
-       "seed": 55,
-       "at": 0
-      },
-      {
-       "lon": 126.07,
-       "lat": 11.87,
-       "heading": -35,
-       "kind": "cruiser",
-       "scale": 12,
-       "color": 9186076,
-       "seed": 56,
-       "at": 0
-      },
-      {
-       "lon": 125.9909,
-       "lat": 11.8467,
-       "heading": 140,
-       "kind": "escort",
-       "scale": 14,
-       "color": 10406399,
-       "at": "@stand+0.00"
-      },
-      {
-       "lon": 125.9517,
-       "lat": 11.8346,
-       "heading": 140,
-       "kind": "escort",
-       "scale": 14,
-       "color": 10406399,
-       "at": "@stand+0.12"
-      },
-      {
-       "lon": 125.921,
-       "lat": 11.8117,
-       "heading": 140,
-       "kind": "escort",
-       "scale": 14,
-       "color": 10406399,
-       "at": "@stand+0.24"
-      },
-      {
-       "lon": 125.9033,
-       "lat": 11.7813,
-       "heading": 140,
-       "kind": "escort",
-       "scale": 14,
-       "color": 10406399,
-       "at": "@stand+0.36"
-      },
-      {
-       "lon": 125.9011,
-       "lat": 11.7478,
-       "heading": 140,
-       "kind": "escort",
-       "scale": 14,
-       "color": 10406399,
-       "at": "@stand+0.48"
-      },
-      {
-       "lon": 125.9147,
-       "lat": 11.716,
-       "heading": 140,
-       "kind": "escort",
-       "scale": 14,
-       "color": 10406399,
-       "at": "@stand+0.60"
-      },
-      {
-       "lon": 125.9423,
-       "lat": 11.6907,
-       "heading": 140,
-       "kind": "escort",
-       "scale": 14,
-       "color": 10406399,
-       "at": "@stand+0.72"
+       "lon": 126.1,
+       "lat": 11.7,
+       "color": 4165600,
+       "radius": 9,
+       "at": 0.3
       }
      ],
      "pins": [
       {
        "fixed": [
-        470,
-        40
+        36,
+        34
+       ],
+       "at": 0
+      },
+      {
+       "lon": 125.88,
+       "lat": 11.9,
+       "at": 0.6
+      },
+      {
+       "lon": 125.13,
+       "lat": 12.450000000000001,
+       "at": 0.8
+      },
+      {
+       "lon": 126.1,
+       "lat": 11.7,
+       "at": 0.3
+      },
+      {
+       "lon": 125.9297,
+       "lat": 11.7334,
+       "at": "@stand+0.00"
+      },
+      {
+       "lon": 125.9498,
+       "lat": 11.7556,
+       "at": "@stand+0.12"
+      },
+      {
+       "lon": 125.9699,
+       "lat": 11.7778,
+       "at": "@stand+0.24"
+      },
+      {
+       "lon": 125.99,
+       "lat": 11.8,
+       "at": "@stand+0.36"
+      },
+      {
+       "lon": 126.0101,
+       "lat": 11.8222,
+       "at": "@stand+0.48"
+      },
+      {
+       "lon": 126.0302,
+       "lat": 11.8444,
+       "at": "@stand+0.60"
+      },
+      {
+       "lon": 126.0503,
+       "lat": 11.8666,
+       "at": "@stand+0.72"
+      },
+      {
+       "fixed": [
+        860,
+        300
        ],
        "at": "@seven"
-      },
-      {
-       "lon": 125.95,
-       "lat": 12.0,
-       "y": 2,
-       "at": 0.2
-      },
-      {
-       "lon": 126.05,
-       "lat": 11.69,
-       "y": 1.5,
-       "at": 0.2
       }
      ]
     }
@@ -1049,6 +961,10 @@
      }
     ],
     "opts": {
+     "film": {
+      "grain": 0.07,
+      "vignette": 0.55
+     },
      "map": "philippine_sea",
      "exag": 1.6,
      "sea": 0.55,
@@ -1207,6 +1123,10 @@
      }
     ],
     "opts": {
+     "film": {
+      "grain": 0.07,
+      "vignette": 0.55
+     },
      "map": "philippine_sea",
      "exag": 1.6,
      "sea": 0.55,

@@ -25,10 +25,21 @@ def num(f, kicker, number, at, unit=None):
 def gauge(i, **chg):
     s = json.loads(json.dumps(OLD[i])); s.pop('id'); s.pop('start'); s['params'].update(chg); return s
 
+
+# documentary map look (owner 2026-12-03 after the WW2-documentary map study, research/MAP_STUDY_WW2_DOCS.md)
+KURITA = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../footage/src/photos/cm_Takeo_Kurita.jpg'))
+T3, KU = [126.10, 11.70], [125.88, 11.90]
+DOCLOOK = {'map': 'philippine_sea', 'exag': 3, 'sea': 0.6, 'seaColor': 0x2f5f7a, 'exposure': 1.45, 'sky': 'linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)',
+           'fog': [0x55656f, 0.0009], 'sun': {'az': 120, 'el': 35}, 'css_filter': 'saturate(.75) contrast(1.1)', 'film': {'grain': 0.08, 'vignette': 0.7}}
+FILM = {'film': {'grain': 0.07, 'vignette': 0.55}}
+INSET = '<div style="width:100%;height:100%;background:url({SAT}) center/cover"></div><span style="left:88px;top:40px;width:42px;height:32px"></span>'
+KU_TRACK = [[124.35, 12.62], [124.9, 12.72], [125.45, 12.45], [125.75, 12.1], KU]
+ESC = [[round(125.99 + k * 0.03 * 0.67, 4), round(11.80 + k * 0.03 * 0.74, 4)] for k in range(-3, 4)]
+
 SHOTS = [
  ('Almost twenty', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · DEPTHS EXAGGERATED',
         params={'scene': 'map_flight', 'pins': [{'text': 'PHILIPPINE SEA', 'cls': 'c'}, {'text': 'SAMAR', 'cls': 'c'}, {'text': '<i></i>22,621 FT DOWN'}],
-                'opts': {'map': 'philippine_sea', 'exag': 7, 'sea': 0.42,
+                'opts': {**FILM, 'map': 'philippine_sea', 'exag': 7, 'sea': 0.42,
                          'keys': [{'t': 0, 'lon': 124.6, 'lat': 8.4, 'alt': 430, 'look': [125.9, 11.6], 'fov': 40},
                                   {'t': 3.6, 'lon': 126.95, 'lat': 10.55, 'alt': 150, 'look': [126.3, 11.6], 'lookAlt': -40, 'fov': 34}],
                          'drop': {'lon': 126.3, 'lat': 11.6, 't0': 0.9, 'dur': 1.4},
@@ -58,11 +69,11 @@ SHOTS = [
         params={'scene': 'wreck', 'pins': [{'text': '0 FT', 'cls': 'depth'}, {'text': '<span style="font-size:56px;font-weight:700;color:#D9572B">FOUR MILES DOWN</span>'}],
                 'opts': {'mode': 'descent', 'pins': [{'at': 0, 'fixed': [470, 290], 'counter': {'to': 22621, 't0': 0, 'dur': 1.7, 'suffix': ' FT'}}, {'at': '@down-0.2', 'fixed': [395, 380]}]}})),
  ('Dawn, off', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
-        params={'scene': 'map_flight', 'pins': [{'text': '<div class="jo gold">DAWN · 25 OCT 1944</div><div style="font-size:54px;font-weight:700">OFF SAMAR</div>', 'cls': 'big'}, {'text': 'SAMAR', 'cls': 'c'}, {'text': '<i></i>TAFFY 3 · 6 SMALL CARRIERS'}],
-                'opts': {'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009],
-                         'keys': [{'t': 0, 'lon': 126.45, 'lat': 11.35, 'alt': 18, 'look': [125.85, 11.8], 'fov': 40}, {'t': 4.8, 'lon': 126.36, 'lat': 11.45, 'alt': 12, 'look': [125.9, 11.78], 'fov': 36}],
-                         'ships': [{'lon': 126.085, 'lat': 11.72, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 30, 'at': 0}, {'lon': 126.0675, 'lat': 11.746, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 31, 'at': 0}, {'lon': 126.0325, 'lat': 11.746, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 32, 'at': 0}, {'lon': 126.015, 'lat': 11.72, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 33, 'at': 0}, {'lon': 126.0325, 'lat': 11.694, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 34, 'at': 0}, {'lon': 126.0675, 'lat': 11.694, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 35, 'at': 0}],
-                         'pins': [{'fixed': [70, 520], 'at': 0.1}, {'lon': 125.1, 'lat': 11.9, 'y': 3, 'at': 0.3}, {'lon': 126.05, 'lat': 11.76, 'y': 1.5, 'at': '@carriers'}]}})),
+        params={'scene': 'map_flight', 'pins': [{'text': 'OFF SAMAR<small>DAWN · 25 OCTOBER 1944</small>', 'cls': 'banner'}, {'text': 'SAMAR', 'cls': 'place'}, {'text': 'PHILIPPINE SEA', 'cls': 'place'},
+                 {'text': '<b></b>TAFFY 3 · 6 SMALL CARRIERS', 'cls': 'sym us'}, {'text': INSET, 'cls': 'inset'}],
+                'opts': dict(DOCLOOK, keys=[{'t': 0, 'lon': 126.75, 'lat': 9.4, 'alt': 330, 'look': [125.75, 12.05], 'fov': 36}, {'t': 4.8, 'lon': 126.55, 'lat': 10.6, 'alt': 135, 'look': [125.8, 11.98], 'fov': 33}],
+                             rings=[{'lon': T3[0], 'lat': T3[1], 'color': 0x3f8fe0, 'radius': 9, 'at': '@carriers'}],
+                             pins=[{'fixed': [36, 34], 'at': 0}, {'lon': 125.0, 'lat': 12.1, 'at': 0.2}, {'lon': 126.75, 'lat': 12.35, 'at': 0.4}, {'lon': T3[0], 'lat': T3[1], 'at': '@carriers'}, {'fixed': [36, 480], 'at': 0.3}])})),
  ('A group of small', clip('n_kitkun.mp4')),                         # real: Taffy 3 carrier deck, splashes on the horizon
  ('sees masts', dict(template='three_scene', variant='scene', tag='ANIMATION',
         params={'scene': 'horizon', 'pins': [{'text': '1'}, {'text': '2'}, {'text': '3'}, {'text': '4'},
@@ -71,10 +82,15 @@ SHOTS = [
  ('Led by the Yamato', clip('n_yamato.mp4')),
  ('Her shells are', num('n_musashi.mp4', "YAMATO'S SHELLS", '18', '@eighteen', unit='in')),
  ('and the carriers', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
-        params={'scene': 'map_flight', 'pins': [{'text': '<span style="font-size:64px;font-weight:700">7 ESCORTS</span>'}, {'text': '<i></i>JAPANESE FLEET'}, {'text': 'TAFFY 3', 'cls': 'c'}],
-                'opts': {'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.3, 'lat': 11.45, 'alt': 12, 'look': [125.97, 11.86], 'fov': 38}, {'t': 3.6, 'lon': 126.26, 'lat': 11.5, 'alt': 10, 'look': [125.97, 11.86], 'fov': 35}],
-                         'ships': [{'lon': 126.085, 'lat': 11.72, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 30, 'at': 0}, {'lon': 126.0675, 'lat': 11.746, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 31, 'at': 0}, {'lon': 126.0325, 'lat': 11.746, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 32, 'at': 0}, {'lon': 126.015, 'lat': 11.72, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 33, 'at': 0}, {'lon': 126.0325, 'lat': 11.694, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 34, 'at': 0}, {'lon': 126.0675, 'lat': 11.694, 'heading': 90, 'kind': 'cruiser', 'scale': 9, 'color': 14015456, 'seed': 35, 'at': 0}, {'lon': 125.86, 'lat': 12.02, 'heading': -35, 'kind': 'battleship', 'scale': 12, 'color': 9186076, 'seed': 50, 'at': 0}, {'lon': 125.895, 'lat': 11.995, 'heading': -35, 'kind': 'battleship', 'scale': 12, 'color': 9186076, 'seed': 51, 'at': 0}, {'lon': 125.93, 'lat': 11.97, 'heading': -35, 'kind': 'battleship', 'scale': 12, 'color': 9186076, 'seed': 52, 'at': 0}, {'lon': 125.965, 'lat': 11.945, 'heading': -35, 'kind': 'battleship', 'scale': 12, 'color': 9186076, 'seed': 53, 'at': 0}, {'lon': 126.0, 'lat': 11.92, 'heading': -35, 'kind': 'cruiser', 'scale': 12, 'color': 9186076, 'seed': 54, 'at': 0}, {'lon': 126.035, 'lat': 11.895, 'heading': -35, 'kind': 'cruiser', 'scale': 12, 'color': 9186076, 'seed': 55, 'at': 0}, {'lon': 126.07, 'lat': 11.87, 'heading': -35, 'kind': 'cruiser', 'scale': 12, 'color': 9186076, 'seed': 56, 'at': 0}, {'lon': 125.9909, 'lat': 11.8467, 'heading': 140, 'kind': 'escort', 'scale': 14, 'color': 10406399, 'at': '@stand+0.00'}, {'lon': 125.9517, 'lat': 11.8346, 'heading': 140, 'kind': 'escort', 'scale': 14, 'color': 10406399, 'at': '@stand+0.12'}, {'lon': 125.921, 'lat': 11.8117, 'heading': 140, 'kind': 'escort', 'scale': 14, 'color': 10406399, 'at': '@stand+0.24'}, {'lon': 125.9033, 'lat': 11.7813, 'heading': 140, 'kind': 'escort', 'scale': 14, 'color': 10406399, 'at': '@stand+0.36'}, {'lon': 125.9011, 'lat': 11.7478, 'heading': 140, 'kind': 'escort', 'scale': 14, 'color': 10406399, 'at': '@stand+0.48'}, {'lon': 125.9147, 'lat': 11.716, 'heading': 140, 'kind': 'escort', 'scale': 14, 'color': 10406399, 'at': '@stand+0.60'}, {'lon': 125.9423, 'lat': 11.6907, 'heading': 140, 'kind': 'escort', 'scale': 14, 'color': 10406399, 'at': '@stand+0.72'}],
-                         'pins': [{'fixed': [470, 40], 'at': '@seven'}, {'lon': 125.95, 'lat': 12.0, 'y': 2, 'at': 0.2}, {'lon': 126.05, 'lat': 11.69, 'y': 1.5, 'at': 0.2}]}})),
+        params={'scene': 'map_flight', 'files': {'KURITA': KURITA},
+                'pins': [{'text': 'BATTLE OFF SAMAR<small>CA. 06:45 · 25 OCTOBER 1944</small>', 'cls': 'banner'}, {'text': '<b></b>CENTRE FORCE', 'cls': 'sym jp'},
+                         {'text': '<img src="{KURITA}"><div>VADM T. KURITA<small>4 BATTLESHIPS · 6 HEAVY CRUISERS</small></div>', 'cls': 'badge'}, {'text': '<b></b>TAFFY 3', 'cls': 'sym us'}]
+                        + [{'text': '<b></b>', 'cls': 'sym us esc'} for _ in ESC] + [{'text': '7 ESCORTS<small>3 DESTROYERS · 4 DESTROYER ESCORTS</small>', 'cls': 'big7'}],
+                'opts': dict(DOCLOOK, keys=[{'t': 0, 'lon': 126.6, 'lat': 10.5, 'alt': 140, 'look': [125.78, 12.02], 'fov': 33}, {'t': 3.6, 'lon': 126.5, 'lat': 10.75, 'alt': 105, 'look': [125.85, 11.95], 'fov': 31}],
+                             dashed=[{'pts': KU_TRACK, 't0': 0, 'dur': 0.9, 'color': 0xff5a26, 'dash': 3, 'gap': 1.6, 'width': 1.5}],
+                             rings=[{'lon': T3[0], 'lat': T3[1], 'color': 0x3f8fe0, 'radius': 9, 'at': 0.3}],
+                             pins=[{'fixed': [36, 34], 'at': 0}, {'lon': KU[0], 'lat': KU[1], 'at': 0.6}, {'lon': KU[0] - 0.75, 'lat': KU[1] + 0.55, 'at': 0.8}, {'lon': T3[0], 'lat': T3[1], 'at': 0.3}]
+                                  + [{'lon': e[0], 'lat': e[1], 'at': f'@stand+{0.12 * k:.2f}'} for k, e in enumerate(ESC)] + [{'fixed': [860, 300], 'at': '@seven'}])})),
  ('them is the', clip('n_roberts.mp4')),                              # the real ship
  ('She has two', dict(template='action_clip', variant='hits', clip={'file': 'n_fire_5in.mp4', 'push': None},
         params={'hits': [{'at': '@five-0.1', 'origin': '72% 80%', 'punch': 1.1, 'shake': 7, 'flash': True}], 'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two'})),
@@ -86,7 +102,7 @@ SHOTS = [
  ('through the smoke', clip('f_c04_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944')),
  ('She closes', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': '<div class="jo gold">CLOSES TO</div><div style="font-size:96px;font-weight:700;line-height:1">2 <i style="font-size:60px">mi</i></div>'}, {'text': '<i></i>SAMUEL B. ROBERTS'}, {'text': 'HEAVY CRUISERS', 'cls': 'c'}],
-                'opts': {'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.14, 'lat': 11.76, 'alt': 4, 'look': [126.02, 11.94], 'fov': 36}, {'t': 3.7, 'lon': 126.12, 'lat': 11.79, 'alt': 3.2, 'look': [126.02, 11.945], 'fov': 33}],
+                'opts': {**FILM, 'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.14, 'lat': 11.76, 'alt': 4, 'look': [126.02, 11.94], 'fov': 36}, {'t': 3.7, 'lon': 126.12, 'lat': 11.79, 'alt': 3.2, 'look': [126.02, 11.945], 'fov': 33}],
                          'ships': [{'lon': 126.07, 'lat': 11.83, 'to': [126.04, 11.9], 't0': 0, 'dur': 3.7, 'heading': 115, 'kind': 'escort', 'scale': 14, 'color': 0x9ec9ff},
                                    {'lon': 125.98, 'lat': 11.97, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 61}, {'lon': 126.02, 'lat': 11.96, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 62},
                                    {'lon': 126.06, 'lat': 11.95, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 63}],
@@ -96,7 +112,7 @@ SHOTS = [
         params={'hits': [{'at': 0.25, 'origin': '30% 80%', 'punch': 1.08, 'shake': 5}]})),
  ('torpedoes Now', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': '<span style="font-size:64px;font-weight:700">3 TORPEDOES</span>'}],
-                'opts': {'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.11, 'lat': 11.81, 'alt': 3.4, 'look': [126.02, 11.94], 'fov': 36}, {'t': 4.6, 'lon': 126.1, 'lat': 11.83, 'alt': 2.8, 'look': [126.02, 11.945], 'fov': 33}],
+                'opts': {**FILM, 'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.11, 'lat': 11.81, 'alt': 3.4, 'look': [126.02, 11.94], 'fov': 36}, {'t': 4.6, 'lon': 126.1, 'lat': 11.83, 'alt': 2.8, 'look': [126.02, 11.945], 'fov': 33}],
                          'ships': [{'lon': 126.04, 'lat': 11.9, 'heading': 115, 'kind': 'escort', 'scale': 14, 'color': 0x9ec9ff},
                                    {'lon': 125.98, 'lat': 11.97, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 61}, {'lon': 126.02, 'lat': 11.96, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 62},
                                    {'lon': 126.06, 'lat': 11.95, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 63}],

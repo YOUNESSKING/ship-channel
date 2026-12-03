@@ -65,3 +65,6 @@ html,body{width:1280px;height:720px;overflow:hidden;background:#000}
 .pin3d.dist{font:600 20px Oswald,sans-serif;letter-spacing:.14em;background:rgba(217,87,43,.92);padding:3px 10px}
 .pin3d.inset{width:200px;height:136px;border:2px solid #e8eef2;box-shadow:0 4px 18px rgba(0,0,0,.6);background-size:cover;filter:saturate(.6) contrast(1.05);overflow:hidden}
 .pin3d.inset span{position:absolute;border:2px solid #D9572B;box-shadow:0 0 8px #D9572B}
+.pin3d.esc b{width:11px;height:11px;margin:0}
+.pin3d.big7{font:700 58px Oswald,sans-serif;letter-spacing:.06em}
+.pin3d.big7 small{display:block;font:500 17px Oswald,sans-serif;letter-spacing:.24em;color:#9fb6c9}
