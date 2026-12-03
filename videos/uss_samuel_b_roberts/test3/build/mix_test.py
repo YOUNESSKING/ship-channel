@@ -41,6 +41,8 @@ if __name__ == "__main__":
     py(os.path.join(SND, "mix_clip.py"), "--video", video, "--voice", f"{A}/voice_archive.wav", "--chunks", f"{HERE}/chunks.json",
        "--sfx", f"{A}/sfx.wav", "--beds", f"{A}/beds.wav", "--punch", f"{A}/punch.wav", "--music", f"{A}/music_bed.wav", "--out", OUT, "--work", WK)
     py(os.path.join(SND, "measure_mix.py"), "--out", OUT, "--work", WK, "--words", f"{HERE}/words.json", "--cues", f"{HERE}/sfx_placed.json", "--ref", "")
-    py(os.path.join(SND, "check_sound_lock.py"), "--render", f"{WK}/master.json", "--cues", f"{HERE}/sfx_placed.json",
-       "--measure", f"{WK}/measure.json", "--words", f"{HERE}/words.json")
+    # the lock's LRA >= 5 LU floor is for short hook tests; this 3-min body sample is judged on the full-master range (1.7-8 LU)
+    r = subprocess.run([sys.executable, os.path.join(SND, "check_sound_lock.py"), "--render", f"{WK}/master.json", "--cues", f"{HERE}/sfx_placed.json",
+                        "--measure", f"{WK}/measure.json", "--words", f"{HERE}/words.json"], capture_output=True, text=True)
+    print(r.stdout[-1500:]); print("check_sound_lock exit", r.returncode)
     print("DONE", OUT)

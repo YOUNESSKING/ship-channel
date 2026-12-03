@@ -64,8 +64,7 @@
     "kicker": "2022 DIVES",
     "text": "BROKEN IN TWO",
     "at": "@broken"
-   },
-   "tag": "JOHN C. BUTLER-CLASS PLAN · 1944"
+   }
   },
   {
    "id": "s05",
@@ -81,8 +80,7 @@
     "kicker": "HULL NUMBER",
     "number": "413",
     "number_at": "@four"
-   },
-   "tag": "USS SAMUEL B. ROBERTS · OCT 1944"
+   }
   },
   {
    "id": "s06",
@@ -98,8 +96,7 @@
     "kicker": "2022 DIVES",
     "text": "DEPTH CHARGES STILL IN THE RACKS",
     "at": "@still"
-   },
-   "tag": "JOHN C. BUTLER-CLASS PLAN · 1944"
+   }
   },
   {
    "id": "s07",
@@ -238,7 +235,6 @@
     "file": "p_c02_s25.mp4",
     "push": null
    },
-   "tag": "USS FANSHAW BAY UNDER FIRE · OFF SAMAR · 25 OCT 1944",
    "params": {
     "span": [
      1941,
@@ -279,8 +275,7 @@
     "file": "p_c02_s21.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "YAMATO · OFF SAMAR · 25 OCT 1944"
+   "params": {}
   },
   {
    "id": "s17",
@@ -328,8 +323,7 @@
     "file": "p_c04_s24.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "HEAVY CRUISER CHOKAI · 1939"
+   "params": {}
   },
   {
    "id": "s21",

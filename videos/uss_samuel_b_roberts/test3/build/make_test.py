@@ -9,7 +9,9 @@ norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
 OLD = {}
 for k in ('c01', 'c02', 'c03', 'c04'):
     for s in json.load(open(os.path.join(FULL, 'chapter', k + '.json')))['shots']: OLD[(k, s['id'])] = s
-SEGDUR = {s['file']: s['dur'] for s in json.load(open(os.path.join(FULL, 'build', 'segments.json')))}
+_SEG = json.load(open(os.path.join(FULL, 'build', 'segments.json')))
+SEGDUR = {s['file']: s['dur'] for s in _SEG}
+LABELLED = {s['file'] for s in _SEG if s.get('label')}   # v2 caption burned into the clip: never add a second label
 DOC = '../../footage/src/photos/nara_78682556_p14.jpg'
 OFF_SAMAR = 'OFF SAMAR · 25 OCT 1944'
 
@@ -130,7 +132,9 @@ def main():
         for n, (anchor, d) in enumerate(SHOTS[k]):
             i = find(anchor, wi); wi = i + 1
             t = 0.0 if n == 0 else max(0.0, W[i]['start'] - 0.12 - a0)
-            s = dict(id=f's{n+1:02d}', start=f't{t:.2f}', sfx=False); s.update(d); out.append(s)
+            s = dict(id=f's{n+1:02d}', start=f't{t:.2f}', sfx=False); s.update(d)
+            if (s.get('clip') or {}).get('file') in LABELLED: s.pop('tag', None)
+            out.append(s)
         for n, s in enumerate(out):
             st = float(s['start'][1:]); en = float(out[n + 1]['start'][1:]) if n + 1 < len(out) else a1 - a0
             f = (s.get('clip') or {}).get('file') or (s.get('bg_clip') or {}).get('file')

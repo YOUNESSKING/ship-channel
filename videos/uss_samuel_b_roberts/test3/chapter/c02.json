@@ -23,7 +23,6 @@
     "file": "p_c02_s04.mp4",
     "push": null
    },
-   "tag": "USS GAMBIER BAY AND ESCORTS MAKING SMOKE · OFF SAMAR · 25 OCT 1944",
    "params": {
     "span": [
      1941,
@@ -277,8 +276,7 @@
     "file": "p_c03_s28.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "YAMATO · OFF SAMAR · 25 OCT 1944"
+   "params": {}
   },
   {
    "id": "s19",
@@ -367,8 +365,7 @@
     "file": "p_c03_s25.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "USS JOHN C. BUTLER, HER SISTER SHIP · 1944"
+   "params": {}
   },
   {
    "id": "s24",
@@ -525,8 +522,7 @@
     "file": "p_c04_s13.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "COPELAND'S ACTION REPORT · 20 NOV 1944 · NATIONAL ARCHIVES"
+   "params": {}
   },
   {
    "id": "s34",
@@ -657,8 +653,7 @@
     "file": "p_c04_s20.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "JAPANESE HEAVY CRUISER HAGURO"
+   "params": {}
   }
  ]
 }
