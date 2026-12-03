@@ -38,3 +38,4 @@ Delivered r16 (documentary-style maps after the WW2-doc study; 2D hull break; de
 Delivered r17 (r16 critic fixes; grey-dawn horizon): https://gofile.io/d/7LpxeWmL (sbr_test90_round17.mp4, md5 e65b1100b99e6059c55a09200a41fcdd checked).
 Delivered r18 (new middle script, horizon/wreck/text fixes, 106 s): https://gofile.io/d/0wBvV3uZ (sbr_test90_round18.mp4, md5 606c3a075e83104baec683bd9592e2f6 checked).
 Delivered r19 (Lemo-Opuscar style per moment: cutaway / investigation / sonar / blueprint): https://gofile.io/d/4Xn35uV9 (sbr_test90_round19_styles.mp4, md5 30f2d6f6e88d6fda507a0e6970962a48 checked).
+Delivered r20 (r19 + maps pre-rendered frame-exact, 2x supersampled, labels sub-pixel: no shake): https://gofile.io/d/1dfg3azX (sbr_test90_round20_smoothmaps.mp4, md5 d29857930bf0df531dcb1c1c7431d5c9 checked).
