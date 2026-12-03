@@ -1,0 +1,22 @@
+# 90 s test: critic loop (2026-12-03)
+
+Owner ask: film-first, stills only where right (portraits still), torpedo on "torpedo", 2 critics >= 8/10 each.
+
+| Round | Critic A (retention editor) | Critic B (story / audience) | Main change |
+|---|---|---|---|
+| 3-min draft | 6 | 5.5 | first film-first cut |
+| 90 s r1 | 6 | 5 | 90 s script |
+| r2 | 6.5 | 6 | torpedo film, stand-in DEs |
+| r3 | 7 | 7 | hull break, doc highlights, torpedo tracks map |
+| r4 | 7 | 7 | Chokai DISPUTED, real Roberts, one Samar map |
+| r5 | 7.5 | 7 | new stakes line, 7 escorts, ending "guns turn on her" |
+| r6 | 7.5 | 7 | depth_bars block (depth goes down), escorts drawn |
+| r7 | 7.5 | 7 | 2 questions not 3, red fire lines ending, 1.8x |
+| r8 | 7 | 7 | roadmap line, Kitkun Bay real photo (stills 43 %) |
+
+Plateau at 7-7.5. What still blocks an 8 (both critics, r6-r8): the 0:38-0:47 roadmap stretch, too many stills in minute one
+(no film exists of the real ship or of the Japanese fleet; Japanese side = real photos only, many grainy), the "4" landing on a
+grainy photo with 2 hulls, a 4 s still portrait + 6 s document before the charge, and a schematic (map) climax.
+
+Delivered r8: https://gofile.io/d/k0J6HPG4 (uss_samuel_b_roberts_test90.mp4, 96.8 s, md5 8fc2e819f236dfcc52095cfde8e212e2 checked;
+-14 LUFS; LRA 1.9 LU is under the 5 LU short-test floor, inside the 1.7 full-master floor).
