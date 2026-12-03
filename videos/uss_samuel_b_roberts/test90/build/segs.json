@@ -76,16 +76,20 @@
  {
   "file": "n_fleet.mp4",
   "kind": "photo",
-  "src": "cm_NH_63435.jpg",
+  "src": "cm_NH_63435_r.jpg",
   "dur": 5.9,
-  "move": "left",
-  "label": "JAPANESE CENTER FORCE, 22 OCT 1944"
+  "move": "in_s",
+  "label": "JAPANESE CENTER FORCE, 22 OCT 1944",
+  "focus": [
+   0.5,
+   0.5
+  ]
  },
  {
   "file": "n_copeland.mp4",
   "kind": "photo",
   "src": "cm_Robert_W_Copeland.jpg",
-  "dur": 3.0,
+  "dur": 4.3,
   "move": "still",
   "focus": [
    0.5,
@@ -176,7 +180,7 @@
   "file": "n_roberts.mp4",
   "kind": "photo",
   "src": "cm_NH_96011.jpg",
-  "dur": 5.4,
+  "dur": 6.0,
   "move": "in_s",
   "focus": [
    0.74,
@@ -240,7 +244,15 @@
   "kind": "film",
   "src": "nara_76161.mp4",
   "ss": 521.6,
-  "dur": 1.6,
+  "dur": 1.2,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO LEAVES ITS TUBE, 1944"
+ },
+ {
+  "file": "n_talker.mp4",
+  "kind": "film",
+  "src": "nara_76965.mp4",
+  "ss": 10.0,
+  "dur": 2.4,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PHONE TALKER PASSES ORDERS, 1943"
  }
 ]

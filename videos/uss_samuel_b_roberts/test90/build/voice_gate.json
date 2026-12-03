@@ -68,102 +68,96 @@
  {
   "i": 11,
   "start": 38.339,
-  "text": "How did she end up four miles down?",
-  "heard": "How did she end up 4 miles down?"
- },
- {
-  "i": 12,
-  "start": 40.916,
   "text": "And why did her captain tell his crew they would not survive?",
   "heard": "And why did her captain tell his crew they would not survive?"
  },
  {
-  "i": 13,
-  "start": 45.074,
+  "i": 12,
+  "start": 42.497,
   "text": "Dawn, off Samar, in the Philippines.",
   "heard": "Dawn Afsamar in the Philippines."
  },
  {
-  "i": 14,
-  "start": 47.766,
+  "i": 13,
+  "start": 45.189,
   "text": "A group of small American carriers sees masts on the horizon.",
   "heard": "A group of small American carriers sees masts on the horizon."
  },
  {
-  "i": 15,
-  "start": 52.093,
+  "i": 14,
+  "start": 49.516,
   "text": "Japanese battleships.",
   "heard": "Japanese battleships."
  },
  {
-  "i": 16,
-  "start": 54.035,
+  "i": 15,
+  "start": 51.457,
   "text": "Four of them.",
   "heard": "Four of them."
  },
  {
-  "i": 17,
-  "start": 55.271,
+  "i": 16,
+  "start": 52.693,
   "text": "Led by the Yamato, the biggest battleship ever built.",
   "heard": "Led by the Yamato, the biggest battleship ever built."
  },
  {
-  "i": 18,
-  "start": 58.948,
+  "i": 17,
+  "start": 56.371,
   "text": "Her shells are eighteen inches wide.",
   "heard": "Her shells are 18 inches wide."
  },
  {
-  "i": 19,
-  "start": 61.76,
+  "i": 18,
+  "start": 59.183,
   "text": "Between those guns and the carriers stand seven small escorts.",
   "heard": "Between those guns and the carriers stands seven small escorts."
  },
  {
-  "i": 20,
-  "start": 65.876,
+  "i": 19,
+  "start": 63.299,
   "text": "One of them is the Samuel B Roberts.",
   "heard": "One of them is the Samuel B. Roberts."
  },
  {
-  "i": 21,
-  "start": 68.697,
+  "i": 20,
+  "start": 66.12,
   "text": "She has two five-inch guns, and three torpedoes.",
   "heard": "She has two 5-inch guns and three torpedoes."
  },
  {
-  "i": 22,
-  "start": 72.001,
-  "text": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect.",
-  "heard": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect."
+  "i": 21,
+  "start": 69.424,
+  "text": "Her captain, Robert Copeland, tells his crew what to expect.",
+  "heard": "Her captain, Robert Copeland, tells his crew what to expect."
  },
  {
-  "i": 23,
-  "start": 77.196,
+  "i": 22,
+  "start": 73.434,
   "text": "A fight against overwhelming odds, from which survival could not be expected.",
   "heard": "a fight against overwhelming odds from which survival could not be expected."
  },
  {
-  "i": 24,
-  "start": 82.481,
+  "i": 23,
+  "start": 78.718,
   "text": "She charges through the smoke screen at full speed.",
   "heard": "She charges through the smoke screen at full speed."
  },
  {
-  "i": 25,
-  "start": 85.723,
+  "i": 24,
+  "start": 81.96,
   "text": "She closes to two miles of the Japanese heavy cruisers.",
   "heard": "She closes to two miles of the Japanese heavy cruisers."
  },
  {
-  "i": 26,
-  "start": 89.341,
+  "i": 25,
+  "start": 85.579,
   "text": "And she fires all three torpedoes.",
   "heard": "and she fires all three torpedoes."
  },
  {
-  "i": 27,
-  "start": 91.929,
+  "i": 26,
+  "start": 88.167,
   "text": "Now the Japanese guns turn on her.",
   "heard": "Now the Japanese guns turn on her."
  }

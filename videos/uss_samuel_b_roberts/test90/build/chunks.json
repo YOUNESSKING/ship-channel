@@ -3,7 +3,7 @@
  "style_md5": "c9ce4988",
  "speed": 0.92,
  "question_speed": 0.8522,
- "duration": 95.259,
+ "duration": 91.497,
  "chunks": [
   {
    "text": "Almost twenty-three thousand feet under the Philippine Sea, a small American warship lies broken in two.",
@@ -105,18 +105,9 @@
    "file": "dffca3f55c09.wav"
   },
   {
-   "text": "How did she end up four miles down?",
-   "start": 38.339,
-   "end": 40.616,
-   "chapter": "c01",
-   "para": 3,
-   "speed": 0.8522,
-   "file": "1f5aa0e27173.wav"
-  },
-  {
    "text": "And why did her captain tell his crew they would not survive?",
-   "start": 40.916,
-   "end": 44.474,
+   "start": 38.339,
+   "end": 41.897,
    "chapter": "c01",
    "para": 3,
    "speed": 0.8522,
@@ -124,8 +115,8 @@
   },
   {
    "text": "Dawn, off Samar, in the Philippines.",
-   "start": 45.074,
-   "end": 47.466,
+   "start": 42.497,
+   "end": 44.889,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -133,8 +124,8 @@
   },
   {
    "text": "A group of small American carriers sees masts on the horizon.",
-   "start": 47.766,
-   "end": 51.793,
+   "start": 45.189,
+   "end": 49.216,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -142,8 +133,8 @@
   },
   {
    "text": "Japanese battleships.",
-   "start": 52.093,
-   "end": 53.735,
+   "start": 49.516,
+   "end": 51.157,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -151,8 +142,8 @@
   },
   {
    "text": "Four of them.",
-   "start": 54.035,
-   "end": 54.971,
+   "start": 51.457,
+   "end": 52.393,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -160,8 +151,8 @@
   },
   {
    "text": "Led by the Yamato, the biggest battleship ever built.",
-   "start": 55.271,
-   "end": 58.648,
+   "start": 52.693,
+   "end": 56.071,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -169,8 +160,8 @@
   },
   {
    "text": "Her shells are eighteen inches wide.",
-   "start": 58.948,
-   "end": 61.16,
+   "start": 56.371,
+   "end": 58.583,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -178,8 +169,8 @@
   },
   {
    "text": "Between those guns and the carriers stand seven small escorts.",
-   "start": 61.76,
-   "end": 65.576,
+   "start": 59.183,
+   "end": 62.999,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -187,8 +178,8 @@
   },
   {
    "text": "One of them is the Samuel B Roberts.",
-   "start": 65.876,
-   "end": 68.397,
+   "start": 63.299,
+   "end": 65.82,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -196,26 +187,26 @@
   },
   {
    "text": "She has two five-inch guns, and three torpedoes.",
-   "start": 68.697,
-   "end": 71.701,
+   "start": 66.12,
+   "end": 69.124,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
    "file": "c2147ae48486.wav"
   },
   {
-   "text": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect.",
-   "start": 72.001,
-   "end": 76.896,
+   "text": "Her captain, Robert Copeland, tells his crew what to expect.",
+   "start": 69.424,
+   "end": 73.134,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
-   "file": "ce8125490e3b.wav"
+   "file": "dbe4a88dac0f.wav"
   },
   {
    "text": "A fight against overwhelming odds, from which survival could not be expected.",
-   "start": 77.196,
-   "end": 81.881,
+   "start": 73.434,
+   "end": 78.118,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -223,8 +214,8 @@
   },
   {
    "text": "She charges through the smoke screen at full speed.",
-   "start": 82.481,
-   "end": 85.423,
+   "start": 78.718,
+   "end": 81.66,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -232,8 +223,8 @@
   },
   {
    "text": "She closes to two miles of the Japanese heavy cruisers.",
-   "start": 85.723,
-   "end": 89.041,
+   "start": 81.96,
+   "end": 85.279,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -241,8 +232,8 @@
   },
   {
    "text": "And she fires all three torpedoes.",
-   "start": 89.341,
-   "end": 91.629,
+   "start": 85.579,
+   "end": 87.867,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -250,8 +241,8 @@
   },
   {
    "text": "Now the Japanese guns turn on her.",
-   "start": 91.929,
-   "end": 94.259,
+   "start": 88.167,
+   "end": 90.497,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,

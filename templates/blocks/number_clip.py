@@ -6,7 +6,7 @@ META = dict(name='number_clip',
   params={'kicker': 'small caps line above the number, e.g. "Near the ice"', 'kicker_at': 'center_bars / text_card number: the kicker appears on its own at this time (before the number)',
           'number': 'the big number text, e.g. "0°C" or "15-30" (use ° for degrees)', 'unit': 'italic word after the number, e.g. "minutes"',
           'subline': 'small line under the number', 'number_at': 'when the number appears (time spec; default 0.6 s after shot start)',
-          'subline_at': 'when the subline appears', 'size': 'number size in px',
+          'subline_at': 'when the subline appears', 'size': 'number size in px', 'sub_size': 'right variant: subline size in px (default 34)',
           'side': 'variant right: "right" (default) or "left"',
           'count': '{"from":0,"to":-1.8,"decimals":1,"dur":1.2,"suffix":"°C"} - animate the number instead of showing it fixed. '
                    'Extra keys: "land_at": time spec (e.g. "@minutes") = the count ENDS exactly there (starts land_at - dur); '
@@ -39,7 +39,7 @@ def build(ctx):
         x, al = (760, 'right') if side == 'right' else (80, 'left')
         inner = f'<div class="{scrim}"></div>' + block(f'{p}-blk', x, 440, 440 if side == 'right' else 520,
             (f'<div class="jo gold">{rich(kick)}</div>' if kick else '') + num(f'{p}-n', shown, unit, size, int(size * .7), 'margin-top:10px')
-            + (f'<div class="gr{" l" if side=="left" else ""}"></div><div id="{p}-sub" class="it" style="font-size:34px">{rich(sub)}</div>' if sub else ''), al)
+            + (f'<div class="gr{" l" if side=="left" else ""}"></div><div id="{p}-sub" class="it" style="font-size:{ctx.p('sub_size', 34)}px">{rich(sub)}</div>' if sub else ''), al)
         h = ctx.video((1.0, 1.08, '30% 50%')) + ctx.overlay(inner)
         js.append(f"drop('#{p}-blk',{ctx.t(None, .15):.3f});pop('#{p}-n',{at - .05:.3f});")
         if sub: js.append(f"write('#{p}-sub',{sat:.3f},.9);")

@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 95.259,
+ "duration": 91.497,
  "fade_out": 0.5,
  "res": 1080,
  "anim_theme": {
@@ -68,7 +68,7 @@
     "zoom": 3.6,
     "color": "rgba(217,87,43,.55)",
     "stamp": "3 TORPEDOES",
-    "stamp_at": "@All",
+    "stamp_at": "@All-0.4",
     "strike_at": "@gone",
     "stamp_new": "GONE"
    }
@@ -104,7 +104,7 @@
       "hero": true
      }
     ],
-    "big": "2×",
+    "big": "1.8×",
     "big_sub": "AS DEEP AS TITANIC",
     "big_at": "@deep"
    }
@@ -207,35 +207,17 @@
    "id": "s11",
    "start": "t38.22",
    "sfx": false,
-   "template": "number_clip",
-   "variant": "right",
-   "clip": {
-    "file": "f_c07_s32.mp4",
-    "push": null
-   },
-   "params": {
-    "kicker": "DOWN",
-    "number": "4",
-    "number_at": "@four",
-    "unit": "miles"
-   },
-   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, NOT THE WRECK"
-  },
-  {
-   "id": "s12",
-   "start": "t40.80",
-   "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_roberts.mp4",
+    "file": "n_dd_wake.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s13",
-   "start": "t44.95",
+   "id": "s12",
+   "start": "t42.38",
    "sfx": false,
    "template": "lower_third",
    "variant": "kicker_line",
@@ -250,8 +232,8 @@
    }
   },
   {
-   "id": "s14",
-   "start": "t49.83",
+   "id": "s13",
+   "start": "t47.25",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -266,8 +248,8 @@
    }
   },
   {
-   "id": "s15",
-   "start": "t55.15",
+   "id": "s14",
+   "start": "t52.57",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -278,8 +260,8 @@
    "params": {}
   },
   {
-   "id": "s16",
-   "start": "t58.83",
+   "id": "s15",
+   "start": "t56.25",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -295,8 +277,8 @@
    }
   },
   {
-   "id": "s17",
-   "start": "t62.52",
+   "id": "s16",
+   "start": "t59.94",
    "sfx": false,
    "template": "map_tracks",
    "variant": "draw",
@@ -349,13 +331,13 @@
    }
   },
   {
-   "id": "s18",
-   "start": "t66.10",
+   "id": "s17",
+   "start": "t63.52",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
    "clip": {
-    "file": "n_roberts_boston.mp4",
+    "file": "n_roberts.mp4",
     "push": null
    },
    "params": {
@@ -363,12 +345,13 @@
     "number": "2",
     "number_at": "@two",
     "subline": "+ 3 TORPEDOES",
-    "subline_at": "@three"
+    "subline_at": "@three-0.3",
+    "sub_size": 58
    }
   },
   {
-   "id": "s19",
-   "start": "t71.88",
+   "id": "s18",
+   "start": "t69.30",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -379,20 +362,20 @@
    "params": {}
   },
   {
-   "id": "s20",
-   "start": "t74.60",
+   "id": "s19",
+   "start": "t71.94",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_dd_wake.mp4",
+    "file": "n_talker.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s21",
-   "start": "t77.08",
+   "id": "s20",
+   "start": "t73.31",
    "sfx": false,
    "template": "doc_quote",
    "variant": "page",
@@ -427,8 +410,8 @@
    }
   },
   {
-   "id": "s22",
-   "start": "t82.96",
+   "id": "s21",
+   "start": "t79.20",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -440,8 +423,8 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
   },
   {
-   "id": "s23",
-   "start": "t85.60",
+   "id": "s22",
+   "start": "t81.84",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -459,8 +442,8 @@
    }
   },
   {
-   "id": "s24",
-   "start": "t89.22",
+   "id": "s23",
+   "start": "t85.46",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -471,8 +454,8 @@
    "params": {}
   },
   {
-   "id": "s25",
-   "start": "t90.70",
+   "id": "s24",
+   "start": "t86.54",
    "sfx": false,
    "template": "map_tracks",
    "variant": "draw",
@@ -504,20 +487,80 @@
     "stagger": 0.12,
     "stamp": "3 TORPEDOES",
     "stamp_at": 0.05,
-    "stamp_top": 40
+    "stamp_top": 40,
+    "sets": [
+     {
+      "from": [
+       560,
+       190
+      ],
+      "to": [
+       [
+        618,
+        312
+       ]
+      ],
+      "at": "@Japanese",
+      "dur": 0.45
+     },
+     {
+      "from": [
+       604,
+       178
+      ],
+      "to": [
+       [
+        626,
+        322
+       ]
+      ],
+      "at": "@Japanese+0.15",
+      "dur": 0.45
+     },
+     {
+      "from": [
+       650,
+       192
+      ],
+      "to": [
+       [
+        620,
+        326
+       ]
+      ],
+      "at": "@Japanese+0.3",
+      "dur": 0.45
+     },
+     {
+      "from": [
+       585,
+       184
+      ],
+      "to": [
+       [
+        628,
+        316
+       ]
+      ],
+      "at": "@guns",
+      "dur": 0.4
+     },
+     {
+      "from": [
+       630,
+       186
+      ],
+      "to": [
+       [
+        616,
+        320
+       ]
+      ],
+      "at": "@guns+0.12",
+      "dur": 0.4
+     }
+    ]
    }
-  },
-  {
-   "id": "s26",
-   "start": "t91.81",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_splash.mp4",
-    "push": null
-   },
-   "params": {}
   }
  ]
 }
