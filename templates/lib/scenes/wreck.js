@@ -13,7 +13,7 @@ function noise2(R) { const g = []; for (let i = 0; i < 256; i++) g.push(R());
 export async function setup({ canvas, opts, dur }) {
   const r = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
   r.setPixelRatio(1); r.setSize(1920, 1080, false); r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping;
-  r.toneMappingExposure = opts.exposure ?? 1.1; r.localClippingEnabled = true;
+  r.toneMappingExposure = opts.exposure ?? 1.45; r.localClippingEnabled = true;
   const R = rng(opts.seed ?? 5), N = noise2(R);
   const scene = new THREE.Scene(); scene.background = new THREE.Color(0x01060a); scene.fog = new THREE.FogExp2(0x02090e, opts.fog ?? 0.012);
   scene.add(new THREE.AmbientLight(0x0d1b24, 0.6));
@@ -28,7 +28,7 @@ export async function setup({ canvas, opts, dur }) {
   scene.add(nod);
   // the hull in two pieces (bow toward +x); break at 30 % of the length from the stern, as on the reconstruction
   const L = 93, bx = -L / 2 + L * 0.30;
-  const piece = (keepBow) => { const g = makeEscort({ color: 0x3d3e39 });
+  const piece = (keepBow) => { const g = makeEscort({ color: 0x585a53 });
     const plane = keepBow ? new THREE.Plane(new THREE.Vector3(1, 0, 0), -bx) : new THREE.Plane(new THREE.Vector3(-1, 0, 0), bx);
     g.traverse((o) => { if (o.isMesh) { o.material = o.material.clone(); o.material.clippingPlanes = [plane]; o.material.side = THREE.DoubleSide; o.material.roughness = 0.95; } });
     const pivot = new THREE.Group(); pivot.position.set(bx, 0, 0); g.position.set(-bx, 0, 0); pivot.add(g); scene.add(pivot); return pivot; };

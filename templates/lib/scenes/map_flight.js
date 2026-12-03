@@ -11,7 +11,7 @@ export async function setup({ canvas, base, opts }) {
   r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = opts.exposure ?? 1.0;
   canvas.style.background = opts.sky || 'linear-gradient(180deg,#5d7f99 0%,#a9bfcc 55%,#d7dfe2 100%)';
   const scene = new THREE.Scene(); const fog = opts.fog || [0x9fb6c6, 0.0006]; scene.fog = new THREE.FogExp2(fog[0], fog[1]);
-  const map = await makeMap(scene, (opts.__mapbase ?? base + 'maps/') + opts.map + '/', { exag: opts.exag ?? 7, sea: opts.sea ?? 0.42 });
+  const map = await makeMap(scene, (opts.__mapbase ?? base + 'maps/') + opts.map + '/', { exag: opts.exag ?? 7, sea: opts.sea ?? 0.42, seaColor: opts.seaColor ?? 0x0d3a5c });
   lights(scene, opts.sun || {});
   const cam = new THREE.PerspectiveCamera(38, 16 / 9, 0.05, 6000);
   const path = cameraPath(cam, map, opts.keys);

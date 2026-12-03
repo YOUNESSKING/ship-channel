@@ -155,32 +155,65 @@
    "id": "s04",
    "start": "t13.90",
    "sfx": false,
-   "template": "depth_bars",
-   "variant": "down",
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "ANIMATION · DEPTHS TO SCALE, SHIPS ENLARGED",
    "params": {
-    "bg": "abyss",
-    "title": "DEEPEST WRECK EVER FOUND",
-    "title_at": 0.05,
-    "max": 23000,
-    "unit": "ft",
-    "items": [
+    "scene": "depth3d",
+    "pins": [
      {
-      "label": "TITANIC",
-      "value": 12500,
-      "at": "@twice",
-      "dur": 0.8
+      "text": "<span style=\"font-size:60px;font-weight:700\">DEEPEST WRECK EVER FOUND</span>"
      },
      {
-      "label": "SAMUEL B. ROBERTS",
-      "value": 22600,
-      "at": 0.0,
-      "dur": 1.2,
-      "hero": true
+      "text": "0 FT",
+      "cls": "depth"
+     },
+     {
+      "text": "TITANIC · 12,500 FT"
+     },
+     {
+      "text": "<i></i>SAMUEL B. ROBERTS · 22,621 FT"
+     },
+     {
+      "text": "<span style=\"font-size:120px;font-weight:700;color:#D9572B\">1.8×</span><div class=\"jo gold\">AS DEEP AS TITANIC</div>"
      }
     ],
-    "big": "1.8×",
-    "big_sub": "AS DEEP AS TITANIC",
-    "big_at": "@twice"
+    "opts": {
+     "sink_end": 2.6,
+     "pull_at": 2.8,
+     "pins": [
+      {
+       "fixed": [
+        70,
+        70
+       ],
+       "at": 0.05
+      },
+      {
+       "counter": true,
+       "fixed": [
+        930,
+        560
+       ],
+       "at": 0.1
+      },
+      {
+       "kind": "ref",
+       "at": 1.2
+      },
+      {
+       "kind": "hero",
+       "at": 2.3
+      },
+      {
+       "fixed": [
+        880,
+        250
+       ],
+       "at": "@twice"
+      }
+     ]
+    }
    }
   },
   {
@@ -403,8 +436,9 @@
     "opts": {
      "map": "philippine_sea",
      "exag": 1.6,
-     "sea": 0.62,
-     "exposure": 0.9,
+     "sea": 0.55,
+     "seaColor": 4163245,
+     "exposure": 1.5,
      "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
      "sun": {
       "az": 95,
@@ -417,25 +451,25 @@
      "keys": [
       {
        "t": 0,
-       "lon": 125.2,
-       "lat": 11.2,
-       "alt": 60,
+       "lon": 126.45,
+       "lat": 11.35,
+       "alt": 18,
        "look": [
-        126.05,
-        11.72
+        125.85,
+        11.8
        ],
        "fov": 40
       },
       {
        "t": 4.8,
-       "lon": 125.55,
-       "lat": 11.42,
-       "alt": 30,
+       "lon": 126.36,
+       "lat": 11.45,
+       "alt": 12,
        "look": [
-        126.05,
-        11.72
+        125.9,
+        11.78
        ],
-       "fov": 34
+       "fov": 36
       }
      ],
      "ships": [
@@ -630,8 +664,9 @@
     "opts": {
      "map": "philippine_sea",
      "exag": 1.6,
-     "sea": 0.62,
-     "exposure": 0.9,
+     "sea": 0.55,
+     "seaColor": 4163245,
+     "exposure": 1.5,
      "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
      "sun": {
       "az": 95,
@@ -644,25 +679,25 @@
      "keys": [
       {
        "t": 0,
-       "lon": 126.32,
-       "lat": 11.38,
-       "alt": 26,
+       "lon": 126.3,
+       "lat": 11.45,
+       "alt": 12,
        "look": [
-        125.98,
+        125.97,
         11.86
        ],
-       "fov": 36
+       "fov": 38
       },
       {
        "t": 3.6,
-       "lon": 126.28,
-       "lat": 11.44,
-       "alt": 22,
+       "lon": 126.26,
+       "lat": 11.5,
+       "alt": 10,
        "look": [
-        125.98,
+        125.97,
         11.86
        ],
-       "fov": 33
+       "fov": 35
       }
      ],
      "ships": [
@@ -1030,8 +1065,9 @@
     "opts": {
      "map": "philippine_sea",
      "exag": 1.6,
-     "sea": 0.62,
-     "exposure": 0.9,
+     "sea": 0.55,
+     "seaColor": 4163245,
+     "exposure": 1.5,
      "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
      "sun": {
       "az": 95,
@@ -1044,25 +1080,25 @@
      "keys": [
       {
        "t": 0,
-       "lon": 126.2,
-       "lat": 11.7,
-       "alt": 9,
+       "lon": 126.14,
+       "lat": 11.76,
+       "alt": 4,
        "look": [
-        126.03,
-        11.93
+        126.02,
+        11.94
        ],
-       "fov": 34
+       "fov": 36
       },
       {
        "t": 3.7,
-       "lon": 126.16,
-       "lat": 11.76,
-       "alt": 7,
+       "lon": 126.12,
+       "lat": 11.79,
+       "alt": 3.2,
        "look": [
         126.02,
-        11.95
+        11.945
        ],
-       "fov": 32
+       "fov": 33
       }
      ],
      "ships": [
@@ -1077,7 +1113,7 @@
        "dur": 3.7,
        "heading": 115,
        "kind": "escort",
-       "scale": 6,
+       "scale": 14,
        "color": 10406399
       },
       {
@@ -1085,8 +1121,8 @@
        "lat": 11.97,
        "heading": -30,
        "kind": "cruiser",
-       "scale": 5,
-       "color": 9186076,
+       "scale": 10,
+       "color": 11810591,
        "seed": 61
       },
       {
@@ -1094,8 +1130,8 @@
        "lat": 11.96,
        "heading": -30,
        "kind": "cruiser",
-       "scale": 5,
-       "color": 9186076,
+       "scale": 10,
+       "color": 11810591,
        "seed": 62
       },
       {
@@ -1103,8 +1139,8 @@
        "lat": 11.95,
        "heading": -30,
        "kind": "cruiser",
-       "scale": 5,
-       "color": 9186076,
+       "scale": 10,
+       "color": 11810591,
        "seed": 63
       }
      ],
@@ -1187,8 +1223,9 @@
     "opts": {
      "map": "philippine_sea",
      "exag": 1.6,
-     "sea": 0.62,
-     "exposure": 0.9,
+     "sea": 0.55,
+     "seaColor": 4163245,
+     "exposure": 1.5,
      "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
      "sun": {
       "az": 95,
@@ -1201,25 +1238,25 @@
      "keys": [
       {
        "t": 0,
-       "lon": 126.14,
-       "lat": 11.8,
-       "alt": 6.5,
-       "look": [
-        126.025,
-        11.935
-       ],
-       "fov": 32
-      },
-      {
-       "t": 4.6,
-       "lon": 126.12,
-       "lat": 11.82,
-       "alt": 5.5,
+       "lon": 126.11,
+       "lat": 11.81,
+       "alt": 3.4,
        "look": [
         126.02,
         11.94
        ],
-       "fov": 30
+       "fov": 36
+      },
+      {
+       "t": 4.6,
+       "lon": 126.1,
+       "lat": 11.83,
+       "alt": 2.8,
+       "look": [
+        126.02,
+        11.945
+       ],
+       "fov": 33
       }
      ],
      "ships": [
@@ -1228,7 +1265,7 @@
        "lat": 11.9,
        "heading": 115,
        "kind": "escort",
-       "scale": 6,
+       "scale": 14,
        "color": 10406399
       },
       {
@@ -1236,8 +1273,8 @@
        "lat": 11.97,
        "heading": -30,
        "kind": "cruiser",
-       "scale": 5,
-       "color": 9186076,
+       "scale": 10,
+       "color": 11810591,
        "seed": 61
       },
       {
@@ -1245,8 +1282,8 @@
        "lat": 11.96,
        "heading": -30,
        "kind": "cruiser",
-       "scale": 5,
-       "color": 9186076,
+       "scale": 10,
+       "color": 11810591,
        "seed": 62
       },
       {
@@ -1254,8 +1291,8 @@
        "lat": 11.95,
        "heading": -30,
        "kind": "cruiser",
-       "scale": 5,
-       "color": 9186076,
+       "scale": 10,
+       "color": 11810591,
        "seed": 63
       }
      ],

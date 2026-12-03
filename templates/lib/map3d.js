@@ -7,7 +7,7 @@ import { THREE, rng } from './ship3d.js';
 const smooth = (x) => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
 const lerp = (a, b, k) => a + (b - a) * k;
 
-export async function makeMap(scene, base, { exag = 6, sea = 0.22 } = {}) {
+export async function makeMap(scene, base, { exag = 6, sea = 0.22, seaColor = 0x0d3a5c } = {}) {
   const meta = await (await fetch(base + 'meta.json')).json();
   const buf = await (await fetch(base + 'height_f32.bin')).arrayBuffer();
   const H = new Float32Array(buf); const [gx, gy] = meta.grid; const [lon0, lat0, lon1, lat1] = meta.bounds;
@@ -19,7 +19,7 @@ export async function makeMap(scene, base, { exag = 6, sea = 0.22 } = {}) {
   geo.computeVertexNormals();
   const tex = await new THREE.TextureLoader().loadAsync(base + 'sat.jpg'); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
   const land = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, roughness: 0.95, metalness: 0 })); scene.add(land);
-  const water = new THREE.Mesh(new THREE.PlaneGeometry(W * 3, D * 3), new THREE.MeshStandardMaterial({ color: 0x0d3a5c, transparent: true, opacity: sea, roughness: 0.18, metalness: 0.0, depthWrite: false }));
+  const water = new THREE.Mesh(new THREE.PlaneGeometry(W * 3, D * 3), new THREE.MeshStandardMaterial({ color: seaColor, transparent: true, opacity: sea, roughness: 0.18, metalness: 0.0, depthWrite: false }));
   water.rotation.x = -Math.PI / 2; water.position.y = 0.05; scene.add(water);
   const xy = (lon, lat) => [(lon - lonc) * kx, -(lat - latc) * ky];
   const heightAt = (lon, lat) => { const i = Math.round((lon - lon0) / (lon1 - lon0) * (gx - 1)), j = Math.round((lat1 - lat) / (lat1 - lat0) * (gy - 1));
