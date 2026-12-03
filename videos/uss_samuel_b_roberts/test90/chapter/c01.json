@@ -326,26 +326,13 @@
    "id": "s22",
    "start": "t71.34",
    "sfx": false,
-   "template": "action_clip",
-   "variant": "hits",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
-    "file": "n_fire_5in.mp4",
+    "file": "l_guns.mp4",
     "push": null
    },
-   "params": {
-    "hits": [
-     {
-      "at": "@five-0.1",
-      "origin": "72% 80%",
-      "punch": 1.1,
-      "shake": 7,
-      "flash": true
-     }
-    ],
-    "kicker": "5-INCH GUNS",
-    "number": "2",
-    "number_at": "@two"
-   }
+   "params": {}
   },
   {
    "id": "s23",
@@ -376,17 +363,35 @@
      {
       "text": "RESERVE OFFICER",
       "at": 0.2
-     },
-     {
-      "text": "PEACETIME LAWYER",
-      "at": "@practised",
-      "color": "#D9572B"
      }
     ]
    }
   },
   {
    "id": "s25",
+   "start": "t79.81",
+   "sfx": false,
+   "template": "kinetic",
+   "variant": "lines",
+   "clip": {
+    "file": "n_de_far.mp4",
+    "push": null
+   },
+   "params": {
+    "dim": 0.45,
+    "kicker": "BEFORE THE WAR",
+    "lines": [
+     {
+      "text": "A LAWYER",
+      "at": "@practised",
+      "color": "#D9572B",
+      "size": 96
+     }
+    ]
+   }
+  },
+  {
+   "id": "s26",
    "start": "t82.09",
    "sfx": false,
    "template": "clip_plain",
@@ -398,7 +403,7 @@
    "params": {}
   },
   {
-   "id": "s26",
+   "id": "s27",
    "start": "t84.70",
    "sfx": false,
    "template": "doc_quote",
@@ -434,7 +439,7 @@
    }
   },
   {
-   "id": "s27",
+   "id": "s28",
    "start": "t89.98",
    "sfx": false,
    "template": "clip_plain",
@@ -446,7 +451,7 @@
    "params": {}
   },
   {
-   "id": "s28",
+   "id": "s29",
    "start": "t92.91",
    "sfx": false,
    "template": "clip_plain",
@@ -458,20 +463,20 @@
    "params": {}
   },
   {
-   "id": "s29",
+   "id": "s30",
    "start": "t96.54",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "p_s29.mp4",
+    "file": "p_s30.mp4",
     "push": null
    },
    "params": {},
    "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX."
   },
   {
-   "id": "s30",
+   "id": "s31",
    "start": "t100.16",
    "sfx": false,
    "template": "action_clip",
@@ -492,20 +497,20 @@
    }
   },
   {
-   "id": "s31",
+   "id": "s32",
    "start": "t101.64",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "p_s31.mp4",
+    "file": "p_s32.mp4",
     "push": null
    },
    "params": {},
    "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX."
   },
   {
-   "id": "s32",
+   "id": "s33",
    "start": "t104.16",
    "sfx": false,
    "template": "clip_plain",
