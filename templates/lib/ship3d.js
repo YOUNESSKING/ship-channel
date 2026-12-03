@@ -22,12 +22,24 @@ export function makeRenderer(canvas, w = 1920, h = 1080) {
 }
 
 // ---------- sea + sky ----------
-export async function makeSeaSky(scene, renderer, { sunElev = 4, sunAzim = 200, haze = 0.00045, fogColor = 0x8d969b, waterColor = 0x0f2a33, distortion = 2.2, base = './' } = {}) {
-  const sky = new Sky(); sky.scale.setScalar(20000); scene.add(sky);
-  const u = sky.material.uniforms;
-  u.turbidity.value = 6; u.rayleigh.value = 2.6; u.mieCoefficient.value = 0.006; u.mieDirectionalG.value = 0.82;
+export async function makeSeaSky(scene, renderer, { sunElev = 4, sunAzim = 200, haze = 0.00045, fogColor = 0x8d969b, waterColor = 0x0f2a33, distortion = 2.2, base = './',
+                                                    gradient = null } = {}) {
+  // gradient: {zenith, horizon, glow} -> a controllable sky dome whose horizon band equals the fog colour (aerial perspective);
+  // otherwise three.js's physical Sky.
+  let sky, u;
+  if (gradient) {
+    sky = new THREE.Mesh(new THREE.SphereGeometry(30000, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false,
+      uniforms: { zen: { value: new THREE.Color(gradient.zenith) }, hor: { value: new THREE.Color(gradient.horizon) }, glow: { value: new THREE.Color(gradient.glow ?? gradient.horizon) },
+                  sdir: { value: new THREE.Vector3() } },
+      vertexShader: 'varying vec3 vd; void main(){ vd = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+      fragmentShader: 'uniform vec3 zen; uniform vec3 hor; uniform vec3 glow; uniform vec3 sdir; varying vec3 vd; void main(){ float h = max(vd.y, 0.0);' +
+        ' vec3 c = mix(hor, zen, pow(h, 0.45)); float g = pow(max(dot(normalize(vd), sdir), 0.0), 24.0) * (1.0 - h) * 0.8; c = mix(c, glow, clamp(g, 0.0, 1.0));' +
+        ' if (vd.y < 0.0) c = hor * 0.6; gl_FragColor = vec4(c, 1.0); }' }));
+    scene.add(sky); u = null;
+  } else { sky = new Sky(); sky.scale.setScalar(20000); scene.add(sky); u = sky.material.uniforms; }
   const sun = new THREE.Vector3().setFromSphericalCoords(1, THREE.MathUtils.degToRad(90 - sunElev), THREE.MathUtils.degToRad(sunAzim));
-  u.sunPosition.value.copy(sun);
+  if (u) { u.turbidity.value = 6; u.rayleigh.value = 2.6; u.mieCoefficient.value = 0.006; u.mieDirectionalG.value = 0.82; u.sunPosition.value.copy(sun); }
+  else sky.material.uniforms.sdir.value.copy(sun);
   const tex = await new THREE.TextureLoader().loadAsync(base + 'vendor/three/waternormals.jpg');
   tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
   const water = new Water(new THREE.PlaneGeometry(20000, 20000), {
