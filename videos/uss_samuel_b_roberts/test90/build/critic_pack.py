@@ -16,7 +16,7 @@ for s in range(0, len(fs), per):
 W = json.load(open(os.path.join(HERE, 'words.json'))); segs = {j['file']: j for j in json.load(open(os.path.join(HERE, 'segs.json')))}
 ch = json.load(open(os.path.join(T, 'chapter', 'c01.json'))); sh = ch['shots']; st = [float(s['start'][1:]) for s in sh] + [ch['duration']]
 L = ['# Material for review: 90-second opening of a YouTube documentary (draft)', '',
-     'Channel: faceless naval-history documentaries (14-24 min), AI narration (~150 wpm), archive public-domain imagery only. Video: USS Samuel B. Roberts, "This Tiny Warship Charged a Battleship Fleet. Now It\'s the Deepest Wreck Ever Found". This file is the first 1:27. No film or photo of the Roberts in battle exists and no imagery of her wreck may be shown (copyright). Owner rule: where no footage of the real thing exists, stand-in film of OTHER US Navy ships may be used, always labelled "ILLUSTRATIVE"; the enemy is only shown with real Japanese photos. Portraits are held still on purpose (owner rule).',
+     'Channel: faceless naval-history documentaries (14-24 min), AI narration (~150 wpm), archive public-domain imagery only. Video: USS Samuel B. Roberts, "This Tiny Warship Charged a Battleship Fleet. Now It\'s the Deepest Wreck Ever Found". This file is the first 1:37. No film or photo of the Roberts in battle exists and no imagery of her wreck may be shown (copyright). Owner rule: where no footage of the real thing exists, stand-in film of OTHER US Navy ships may be used, always labelled "ILLUSTRATIVE"; real Japanese photos are used where they exist; owner 2026-12-03: "if there is no footage, use animation, be creative", so the wreck, the deep sea and the battleships rising over the horizon are labelled ANIMATION scenes. Portraits are held still on purpose (owner rule).',
      'Sound (measured): -14.0 LUFS, true peak -1.6 dB; music bed under the voice; ~14 sound effects on key beats.', '', '## Narration with start times (s)', '']
 line = ''; t0 = None
 for x in W:
@@ -29,8 +29,10 @@ for i, s in enumerate(sh):
     a = st[i]; d = st[i + 1] - st[i]; f = (s.get('clip') or {}).get('file') or (s.get('bg_clip') or {}).get('file') or ''; tp = s['template']; j = segs.get(f)
     if tp == 'doc_quote': kind, cat = 'document/plan page: camera moves into a detail, which is highlighted as it is spoken', 'document'
     elif tp == 'anim_gauge': kind, cat = 'animated depth gauge over moving deep-sea film', 'graphic over film'
-    elif tp == 'hull_break': kind, cat = 'animated reconstruction: glowing line drawing of the ship (1944 class plan) lying on moving deep-sea film, splits in two on "broken"', 'graphic over film'
-    elif tp == 'depth_bars': kind, cat = 'animated depth graphic over moving deep-sea film: columns grow DOWN from a surface line with counters; big title + "2x"', 'graphic over film'
+    elif tp == 'hull_break': kind, cat = 'animated reconstruction: glowing line drawing of the ship (1944 class plan) lying on an animated sea floor (marine snow drifting), splits in two on "broken"', 'animation'
+    elif tp == 'abyss': kind, cat = 'ANIMATION: deep ocean, camera sinks (marine snow rising, light fading), depth counter runs to 22,600 FT, sea floor comes into view, big line lands', 'animation'
+    elif tp == 'horizon_ships': kind, cat = 'ANIMATION: dawn horizon, four battleship silhouettes rise over it one by one (masts first) with counts 1-4, big "4" lands on "Four"', 'animation'
+    elif tp == 'depth_bars': kind, cat = 'animated depth graphic over moving deep-sea film: columns grow DOWN from a surface line with counters; big title + "1.8x", over animated deep water', 'animation'
     elif tp == 'map_tracks': kind, cat = 'animated map: tracks draw from one point to targets, dots land, + stamp "' + str((s.get('params') or {}).get('stamp', '')) + '"' + (' ; then red fire lines from the cruisers converge on the Roberts icon' if (s.get('params') or {}).get('sets') else ''), 'map'
     elif f.startswith('m_'): kind, cat = 'animated map', 'map'
     elif j and j['kind'] == 'photo': kind, cat = ('still photo, held still' if j.get('move') == 'still' else 'still photo, slow push toward the ship'), 'still photo'
