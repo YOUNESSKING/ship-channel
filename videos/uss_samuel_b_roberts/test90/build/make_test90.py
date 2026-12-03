@@ -31,36 +31,35 @@ SHOTS = [
  ('Her torpedo launcher', dict(template='doc_quote', variant='page', params={'image': '../../footage/src/photos/cm_John_C_Butler_class_destroyer_escort_outboard_pr.jpg', 'kicker': '1944 CLASS PLAN · TRIPLE TORPEDO MOUNT',
         'boxes': [[0.395, 0.625, 0.47, 0.675]], 'at': '@launcher', 'line_dur': 0.6, 'move_at': 0.0, 'move': 1.0, 'zoom': 3.6, 'color': 'rgba(217,87,43,.55)',
         'stamp': '3 TORPEDOES', 'stamp_at': '@All', 'strike_at': '@gone', 'stamp_new': 'GONE'})),
- ('She is the deepest', dict(template='anim_gauge', variant='bars', tag='ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, NOT THE WRECK', bg_clip={'file': 'n_deep2.mp4', 'show': 0.8},
+ ('She is the deepest', dict(template='anim_gauge', variant='bars', tag=NOAA, bg_clip={'file': 'n_deep2.mp4', 'show': 0.8},
         params={'kicker': 'Depth, *feet*', 'unit': 'ft', 'decimals': 0, 'max': 23000,
                 'items': [{"label": "SAMUEL B. ROBERTS", "value": 22600, "at": "@deepest", "count_at": "@deepest", "dur": 0.8},
                           {"label": "TITANIC", "value": 12500, "at": "@twice", "count_at": "@twice", "dur": 0.9, "hero": True}], 'note': 'nearly twice as deep'})),
- ('She was built to hunt', clip('n_dc.mp4')),
+ ('She was built', clip('n_dc.mp4')),
  ('Yet one October', dict(template='timeline_bar', variant='top', clip={'file': 'f_c05_s09.mp4', 'push': None}, tag='ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944',
         params={'span': [1941, 1945], 'ticks': [1941, 1942, 1943, 1944, 1945], 'from': 1941, 'mark': 1944.82, 'label': '25 OCT 1944', 'at': '@October-0.2'})),
  ('she charged a fleet', clip('n_yamato2.mp4')),
- ('Her crew swore', clip('n_chokai_fire.mp4')),
- ('Japanese records', card('n_chokai.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', "@don't")),
- ('So what did', clip('n_roberts.mp4')),                              # the real ship
- ('And how did', mp('m_c01_where.mp4')),
- ("Her captain's own", clip('n_doc1.mp4')),
- ('Dawn, the', dict(template='lower_third', variant='kicker_line', clip={'file': 'f_c03_s23.mp4', 'push': None}, tag='U.S. NAVY FILM · ESCORT CARRIER, LEYTE GULF, OCT 1944',
-        params={'kicker': 'DAWN', 'text': '25 OCTOBER 1944', 'at': '@twenty'})),
- ('Off Samar', dict(template='lower_third', variant='kicker_line', clip={'file': 'm_c02_contact.mp4', 'push': None}, params={'kicker': 'OFF SAMAR', 'text': 'THE PHILIPPINES', 'at': '@Samar'})),
+ ('swore one', dict(num('n_chokai_fire.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', '@disagree'), params={'kicker': 'THE TORPEDO HIT ON CHOKAI', 'number': 'DISPUTED', 'number_at': '@disagree', 'size': 96})),
+ ('So what did', clip('n_de_far.mp4')),
+ ('How did she', mp('m_c01_where.mp4')),
+ ('And why did', clip('n_dd_wake.mp4')),
+ ('Dawn, off', dict(template='lower_third', variant='kicker_line', clip={'file': 'm_c02_contact.mp4', 'push': None}, params={'kicker': 'DAWN · OFF SAMAR', 'text': 'THE PHILIPPINES', 'at': '@Samar'})),
  ('sees masts', num('n_fleet.mp4', 'JAPANESE BATTLESHIPS', '4', '@Four')),
  ('Led by the Yamato', clip('n_yamato.mp4')),
  ('Her shells are', num('n_musashi.mp4', "YAMATO'S SHELLS", '18', '@eighteen', unit='in')),
- ('The Samuel B', num('n_roberts_boston.mp4', '5-INCH GUNS', '2', '@two')),
- ('and three torpedoes', num('n_de_side.mp4', 'TORPEDOES', '3', '@three')),
- ('Her captain', clip('n_copeland.mp4')),                           # portrait: still (owner)
- ('tells his crew', clip('n_dd_wake.mp4')),
+ ('and the carriers', mp('m_c02_taffy.mp4')),
+ ('One of them', clip('n_roberts.mp4')),                              # the real ship
+ ('She has two', num('n_de_side.mp4', '5-INCH GUNS', '2', '@two')),
+ ('Her captain, Robert', clip('n_copeland.mp4')),                   # portrait: still (owner)
+ ('over the loudspeaker', clip('n_dd_guns.mp4')),
  ('A fight against', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
         'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 2.9})),
- ('She comes out', clip('f_c04_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944')),
- ('She closes', dict(num('m_c04_run.mp4', 'CLOSES TO', '2', '@two', unit='mi'), params={'kicker': 'CLOSES TO', 'number': '2', 'number_at': '@two', 'unit': 'mi', 'size': 90, 'side': 'left'})),
+ ('through the smoke', clip('f_c04_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944')),
+ ('She closes', dict(num('n_run2.mp4', 'CLOSES TO', '2', '@two', unit='mi'), params={'kicker': 'CLOSES TO', 'number': '2', 'number_at': '@two', 'unit': 'mi', 'size': 90, 'side': 'left'})),
  ('And she fires', clip('n_torp_end.mp4')),
- ('Did one', dict(template='map_tracks', variant='draw', clip={'file': 'n_run_hold.mp4', 'push': None},
-        params={'from': [622, 318], 'to': [[560, 190], [604, 178], [650, 192]], 'at': 0.15, 'dur': 1.0, 'stagger': 0.25, 'stamp': '3 TORPEDOES', 'stamp_at': 0.1, 'stamp_top': 40})),
+ ('three torpedoes', dict(template='map_tracks', variant='draw', clip={'file': 'n_run_hold.mp4', 'push': None},
+        params={'from': [622, 318], 'to': [[560, 190], [604, 178], [650, 192]], 'at': 0.05, 'dur': 0.7, 'stagger': 0.15, 'stamp': '3 TORPEDOES', 'stamp_at': 0.05, 'stamp_top': 40})),
+ ('Now the Japanese', clip('n_splash.mp4')),
 ]
 
 def find(phrase, i0):
@@ -86,6 +85,6 @@ if __name__ == '__main__':
         if f and dur(f) < b - a - 0.02: bad.append(f'{s["id"]} {f}: shot {b-a:.2f}s > clip {dur(f):.2f}s')
         if b - a > 6.0 and s['template'] != 'anim_gauge': bad.append(f'{s["id"]}: {b-a:.2f}s > 6 s')
     ch = dict(key='c01', title='SBR test 90 s', words='../build/words.json', audio_offset=0.0, clips_dir='../segments', duration=round(total, 3),
-              fade_out=0.0, res=1080, anim_theme={'hue': 205, 'sat': 0.85}, font='oswald', shots=out)
+              fade_out=0.5, res=1080, anim_theme={'hue': 205, 'sat': 0.85}, font='oswald', shots=out)
     json.dump(ch, open(os.path.join(T, 'chapter', 'c01.json'), 'w'), indent=1, ensure_ascii=False)
     print(len(out), 'shots,', round(total, 2), 's'); print('\n'.join(bad) or 'clip lengths and 6 s cap OK')

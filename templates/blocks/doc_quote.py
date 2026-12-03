@@ -60,14 +60,14 @@ def build(ctx):
     st = ctx.p('stamp')
     if st:
         sa = ctx.t(ctx.p('stamp_at'), 1.0); sk = ctx.p('strike_at'); nw = ctx.p('stamp_new', '')
-        ov_s = (f'<div style="position:absolute;left:0;top:470px;width:1280px;height:200px;background:linear-gradient(0deg,rgba(4,8,12,.85),rgba(4,8,12,0))"></div>'
+        ov_s = (f'<div style="position:absolute;left:0;top:440px;width:1280px;height:280px;background:linear-gradient(0deg,rgba(4,8,12,.96) 55%,rgba(4,8,12,0))"></div>'
                 f'<div id="{p}-sb" class="blk op0" style="left:0;top:520px;width:1280px;text-align:center"><span id="{p}-s" class="cg" style="font-size:78px;color:#fff;position:relative">{rich(st)}'
                 f'<span id="{p}-sl" style="position:absolute;left:-2%;top:52%;width:104%;height:8px;background:#D9572B;transform:scaleX(0);transform-origin:0 50%"></span></span>'
                 + (f'<span id="{p}-sn" class="cg" style="font-size:78px;color:#D9572B;margin-left:.4em;opacity:0">{rich(nw)}</span>' if nw else '') + '</div>')
         html_extra.append(f'<div id="ovs-{p}" class="clip ov" data-start="{ctx.a:.3f}" data-duration="{ctx.dur:.3f}" data-track-index="4" style="z-index:21;">{ov_s}</div>')
         js.append(f"drop('#{p}-sb',{sa - .1:.3f});")
         if sk is not None:
-            kt = ctx.t(sk); js.append(f"tl.to('#{p}-sl',{{scaleX:1,duration:.3,ease:'power2.out'}},{kt - .1:.3f});tl.to('#{p}-s',{{opacity:.3,duration:.3}},{kt + .15:.3f});")
+            kt = ctx.t(sk); js.append(f"tl.to('#{p}-sl',{{scaleX:1,duration:.3,ease:'power2.out'}},{kt - .1:.3f});tl.to('#{p}-s',{{opacity:.22,duration:.3}},{kt + .15:.3f});")
             if nw: js.append(f"tl.fromTo('#{p}-sn',{{opacity:0,y:10}},{{opacity:1,y:0,duration:.4,ease:'power2.out',immediateRender:false}},{kt + .2:.3f});")
     ctx.js.append('\n'.join(js))
     ctx.sfx('marker', ctx.t(ctx.p('at'), 1.6), .35)

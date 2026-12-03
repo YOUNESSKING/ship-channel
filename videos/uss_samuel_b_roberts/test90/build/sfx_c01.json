@@ -51,19 +51,19 @@
    "note": "Yamato"
   },
   {
-   "shot": "s09",
-   "at": "@don't",
+   "shot": "s08",
+   "at": "@disagree",
    "role": "hit",
    "note": "DISPUTED"
   },
   {
-   "shot": "s15",
+   "shot": "s13",
    "at": "@Four",
    "role": "pop",
    "note": "4"
   },
   {
-   "shot": "s17",
+   "shot": "s15",
    "at": "@eighteen",
    "role": "boom",
    "note": "18 in"
@@ -75,34 +75,34 @@
    "note": "2"
   },
   {
-   "shot": "s19",
-   "at": "@three",
-   "role": "pop",
-   "note": "3"
-  },
-  {
-   "shot": "s22",
+   "shot": "s21",
    "at": "@survival",
    "role": "hit",
    "note": "survival could not be expected"
   },
   {
-   "shot": "s24",
+   "shot": "s23",
    "at": "@two",
    "role": "tick",
    "note": "2 mi"
   },
   {
-   "shot": "s25",
-   "at": 0.75,
+   "shot": "s24",
+   "at": 0.3,
    "role": "impact",
    "note": "torpedo leaves the tube"
   },
   {
-   "shot": "s26",
-   "at": 0.15,
+   "shot": "s25",
+   "at": 0.05,
    "role": "whoosh",
    "note": "tracks run"
+  },
+  {
+   "shot": "s26",
+   "at": 0.4,
+   "role": "explosion",
+   "note": "shells fall around her"
   }
  ]
 }

@@ -3,21 +3,30 @@
  "style_md5": "c9ce4988",
  "speed": 0.92,
  "question_speed": 0.8522,
- "duration": 89.998,
+ "duration": 95.259,
  "chunks": [
   {
-   "text": "Almost twenty-three thousand feet under the Philippine Sea, a small American warship, the Samuel B Roberts, lies broken in two.",
+   "text": "Almost twenty-three thousand feet under the Philippine Sea, a small American warship lies broken in two.",
    "start": 0.35,
-   "end": 8.512,
+   "end": 6.77,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "0ebdfddd9417.wav"
+   "file": "5f29754cee4b.wav"
+  },
+  {
+   "text": "The Samuel B Roberts.",
+   "start": 7.07,
+   "end": 8.635,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "d9a27b252e76.wav"
   },
   {
    "text": "Her torpedo launcher is still on deck.",
-   "start": 8.812,
-   "end": 11.106,
+   "start": 8.935,
+   "end": 11.228,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
@@ -25,8 +34,8 @@
   },
   {
    "text": "All three torpedoes are gone.",
-   "start": 11.406,
-   "end": 13.302,
+   "start": 11.528,
+   "end": 13.424,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
@@ -34,8 +43,8 @@
   },
   {
    "text": "She is the deepest shipwreck ever found.",
-   "start": 13.902,
-   "end": 16.307,
+   "start": 14.024,
+   "end": 16.429,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
@@ -43,8 +52,8 @@
   },
   {
    "text": "Nearly twice as deep as the Titanic.",
-   "start": 16.607,
-   "end": 19.255,
+   "start": 16.729,
+   "end": 19.377,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
@@ -52,8 +61,8 @@
   },
   {
    "text": "She was built to hunt submarines.",
-   "start": 19.855,
-   "end": 21.808,
+   "start": 19.977,
+   "end": 21.93,
    "chapter": "c01",
    "para": 2,
    "speed": 0.92,
@@ -61,80 +70,80 @@
   },
   {
    "text": "Yet one October morning in nineteen forty-four, she charged a fleet of battleships and cruisers.",
-   "start": 22.108,
-   "end": 27.997,
+   "start": 22.23,
+   "end": 28.119,
    "chapter": "c01",
    "para": 2,
    "speed": 0.92,
    "file": "42b171132cab.wav"
   },
   {
-   "text": "Her crew swore one of her torpedoes hit a Japanese cruiser.",
-   "start": 28.597,
-   "end": 32.472,
+   "text": "Her crew swore one of her torpedoes hit the cruiser Chokai.",
+   "start": 28.719,
+   "end": 32.413,
    "chapter": "c01",
    "para": 3,
    "speed": 0.92,
-   "file": "2a7e8bc436e8.wav"
+   "file": "555366826e00.wav"
   },
   {
-   "text": "Japanese records don't back it up.",
-   "start": 32.772,
-   "end": 35.088,
+   "text": "Japanese records disagree.",
+   "start": 32.713,
+   "end": 34.663,
    "chapter": "c01",
    "para": 3,
    "speed": 0.92,
-   "file": "2d4354f18b5d.wav"
+   "file": "374816d83320.wav"
   },
   {
    "text": "So what did this tiny ship really do that morning?",
-   "start": 35.388,
-   "end": 38.464,
+   "start": 34.963,
+   "end": 38.039,
    "chapter": "c01",
    "para": 3,
    "speed": 0.8522,
    "file": "dffca3f55c09.wav"
   },
   {
-   "text": "And how did she end up four miles down?",
-   "start": 38.764,
-   "end": 41.207,
+   "text": "How did she end up four miles down?",
+   "start": 38.339,
+   "end": 40.616,
    "chapter": "c01",
    "para": 3,
    "speed": 0.8522,
-   "file": "0c8fec2fbc4f.wav"
+   "file": "1f5aa0e27173.wav"
   },
   {
-   "text": "Her captain's own report tells us.",
-   "start": 41.507,
-   "end": 43.526,
+   "text": "And why did her captain tell his crew they would not survive?",
+   "start": 40.916,
+   "end": 44.474,
    "chapter": "c01",
    "para": 3,
-   "speed": 0.92,
-   "file": "b91bbddbbb63.wav"
+   "speed": 0.8522,
+   "file": "9a362043dbc0.wav"
   },
   {
-   "text": "Dawn, the twenty-fifth of October, nineteen forty-four.",
-   "start": 44.126,
-   "end": 47.589,
+   "text": "Dawn, off Samar, in the Philippines.",
+   "start": 45.074,
+   "end": 47.466,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
-   "file": "16698a6307ef.wav"
+   "file": "850a607e7b63.wav"
   },
   {
-   "text": "Off Samar, in the Philippines, a group of small American carriers sees masts on the horizon.",
-   "start": 47.889,
-   "end": 53.89,
+   "text": "A group of small American carriers sees masts on the horizon.",
+   "start": 47.766,
+   "end": 51.793,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
-   "file": "788019c278a2.wav"
+   "file": "4203349800a2.wav"
   },
   {
    "text": "Japanese battleships.",
-   "start": 54.19,
-   "end": 55.832,
+   "start": 52.093,
+   "end": 53.735,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -142,8 +151,8 @@
   },
   {
    "text": "Four of them.",
-   "start": 56.132,
-   "end": 57.068,
+   "start": 54.035,
+   "end": 54.971,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -151,8 +160,8 @@
   },
   {
    "text": "Led by the Yamato, the biggest battleship ever built.",
-   "start": 57.368,
-   "end": 60.745,
+   "start": 55.271,
+   "end": 58.648,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -160,26 +169,44 @@
   },
   {
    "text": "Her shells are eighteen inches wide.",
-   "start": 61.045,
-   "end": 63.257,
+   "start": 58.948,
+   "end": 61.16,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
    "file": "1edcb5958bff.wav"
   },
   {
-   "text": "The Samuel B Roberts has two five-inch guns, and three torpedoes.",
-   "start": 63.857,
-   "end": 68.086,
+   "text": "Between those guns and the carriers stand seven small escorts.",
+   "start": 61.76,
+   "end": 65.576,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
-   "file": "e77942c9e160.wav"
+   "file": "3cdbf1390c31.wav"
+  },
+  {
+   "text": "One of them is the Samuel B Roberts.",
+   "start": 65.876,
+   "end": 68.397,
+   "chapter": "c01",
+   "para": 5,
+   "speed": 0.92,
+   "file": "311e651f16f7.wav"
+  },
+  {
+   "text": "She has two five-inch guns, and three torpedoes.",
+   "start": 68.697,
+   "end": 71.701,
+   "chapter": "c01",
+   "para": 5,
+   "speed": 0.92,
+   "file": "c2147ae48486.wav"
   },
   {
    "text": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect.",
-   "start": 68.386,
-   "end": 73.281,
+   "start": 72.001,
+   "end": 76.896,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -187,26 +214,26 @@
   },
   {
    "text": "A fight against overwhelming odds, from which survival could not be expected.",
-   "start": 73.581,
-   "end": 78.265,
+   "start": 77.196,
+   "end": 81.881,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
    "file": "d87f41001ffd.wav"
   },
   {
-   "text": "She comes out of the smoke at full speed.",
-   "start": 78.865,
-   "end": 81.113,
+   "text": "She charges through the smoke screen at full speed.",
+   "start": 82.481,
+   "end": 85.423,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
-   "file": "3db0e1595433.wav"
+   "file": "7a7238656155.wav"
   },
   {
    "text": "She closes to two miles of the Japanese heavy cruisers.",
-   "start": 81.413,
-   "end": 84.732,
+   "start": 85.723,
+   "end": 89.041,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -214,21 +241,21 @@
   },
   {
    "text": "And she fires all three torpedoes.",
-   "start": 85.032,
-   "end": 87.32,
+   "start": 89.341,
+   "end": 91.629,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
    "file": "42b1126bf4c4.wav"
   },
   {
-   "text": "Did one of them hit?",
-   "start": 87.62,
-   "end": 88.998,
+   "text": "Now the Japanese guns turn on her.",
+   "start": 91.929,
+   "end": 94.259,
    "chapter": "c01",
    "para": 6,
-   "speed": 0.8522,
-   "file": "77a71b73b06f.wav"
+   "speed": 0.92,
+   "file": "7992fa667b5d.wav"
   }
  ]
 }

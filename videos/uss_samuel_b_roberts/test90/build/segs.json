@@ -61,7 +61,8 @@
   "kind": "film",
   "src": "nara_76965.mp4",
   "ss": 377.0,
-  "dur": 5.0
+  "dur": 3.8,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · JAPANESE SHELLS FALL AROUND U.S. DESTROYERS, 1943"
  },
  {
   "file": "n_chokai.mp4",
@@ -76,14 +77,14 @@
   "kind": "photo",
   "src": "cm_NH_63435.jpg",
   "dur": 5.9,
-  "move": "in_s",
+  "move": "left",
   "label": "JAPANESE CENTER FORCE, 22 OCT 1944"
  },
  {
   "file": "n_copeland.mp4",
   "kind": "photo",
   "src": "cm_Robert_W_Copeland.jpg",
-  "dur": 2.4,
+  "dur": 3.0,
   "move": "still",
   "focus": [
    0.5,
@@ -130,7 +131,7 @@
   "file": "n_yamato2.mp4",
   "kind": "photo",
   "src": "cm_80_G_378525.jpg",
-  "dur": 3.5,
+  "dur": 4.0,
   "move": "in_s",
   "label": "YAMATO AND A HEAVY CRUISER OFF SAMAR, 25 OCT 1944"
  },
@@ -138,7 +139,7 @@
   "file": "n_chokai_fire.mp4",
   "kind": "photo",
   "src": "cm_NH_73024.jpg",
-  "dur": 4.5,
+  "dur": 6.0,
   "move": "in_s",
   "focus": [
    0.4,
@@ -162,7 +163,7 @@
   "file": "n_musashi.mp4",
   "kind": "photo",
   "src": "cm_Musashi_battleship_in_1942.jpg",
-  "dur": 3.0,
+  "dur": 3.9,
   "move": "in_s",
   "focus": [
    0.47,
@@ -238,7 +239,7 @@
   "kind": "film",
   "src": "nara_76161.mp4",
   "ss": 521.6,
-  "dur": 2.7,
+  "dur": 1.4,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO LEAVES ITS TUBE, 1944"
  }
 ]

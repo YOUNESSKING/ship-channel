@@ -4,8 +4,8 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 89.998,
- "fade_out": 0.0,
+ "duration": 95.259,
+ "fade_out": 0.5,
  "res": 1080,
  "anim_theme": {
   "hue": 205,
@@ -27,7 +27,7 @@
   },
   {
    "id": "s02",
-   "start": "t3.63",
+   "start": "t3.59",
    "sfx": false,
    "template": "hull_break",
    "variant": "split",
@@ -46,7 +46,7 @@
   },
   {
    "id": "s03",
-   "start": "t8.69",
+   "start": "t8.82",
    "sfx": false,
    "template": "doc_quote",
    "variant": "page",
@@ -75,7 +75,7 @@
   },
   {
    "id": "s04",
-   "start": "t13.78",
+   "start": "t13.90",
    "sfx": false,
    "template": "anim_gauge",
    "variant": "bars",
@@ -111,7 +111,7 @@
   },
   {
    "id": "s05",
-   "start": "t19.73",
+   "start": "t19.86",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -123,7 +123,7 @@
   },
   {
    "id": "s06",
-   "start": "t21.99",
+   "start": "t22.11",
    "sfx": false,
    "template": "timeline_bar",
    "variant": "top",
@@ -152,7 +152,7 @@
   },
   {
    "id": "s07",
-   "start": "t25.23",
+   "start": "t25.35",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -164,50 +164,36 @@
   },
   {
    "id": "s08",
-   "start": "t28.48",
+   "start": "t29.06",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
+   "template": "number_clip",
+   "variant": "right",
    "clip": {
     "file": "n_chokai_fire.mp4",
     "push": null
    },
-   "params": {}
-  },
-  {
-   "id": "s09",
-   "start": "t32.65",
-   "sfx": false,
-   "template": "text_card",
-   "variant": "line",
-   "card": true,
-   "card_bg": true,
-   "clip": {
-    "file": "n_chokai.mp4",
-    "push": null
-   },
    "params": {
     "kicker": "THE TORPEDO HIT ON CHOKAI",
-    "text": "DISPUTED",
-    "at": "@don't",
-    "kicker_at": 0.15
+    "number": "DISPUTED",
+    "number_at": "@disagree",
+    "size": 96
    }
   },
   {
-   "id": "s10",
-   "start": "t35.27",
+   "id": "s09",
+   "start": "t34.84",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_roberts.mp4",
+    "file": "n_de_far.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s11",
-   "start": "t38.64",
+   "id": "s10",
+   "start": "t38.22",
    "sfx": false,
    "template": "map_clip",
    "variant": "baked",
@@ -218,37 +204,20 @@
    "params": {}
   },
   {
-   "id": "s12",
-   "start": "t41.39",
+   "id": "s11",
+   "start": "t40.80",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_doc1.mp4",
+    "file": "n_dd_wake.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s13",
-   "start": "t44.01",
-   "sfx": false,
-   "template": "lower_third",
-   "variant": "kicker_line",
-   "clip": {
-    "file": "f_c03_s23.mp4",
-    "push": null
-   },
-   "tag": "U.S. NAVY FILM · ESCORT CARRIER, LEYTE GULF, OCT 1944",
-   "params": {
-    "kicker": "DAWN",
-    "text": "25 OCTOBER 1944",
-    "at": "@twenty"
-   }
-  },
-  {
-   "id": "s14",
-   "start": "t47.77",
+   "id": "s12",
+   "start": "t44.95",
    "sfx": false,
    "template": "lower_third",
    "variant": "kicker_line",
@@ -257,14 +226,14 @@
     "push": null
    },
    "params": {
-    "kicker": "OFF SAMAR",
+    "kicker": "DAWN · OFF SAMAR",
     "text": "THE PHILIPPINES",
     "at": "@Samar"
    }
   },
   {
-   "id": "s15",
-   "start": "t51.83",
+   "id": "s13",
+   "start": "t49.83",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -279,8 +248,8 @@
    }
   },
   {
-   "id": "s16",
-   "start": "t57.25",
+   "id": "s14",
+   "start": "t55.15",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -291,8 +260,8 @@
    "params": {}
   },
   {
-   "id": "s17",
-   "start": "t60.93",
+   "id": "s15",
+   "start": "t58.83",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -308,13 +277,37 @@
    }
   },
   {
+   "id": "s16",
+   "start": "t62.52",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c02_taffy.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t65.76",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_roberts.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
    "id": "s18",
-   "start": "t63.74",
+   "start": "t68.58",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
    "clip": {
-    "file": "n_roberts_boston.mp4",
+    "file": "n_de_side.mp4",
     "push": null
    },
    "params": {
@@ -325,23 +318,7 @@
   },
   {
    "id": "s19",
-   "start": "t66.32",
-   "sfx": false,
-   "template": "number_clip",
-   "variant": "right",
-   "clip": {
-    "file": "n_de_side.mp4",
-    "push": null
-   },
-   "params": {
-    "kicker": "TORPEDOES",
-    "number": "3",
-    "number_at": "@three"
-   }
-  },
-  {
-   "id": "s20",
-   "start": "t68.27",
+   "start": "t71.88",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -352,20 +329,20 @@
    "params": {}
   },
   {
-   "id": "s21",
-   "start": "t70.17",
+   "id": "s20",
+   "start": "t74.60",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_dd_wake.mp4",
+    "file": "n_dd_guns.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s22",
-   "start": "t73.46",
+   "id": "s21",
+   "start": "t77.08",
    "sfx": false,
    "template": "doc_quote",
    "variant": "page",
@@ -400,8 +377,8 @@
    }
   },
   {
-   "id": "s23",
-   "start": "t78.74",
+   "id": "s22",
+   "start": "t82.96",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -413,13 +390,13 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
   },
   {
-   "id": "s24",
-   "start": "t81.29",
+   "id": "s23",
+   "start": "t85.60",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
    "clip": {
-    "file": "m_c04_run.mp4",
+    "file": "n_run2.mp4",
     "push": null
    },
    "params": {
@@ -432,8 +409,8 @@
    }
   },
   {
-   "id": "s25",
-   "start": "t84.91",
+   "id": "s24",
+   "start": "t89.22",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -444,8 +421,8 @@
    "params": {}
   },
   {
-   "id": "s26",
-   "start": "t87.50",
+   "id": "s25",
+   "start": "t90.30",
    "sfx": false,
    "template": "map_tracks",
    "variant": "draw",
@@ -472,13 +449,25 @@
       192
      ]
     ],
-    "at": 0.15,
-    "dur": 1.0,
-    "stagger": 0.25,
+    "at": 0.05,
+    "dur": 0.7,
+    "stagger": 0.15,
     "stamp": "3 TORPEDOES",
-    "stamp_at": 0.1,
+    "stamp_at": 0.05,
     "stamp_top": 40
    }
+  },
+  {
+   "id": "s26",
+   "start": "t91.81",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_splash.mp4",
+    "push": null
+   },
+   "params": {}
   }
  ]
 }
