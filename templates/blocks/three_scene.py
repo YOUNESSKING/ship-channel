@@ -36,6 +36,10 @@ def build(ctx):
     for k, path in (ctx.p('files') or {}).items(): subs['{' + k + '}'] = ctx.asset(ctx.B.resolve(path))   # images used inside pins
     for pi in pins:
         for a, b in subs.items(): pi['text'] = pi['text'].replace(a, b)
+    # spec for the frame-exact pre-render (owner 2026-12-03: "the maps are shaking": live WebGL in the capture juddered;
+    # lemo/prerender renders each 3D shot with render(t) + wait per frame, and the shot then plays that clip)
+    os.makedirs(os.path.join(ctx.B.out, 'three_specs'), exist_ok=True)
+    json.dump(dict(scene=scene, opts=opts, pins=pins, dur=round(ctx.dur, 3), grade=ctx.p('grade', '')), open(os.path.join(ctx.B.out, 'three_specs', p + '.json'), 'w'))
     key = f'three-{p}'
     pin_html = ''.join(f'<div id="{p}-pin{k}" class="pin3d {pi.get("cls", "")}" style="position:absolute;left:0;top:0;opacity:0;white-space:nowrap">{pi["text"]}</div>'
                        for k, pi in enumerate(pins))

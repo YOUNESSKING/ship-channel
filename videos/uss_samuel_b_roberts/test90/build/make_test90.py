@@ -30,8 +30,8 @@ def gauge(i, **chg):
 KURITA = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../footage/src/photos/cm_Takeo_Kurita.jpg'))
 T3, KU = [126.10, 11.70], [125.88, 11.90]
 DOCLOOK = {'map': 'philippine_sea', 'exag': 3, 'sea': 0.6, 'seaColor': 0x2f5f7a, 'exposure': 1.45, 'sky': 'linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)',
-           'fog': [0x55656f, 0.0009], 'sun': {'az': 120, 'el': 35}, 'css_filter': 'saturate(.75) contrast(1.1)', 'film': {'grain': 0.08, 'vignette': 0.7}}
-FILM = {'film': {'grain': 0.07, 'vignette': 0.55}}
+           'fog': [0x55656f, 0.0009], 'sun': {'az': 120, 'el': 35}, 'css_filter': 'saturate(.75) contrast(1.1)', 'film': {'grain': 0.0, 'vignette': 0.7}}
+FILM = {'film': {'grain': 0.0, 'vignette': 0.55}}   # owner 2026-12-03 'maps shaking': no in-canvas grain (it flickered at 24 fps inside a 30 fps film)
 INSET = '<div style="width:100%;height:100%;background:url({SAT}) center/cover"></div><span style="left:88px;top:40px;width:42px;height:32px"></span>'
 KU_TRACK = [[124.35, 12.62], [124.9, 12.72], [125.45, 12.45], [125.75, 12.1], KU]
 ESC = [[round(125.99 + k * 0.03 * 0.67, 4), round(11.80 + k * 0.03 * 0.74, 4)] for k in range(-3, 4)]
@@ -134,6 +134,14 @@ if __name__ == '__main__':
         i = find(anchor, wi); wi = i + 1
         t = 0.0 if n == 0 else W[i]['start'] - 0.12
         s = dict(id=f's{n+1:02d}', start=f't{t:.2f}', sfx=False); s.update(d); out.append(s)
+    # owner 2026-12-03 "the maps are shaking": live WebGL in the capture juddered. Every three_scene shot plays its frame-exact,
+    # 2x-supersampled pre-render (lemo/prerender/render_all.sh -> segments/p_<id>.mp4) when it exists; PRERENDER=0 builds the live
+    # scenes instead (needed once after timing changes, to write chapter/work/c01/three_specs/ for the pre-render).
+    if os.environ.get('PRERENDER', '1') != '0':
+        for k, s in enumerate(out):
+            pf = os.path.join(T, 'segments', f"p_{s['id']}.mp4")
+            if s['template'] == 'three_scene' and os.path.exists(pf):
+                out[k] = dict(id=s['id'], start=s['start'], sfx=s.get('sfx', False), template='clip_plain', variant='push', clip={'file': f"p_{s['id']}.mp4", 'push': None}, params={}, **({'tag': s['tag']} if s.get('tag') else {}))
     total = CH['end']; bad = []
     for n, s in enumerate(out):
         a = float(s['start'][1:]); b = float(out[n + 1]['start'][1:]) if n + 1 < len(out) else total

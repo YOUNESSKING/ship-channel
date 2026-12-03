@@ -8,7 +8,7 @@ import { makeMap, lights, cameraPath, pins, dropLine, track } from '../map3d.js'
 
 export async function setup({ canvas, base, opts }) {
   const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
-  r.setPixelRatio(1); r.setSize(1920, 1080, false); r.outputColorSpace = THREE.SRGBColorSpace;
+  r.setPixelRatio(opts.pr ?? 1); r.setSize(1920, 1080, false); r.outputColorSpace = THREE.SRGBColorSpace;   // pr 2 = supersampled (pre-render): no coastline shimmer
   r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = opts.exposure ?? 1.0;
   canvas.style.background = opts.sky || 'linear-gradient(180deg,#5d7f99 0%,#a9bfcc 55%,#d7dfe2 100%)';
   if (opts.css_filter) canvas.style.filter = opts.css_filter;     // e.g. war-room grade
@@ -100,5 +100,5 @@ export async function setup({ canvas, base, opts }) {
     p.el.style.transform = `translate(${p.fixed[0]}px, ${p.fixed[1] + (t >= a ? 10 * Math.max(0, 1 - (t - a) / 0.5) : 10)}px)`; } };
   // compile + one throwaway frame so the first real frame is not the slow one (registry 3d.md)
   await r.compileAsync(scene, cam); path(0); r.render(scene, cam);
-  return (t) => { path(t); for (const f of fns) f(t); r.render(scene, cam); pn(t); fx(t); };
+  return (t) => { path(t); for (const f of fns) f(t); r.render(scene, cam); pn(t); fx(t); window.__cam = [cam.position.x, cam.position.y, cam.position.z]; };
 }
