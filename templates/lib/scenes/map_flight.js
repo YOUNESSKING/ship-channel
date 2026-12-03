@@ -46,6 +46,31 @@ export async function setup({ canvas, base, opts }) {
     const gg = new THREE.BufferGeometry(); gg.setAttribute('position', new THREE.Float32BufferAttribute(v, 3));
     scene.add(new THREE.LineSegments(gg, new THREE.LineBasicMaterial({ color: opts.gridColor ?? 0xe8dfc8, transparent: true, opacity: 0.35, fog: false })));
   }
+  // documentary-map look (owner 2026-12-03, from Real Time History / TimeGhost Leyte Gulf maps): film grain + vignette overlay,
+  // pulsing target rings, dashed tracks that draw on. All driven by t (seek-safe).
+  if (opts.film) {
+    const ov = document.createElement('canvas'); ov.width = 1280; ov.height = 720; ov.style.cssText = 'position:absolute;left:0;top:0;width:1280px;height:720px;pointer-events:none;z-index:5';
+    canvas.parentElement.appendChild(ov); const ox = ov.getContext('2d'); const tiles = [];
+    for (let k = 0; k < 4; k++) { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'), id = x.createImageData(256, 256);
+      for (let i = 0; i < id.data.length; i += 4) { const v = R() * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 255 * (opts.film.grain ?? 0.07); } x.putImageData(id, 0, 0); tiles.push(c); }
+    const vg = ox.createRadialGradient(640, 360, 260, 640, 360, 780); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, `rgba(0,0,0,${opts.film.vignette ?? 0.6})`);
+    fns0.push((t) => { ox.clearRect(0, 0, 1280, 720); const tile = tiles[Math.floor(t * 24) % 4]; ox.fillStyle = ox.createPattern(tile, 'repeat'); ox.fillRect(0, 0, 1280, 720); ox.fillStyle = vg; ox.fillRect(0, 0, 1280, 720); });
+  }
+  for (const rg of opts.rings || []) {     // two thin rings expanding from a point, repeating every 1.6 s after rg.at
+    const [x, z] = map.xy(rg.lon, rg.lat), rr = rg.radius ?? 2.5; const ms = [0, 1].map(() => { const m = new THREE.Mesh(new THREE.RingGeometry(0.86, 1, 64), new THREE.MeshBasicMaterial({ color: rg.color ?? 0xD9572B, transparent: true, depthWrite: false, fog: false, side: THREE.DoubleSide, toneMapped: false }));
+      m.rotation.x = -Math.PI / 2; m.renderOrder = 20; m.position.set(x, 0.4, z); scene.add(m); return m; });
+    fns0.push((t) => ms.forEach((m, i) => { const u = t - (rg.at ?? 0) - i * 0.8; if (u < 0) { m.visible = false; return; } const f = (u % 1.6) / 1.6; m.visible = true; m.scale.setScalar(rr * (0.25 + f)); m.material.opacity = 0.9 * (1 - f); }));
+  }
+  for (const dt of opts.dashed || []) {    // dashed track (km-scale boxes) drawing on between t0 and t0 + dur
+    const segs = []; let total = 0; for (let i = 0; i < dt.pts.length - 1; i++) { const [ax, az] = map.xy(...dt.pts[i]), [bx, bz] = map.xy(...dt.pts[i + 1]); const L = Math.hypot(bx - ax, bz - az); segs.push({ ax, az, bx, bz, L, s0: total }); total += L; }
+    const dash = dt.dash ?? 1.2, gap = dt.gap ?? 0.8, w = dt.width ?? 0.35, mat = new THREE.MeshBasicMaterial({ color: dt.color ?? 0xD9572B, fog: false, transparent: true, depthWrite: false, depthTest: false, toneMapped: false }); const ds = [];
+    for (let s0 = 0; s0 < total; s0 += dash + gap) { const sg = segs.find((g) => s0 >= g.s0 && s0 < g.s0 + g.L) || segs[segs.length - 1]; const f = (s0 + dash / 2 - sg.s0) / sg.L;
+      const m = new THREE.Mesh(new THREE.BoxGeometry(dash, 0.02, w), mat); m.rotation.y = -Math.atan2(sg.bz - sg.az, sg.bx - sg.ax); m.renderOrder = 20; m.position.set(sg.ax + (sg.bx - sg.ax) * f, 0.35, sg.az + (sg.bz - sg.az) * f); scene.add(m); ds.push([m, s0]); }
+    const ah = new THREE.Mesh(new THREE.ConeGeometry(w * 2.2, w * 5, 3), mat); ah.rotation.x = Math.PI / 2; ah.renderOrder = 21; const ahg = new THREE.Group(); ahg.add(ah); scene.add(ahg);
+    fns0.push((t) => { const k = Math.max(0, Math.min(1, (t - (dt.t0 ?? 0)) / (dt.dur ?? 1))), d = (1 - Math.pow(1 - k, 2)) * total; for (const [m, s0] of ds) m.visible = s0 < d;
+      const sg = segs.find((g) => d >= g.s0 && d <= g.s0 + g.L + 1e-6) || segs[segs.length - 1]; const f = sg.L ? Math.min(1, (d - sg.s0) / sg.L) : 1;
+      ahg.visible = k > 0; ahg.position.set(sg.ax + (sg.bx - sg.ax) * f, 0.4, sg.az + (sg.bz - sg.az) * f); ahg.rotation.y = -Math.atan2(sg.bz - sg.az, sg.bx - sg.ax) - Math.PI / 2 + Math.PI; });
+  }
   const cam = new THREE.PerspectiveCamera(38, 16 / 9, 0.05, 6000);
   const path = cameraPath(cam, map, opts.keys);
   const fns = fns0;

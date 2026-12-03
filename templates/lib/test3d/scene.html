@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8">
-<style>html,body{margin:0;background:#000}#st{position:relative;width:1280px;height:720px;transform:scale(1.5);transform-origin:0 0;overflow:hidden}
+<style>html,body{margin:0;background:#000}#st{position:relative;width:1280px;height:720px;overflow:hidden}
 canvas{position:absolute;left:0;top:0;width:1280px;height:720px}</style>
 <link rel="stylesheet" href="../style.css">
 <script type="importmap">{"imports":{"three":"../vendor/three/three.module.min.js"}}</script></head>
@@ -8,7 +8,7 @@ canvas{position:absolute;left:0;top:0;width:1280px;height:720px}</style>
 // preview runner for templates/lib/scenes/<name>.js: ?name=horizon&opts=<url-encoded json>&pins=a|b|c
 const q = new URLSearchParams(location.search); const name = q.get('name'); const opts = JSON.parse(q.get('opts') || '{}');
 const st = document.getElementById('st');
-(q.get('pins') || '').split('|').filter(Boolean).forEach((txt, k) => { const d = document.createElement('div'); d.className = 'pin3d' + (txt.startsWith('!') ? '' : ''); d.style.cssText = 'position:absolute;left:0;top:0;opacity:0;white-space:nowrap';
+(q.get('pins') || '').split('|').filter(Boolean).forEach((txt, k) => { const d = document.createElement('div'); const cut = txt.indexOf('::'); d.className = 'pin3d' + (cut > 0 ? ' ' + txt.slice(0, cut) : ''); if (cut > 0) txt = txt.slice(cut + 2); d.style.cssText = 'position:absolute;left:0;top:0;opacity:0;white-space:nowrap';
   d.innerHTML = txt; st.appendChild(d); (opts.pins = opts.pins || [])[k] = Object.assign(opts.pins[k] || {}, { el: d }); });
 const { setup } = await import(`../scenes/${name}.js`);
 // map data lives in assets/maps3d (the chapter build copies it to assets/lib3d/maps/<map>/)
