@@ -32,7 +32,7 @@ SHOTS = [
  ('She is the deepest', gauge('s05')),
  ('Nearly twice', gauge('s06', items=[{"label": "SAMUEL B. ROBERTS", "value": 22600, "at": 0.05, "count_at": 0.05, "dur": 0.3},
                                      {"label": "TITANIC", "value": 12500, "at": 0.3, "count_at": "@twice", "dur": 0.9, "hero": True}])),   # critic fix: lands before the cut and holds
- ('But the strange part', clip('f_c05_s24.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · AN ESCORT CARRIER UNDER ATTACK, LEYTE GULF, OCT 1944')),
+ ('But the strange part', clip('n_sink.mp4')),
  ('She was built to hunt', clip('f_c06_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER IN HEAVY SEA, 1944')),
  ('And one October', dict(template='timeline_bar', variant='top', clip={'file': 'n_dd_wake.mp4', 'push': None},
         params={'span': [1941, 1945], 'ticks': [1941, 1942, 1943, 1944, 1945], 'from': 1941, 'mark': 1944.82, 'label': '25 OCT 1944', 'at': '@October-0.2'})),
@@ -40,7 +40,7 @@ SHOTS = [
  ('So how does', mp('m_c07_deep.mp4')),
  ('Her crew swore', clip('n_chokai.mp4')),
  ('Almost nobody', card('n_splash.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', '@never', tag='ILLUSTRATIVE · U.S. NAVY FILM · NEAR MISSES, 1944')),
- ('Dawn, the', dict(template='timeline_bar', variant='top', clip={'file': 'f_c03_s01.mp4', 'push': None}, tag='U.S. NAVY FILM · USS KALININ BAY (TAFFY 3), 1944',
+ ('Dawn, the', dict(template='timeline_bar', variant='top', clip={'file': 'n_de_far.mp4', 'push': None},
         params={'span': [1941, 1945], 'ticks': [1941, 1942, 1943, 1944, 1945], 'from': 1944.3, 'mark': 1944.82, 'label': '25 OCT 1944', 'at': '@twenty-0.3'})),
  ('Off Samar', mp('m_c02_samar.mp4')),
  ('a group of small', clip('f_c02_s11.mp4', 'U.S. NAVY FILM · USS KITKUN BAY (TAFFY 3), MAY 1944')),

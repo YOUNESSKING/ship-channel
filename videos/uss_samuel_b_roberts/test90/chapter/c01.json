@@ -134,11 +134,10 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "f_c05_s24.mp4",
+    "file": "n_sink.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · AN ESCORT CARRIER UNDER ATTACK, LEYTE GULF, OCT 1944"
+   "params": {}
   },
   {
    "id": "s08",
@@ -244,10 +243,9 @@
    "template": "timeline_bar",
    "variant": "top",
    "clip": {
-    "file": "f_c03_s01.mp4",
+    "file": "n_de_far.mp4",
     "push": null
    },
-   "tag": "U.S. NAVY FILM · USS KALININ BAY (TAFFY 3), 1944",
    "params": {
     "span": [
      1941,

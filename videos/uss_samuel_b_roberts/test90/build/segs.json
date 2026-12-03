@@ -106,5 +106,23 @@
    0.32
   ],
   "label": "LT CDR ROBERT W. COPELAND"
+ },
+ {
+  "file": "n_sink.mp4",
+  "kind": "film",
+  "src": "nara_78969.mp4",
+  "ss": 308.2,
+  "dur": 2.9,
+  "grade": "none",
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A JAPANESE SUBMARINE GOES DOWN STERN FIRST, 1946"
+ },
+ {
+  "file": "n_de_far.mp4",
+  "kind": "film",
+  "src": "nara_76510.mp4",
+  "ss": 76.0,
+  "dur": 4.2,
+  "crop": "700:356:10:4",
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER ESCORT AT SEA, 1944"
  }
 ]
