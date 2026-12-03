@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block;width:1920px;height:1080px}</style>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.min.js"}}</script></head>
+<body><canvas id="c" style="filter:saturate(.25) contrast(1.15) brightness(.95)"></canvas>
+<script type="module">
+import { THREE, makeRenderer, makeSeaSky, makeCapitalShip, makeEscort, makeSplash, makeSmoke, makeWake } from '../ship3d.js';
+const renderer = makeRenderer(document.getElementById('c'));
+const scene = new THREE.Scene();
+const sea = await makeSeaSky(scene, renderer, { base: '../', sunElev: 7, sunAzim: 70, haze: 0.0005 });
+const cam = new THREE.PerspectiveCamera(26, 16/9, 1, 30000);
+const enemy = [];
+[['battleship',260,-900,1],['battleship',250,-500,2],['cruiser',200,-120,3],['battleship',260,260,4],['cruiser',200,620,5],['cruiser',190,960,6]].forEach(([k,L,x,s],i)=>{
+  const sh = makeCapitalShip({L, kind:k, seed:s}); sh.position.set(x*0.8, 0, -1700 - (i%2)*200); sh.rotation.y = Math.PI; scene.add(sh); enemy.push(sh); });
+const de = makeEscort({ color: 0x5c656d }); scene.add(de);
+const wake = makeWake(scene, de);
+const splashes = [ [ -110, -300, 0.4, 1], [ 30, -330, 1.1, 2], [ -60, -420, 1.8, 3], [ 10, -250, 2.5, 4] ].map(([x,z,t0,s]) => makeSplash(scene, {x, z, t0, seed:s, height: 55, n: 120}));
+const smoke = makeSmoke(scene, { x: 260, z: -700, n: 40, spread: 500, height: 40, color: 0x23272a, size: 70, opacity: .5 });
+const smoke2 = makeSmoke(scene, { x: 300, z: -2500, n: 30, spread: 1600, height: 60, color: 0x3a3f43, size: 140, opacity: .35, seed: 8 });
+window.render = (t) => {
+  sea.update(t);
+  de.position.set(-t*3, Math.sin(t*2.1)*0.25, -150 - t*14); de.rotation.y = Math.PI/2 + 0.2; de.rotation.z = Math.sin(t*1.7)*0.02;
+  wake(t); splashes.forEach(f=>f(t)); smoke(t); smoke2(t);
+  const dz = de.position.z; cam.position.set(150 - t*2, 5.5 + Math.sin(t*1.3)*0.3, dz + 190); cam.lookAt(-45, 11, dz - 230);
+  renderer.render(scene, cam);
+};
+window.render(0); window.ready = true;
+</script></body></html>
