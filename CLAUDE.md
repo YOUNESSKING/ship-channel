@@ -1,6 +1,6 @@
 # Ship Channel: instructions for agents
 
-Read `PLAN.md` first. Detailed reuse notes: `reference/notes_battle_maps.md`, `reference/notes_prehistory.md`.
+Read `PLAN.md` first. Quality system for every video (locked style, scene library, automatic check `tools/qa/check_video.py`, critic checklist): `QUALITY_SYSTEM.md`. Detailed reuse notes: `reference/notes_battle_maps.md`, `reference/notes_prehistory.md`.
 The original rulebooks are kept unchanged in `reference/battle-maps/` (HANDOVER, STYLE_LOCK) and
 `reference/prehistory/` (GOLD_STANDARD, HOUSE_STYLE, animation_kit). When a rule here and a rule there
 disagree, this file wins.
