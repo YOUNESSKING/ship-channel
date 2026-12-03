@@ -102,7 +102,7 @@ SHOTS = [
                          'tracks': [{'pts': [[126.07, 11.83], [126.04, 11.9]], 't0': 0, 'dur': 3.7, 'color': 0x9ec9ff}],
                          'pins': [{'fixed': [80, 470], 'at': '@two'}, {'lon': 126.06, 'lat': 11.86, 'y': 0.4, 'at': 0.2}, {'lon': 126.02, 'lat': 11.985, 'y': 0.5, 'at': 0.3}]}})),
  ('And she fires', dict(template='action_clip', variant='hits', clip={'file': 'n_torp_side_c2.mp4', 'push': None},
-        params={'hits': [{'at': 0.6, 'origin': '75% 55%', 'punch': 1.08, 'shake': 5}]})),
+        params={'hits': [{'at': 0.6, 'origin': '0% 95%', 'punch': 1.08, 'shake': 5}]})),
  ('torpedoes Now', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': '<span style="font-size:64px;font-weight:700">3 TORPEDOES</span>'}],
                 'opts': {**FILM, 'map': 'philippine_sea', 'exag': 1.6, 'sea': 0.55, 'seaColor': 0x3f86ad, 'exposure': 1.5, 'sky': 'linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)', 'sun': {'az': 95, 'el': 9}, 'fog': [0xa9a79a, 0.0009], 'keys': [{'t': 0, 'lon': 126.11, 'lat': 11.81, 'alt': 3.4, 'look': [126.02, 11.94], 'fov': 36}, {'t': 4.6, 'lon': 126.1, 'lat': 11.83, 'alt': 2.8, 'look': [126.02, 11.945], 'fov': 33}],
