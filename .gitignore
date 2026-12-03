@@ -116,3 +116,9 @@ videos/*/test3/chapter/work/
 videos/*/test3/chapter/media_cache/
 videos/*/test3/chapter/*.log
 videos/*/test3/chapter/join_list.txt
+videos/*/test90/audio/
+videos/*/test90/segments/
+videos/*/test90/chapter/work/
+videos/*/test90/chapter/media_cache/
+videos/*/test90/chapter/*.log
+videos/*/test90/chapter/join_list.txt

@@ -78,6 +78,10 @@ def boxes(move, focus, iw, ih, W, H):
         w, h = w_full / zoom, h_full / zoom
         x0 = min(max(cx * iw - w / 2, 0), iw - w); y0 = min(max(cy * ih - h / 2, 0), ih - h)
         return np.array([x0, y0, w, h], float)
+    if move == "still":   # owner 2026-12-03: portraits and documents hold still (framed on the focus point, no camera move)
+        b = box(1.04, fx, fy); return b, b.copy()
+    if move == "in_s":    # a slow, short push straight at the subject (focus point), for a few chosen photos
+        return box(1.04, fx, fy), box(1.16, fx, fy)
     if move == "in":  return box(1.0, 0.5, 0.5), box(1.22, fx, fy)
     if move == "out": return box(1.22, fx, fy), box(1.0, 0.5, 0.5)
     pan = {"left": (0.62, 0.38, 0.5, 0.5), "right": (0.38, 0.62, 0.5, 0.5), "up": (0.5, 0.5, 0.62, 0.38), "down": (0.5, 0.5, 0.38, 0.62)}[move]
