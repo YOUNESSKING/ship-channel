@@ -11,6 +11,8 @@ html,body{margin:0;background:#05090c;overflow:hidden}
 #root{position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden;transform:scale(1.5);transform-origin:0 0}
 #root *{font-family:'Oswald',sans-serif !important;font-style:normal !important}
 #cv{position:absolute;left:0;top:0;width:1280px;height:720px}
+/* labels slide with sub-pixel precision instead of snapping to whole pixels each frame (that was the shake over a smooth map) */
+.pin3d{will-change:transform;backface-visibility:hidden}
 </style>
 <script type="importmap">{"imports":{"three":"./assets/lib3d/vendor/three/three.module.min.js"}}</script>
 </head><body><div id="root"><canvas id="cv"></canvas></div>
