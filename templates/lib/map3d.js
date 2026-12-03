@@ -15,7 +15,8 @@ export async function makeMap(scene, base, { exag = 6, sea = 0.22, seaColor = 0x
   const W = (lon1 - lon0) * kx, D = (lat1 - lat0) * ky;
   const geo = new THREE.PlaneGeometry(W, D, gx - 1, gy - 1); geo.rotateX(-Math.PI / 2);
   const pos = geo.attributes.position;
-  for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) pos.setY(j * gx + i, H[j * gx + i] / 1000 * exag);
+  // land never shares the sea plane's height (y 0.05): coastal flats are lifted to >= 0.2, so the two cannot z-fight (owner: 'maps shaking')
+  for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) { const h = H[j * gx + i]; pos.setY(j * gx + i, h > 0 ? Math.max(0.2, h / 1000 * exag) : h / 1000 * exag); }
   geo.computeVertexNormals();
   const tex = await new THREE.TextureLoader().loadAsync(base + 'sat.jpg'); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
   const land = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, roughness: 0.95, metalness: 0 })); scene.add(land);

@@ -7,7 +7,7 @@ import { Water } from '../vendor/three/Water.js';
 import { makeMap, lights, cameraPath, pins, dropLine, track } from '../map3d.js';
 
 export async function setup({ canvas, base, opts }) {
-  const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+  const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: true });   // owner 'maps shaking': the sea plane z-fought the low coast (flickering patches)
   r.setPixelRatio(opts.pr ?? 1); r.setSize(1920, 1080, false); r.outputColorSpace = THREE.SRGBColorSpace;   // pr 2 = supersampled (pre-render): no coastline shimmer
   r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = opts.exposure ?? 1.0;
   canvas.style.background = opts.sky || 'linear-gradient(180deg,#5d7f99 0%,#a9bfcc 55%,#d7dfe2 100%)';
@@ -71,7 +71,7 @@ export async function setup({ canvas, base, opts }) {
       const sg = segs.find((g) => d >= g.s0 && d <= g.s0 + g.L + 1e-6) || segs[segs.length - 1]; const f = sg.L ? Math.min(1, (d - sg.s0) / sg.L) : 1;
       ahg.visible = k > 0; ahg.position.set(sg.ax + (sg.bx - sg.ax) * f, 0.4, sg.az + (sg.bz - sg.az) * f); ahg.rotation.y = -Math.atan2(sg.bz - sg.az, sg.bx - sg.ax) - Math.PI / 2 + Math.PI; });
   }
-  const cam = new THREE.PerspectiveCamera(38, 16 / 9, 0.05, 6000);
+  const cam = new THREE.PerspectiveCamera(38, 16 / 9, 0.3, 6000);
   const path = cameraPath(cam, map, opts.keys);
   const fns = fns0;
   if (opts.drop) fns.push(dropLine(scene, map, opts.drop.lon, opts.drop.lat, opts.drop));
