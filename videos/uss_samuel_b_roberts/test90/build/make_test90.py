@@ -51,8 +51,7 @@ SHOTS = [
  ('Led by the Yamato', clip('n_yamato.mp4')),
  ('Her shells are', num('n_musashi.mp4', "YAMATO'S SHELLS", '18', '@eighteen', unit='in')),
  ('and the carriers', dict(template='map_tracks', variant='draw', clip={'file': 'm_c02_taffy.mp4', 'push': None},
-        params={'from': [650, 375], 'to': ESC, 'at': '@stand', 'dur': 0.5, 'stagger': 0.08, 'dot_color': '#9ec9ff', 'stamp': '7 ESCORTS', 'stamp_at': '@seven', 'stamp_top': 40,
-                'label': {'text': 'TAFFY 3 · 6 SMALL CARRIERS', 'x': 700, 'y': 420, 'at': 0.1}})),
+        params={'from': [650, 375], 'to': ESC, 'at': '@stand', 'dur': 0.5, 'stagger': 0.08, 'dot_color': '#9ec9ff', 'stamp': '7 ESCORTS', 'stamp_at': '@seven', 'stamp_top': 40})),
  ('them is the', dict(num('n_roberts_boston.mp4', '5-INCH GUNS', '2', '@two'), params={'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two', 'subline': '+ 3 TORPEDOES', 'subline_at': '@three'})),
  ('Her captain, Robert', clip('n_copeland.mp4')),                   # portrait: still (owner)
  ('over the loudspeaker', clip('n_dd_wake.mp4')),

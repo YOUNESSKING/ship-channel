@@ -345,13 +345,7 @@
     "dot_color": "#9ec9ff",
     "stamp": "7 ESCORTS",
     "stamp_at": "@seven",
-    "stamp_top": 40,
-    "label": {
-     "text": "TAFFY 3 · 6 SMALL CARRIERS",
-     "x": 700,
-     "y": 420,
-     "at": 0.1
-    }
+    "stamp_top": 40
    }
   },
   {
