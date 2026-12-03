@@ -13,6 +13,7 @@ Owner ask: film-first, stills only where right (portraits still), torpedo on "to
 | r6 | 7.5 | 7 | depth_bars block (depth goes down), escorts drawn |
 | r7 | 7.5 | 7 | 2 questions not 3, red fire lines ending, 1.8x |
 | r8 | 7 | 7 | roadmap line, Kitkun Bay real photo (stills 43 %) |
+| r9 | 7 | 7 | owner: no creature film, no irrelevant text, use animation -> abyss + horizon_ships animations |
 
 Plateau at 7-7.5. What still blocks an 8 (both critics, r6-r8): the 0:38-0:47 roadmap stretch, too many stills in minute one
 (no film exists of the real ship or of the Japanese fleet; Japanese side = real photos only, many grainy), the "4" landing on a
@@ -20,3 +21,5 @@ grainy photo with 2 hulls, a 4 s still portrait + 6 s document before the charge
 
 Delivered r8: https://gofile.io/d/k0J6HPG4 (uss_samuel_b_roberts_test90.mp4, 96.8 s, md5 8fc2e819f236dfcc52095cfde8e212e2 checked;
 -14 LUFS; LRA 1.9 LU is under the 5 LU short-test floor, inside the 1.7 full-master floor).
+
+Delivered r9 (owner asked): https://gofile.io/d/xfeSOOdu (sbr_test90_round9.mp4, md5 5615c954a4f02bc9b605a4554abade0d checked).
