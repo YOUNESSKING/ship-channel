@@ -45,7 +45,7 @@ SHOTS = [
  ('So what did', card('n_roberts_boston.mp4', '', 'WHAT DID SHE REALLY DO?', '@really')),
   ('And why did', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
         'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@they', '@survive'], 'line_dur': [1.0, 0.4], 'move_at': 0.0, 'move': 0.6, 'zoom': 2.9})),   # tease, paid off at the quote
- ('answers are', dict(template='kinetic', variant='lines', clip={'file': 'n_doc1.mp4', 'push': None}, params={'kicker': 'THE ANSWERS', 'dim': .62,
+ ('answers are', dict(template='kinetic', variant='lines', clip={'file': 'n_doc1.mp4', 'push': None}, params={'kicker': 'THE ANSWERS', 'dim': .8,
         'lines': [{'text': 'HIS OWN REPORT', 'at': '@report'}, {'text': 'JAPANESE RECORDS', 'at': '@Japanese'}]})),
  ('and four miles', dict(template='abyss', variant='descent', tag='ANIMATION', params={'to': 22600, 'count_at': 0.0, 'count_dur': 1.1, 'text': '4 MILES DOWN', 'text_at': '@down-0.1'})),
  ('Dawn, off', dict(template='lower_third', variant='kicker_line', clip={'file': 'm_c02_contact.mp4', 'push': None}, params={'kicker': 'DAWN · OFF SAMAR', 'text': 'THE PHILIPPINES', 'at': '@Samar'})),

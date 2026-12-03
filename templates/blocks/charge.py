@@ -38,10 +38,12 @@ def build(ctx):
     pos = [(-60, -40), (220, -30), (40, -55), (300, -45), (120, -60)]
     for k, s in enumerate(sps):
         t = ctx.t(s); dx, dy = pos[k % len(pos)]
-        spl += (f'<div id="{p}-sp{k}" style="position:absolute;left:0;top:0;width:44px;height:120px;transform-origin:50% 100%;opacity:0;'
-                f'background:linear-gradient(0deg,rgba(240,244,244,.95),rgba(240,244,244,.0));border-radius:45% 45% 10% 10%;filter:blur(1.5px)"></div>')
+        spl += (f'<div id="{p}-sp{k}" style="position:absolute;left:0;top:0;width:90px;height:150px;transform-origin:50% 100%;opacity:0">'
+                f'<div style="position:absolute;left:30px;top:40px;width:30px;height:110px;border-radius:50% 50% 30% 30%;background:linear-gradient(0deg,rgba(240,244,244,.95),rgba(240,244,244,.35));filter:blur(3px)"></div>'
+                f'<div style="position:absolute;left:5px;top:0;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,rgba(240,244,244,.8),rgba(240,244,244,0) 68%);filter:blur(4px)"></div>'
+                f'<div style="position:absolute;left:-10px;top:120px;width:110px;height:30px;border-radius:50%;background:radial-gradient(ellipse,rgba(240,244,244,.7),rgba(240,244,244,0) 70%);filter:blur(3px)"></div></div>')
         frac = min(1, max(0, (t - a) / d)); ex = 80 + frac * 420; ey = 520 - frac * 150     # escort position at that time
-        js.append(f"tl.set('#{p}-sp{k}',{{left:{ex + 150 + dx * (1 - frac * .5):.0f},top:{ey - 40 + dy:.0f}}},{a:.3f});"
+        js.append(f"tl.set('#{p}-sp{k}',{{left:{ex + 120 + dx * (1 - frac * .5):.0f},top:{ey - 70 + dy:.0f}}},{a:.3f});"
                   f"tl.fromTo('#{p}-sp{k}',{{opacity:0,scaleY:.1}},{{opacity:1,scaleY:1,duration:.35,ease:'power2.out',immediateRender:false}},{t:.3f});"
                   f"tl.to('#{p}-sp{k}',{{opacity:0,scaleY:1.2,duration:.7,ease:'power1.in'}},{t + .35:.3f});")
         mf = k % 3
