@@ -61,13 +61,20 @@ export function cameraPath(cam, map, keys) {
 }
 
 // a track drawn over time along lon/lat points (drawRange grows), lifted slightly above the sea
-export function track(scene, map, pts, { color = 0xffffff, t0 = 0, dur = 1, y = 0.6, width = 1, dashed = false } = {}) {
-  const v = []; for (const [lo, la] of pts) { const [x, z] = map.xy(lo, la); v.push(x, y, z); }
-  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(v, 3));
-  const mat = dashed ? new THREE.LineDashedMaterial({ color, dashSize: 3, gapSize: 2, transparent: true }) : new THREE.LineBasicMaterial({ color, transparent: true });
-  const line = new THREE.Line(geo, mat); if (dashed) line.computeLineDistances(); scene.add(line);
-  const n = pts.length;
-  return (t) => { const k = Math.max(0, Math.min(1, (t - t0) / dur)); geo.setDrawRange(0, Math.max(0, Math.floor(k * (n - 1)) + 1)); line.visible = k > 0; };
+export function track(scene, map, pts, { color = 0xffffff, t0 = 0, dur = 1, y = 0.25, width = 0.05 } = {}) {
+  // a flat glowing ribbon that grows along each segment of pts (lon/lat) between t0 and t0 + dur; width in km
+  const segs = []; let total = 0;
+  for (let i = 0; i < pts.length - 1; i++) { const [ax, az] = map.xy(...pts[i]), [bx, bz] = map.xy(...pts[i + 1]); const L = Math.hypot(bx - ax, bz - az); segs.push({ ax, az, bx, bz, L, s0: total }); total += L; }
+  const mat = new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.95, fog: false, depthWrite: false });
+  const meshes = segs.map((sg) => { const m = new THREE.Mesh(new THREE.BoxGeometry(1, 0.01, width), mat); m.rotation.y = -Math.atan2(sg.bz - sg.az, sg.bx - sg.ax); scene.add(m); return m; });
+  const head = new THREE.Mesh(new THREE.SphereGeometry(width * 1.6, 12, 8), new THREE.MeshBasicMaterial({ color, fog: false })); scene.add(head);
+  return (t) => {
+    const k = Math.max(0, Math.min(1, (t - t0) / dur)), d = (1 - Math.pow(1 - k, 2)) * total;
+    segs.forEach((sg, i) => { const m = meshes[i], l = Math.max(0, Math.min(sg.L, d - sg.s0)); m.visible = l > 0.001;
+      const f = sg.L ? l / sg.L : 0; m.scale.x = Math.max(0.001, l); m.position.set(sg.ax + (sg.bx - sg.ax) * f / 2, y, sg.az + (sg.bz - sg.az) * f / 2);
+      if (d >= sg.s0 && d <= sg.s0 + sg.L) head.position.set(sg.ax + (sg.bx - sg.ax) * f, y, sg.az + (sg.bz - sg.az) * f); });
+    head.visible = k > 0 && k < 1;
+  };
 }
 
 // HTML labels pinned to lon/lat (projected every frame); el must be absolutely positioned inside a 1280x720 stage

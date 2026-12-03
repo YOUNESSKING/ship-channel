@@ -11,7 +11,7 @@ export async function setup({ canvas, base, opts }) {
   r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = opts.exposure ?? 1.0;
   canvas.style.background = opts.sky || 'linear-gradient(180deg,#5d7f99 0%,#a9bfcc 55%,#d7dfe2 100%)';
   const scene = new THREE.Scene(); const fog = opts.fog || [0x9fb6c6, 0.0006]; scene.fog = new THREE.FogExp2(fog[0], fog[1]);
-  const map = await makeMap(scene, base + 'maps/' + opts.map + '/', { exag: opts.exag ?? 7, sea: opts.sea ?? 0.42 });
+  const map = await makeMap(scene, (opts.__mapbase ?? base + 'maps/') + opts.map + '/', { exag: opts.exag ?? 7, sea: opts.sea ?? 0.42 });
   lights(scene, opts.sun || {});
   const cam = new THREE.PerspectiveCamera(38, 16 / 9, 0.05, 6000);
   const path = cameraPath(cam, map, opts.keys);
@@ -23,8 +23,10 @@ export async function setup({ canvas, base, opts }) {
     const [x, z] = map.xy(s.lon, s.lat); m.position.set(x, 0.1, z); m.rotation.y = (s.heading ?? 0) * Math.PI / 180; m.scale.setScalar((s.scale ?? 12) / 1000);
     scene.add(m); fns.push((t) => { m.visible = t >= (s.at ?? 0); if (s.to) { const k = Math.max(0, Math.min(1, (t - (s.t0 ?? 0)) / (s.dur ?? 1))); const [bx, bz] = map.xy(...s.to); m.position.x = x + (bx - x) * k; m.position.z = z + (bz - z) * k; } });
   }
-  const pn = pins(cam, map, (opts.pins || []).filter((p) => p.el));
+  const all = (opts.pins || []).filter((p) => p.el), fixed = all.filter((p) => p.fixed), pn = pins(cam, map, all.filter((p) => !p.fixed));
+  const fx = (t) => { for (const p of fixed) { const a = p.at ?? 0; p.el.style.opacity = t >= a ? Math.min(1, (t - a) / 0.35) : 0;
+    p.el.style.transform = `translate(${p.fixed[0]}px, ${p.fixed[1] + (t >= a ? 10 * Math.max(0, 1 - (t - a) / 0.5) : 10)}px)`; } };
   // compile + one throwaway frame so the first real frame is not the slow one (registry 3d.md)
   await r.compileAsync(scene, cam); path(0); r.render(scene, cam);
-  return (t) => { path(t); for (const f of fns) f(t); r.render(scene, cam); pn(t); };
+  return (t) => { path(t); for (const f of fns) f(t); r.render(scene, cam); pn(t); fx(t); };
 }

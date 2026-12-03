@@ -48,3 +48,4 @@ html,body{width:1280px;height:720px;overflow:hidden;background:#000}
 .pin3d{font:600 18px Oswald,sans-serif;letter-spacing:.14em;color:#fff;text-shadow:0 2px 8px #000,0 0 2px #000;z-index:6}
 .pin3d.c{font-weight:500;font-size:16px;color:#e8eef2}
 .pin3d i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#D9572B;border:2px solid #fff;margin-right:10px;vertical-align:-1px;box-shadow:0 0 12px #D9572B}
+.pin3d.depth{font-size:84px;font-weight:700;letter-spacing:.04em}

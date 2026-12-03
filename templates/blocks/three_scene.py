@@ -27,6 +27,11 @@ def build(ctx):
     if opts.get('map'):
         d = os.path.join(ROOT, 'assets', 'maps3d', opts['map'])
         for f in ('meta.json', 'sat.jpg', 'height_f32.bin'): _ship(ctx, os.path.join(d, f), 'maps/' + opts['map'] + '/' + f)
+    def tres(o):   # time specs inside opts ('@broken', 't12.3', ...) -> seconds from the shot start
+        if isinstance(o, dict): return {k: (round(ctx.t(v) - ctx.a, 3) if isinstance(v, str) and (k in ('at', 't0', 'split_at', 'number_at') or k.endswith('_at')) and (v.startswith('@') or v[:1] == 't') else tres(v)) for k, v in o.items()}
+        if isinstance(o, list): return [tres(v) for v in o]
+        return o
+    opts = tres(opts)
     key = f'three-{p}'
     pin_html = ''.join(f'<div id="{p}-pin{k}" class="pin3d {pi.get("cls", "")}" style="position:absolute;left:0;top:0;opacity:0;white-space:nowrap">{rich(pi["text"])}</div>'
                        for k, pi in enumerate(pins))
