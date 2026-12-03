@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Two Five-Inch Guns</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// r23 (critic B: the film showed a twin mount; she had two SINGLE open 5"/38 mounts): her 1944 class plan, both mounts circled.
+// Shot s22 (2.07 s): "She has two five-inch guns" - two 0.40, five 0.72, guns 1.26. Navy palette, brand red points.
+import { clamp, lerp, seg, eo, eio } from '/core/lib.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+window.DUR = 2.07;
+const LN = '#CFE8F2', ACC = '#D9572B';
+const ship = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = 'de_lineart.png'; });
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+const cy = (() => { const c = document.createElement('canvas'); c.width = ship.width; c.height = ship.height; const x = c.getContext('2d'); x.drawImage(ship, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = '#9FDCF0'; x.fillRect(0, 0, c.width, c.height); return c; })();
+const X0 = 60, Y0 = 280, SW = 1800, SC = SW / ship.width;               // plan drawn 1800 px wide
+const GUNS = [{ u: 370, v: 520, t: 0.40, lab: 'AFT' }, { u: 1690, v: 480, t: 0.72, lab: 'FORWARD' }];
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+window.render = (t) => {
+  TX = []; const gr = g.createRadialGradient(900, 500, 100, 960, 540, 1300); gr.addColorStop(0, '#12304A'); gr.addColorStop(1, '#0B1A2C'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  g.strokeStyle = 'rgba(159,220,240,0.07)'; g.lineWidth = 1; for (let x = 0; x < W; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); } for (let y = 0; y < H; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+  const cam = 1 + 0.03 * eio(seg(t, 0, window.DUR)); g.save(); g.translate(960, 560); g.scale(cam, cam); g.translate(-960, -560);
+  g.drawImage(cy, X0, Y0, SW, ship.height * SC);
+  GUNS.forEach((G, i) => { const k = eo(seg(t, G.t, G.t + 0.35)); if (k <= 0) return; const x = X0 + G.u * SC, y = Y0 + G.v * SC;
+    g.strokeStyle = ACC; g.lineWidth = 5; g.beginPath(); g.arc(x, y, 62, -Math.PI / 2, -Math.PI / 2 + k * Math.PI * 2); g.stroke();
+    g.globalAlpha = seg(t, G.t + 0.15, G.t + 0.3); g.font = '700 34px IB'; g.fillStyle = ACC; g.textAlign = 'center'; g.fillText(G.lab, x, y - 82); g.textAlign = 'left'; g.globalAlpha = 1; });
+  g.restore();
+  g.font = '700 40px IB'; g.fillStyle = LN; g.fillText('SAMUEL B. ROBERTS · 1944 PLAN', 60, 110); g.font = '22px JM'; g.fillStyle = '#7FA6BA'; g.fillText('TWO SINGLE 5-INCH / 38 MOUNTS', 62, 150);
+  push('t', 'SAMUEL B. ROBERTS · 1944 PLAN', 60, 75, 760, 115);
+  const na = seg(t, 0.40, 0.5); if (na > 0) { const sc = 1 + 0.2 * (1 - eo(seg(t, 0.4, 0.65))); g.save(); g.translate(1480, 230); g.scale(sc, sc); g.globalAlpha = na; g.font = '700 150px IB'; g.fillStyle = ACC; g.textAlign = 'center'; g.fillText('2', -170, 0);
+    g.font = '700 54px IB'; g.fillStyle = LN; g.textAlign = 'left'; g.fillText('5-INCH GUNS', -100, -18); g.restore(); g.globalAlpha = 1; push('n', '2 5-INCH GUNS', 1250, 110, 1800, 240); }
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [{ t: 0.4, type: 'hit' }];
+window.render(0); window.READY = true;
+</script></body></html>

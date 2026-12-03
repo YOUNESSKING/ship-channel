@@ -43,7 +43,7 @@ SHOTS = [
                          'keys': [{'t': 0, 'lon': 125.3, 'lat': 9.3, 'alt': 260, 'look': [126.1, 11.6], 'fov': 38},
                                   {'t': 3.6, 'lon': 126.95, 'lat': 10.55, 'alt': 150, 'look': [126.3, 11.6], 'lookAlt': -40, 'fov': 34}],
                          'drop': {'lon': 126.3, 'lat': 11.6, 't0': 0.9, 'dur': 1.4},
-                         'pins': [{'lon': 128.3, 'lat': 12.4, 'y': 1, 'at': 0.1}, {'lon': 125.0, 'lat': 12.0, 'y': 3, 'at': 0.1}, {'lon': 126.3, 'lat': 11.6, 'y': 0.5, 'at': '@thousand'}]}})),
+                         'pins': [{'lon': 127.45, 'lat': 12.3, 'y': 1, 'at': 0.1}, {'lon': 125.0, 'lat': 12.0, 'y': 3, 'at': 0.1}, {'lon': 126.3, 'lat': 11.6, 'y': 0.5, 'at': '@thousand'}]}})),
  ('a small American warship', dict(template='hull_break', variant='split', tag='ANIMATION',      # owner 2026-12-03: the 2D class-plan drawing snapping in two beats the 3D wreck here
         params={'bg': 'abyss', 'image': '../assets/de_lineart.png', 'split': 0.30, 'at': '@broken', 'text': 'BROKEN IN TWO'})),
  ('Her torpedo launcher', dict(template='doc_quote', variant='page', params={'image': '../../footage/src/photos/cm_John_C_Butler_class_destroyer_escort_outboard_pr.jpg', 'kicker': '1944 CLASS PLAN · TRIPLE TORPEDO MOUNT',
@@ -82,8 +82,7 @@ SHOTS = [
                              pins=[{'fixed': [36, 64], 'at': 0}, {'lon': KU[0], 'lat': KU[1], 'at': 0.6}, {'fixed': [36, 178], 'at': 0.8}, {'lon': T3[0], 'lat': T3[1], 'at': 0.3}]
                                   + [{'lon': e[0], 'lat': e[1], 'at': f'@stand+{0.12 * k:.2f}'} for k, e in enumerate(ESC)] + [{'fixed': [700, 250], 'at': '@seven'}])})),
  ('them is the', clip('n_roberts.mp4')),                              # the real ship
- ('She has two', dict(template='action_clip', variant='hits', clip={'file': 'n_fire_5in.mp4', 'push': None},
-        params={'hits': [{'at': '@five-0.1', 'origin': '72% 80%', 'punch': 1.1, 'shake': 7, 'flash': True}], 'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two'})),
+ ('She has two', clip('l_guns.mp4')),                          # r23 (critic B: film showed a twin mount): her 1944 plan, both single mounts circled, lemo/sbr-guns
  ('The Yamato is almost', clip('l_scale.mp4')),             # r19: Blueprint scale sheet (Lemo-Opuscar), lemo/sbr-scale
  ('Her captain, Robert', dict(template='kinetic', variant='lines', clip={'file': 'n_de_side.mp4', 'push': None},
         params={'dim': .42, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': 0.2}, {'text': 'PEACETIME LAWYER', 'at': '@practised', 'color': '#D9572B'}]})),
@@ -108,7 +107,7 @@ SHOTS = [
                          'ships': [{'lon': 126.04, 'lat': 11.9, 'heading': 115, 'kind': 'escort', 'scale': 14, 'color': 0x9ec9ff},
                                    {'lon': 125.98, 'lat': 11.97, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 61}, {'lon': 126.02, 'lat': 11.96, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 62},
                                    {'lon': 126.06, 'lat': 11.95, 'heading': -30, 'kind': 'cruiser', 'scale': 10, 'color': 0xb4371f, 'seed': 63}],
-                         'tracks': [{'pts': [[126.04, 11.9], [125.99, 11.965]], 't0': 0.0, 'dur': 0.8}, {'pts': [[126.04, 11.9], [126.02, 11.958]], 't0': 0.12, 'dur': 0.8}, {'pts': [[126.04, 11.9], [126.055, 11.948]], 't0': 0.24, 'dur': 0.8},
+                         'tracks': [{'pts': [[126.04, 11.9], [126.014, 11.934]], 't0': 0.0, 'dur': 0.8}, {'pts': [[126.04, 11.9], [126.024, 11.937]], 't0': 0.12, 'dur': 0.8}, {'pts': [[126.04, 11.9], [126.034, 11.936]], 't0': 0.24, 'dur': 0.8},   # r23 (critic B: tracks ending on 3 hulls = 3 hits, contradicts DISPUTED): a spread toward the cruiser group that stops short
                                     {'pts': [[125.98, 11.97], [126.04, 11.902]], 't0': '@Japanese', 'dur': 0.45, 'color': 0xD9572B}, {'pts': [[126.02, 11.96], [126.041, 11.9]], 't0': '@Japanese+0.15', 'dur': 0.45, 'color': 0xD9572B},
                                     {'pts': [[126.06, 11.95], [126.04, 11.898]], 't0': '@Japanese+0.3', 'dur': 0.45, 'color': 0xD9572B}, {'pts': [[125.99, 11.968], [126.039, 11.901]], 't0': '@guns', 'dur': 0.4, 'color': 0xD9572B}],
                          'pins': [{'fixed': [450, 40], 'at': 0.05}]}})),

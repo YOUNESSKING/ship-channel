@@ -210,8 +210,9 @@
   "src": "nara_80597.mp4",
   "ss": 326.3,
   "dur": 2.6,
-  "grade": "none",
-  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 DEPTH-CHARGE ATTACK ON A SUBMARINE, ULITHI, NOV 1944"
+  "grade": "ship",
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 DEPTH-CHARGE ATTACK ON A SUBMARINE, ULITHI, NOV 1944",
+  "note": "r23: after segs.py, desaturated (ffmpeg hue=s=0,eq=contrast=1.08): one neutral B&W grade"
  },
  {
   "file": "n_deep2.mp4",
