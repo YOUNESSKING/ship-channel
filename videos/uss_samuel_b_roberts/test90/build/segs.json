@@ -162,7 +162,8 @@
    0.43,
    0.52
   ],
-  "label": "USS SAMUEL B. ROBERTS, JUNE 1944"
+  "label": "USS SAMUEL B. ROBERTS, JUNE 1944",
+  "grade_eq": true
  },
  {
   "file": "n_musashi.mp4",
@@ -243,8 +244,8 @@
   "file": "n_torp_end.mp4",
   "kind": "film",
   "src": "nara_76161.mp4",
-  "ss": 521.9,
-  "dur": 1.8,
+  "ss": 521.6,
+  "dur": 1.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO LEAVES ITS TUBE, 1944"
  },
  {
@@ -278,5 +279,17 @@
   "ss": 116.0,
   "dur": 6.1,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER'S GUN CREW AT SEA, 1944"
+ },
+ {
+  "file": "n_straddle.mp4",
+  "kind": "photo",
+  "src": "cm_80_G_287492_top.jpg",
+  "dur": 3.4,
+  "move": "in_s",
+  "focus": [
+   0.48,
+   0.34
+  ],
+  "label": "JAPANESE SHELLS STRADDLE USS FANSHAW BAY (TAFFY 3), OFF SAMAR, 25 OCT 1944"
  }
 ]

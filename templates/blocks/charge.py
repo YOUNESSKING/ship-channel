@@ -23,7 +23,7 @@ def build(ctx):
     enemy = ''
     for k in range(n):
         w = 120 + (k % 3) * 25; x = 420 + k * 130
-        enemy += f'<div style="position:absolute;left:0;top:{hz - 430}px;opacity:.82">{_ship(f"{p}-e{k}", x, w)}</div>'
+        enemy += f'<div style="position:absolute;left:0;top:{hz - 430}px;opacity:.5;filter:blur(1px)">{_ship(f"{p}-e{k}", x, w)}</div>'
     haze = ''.join(f'<div id="{p}-fog{k}" style="position:absolute;left:{-300 + k * 500}px;top:{hz - 70 + k * 12}px;width:900px;height:110px;border-radius:50%;'
                    f'background:radial-gradient(ellipse,rgba(200,205,205,.35),rgba(200,205,205,0) 70%);filter:blur(12px)"></div>' for k in range(3))
     flashes = ''.join(f'<div id="{p}-mf{k}" style="position:absolute;left:{470 + k * 260}px;top:{hz - 40}px;width:40px;height:22px;border-radius:50%;'

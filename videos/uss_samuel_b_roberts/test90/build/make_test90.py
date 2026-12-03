@@ -43,24 +43,25 @@ SHOTS = [
  ('swore one', clip('n_chokai_fire.mp4')),
  ('Japanese records', dict(num('n_chokai.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', '@disagree'), params={'kicker': 'THE TORPEDO HIT ON CHOKAI', 'number': 'DISPUTED', 'number_at': '@disagree-0.6', 'size': 96})),
  ('So what did', card('n_roberts_boston.mp4', '', 'WHAT DID SHE REALLY DO?', '@really')),
-  ('And why did', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
-        'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@they', '@survive'], 'line_dur': [1.0, 0.4], 'move_at': 0.0, 'move': 0.6, 'zoom': 2.9})),   # tease, paid off at the quote
- ('answers are', dict(template='kinetic', variant='lines', clip={'file': 'n_doc1.mp4', 'push': None}, params={'kicker': 'THE ANSWERS', 'dim': .8,
-        'lines': [{'text': 'HIS OWN REPORT', 'at': '@report'}, {'text': 'JAPANESE RECORDS', 'at': '@Japanese'}]})),
- ('and four miles', dict(template='abyss', variant='descent', tag='ANIMATION', params={'to': 22600, 'count_at': 0.0, 'count_dur': 1.1, 'text': '4 MILES DOWN', 'text_at': '@down-0.1'})),
+  ('And why did', clip('n_dd_wake.mp4')),                             # his crew
+ ('answers are', clip('n_doc1.mp4')),                                  # his own report (real)
+ ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_yamato3.mp4', 'push': None}, params={'dim': .5, 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese'}]})),
+ ('and four miles', dict(template='hull_break', variant='split', tag='ANIMATION', params={'bg': 'abyss', 'image': '../assets/de_lineart.png', 'split': 0.30, 'at': 0.05, 'text': 'FOUR MILES DOWN', 'text_at': '@down-0.2'})),
  ('Dawn, off', dict(template='lower_third', variant='kicker_line', clip={'file': 'm_c02_contact.mp4', 'push': None}, params={'kicker': 'DAWN · OFF SAMAR', 'text': 'THE PHILIPPINES', 'at': '@Samar'})),
  ('A group of small', clip('n_kitkun.mp4')),                         # real: Taffy 3 carrier deck, splashes on the horizon
  ('sees masts', dict(template='horizon_ships', variant='rise', tag='ANIMATION', params={'n': 4, 'at': 0.3, 'stagger': 0.85, 'kicker': 'JAPANESE BATTLESHIPS', 'number_at': '@Four'})),
  ('Led by the Yamato', clip('n_yamato.mp4')),
  ('Her shells are', num('n_musashi.mp4', "YAMATO'S SHELLS", '18', '@eighteen', unit='in')),
  ('and the carriers', dict(template='map_tracks', variant='draw', clip={'file': 'm_c02_taffy.mp4', 'push': None},
-        params={'from': [650, 375], 'to': ESC, 'at': '@stand', 'dur': 0.5, 'stagger': 0.08, 'dot_color': '#9ec9ff', 'stamp': '7 ESCORTS', 'stamp_at': '@seven', 'stamp_top': 40})),
+        params={'from': [600, 30], 'to': [[628, 205]], 'at': 0.05, 'dur': 0.9, 'color': '#D9572B', 'dot_color': '#D9572B', 'stamp': '7 ESCORTS', 'stamp_at': '@seven', 'stamp_top': 40,
+                'label': {'text': 'JAPANESE FLEET', 'x': 640, 'y': 120, 'at': 0.3}, 'sets': [{'from': [559, 322], 'to': [[559, 322]], 'at': '@stand+0.00', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [585, 292], 'to': [[585, 292]], 'at': '@stand+0.12', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [618, 275], 'to': [[618, 275]], 'at': '@stand+0.24', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [650, 270], 'to': [[650, 270]], 'at': '@stand+0.36', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [682, 275], 'to': [[682, 275]], 'at': '@stand+0.48', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [715, 292], 'to': [[715, 292]], 'at': '@stand+0.60', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [741, 322], 'to': [[741, 322]], 'at': '@stand+0.72', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}]})),
  ('them is the', dict(num('n_roberts.mp4', '5-INCH GUNS', '2', '@two'), params={'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two', 'subline': '+ 3 TORPEDOES', 'subline_at': '@three-0.3', 'sub_size': 58})),
  ('Her captain, Robert', clip('n_copeland.mp4')),                   # portrait: still (owner)
- ('tells his crew', clip('n_dd_wake.mp4')),
-  ('A fight against', dict(template='kinetic', variant='lines', clip={'file': 'n_dd_wake2.mp4', 'push': None}, params={'kicker': "COPELAND'S ACTION REPORT", 'dim': .6,
-        'lines': [{'text': 'A FIGHT AGAINST', 'at': '@fight-0.1'}, {'text': 'OVERWHELMING ODDS,', 'at': '@overwhelming'}, {'text': 'FROM WHICH SURVIVAL', 'at': '@from'},
-                  {'text': 'COULD NOT BE EXPECTED.', 'at': '@could', 'color': '#D9572B', 'size': 70}]})),
+ ('tells his crew', clip('n_dd_wake2.mp4')),
+  ('A fight against', dict(template='kinetic', variant='lines', clip={'file': 'n_de_far.mp4', 'push': None}, params={'kicker': "COPELAND'S ACTION REPORT", 'dim': .55,
+        'lines': [{'text': 'A FIGHT AGAINST', 'at': '@fight-0.1'}, {'text': 'OVERWHELMING ODDS,', 'at': '@overwhelming'}]})),
+ ('from which survival', dict(template='kinetic', variant='lines', clip={'file': 'f_c05_s24.mp4', 'push': None}, params={'dim': .5,
+        'lines': [{'text': 'FROM WHICH SURVIVAL', 'at': 0.05}, {'text': 'COULD NOT BE EXPECTED.', 'at': '@could', 'color': '#D9572B', 'size': 76}]})),
  ('through the smoke', clip('f_c04_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944')),
  ('She closes', dict(num('n_run2.mp4', 'CLOSES TO', '2', '@two', unit='mi'), params={'kicker': 'CLOSES TO', 'number': '2', 'number_at': '@two', 'unit': 'mi', 'size': 90, 'side': 'left'})),
  ('And she fires', clip('n_torp_end.mp4')),
@@ -69,6 +70,7 @@ SHOTS = [
                 'sets': [{'from': [560, 190], 'to': [[618, 312]], 'at': '@Japanese', 'dur': 0.45}, {'from': [604, 178], 'to': [[626, 322]], 'at': '@Japanese+0.15', 'dur': 0.45},
                          {'from': [650, 192], 'to': [[620, 326]], 'at': '@Japanese+0.3', 'dur': 0.45}, {'from': [585, 184], 'to': [[628, 316]], 'at': '@guns', 'dur': 0.4},
                          {'from': [630, 186], 'to': [[616, 320]], 'at': '@guns+0.12', 'dur': 0.4}]})),
+ ('turn on her', clip('n_straddle.mp4')),                              # real: shells straddle a Taffy 3 ship
 ]
 
 def find(phrase, i0):

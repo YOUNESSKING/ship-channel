@@ -195,56 +195,39 @@
    "id": "s11",
    "start": "t38.22",
    "sfx": false,
-   "template": "doc_quote",
-   "variant": "page",
-   "params": {
-    "image": "../../footage/src/photos/nara_78682556_p14.jpg",
-    "kicker": "LT CDR R. W. COPELAND · ACTION REPORT",
-    "boxes": [
-     [
-      0.136,
-      0.658,
-      0.905,
-      0.675
-     ],
-     [
-      0.136,
-      0.675,
-      0.305,
-      0.69
-     ]
-    ],
-    "line_at": [
-     "@they",
-     "@survive"
-    ],
-    "line_dur": [
-     1.0,
-     0.4
-    ],
-    "move_at": 0.0,
-    "move": 0.6,
-    "zoom": 2.9
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_dd_wake.mp4",
+    "push": null
+   },
+   "params": {}
   },
   {
    "id": "s12",
    "start": "t42.20",
    "sfx": false,
-   "template": "kinetic",
-   "variant": "lines",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
     "file": "n_doc1.mp4",
     "push": null
    },
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t44.20",
+   "sfx": false,
+   "template": "kinetic",
+   "variant": "lines",
+   "clip": {
+    "file": "n_yamato3.mp4",
+    "push": null
+   },
    "params": {
-    "kicker": "THE ANSWERS",
-    "dim": 0.8,
+    "dim": 0.5,
     "lines": [
-     {
-      "text": "HIS OWN REPORT",
-      "at": "@report"
-     },
      {
       "text": "JAPANESE RECORDS",
       "at": "@Japanese"
@@ -253,22 +236,23 @@
    }
   },
   {
-   "id": "s13",
+   "id": "s14",
    "start": "t45.78",
    "sfx": false,
-   "template": "abyss",
-   "variant": "descent",
+   "template": "hull_break",
+   "variant": "split",
    "tag": "ANIMATION",
    "params": {
-    "to": 22600,
-    "count_at": 0.0,
-    "count_dur": 1.1,
-    "text": "4 MILES DOWN",
-    "text_at": "@down-0.1"
+    "bg": "abyss",
+    "image": "../assets/de_lineart.png",
+    "split": 0.3,
+    "at": 0.05,
+    "text": "FOUR MILES DOWN",
+    "text_at": "@down-0.2"
    }
   },
   {
-   "id": "s14",
+   "id": "s15",
    "start": "t47.72",
    "sfx": false,
    "template": "lower_third",
@@ -284,7 +268,7 @@
    }
   },
   {
-   "id": "s15",
+   "id": "s16",
    "start": "t50.41",
    "sfx": false,
    "template": "clip_plain",
@@ -296,7 +280,7 @@
    "params": {}
   },
   {
-   "id": "s16",
+   "id": "s17",
    "start": "t52.59",
    "sfx": false,
    "template": "horizon_ships",
@@ -311,7 +295,7 @@
    }
   },
   {
-   "id": "s17",
+   "id": "s18",
    "start": "t57.91",
    "sfx": false,
    "template": "clip_plain",
@@ -323,7 +307,7 @@
    "params": {}
   },
   {
-   "id": "s18",
+   "id": "s19",
    "start": "t61.59",
    "sfx": false,
    "template": "number_clip",
@@ -340,7 +324,7 @@
    }
   },
   {
-   "id": "s19",
+   "id": "s20",
    "start": "t65.28",
    "sfx": false,
    "template": "map_tracks",
@@ -351,50 +335,146 @@
    },
    "params": {
     "from": [
-     650,
-     375
+     600,
+     30
     ],
     "to": [
      [
-      541,
-      324
-     ],
-     [
-      573,
-      283
-     ],
-     [
-      609,
-      262
-     ],
-     [
-      650,
-      255
-     ],
-     [
-      691,
-      262
-     ],
-     [
-      727,
-      283
-     ],
-     [
-      759,
-      324
+      628,
+      205
      ]
     ],
-    "at": "@stand",
-    "dur": 0.5,
-    "stagger": 0.08,
-    "dot_color": "#9ec9ff",
+    "at": 0.05,
+    "dur": 0.9,
+    "color": "#D9572B",
+    "dot_color": "#D9572B",
     "stamp": "7 ESCORTS",
     "stamp_at": "@seven",
-    "stamp_top": 40
+    "stamp_top": 40,
+    "label": {
+     "text": "JAPANESE FLEET",
+     "x": 640,
+     "y": 120,
+     "at": 0.3
+    },
+    "sets": [
+     {
+      "from": [
+       559,
+       322
+      ],
+      "to": [
+       [
+        559,
+        322
+       ]
+      ],
+      "at": "@stand+0.00",
+      "dur": 0.05,
+      "color": "#9ec9ff",
+      "dot_color": "#9ec9ff"
+     },
+     {
+      "from": [
+       585,
+       292
+      ],
+      "to": [
+       [
+        585,
+        292
+       ]
+      ],
+      "at": "@stand+0.12",
+      "dur": 0.05,
+      "color": "#9ec9ff",
+      "dot_color": "#9ec9ff"
+     },
+     {
+      "from": [
+       618,
+       275
+      ],
+      "to": [
+       [
+        618,
+        275
+       ]
+      ],
+      "at": "@stand+0.24",
+      "dur": 0.05,
+      "color": "#9ec9ff",
+      "dot_color": "#9ec9ff"
+     },
+     {
+      "from": [
+       650,
+       270
+      ],
+      "to": [
+       [
+        650,
+        270
+       ]
+      ],
+      "at": "@stand+0.36",
+      "dur": 0.05,
+      "color": "#9ec9ff",
+      "dot_color": "#9ec9ff"
+     },
+     {
+      "from": [
+       682,
+       275
+      ],
+      "to": [
+       [
+        682,
+        275
+       ]
+      ],
+      "at": "@stand+0.48",
+      "dur": 0.05,
+      "color": "#9ec9ff",
+      "dot_color": "#9ec9ff"
+     },
+     {
+      "from": [
+       715,
+       292
+      ],
+      "to": [
+       [
+        715,
+        292
+       ]
+      ],
+      "at": "@stand+0.60",
+      "dur": 0.05,
+      "color": "#9ec9ff",
+      "dot_color": "#9ec9ff"
+     },
+     {
+      "from": [
+       741,
+       322
+      ],
+      "to": [
+       [
+        741,
+        322
+       ]
+      ],
+      "at": "@stand+0.72",
+      "dur": 0.05,
+      "color": "#9ec9ff",
+      "dot_color": "#9ec9ff"
+     }
+    ]
    }
   },
   {
-   "id": "s20",
+   "id": "s21",
    "start": "t68.86",
    "sfx": false,
    "template": "number_clip",
@@ -413,7 +493,7 @@
    }
   },
   {
-   "id": "s21",
+   "id": "s22",
    "start": "t74.64",
    "sfx": false,
    "template": "clip_plain",
@@ -425,30 +505,30 @@
    "params": {}
   },
   {
-   "id": "s22",
+   "id": "s23",
    "start": "t76.46",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_dd_wake.mp4",
+    "file": "n_dd_wake2.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s23",
+   "id": "s24",
    "start": "t78.65",
    "sfx": false,
    "template": "kinetic",
    "variant": "lines",
    "clip": {
-    "file": "n_dd_wake2.mp4",
+    "file": "n_de_far.mp4",
     "push": null
    },
    "params": {
     "kicker": "COPELAND'S ACTION REPORT",
-    "dim": 0.6,
+    "dim": 0.55,
     "lines": [
      {
       "text": "A FIGHT AGAINST",
@@ -457,22 +537,38 @@
      {
       "text": "OVERWHELMING ODDS,",
       "at": "@overwhelming"
-     },
-     {
-      "text": "FROM WHICH SURVIVAL",
-      "at": "@from"
-     },
-     {
-      "text": "COULD NOT BE EXPECTED.",
-      "at": "@could",
-      "color": "#D9572B",
-      "size": 70
      }
     ]
    }
   },
   {
-   "id": "s24",
+   "id": "s25",
+   "start": "t80.67",
+   "sfx": false,
+   "template": "kinetic",
+   "variant": "lines",
+   "clip": {
+    "file": "f_c05_s24.mp4",
+    "push": null
+   },
+   "params": {
+    "dim": 0.5,
+    "lines": [
+     {
+      "text": "FROM WHICH SURVIVAL",
+      "at": 0.05
+     },
+     {
+      "text": "COULD NOT BE EXPECTED.",
+      "at": "@could",
+      "color": "#D9572B",
+      "size": 76
+     }
+    ]
+   }
+  },
+  {
+   "id": "s26",
    "start": "t84.54",
    "sfx": false,
    "template": "clip_plain",
@@ -485,7 +581,7 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
   },
   {
-   "id": "s25",
+   "id": "s27",
    "start": "t87.18",
    "sfx": false,
    "template": "number_clip",
@@ -504,7 +600,7 @@
    }
   },
   {
-   "id": "s26",
+   "id": "s28",
    "start": "t90.80",
    "sfx": false,
    "template": "clip_plain",
@@ -516,7 +612,7 @@
    "params": {}
   },
   {
-   "id": "s27",
+   "id": "s29",
    "start": "t92.28",
    "sfx": false,
    "template": "map_tracks",
@@ -623,6 +719,18 @@
      }
     ]
    }
+  },
+  {
+   "id": "s30",
+   "start": "t94.81",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_straddle.mp4",
+    "push": null
+   },
+   "params": {}
   }
  ]
 }

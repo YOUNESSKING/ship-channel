@@ -13,6 +13,7 @@ Owner ask: film-first, stills only where right (portraits still), torpedo on "to
 | r6 | 7.5 | 7 | depth_bars block (depth goes down), escorts drawn |
 | r7 | 7.5 | 7 | 2 questions not 3, red fire lines ending, 1.8x |
 | r8 | 7 | 7 | roadmap line, Kitkun Bay real photo (stills 43 %) |
+| r10 | 7 | 7 | charge + kinetic quote animations, stills 27 % |
 | r9 | 7 | 7 | owner: no creature film, no irrelevant text, use animation -> abyss + horizon_ships animations |
 
 Plateau at 7-7.5. What still blocks an 8 (both critics, r6-r8): the 0:38-0:47 roadmap stretch, too many stills in minute one
