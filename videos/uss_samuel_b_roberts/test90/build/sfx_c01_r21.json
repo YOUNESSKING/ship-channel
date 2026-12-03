@@ -1,0 +1,126 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.0,
+   "role": "whoosh",
+   "note": "dive"
+  },
+  {
+   "shot": "s02",
+   "at": "@broken",
+   "role": "boom",
+   "note": "hull breaks (reconstruction)"
+  },
+  {
+   "shot": "s03",
+   "at": "@launcher",
+   "role": "tick",
+   "note": "torpedo mount highlighted"
+  },
+  {
+   "shot": "s03",
+   "at": "@gone",
+   "role": "hit",
+   "note": "3 TORPEDOES struck: GONE"
+  },
+  {
+   "shot": "s05",
+   "at": 0.6,
+   "role": "explosion",
+   "note": "depth charge"
+  },
+  {
+   "shot": "s04",
+   "at": 4.2,
+   "role": "hit",
+   "note": "NEARLY 2x lands (cutaway)",
+   "offset_after": 0.3
+  },
+  {
+   "shot": "s07",
+   "at": "@fleet",
+   "role": "boom",
+   "note": "destroyer fires (film)"
+  },
+  {
+   "shot": "s09",
+   "at": 4.75,
+   "role": "hit",
+   "note": "DISPUTED"
+  },
+  {
+   "shot": "s10",
+   "at": "@what",
+   "role": "hit",
+   "note": "WHAT DID SHE REALLY DO?"
+  },
+  {
+   "shot": "s14",
+   "at": "@four",
+   "role": "boom",
+   "note": "four miles down (wreck)"
+  },
+  {
+   "shot": "s17",
+   "at": "@Four",
+   "role": "pop",
+   "note": "4"
+  },
+  {
+   "shot": "s19",
+   "at": "@eighteen",
+   "role": "boom",
+   "note": "18 in"
+  },
+  {
+   "shot": "s20",
+   "at": "@seven",
+   "role": "tick",
+   "note": "7 escorts"
+  },
+  {
+   "shot": "s22",
+   "at": "@five-0.1",
+   "role": "explosion",
+   "note": "5-inch guns fire"
+  },
+  {
+   "shot": "s23",
+   "at": "@three",
+   "role": "hit",
+   "note": "3x HER LENGTH lands"
+  },
+  {
+   "shot": "s26",
+   "at": "@survival",
+   "role": "hit",
+   "note": "survival could not be expected"
+  },
+  {
+   "shot": "s29",
+   "at": "@two",
+   "role": "tick",
+   "note": "2 mi"
+  },
+  {
+   "shot": "s30",
+   "at": 0.3,
+   "role": "impact",
+   "note": "torpedo leaves the launcher (film)"
+  },
+  {
+   "shot": "s31",
+   "at": 0.0,
+   "role": "whoosh",
+   "note": "tracks run"
+  },
+  {
+   "shot": "s32",
+   "at": 0.1,
+   "role": "explosion",
+   "note": "shells straddle (real photo)"
+  }
+ ]
+}

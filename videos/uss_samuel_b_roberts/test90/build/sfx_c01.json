@@ -5,122 +5,266 @@
    "shot": "s01",
    "at": 0.0,
    "role": "whoosh",
-   "note": "dive"
+   "note": "dive into the deep"
   },
   {
    "shot": "s02",
    "at": "@broken",
    "role": "boom",
-   "note": "hull breaks (reconstruction)"
-  },
-  {
-   "shot": "s03",
-   "at": "@launcher",
-   "role": "tick",
-   "note": "torpedo mount highlighted"
+   "note": "hull broken in two: a deep underwater thud",
+   "file": "ov:sub_thunder",
+   "len": 1.6
   },
   {
    "shot": "s03",
    "at": "@gone",
    "role": "hit",
-   "note": "3 TORPEDOES struck: GONE"
+   "note": "3 TORPEDOES: GONE",
+   "file": "boom_b__240e5b47.wav",
+   "pan": 0.15
+  },
+  {
+   "shot": "s04",
+   "at": 0.15,
+   "role": "pop",
+   "note": "depth sounding: one sonar ping",
+   "file": "ov:sonar",
+   "src": 0.046,
+   "len": 1.5,
+   "pan": -0.2
+  },
+  {
+   "shot": "s04",
+   "at": 4.2,
+   "role": "boom",
+   "note": "NEARLY 2x: deep underwater thunder",
+   "file": "ov:sub_thunder",
+   "len": 1.4,
+   "offset_after": 0.3
   },
   {
    "shot": "s05",
    "at": 0.6,
    "role": "explosion",
-   "note": "depth charge"
-  },
-  {
-   "shot": "s04",
-   "at": 4.2,
-   "role": "hit",
-   "note": "NEARLY 2x lands (cutaway)",
-   "offset_after": 0.3
+   "note": "depth charge (film)"
   },
   {
    "shot": "s07",
    "at": "@fleet",
    "role": "boom",
-   "note": "destroyer fires (film)"
+   "note": "destroyer fires (film): real gun",
+   "file": "ov:gun_mid",
+   "pan": -0.15
+  },
+  {
+   "shot": "s09",
+   "at": 2.55,
+   "role": "tick",
+   "note": "Chokai photo pinned: camera shutter",
+   "file": "ov:shutter",
+   "src": 0.43,
+   "len": 0.4,
+   "pan": 0.1
+  },
+  {
+   "shot": "s09",
+   "at": 3.55,
+   "role": "tick",
+   "note": "modern account card: page turn",
+   "file": "ov:page_turn",
+   "src": 0.095,
+   "len": 1.0,
+   "pan": 0.3
+  },
+  {
+   "shot": "s09",
+   "at": 4.6,
+   "role": "tick",
+   "note": "strike-through: pen",
+   "file": "ov:pen",
+   "len": 0.5,
+   "pan": -0.3
   },
   {
    "shot": "s09",
    "at": 4.75,
    "role": "hit",
-   "note": "DISPUTED"
+   "note": "DISPUTED",
+   "file": "boom_b__240e5b47.wav"
   },
   {
    "shot": "s10",
    "at": "@what",
-   "role": "hit",
-   "note": "WHAT DID SHE REALLY DO?"
+   "role": "riser",
+   "note": "build into the title question",
+   "file": "riser_a__fd98cb0b.wav",
+   "lead": true
+  },
+  {
+   "shot": "s12",
+   "at": 0.15,
+   "role": "tick",
+   "note": "his own report: page turn",
+   "file": "ov:page_turn",
+   "src": 0.095,
+   "len": 1.0,
+   "pan": -0.25
+  },
+  {
+   "shot": "s13",
+   "at": "@Japanese",
+   "role": "tick",
+   "note": "JAPANESE RECORDS: typewriter",
+   "file": "ov:typewriter",
+   "len": 1.0,
+   "pan": 0.2
   },
   {
    "shot": "s14",
-   "at": "@four",
+   "at": 0.0,
+   "role": "pop",
+   "note": "side-scan sonar ping",
+   "file": "ov:sonar",
+   "src": 0.046,
+   "len": 1.5,
+   "pan": -0.3
+  },
+  {
+   "shot": "s17",
+   "at": 3.05,
    "role": "boom",
-   "note": "four miles down (wreck)"
+   "note": "distant battleship guns",
+   "file": "ov:gun_distant",
+   "src": 18.65,
+   "len": 2.0,
+   "lowpass": 3000,
+   "pan": -0.25
   },
   {
    "shot": "s17",
    "at": "@Four",
-   "role": "pop",
-   "note": "4"
+   "role": "hit",
+   "note": "4: deep thud",
+   "file": "ov:sub_thunder",
+   "len": 1.2
   },
   {
    "shot": "s19",
    "at": "@eighteen",
    "role": "boom",
-   "note": "18 in"
+   "note": "18-inch gun (film)",
+   "file": "ov:gun_big",
+   "pan": 0.1
   },
   {
    "shot": "s20",
    "at": "@seven",
-   "role": "tick",
-   "note": "7 escorts"
+   "role": "pop",
+   "note": "7 escorts",
+   "file": "pop_b__844f57e0.wav",
+   "pan": 0.2
   },
   {
    "shot": "s22",
    "at": "@five-0.1",
-   "role": "explosion",
-   "note": "5-inch guns fire"
+   "role": "impact",
+   "note": "5-inch guns fire (film)",
+   "file": "ov:gun_small",
+   "pan": -0.2
+  },
+  {
+   "shot": "s23",
+   "at": 0.23,
+   "role": "tick",
+   "note": "Yamato drawn in: pen",
+   "file": "ov:pen",
+   "src": 1.5,
+   "len": 0.8,
+   "pan": 0.2
   },
   {
    "shot": "s23",
    "at": "@three",
    "role": "hit",
-   "note": "3x HER LENGTH lands"
+   "note": "~3x lands",
+   "file": "boom_b__240e5b47.wav",
+   "pan": 0.25
+  },
+  {
+   "shot": "s24",
+   "at": "@practised",
+   "role": "tick",
+   "note": "PEACETIME LAWYER: typewriter",
+   "file": "ov:typewriter",
+   "len": 1.0,
+   "pan": -0.2
   },
   {
    "shot": "s26",
    "at": "@survival",
-   "role": "hit",
-   "note": "survival could not be expected"
+   "role": "riser",
+   "note": "build into \"survival could not be expected\"",
+   "file": "riser_b__dbd5c65b.wav",
+   "lead": true
+  },
+  {
+   "shot": "s28",
+   "at": 0.3,
+   "role": "whoosh",
+   "note": "charges out of the smoke: pass-by",
+   "file": "whoosh_b__8d9712d2.wav",
+   "pan": 0.3
   },
   {
    "shot": "s29",
    "at": "@two",
-   "role": "tick",
-   "note": "2 mi"
+   "role": "pop",
+   "note": "2 mi",
+   "file": "pop_b__844f57e0.wav",
+   "pan": -0.2
   },
   {
    "shot": "s30",
-   "at": 0.3,
+   "at": 0.5,
+   "role": "whoosh",
+   "note": "torpedo launched: compressed air",
+   "file": "ov:airblast",
+   "src": 0.02,
+   "len": 1.0,
+   "pan": 0.25
+  },
+  {
+   "shot": "s30",
+   "at": 1.2,
    "role": "impact",
-   "note": "torpedo leaves the launcher (film)"
+   "note": "torpedo hits the water",
+   "file": "splash_b__3ba7bd2a.wav",
+   "pan": 0.3
   },
   {
    "shot": "s31",
-   "at": 0.0,
-   "role": "whoosh",
-   "note": "tracks run"
+   "at": 2.4,
+   "role": "riser",
+   "note": "incoming shell whistle into the straddle",
+   "file": "ov:whistle",
+   "src": 0.3,
+   "len": 1.3,
+   "lead": true,
+   "pan": -0.3
   },
   {
    "shot": "s32",
    "at": 0.1,
    "role": "explosion",
    "note": "shells straddle (real photo)"
+  },
+  {
+   "shot": "s32",
+   "at": 0.45,
+   "role": "impact",
+   "note": "shell splash",
+   "file": "splash_c__abc500c8.wav",
+   "pan": 0.3
   }
  ]
 }

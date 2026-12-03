@@ -40,7 +40,7 @@ for k in KEYS:
         B, s, a, b = LOCAL[(k, c["shot"])]
         ev = bc.Ctx(B, s, a, b).t(c["at"]) + float(c.get("offset_after", 0.0))
         q = dict(shot=f"{k}:{c['shot']}", at=round(round((ev - a) * FPS) / FPS, 4), role=c["role"], note=c["note"])
-        for f in ("file", "src", "len", "tail", "lead"):
+        for f in ("file", "src", "len", "tail", "lead", "gain", "pan", "lowpass", "fade", "ring"):
             if f in c: q[f] = c[f]
         if "end_shot" in c: q["end_shot"] = f"{k}:{c['end_shot']}"
         CUES.append(q)
@@ -49,7 +49,7 @@ for k in KEYS:
 # a pop within 0.35 s of a hit / impact / boom / explosion is dropped (it stacked on the big beat).
 TRIM = {"hit": -3.0, "boom": -2.0, "impact": -3.0, "explosion": -4.5}
 for c in CUES:
-    if c["role"] in TRIM: c["gain"] = TRIM[c["role"]]
+    if c["role"] in TRIM: c["gain"] = min(TRIM[c["role"]], c.get("gain", 0.0))
     if c["role"] == "explosion": c["lowpass"] = 6000
 _big = [ST[c["shot"]][0] + c["at"] for c in CUES if c["role"] in TRIM]
 _n = len(CUES)
@@ -60,7 +60,7 @@ out, nw = [], 0
 for c in CUES:
     if c["role"] == "whoosh":
         k = c["shot"].split(":")[0]; first = CHJ[k]["shots"][0]["id"]
-        if nw >= WHOOSH_MAX or not any(x["id"] == c["shot"].split(":")[1] for x in CHJ[k]["shots"][:3]):
+        if nw >= WHOOSH_MAX or (not c.get("file") and not any(x["id"] == c["shot"].split(":")[1] for x in CHJ[k]["shots"][:3])):   # r22: a designed whoosh (own recording: pass-by, air launch) is kept
             LOG.append((k, c["shot"], "whoosh", "dropped (whoosh only on the big chapter-opening map moves)")); continue
         nw += 1
     out.append(c)
@@ -113,30 +113,20 @@ for k in KEYS:
 #    reveals; 4) a 6 kHz cut (-3 dB) on the SFX stems after rendering.
 OV = os.path.join(ROOT, "assets", "sfx", "openverse")
 PAGE = os.path.join(OV, "page_turn.wav"); SUB = os.path.join(OV, "sub_thunder.wav")
-CUTW = 0.35                                          # a cut already has a sound if a cue event lands within -0.1 .. +CUTW s of it
-ev_t = [ST[c["shot"]][0] + c["at"] for c in CUES]
-side = 1; nwh = 0; WH = [("whoosh_a__689b1489.wav", 0.47), ("whoosh_b__8d9712d2.wav", 0.30)]
-for n, (sid, a, b) in enumerate(SHOTS[1:], 1):
-    if any(a - 0.1 <= t <= a + CUTW for t in ev_t): continue
-    k, x = sid.split(":"); s = next(q for q in CHJ[k]["shots"] if q["id"] == x)
-    clip = ((s.get("clip") or {}).get("file") or ""); seg = SEGF.get(clip); tpl = s.get("template")
-    side = -side; prev, pa, pb_ = SHOTS[n - 1]
-    if clip.startswith(("l_", "p_")) or tpl in ("three_scene",):
-        wf, ws = WH[nwh % 2]; nwh += 1     # start 0.3 s before the whoosh's peak, so its body crosses the cut
-        CUES.append(dict(shot=prev, at=round(a - 0.08 - pa, 4), role="whoosh", file=wf, src=ws, len=0.8, gain=-6.0, pan=0.3 * side, note=f"r21 cut whoosh into {x}"))
-    elif tpl == "doc_quote" or "doc" in clip:
-        CUES.append(dict(shot=sid, at=0.15, role="tick", file=PAGE, src=0.095, len=1.2, pan=0.35 * side, note=f"r21 page turn into {x}"))
-    else:
-        CUES.append(dict(shot=sid, at=0.03, role="tick", gain=-2.0, pan=0.35 * side, note=f"r21 tick into {x}"))
+# r22 (owner 2026-12-03: "you just added sounds ... one sound used every time, annoying"): no automatic sound on every cut and no
+# automatic sub layer any more. Every cue is designed in build/sfx_c01.json for what its shot shows, from the Epidemic kit and the
+# credited Openverse recordings ("file": "ov:<name>" -> assets/sfx/openverse/<name>.wav, see assets/sfx/OPENVERSE_SFX.md);
+# no recording plays more than MAX_USES times. Cuts without a cue are carried by the bed change.
+MAX_USES = 3
+for c in CUES:
+    if str(c.get("file", "")).startswith("ov:"): c["file"] = os.path.join(OV, c["file"][3:] + ".wav")
+from collections import Counter
+_u = Counter(os.path.basename(c.get("file") or L.KINDS[c["role"]][0][0]) for c in CUES)
+_over = {f: n for f, n in _u.items() if n > MAX_USES}
+if _over: sys.exit(f"recordings used more than {MAX_USES} times: {_over}")
 for c in CUES:                                       # reveals and hits: pan toward their text (most big numbers sit right of centre)
     if c["role"] in ("hit", "pop") and "pan" not in c: c["pan"] = 0.15
     if c["role"] in ("boom", "explosion", "impact") and "pan" not in c: c["pan"] = -0.12
-booms = [ST[c["shot"]][0] + c["at"] for c in CUES if c["role"] == "boom"]
-for c in [c for c in CUES if c["role"] == "hit"]:
-    t = ST[c["shot"]][0] + c["at"]
-    if any(abs(t - u) < 0.55 for u in booms): continue
-    CUES.append(dict(shot=c["shot"], at=c["at"], role="boom", file=SUB, src=0.0, len=1.6, lowpass=140, gain=-2.0, note="r21 sub under " + c["note"]))
-    booms.append(t)
 CUES.sort(key=lambda c: ST[c["shot"]][0] + c["at"])
 last, keep = {}, []
 for c in CUES:
