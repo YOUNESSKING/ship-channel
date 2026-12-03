@@ -5,7 +5,8 @@ Colour: NASA GIBS WMTS, layer BlueMarble_ShadedRelief_Bathymetry (Blue Marble Ne
 public domain), EPSG:4326, level 7 = 2.25 deg tiles of 512 px (~490 m/px).
 Height: AWS Terrain Tiles (terrarium PNG, open data: Mapzen / SRTM / GMTED / ETOPO1 bathymetry), Web-Mercator tiles resampled to the
 same equirectangular box. Output: <out>/sat.jpg, <out>/height.png (16-bit grey, metres +11000 so the deepest trench is > 0),
-<out>/meta.json (bounds, size, height range). Tiles are cached in <out>/cache.
+<out>/height_f32.bin (float32 metres, half the height grid, for map3d.js), <out>/meta.json (bounds, size, height range, grid).
+Generated media: git-ignored; re-run this script to rebuild them. Tiles are cached in <out>/cache.
 
 usage: python3 sat3d_fetch.py OUTDIR lon0 lat0 lon1 lat1 [--hz 8]
 """
@@ -57,8 +58,10 @@ def main():
             tx = int(fx[i]); px = min(255, int((fx[i] - tx) * 256))
             hgt[j, i] = tile(tx, ty)[py, px]
     enc = np.clip(hgt + 11000, 0, 65535).astype(np.uint16)
-    Image.fromarray(enc, mode='I;16').save(os.path.join(out, 'height.png'))
-    json.dump(dict(bounds=[lon0, lat0, lon1, lat1], sat=[W, H], height=[hw, hh], hmin=float(hgt.min()), hmax=float(hgt.max()), offset=11000,
+    Image.fromarray(enc).save(os.path.join(out, 'height.png'))
+    g = np.asarray(Image.fromarray(hgt.astype(np.float32), mode='F').resize((hw // 2, hh // 2), Image.BILINEAR)).astype('<f4')
+    g.tofile(os.path.join(out, 'height_f32.bin'))                        # the mesh grid the browser reads (map3d.js)
+    json.dump(dict(bounds=[lon0, lat0, lon1, lat1], sat=[W, H], height=[hw, hh], hmin=float(hgt.min()), hmax=float(hgt.max()), offset=11000, grid=[hw // 2, hh // 2],
                    credits=['Blue Marble Next Generation w/ topography & bathymetry: NASA Earth Observatory (public domain), via NASA GIBS',
                             'Elevation & bathymetry: AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data']),
               open(os.path.join(out, 'meta.json'), 'w'), indent=1)
