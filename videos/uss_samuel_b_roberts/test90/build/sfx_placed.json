@@ -902,17 +902,6 @@
  ],
  "beds": [
   {
-   "role": "waves",
-   "file": "waves_a__3d49f79f.wav",
-   "start": 0.0,
-   "end": 3.59,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s01",
-   "end_shot": "c01:s01",
-   "note": "water under today's bay pictures"
-  },
-  {
    "role": "drone",
    "file": "drone_a__244a55e9.wav",
    "start": 3.59,
@@ -946,17 +935,6 @@
    "note": "projector loop under archive film"
   },
   {
-   "role": "waves",
-   "file": "waves_a__3d49f79f.wav",
-   "start": 26.49,
-   "end": 29.06,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s08",
-   "end_shot": "c01:s08",
-   "note": "water under today's bay pictures"
-  },
-  {
    "role": "drone",
    "file": "drone_a__244a55e9.wav",
    "start": 29.06,
@@ -966,17 +944,6 @@
    "shot": "c01:s09",
    "end_shot": "c01:s09",
    "note": "low tension drone (gauges)"
-  },
-  {
-   "role": "waves",
-   "file": "waves_a__3d49f79f.wav",
-   "start": 34.84,
-   "end": 38.22,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s10",
-   "end_shot": "c01:s10",
-   "note": "water under today's bay pictures"
   },
   {
    "role": "drone",
@@ -990,17 +957,6 @@
    "note": "low tension drone (gauges)"
   },
   {
-   "role": "waves",
-   "file": "waves_a__3d49f79f.wav",
-   "start": 44.2,
-   "end": 45.78,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s13",
-   "end_shot": "c01:s13",
-   "note": "water under today's bay pictures"
-  },
-  {
    "role": "underwater",
    "file": "underwater_a__127d88ce.wav",
    "start": 45.78,
@@ -1010,17 +966,6 @@
    "shot": "c01:s14",
    "end_shot": "c01:s14",
    "note": "underwater bed (depth of the wreck)"
-  },
-  {
-   "role": "waves",
-   "file": "waves_a__3d49f79f.wav",
-   "start": 47.72,
-   "end": 71.34,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s15",
-   "end_shot": "c01:s21",
-   "note": "water under today's bay pictures"
   },
   {
    "role": "projector",
@@ -1067,17 +1012,6 @@
    "note": "low tension drone (gauges)"
   },
   {
-   "role": "waves",
-   "file": "waves_a__3d49f79f.wav",
-   "start": 89.98,
-   "end": 100.16,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s27",
-   "end_shot": "c01:s29",
-   "note": "water under today's bay pictures"
-  },
-  {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
    "start": 100.16,
@@ -1087,17 +1021,6 @@
    "shot": "c01:s30",
    "end_shot": "c01:s30",
    "note": "projector loop under archive film"
-  },
-  {
-   "role": "waves",
-   "file": "waves_a__3d49f79f.wav",
-   "start": 101.64,
-   "end": 106.194,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s31",
-   "end_shot": "c01:s32",
-   "note": "water under today's bay pictures"
   }
  ],
  "shots": [

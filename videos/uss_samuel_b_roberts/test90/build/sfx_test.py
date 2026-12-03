@@ -90,8 +90,9 @@ def bed_of(k, s):
     seg = SEGF.get(clip); tpl = s.get("template")
     if tpl == "anim_gauge" or clip.startswith(UNDER): return "underwater"
     if seg and seg["kind"] == "film": return "underwater" if str(seg.get("reel", "")).startswith("noaa_") else "projector"
-    if tpl == "three_scene" or clip.startswith("p_") or clip in ("l_horizon.mp4",): return "waves"
-    if seg and seg["kind"] == "photo" and not any(w in clip for w in ("doc", "copeland")): return "waves"
+    # owner 2026-12-03 ("remove the sound of the water, it is annoying"): no waves bed; maps, sea photos and the horizon get no bed
+    if tpl == "three_scene" or clip.startswith("p_") or clip in ("l_horizon.mp4",): return None
+    if seg and seg["kind"] == "photo" and not any(w in clip for w in ("doc", "copeland")): return None
     return "drone"
 SRC = {"projector": 0.0, "waves": 0.0, "drone": 0.0, "underwater": 0.0}
 for k in KEYS:
