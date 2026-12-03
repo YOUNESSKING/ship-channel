@@ -1,15 +1,15 @@
 {
- "duration": 87.153,
+ "duration": 89.998,
  "fps": 30,
  "chapters": [
   {
    "key": "c01",
    "title": "Test 90",
    "start": 0.0,
-   "voice_end": 86.153,
-   "words": 210,
-   "end": 87.153,
-   "duration": 87.153
+   "voice_end": 88.998,
+   "words": 218,
+   "end": 89.998,
+   "duration": 89.998
   }
  ]
 }

@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 87.153,
+ "duration": 89.998,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -152,7 +152,7 @@
   },
   {
    "id": "s07",
-   "start": "t25.19",
+   "start": "t25.23",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -164,7 +164,7 @@
   },
   {
    "id": "s08",
-   "start": "t27.86",
+   "start": "t28.48",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -176,38 +176,38 @@
   },
   {
    "id": "s09",
-   "start": "t32.03",
+   "start": "t32.65",
    "sfx": false,
    "template": "text_card",
    "variant": "line",
    "card": true,
    "card_bg": true,
    "clip": {
-    "file": "n_torp_gone.mp4",
+    "file": "n_chokai.mp4",
     "push": null
    },
    "params": {
     "kicker": "THE TORPEDO HIT ON CHOKAI",
     "text": "DISPUTED",
-    "at": "@back",
+    "at": "@don't",
     "kicker_at": 0.15
    }
   },
   {
    "id": "s10",
-   "start": "t34.65",
+   "start": "t35.27",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_de_side.mp4",
+    "file": "n_roberts.mp4",
     "push": null
    },
    "params": {}
   },
   {
    "id": "s11",
-   "start": "t38.03",
+   "start": "t38.64",
    "sfx": false,
    "template": "map_clip",
    "variant": "baked",
@@ -219,7 +219,7 @@
   },
   {
    "id": "s12",
-   "start": "t40.77",
+   "start": "t41.39",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -231,7 +231,7 @@
   },
   {
    "id": "s13",
-   "start": "t43.39",
+   "start": "t44.01",
    "sfx": false,
    "template": "lower_third",
    "variant": "kicker_line",
@@ -248,12 +248,12 @@
   },
   {
    "id": "s14",
-   "start": "t47.15",
+   "start": "t47.77",
    "sfx": false,
    "template": "lower_third",
    "variant": "kicker_line",
    "clip": {
-    "file": "m_c02_samar.mp4",
+    "file": "m_c02_contact.mp4",
     "push": null
    },
    "params": {
@@ -264,32 +264,7 @@
   },
   {
    "id": "s15",
-   "start": "t49.37",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "f_c02_s11.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "U.S. NAVY FILM · USS KITKUN BAY (TAFFY 3), MAY 1944"
-  },
-  {
-   "id": "s16",
-   "start": "t51.21",
-   "sfx": false,
-   "template": "map_clip",
-   "variant": "baked",
-   "clip": {
-    "file": "m_c02_contact.mp4",
-    "push": null
-   },
-   "params": {}
-  },
-  {
-   "id": "s17",
-   "start": "t53.45",
+   "start": "t51.83",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -304,8 +279,8 @@
    }
   },
   {
-   "id": "s18",
-   "start": "t56.63",
+   "id": "s16",
+   "start": "t57.25",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -316,8 +291,8 @@
    "params": {}
   },
   {
-   "id": "s19",
-   "start": "t60.31",
+   "id": "s17",
+   "start": "t60.93",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -333,13 +308,13 @@
    }
   },
   {
-   "id": "s20",
-   "start": "t63.12",
+   "id": "s18",
+   "start": "t63.74",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
    "clip": {
-    "file": "n_roberts.mp4",
+    "file": "n_roberts_boston.mp4",
     "push": null
    },
    "params": {
@@ -349,13 +324,13 @@
    }
   },
   {
-   "id": "s21",
-   "start": "t65.70",
+   "id": "s19",
+   "start": "t66.32",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
    "clip": {
-    "file": "n_roberts_boston.mp4",
+    "file": "n_de_side.mp4",
     "push": null
    },
    "params": {
@@ -365,8 +340,8 @@
    }
   },
   {
-   "id": "s22",
-   "start": "t67.65",
+   "id": "s20",
+   "start": "t68.27",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -377,8 +352,8 @@
    "params": {}
   },
   {
-   "id": "s23",
-   "start": "t69.55",
+   "id": "s21",
+   "start": "t70.17",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -389,8 +364,8 @@
    "params": {}
   },
   {
-   "id": "s24",
-   "start": "t72.84",
+   "id": "s22",
+   "start": "t73.46",
    "sfx": false,
    "template": "doc_quote",
    "variant": "page",
@@ -425,8 +400,8 @@
    }
   },
   {
-   "id": "s25",
-   "start": "t78.13",
+   "id": "s23",
+   "start": "t78.74",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -438,20 +413,38 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
   },
   {
-   "id": "s26",
-   "start": "t80.67",
+   "id": "s24",
+   "start": "t81.29",
    "sfx": false,
-   "template": "map_clip",
-   "variant": "baked",
+   "template": "number_clip",
+   "variant": "right",
    "clip": {
     "file": "m_c04_run.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "CLOSES TO",
+    "number": "2",
+    "number_at": "@two",
+    "unit": "mi",
+    "size": 90
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t84.91",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_torp_end.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s27",
-   "start": "t83.74",
+   "id": "s26",
+   "start": "t87.50",
    "sfx": false,
    "template": "map_tracks",
    "variant": "draw",
@@ -478,24 +471,13 @@
       192
      ]
     ],
-    "at": "@fires-0.1",
-    "dur": 0.8,
-    "stagger": 0.2,
+    "at": 0.15,
+    "dur": 1.0,
+    "stagger": 0.25,
     "stamp": "3 TORPEDOES",
-    "stamp_at": "@fires"
+    "stamp_at": 0.1,
+    "stamp_top": 40
    }
-  },
-  {
-   "id": "s28",
-   "start": "t84.82",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_torp_end.mp4",
-    "push": null
-   },
-   "params": {}
   }
  ]
 }
