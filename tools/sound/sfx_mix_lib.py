@@ -138,7 +138,7 @@ def md5(p):
 
 
 def load(f):
-    p = os.path.join(D, f)
+    p = os.path.join(D, f)   # an absolute path (a per-cue / per-bed "file" from another credited library, e.g. assets/sfx/openverse) is used as is
     if not os.path.exists(p):
         raise SystemExit(f"missing Epidemic SFX {f}: re-download it (assets/sfx/EPIDEMIC_SFX.md lists the IDs)")
     a, sr = sf.read(p, dtype="float32", always_2d=True)
@@ -244,6 +244,8 @@ def render(cues, shots, total, out, beds=(), beds_out=None, check=True, seed=7, 
         gain = min(0.0, float(c.get("gain", 0.0)))   # SFX_FIX_v6: per-cue trims only go down
         seg *= 10 ** ((lev + gain) / 20)
         if kind in ROLE_EQ or c.get("lowpass"): seg = filter_cue(seg, kind, c)
+        pan = float(c.get("pan", 0.0))           # r21 (earshot: "nearly mono"): a balance pan that only turns one side DOWN (never up)
+        if pan: seg[:, 0] *= min(1.0, 1.0 - pan); seg[:, 1] *= min(1.0, 1.0 + pan)
         aud = np.nonzero(np.abs(seg).max(axis=1) > 10 ** (AUDIBLE_DB / 20))[0]
         aud_end = start + ((aud[-1] + 1) / SR if len(aud) else 0.0)
         punch = bool(punch_out) and c.get("punch", kind in PUNCH_ROLES)
@@ -256,7 +258,7 @@ def render(cues, shots, total, out, beds=(), beds_out=None, check=True, seed=7, 
                        "event_shot": ev_shot[0], "cut": round(cut, 3), "at_cut": bool(at_cut), "transition": bool(trans), "level_db": round(lev, 1), "gain_db": gain, "lowpass": c.get("lowpass"),
                        "eq": ROLE_EQ.get(kind), "gap_carry": c.get("gap_carry"), "cut_fade": c.get("cut_fade"), "sync": stype, "punch": punch,
                        "measured": round(meas, 3), "offset_frames": round((meas - event) * FPS, 2),
-                       "note": c.get("note", "")})
+                       "pan": c.get("pan", 0.0), "note": c.get("note", "")})
     pk = np.abs(buf + pbuf).max()
     if pk > 0.89:
         raise SystemExit(f"SFX stem peaks at {20*np.log10(pk):.1f} dBFS: too many stacked cues (> -1 dBFS); thin them out")

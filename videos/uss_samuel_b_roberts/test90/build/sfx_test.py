@@ -81,14 +81,17 @@ for c in CUES:
 CUES = keep
 
 TODAY = re.compile(r"^(p|b)_c0\d_s\d+\.mp4$")
+UNDER = ("l_depth", "l_sonar")                    # r21: the deep-sea drawings get the underwater bed
 def bed_of(k, s):
-    """USS Nevada: projector under archive film; underwater under the c08 depth gauges; drone under other gauges/option lists."""
+    """r21 (earshot r20: beds only under film, silent gaps between): a bed under EVERY shot. Film -> projector (NOAA -> underwater);
+    deep-sea drawings -> underwater; maps, sea photos, the horizon -> waves; boards, cards, documents, gauges -> drone."""
     clip = ((s.get("clip") or {}).get("file") or "")
     seg = SEGF.get(clip); tpl = s.get("template")
-    if tpl == "anim_gauge": return "underwater"   # SBR: every gauge is a depth/pressure gauge
-    if tpl == "anim_options": return "drone"
-    if seg and seg["kind"] == "film": return "underwater" if str(seg.get("reel", "")).startswith("noaa_") else "projector"   # SBR: NOAA deep-sea video gets the underwater bed   # Ranger: modern Navy video gets water, not a projector
-    return None
+    if tpl == "anim_gauge" or clip.startswith(UNDER): return "underwater"
+    if seg and seg["kind"] == "film": return "underwater" if str(seg.get("reel", "")).startswith("noaa_") else "projector"
+    if tpl == "three_scene" or clip.startswith("p_") or clip in ("l_horizon.mp4",): return "waves"
+    if seg and seg["kind"] == "photo" and not any(w in clip for w in ("doc", "copeland")): return "waves"
+    return "drone"
 SRC = {"projector": 0.0, "waves": 0.0, "drone": 0.0, "underwater": 0.0}
 for k in KEYS:
     run = None
@@ -103,9 +106,55 @@ for k in KEYS:
                                                                "drone": "low tension drone (gauges)", "underwater": "underwater bed (depth of the wreck)"}[bd], fade=0.15 if bd == "projector" else 0.4, src=SRC[bd])
     if run: BEDS.append(run)
 
+# ---- r21 sound (earshot r20: 44 % of cuts had a sound onset, near-mono, thin sub, harsh 4-8 kHz). Inside the locked roles and levels:
+# 1) a transition on every silent cut: a whoosh ON the cut into a graphic (the lib's whoosh-on-the-cut exception, -6 dB trim),
+#    a page turn (tick role) into a document / card, a film tick into film; 2) a balance pan on every cue (cut sounds alternate
+#    sides, reveals follow their text); 3) a sub layer (boom role, real underwater thunder lowpassed at 140 Hz) under the big
+#    reveals; 4) a 6 kHz cut (-3 dB) on the SFX stems after rendering.
+OV = os.path.join(ROOT, "assets", "sfx", "openverse")
+PAGE = os.path.join(OV, "page_turn.wav"); SUB = os.path.join(OV, "sub_thunder.wav")
+CUTW = 0.35                                          # a cut already has a sound if a cue event lands within -0.1 .. +CUTW s of it
+ev_t = [ST[c["shot"]][0] + c["at"] for c in CUES]
+side = 1; nwh = 0; WH = [("whoosh_a__689b1489.wav", 0.47), ("whoosh_b__8d9712d2.wav", 0.30)]
+for n, (sid, a, b) in enumerate(SHOTS[1:], 1):
+    if any(a - 0.1 <= t <= a + CUTW for t in ev_t): continue
+    k, x = sid.split(":"); s = next(q for q in CHJ[k]["shots"] if q["id"] == x)
+    clip = ((s.get("clip") or {}).get("file") or ""); seg = SEGF.get(clip); tpl = s.get("template")
+    side = -side; prev, pa, pb_ = SHOTS[n - 1]
+    if clip.startswith(("l_", "p_")) or tpl in ("three_scene",):
+        wf, ws = WH[nwh % 2]; nwh += 1     # start 0.3 s before the whoosh's peak, so its body crosses the cut
+        CUES.append(dict(shot=prev, at=round(a - 0.08 - pa, 4), role="whoosh", file=wf, src=ws, len=0.8, gain=-6.0, pan=0.3 * side, note=f"r21 cut whoosh into {x}"))
+    elif tpl == "doc_quote" or "doc" in clip:
+        CUES.append(dict(shot=sid, at=0.15, role="tick", file=PAGE, src=0.095, len=1.2, pan=0.35 * side, note=f"r21 page turn into {x}"))
+    else:
+        CUES.append(dict(shot=sid, at=0.03, role="tick", gain=-2.0, pan=0.35 * side, note=f"r21 tick into {x}"))
+for c in CUES:                                       # reveals and hits: pan toward their text (most big numbers sit right of centre)
+    if c["role"] in ("hit", "pop") and "pan" not in c: c["pan"] = 0.15
+    if c["role"] in ("boom", "explosion", "impact") and "pan" not in c: c["pan"] = -0.12
+booms = [ST[c["shot"]][0] + c["at"] for c in CUES if c["role"] == "boom"]
+for c in [c for c in CUES if c["role"] == "hit"]:
+    t = ST[c["shot"]][0] + c["at"]
+    if any(abs(t - u) < 0.55 for u in booms): continue
+    CUES.append(dict(shot=c["shot"], at=c["at"], role="boom", file=SUB, src=0.0, len=1.6, lowpass=140, gain=-2.0, note="r21 sub under " + c["note"]))
+    booms.append(t)
+CUES.sort(key=lambda c: ST[c["shot"]][0] + c["at"])
+last, keep = {}, []
+for c in CUES:
+    t = ST[c["shot"]][0] + c["at"]; gap = L.KINDS[c["role"]][2]
+    if t - last.get(c["role"], -99) < gap: LOG.append(("c01", c["shot"], c["role"], f"r21 dropped: {gap} s min gap ({c['note']})")); continue
+    last[c["role"]] = t; keep.append(c)
+CUES = keep
+
+def tame(path, f0=6000.0, g=-3.0, q=0.9):
+    from scipy.signal import lfilter
+    import soundfile as sf
+    x, sr = sf.read(path, dtype="float32", always_2d=True); b, a = L._biquad("peak", f0, sr=sr, gain_db=g, q=q)
+    sf.write(path, lfilter(b, a, x, axis=0).astype("float32"), sr, subtype="FLOAT")
+
 if __name__ == "__main__":
     A = os.path.join(FULL, "audio"); os.makedirs(A, exist_ok=True)
     placed, pb = L.render(CUES, SHOTS, TOTAL, os.path.join(A, "sfx.wav"), BEDS, os.path.join(A, "beds.wav"), punch_out=os.path.join(A, "punch.wav"))
+    for st_ in ("sfx.wav", "punch.wav", "beds.wav"): tame(os.path.join(A, st_))
     json.dump({"cues": placed, "beds": pb, "shots": SHOTS, "total": TOTAL}, open(os.path.join(HERE, "sfx_placed.json"), "w"), indent=1, ensure_ascii=False)
     bad = [p for p in placed if abs(p["offset_frames"]) > 3]
     R = ["# SFX placed (generated by build/sfx_full.py)", "",

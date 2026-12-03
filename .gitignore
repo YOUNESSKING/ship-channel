@@ -127,3 +127,5 @@ assets/maps3d/*/cache/
 assets/maps3d/*/*.jpg
 assets/maps3d/*/*.png
 assets/maps3d/*/*.bin
+# Openverse SFX (CC0 / CC BY): media not committed; sources + licences in assets/sfx/OPENVERSE_SFX.md
+assets/sfx/openverse/
