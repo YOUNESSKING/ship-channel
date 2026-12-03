@@ -97,15 +97,29 @@
    "id": "s02",
    "start": "t3.59",
    "sfx": false,
-   "template": "hull_break",
-   "variant": "split",
-   "tag": "ANIMATION",
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "ANIMATION · RECONSTRUCTION FROM THE 1944 CLASS PLAN",
    "params": {
-    "bg": "abyss",
-    "image": "../assets/de_lineart.png",
-    "split": 0.3,
-    "at": "@broken",
-    "text": "BROKEN IN TWO"
+    "scene": "wreck",
+    "pins": [
+     {
+      "text": "<span style=\"font-size:72px;font-weight:700\">BROKEN IN TWO</span>"
+     }
+    ],
+    "opts": {
+     "mode": "break",
+     "split_at": "@broken",
+     "pins": [
+      {
+       "at": "@broken",
+       "fixed": [
+        70,
+        90
+       ]
+      }
+     ]
+    }
    }
   },
   {
@@ -323,32 +337,191 @@
    "id": "s15",
    "start": "t45.78",
    "sfx": false,
-   "template": "hull_break",
-   "variant": "split",
+   "template": "three_scene",
+   "variant": "scene",
    "tag": "ANIMATION",
    "params": {
-    "bg": "abyss",
-    "image": "../assets/de_lineart.png",
-    "split": 0.3,
-    "at": 0.05,
-    "text": "FOUR MILES DOWN",
-    "text_at": "@down-0.2"
+    "scene": "wreck",
+    "pins": [
+     {
+      "text": "0 FT",
+      "cls": "depth"
+     },
+     {
+      "text": "<span style=\"font-size:56px;font-weight:700;color:#D9572B\">FOUR MILES DOWN</span>"
+     }
+    ],
+    "opts": {
+     "mode": "descent",
+     "pins": [
+      {
+       "at": 0,
+       "fixed": [
+        470,
+        290
+       ],
+       "counter": {
+        "to": 22621,
+        "t0": 0,
+        "dur": 1.7,
+        "suffix": " FT"
+       }
+      },
+      {
+       "at": "@down-0.2",
+       "fixed": [
+        395,
+        380
+       ]
+      }
+     ]
+    }
    }
   },
   {
    "id": "s16",
    "start": "t47.72",
    "sfx": false,
-   "template": "lower_third",
-   "variant": "kicker_line",
-   "clip": {
-    "file": "m_c02_contact.mp4",
-    "push": null
-   },
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.",
    "params": {
-    "kicker": "DAWN · OFF SAMAR",
-    "text": "THE PHILIPPINES",
-    "at": "@Samar"
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "<div class=\"jo gold\">DAWN · 25 OCT 1944</div><div style=\"font-size:54px;font-weight:700\">OFF SAMAR</div>",
+      "cls": "big"
+     },
+     {
+      "text": "SAMAR",
+      "cls": "c"
+     },
+     {
+      "text": "<i></i>TAFFY 3 · 6 SMALL CARRIERS"
+     }
+    ],
+    "opts": {
+     "map": "philippine_sea",
+     "exag": 1.6,
+     "sea": 0.62,
+     "exposure": 0.9,
+     "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
+     "sun": {
+      "az": 95,
+      "el": 9
+     },
+     "fog": [
+      11118490,
+      0.0009
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "lon": 125.2,
+       "lat": 11.2,
+       "alt": 60,
+       "look": [
+        126.05,
+        11.72
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.8,
+       "lon": 125.55,
+       "lat": 11.42,
+       "alt": 30,
+       "look": [
+        126.05,
+        11.72
+       ],
+       "fov": 34
+      }
+     ],
+     "ships": [
+      {
+       "lon": 126.085,
+       "lat": 11.72,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 30,
+       "at": 0
+      },
+      {
+       "lon": 126.0675,
+       "lat": 11.746,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 31,
+       "at": 0
+      },
+      {
+       "lon": 126.0325,
+       "lat": 11.746,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 32,
+       "at": 0
+      },
+      {
+       "lon": 126.015,
+       "lat": 11.72,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 33,
+       "at": 0
+      },
+      {
+       "lon": 126.0325,
+       "lat": 11.694,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 34,
+       "at": 0
+      },
+      {
+       "lon": 126.0675,
+       "lat": 11.694,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 35,
+       "at": 0
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        70,
+        520
+       ],
+       "at": 0.1
+      },
+      {
+       "lon": 125.1,
+       "lat": 11.9,
+       "y": 3,
+       "at": 0.3
+      },
+      {
+       "lon": 126.05,
+       "lat": 11.76,
+       "y": 1.5,
+       "at": "@carriers"
+      }
+     ]
+    }
    }
   },
   {
@@ -367,15 +540,41 @@
    "id": "s18",
    "start": "t52.59",
    "sfx": false,
-   "template": "horizon_ships",
-   "variant": "rise",
+   "template": "three_scene",
+   "variant": "scene",
    "tag": "ANIMATION",
    "params": {
-    "n": 4,
-    "at": 0.3,
-    "stagger": 0.85,
-    "kicker": "JAPANESE BATTLESHIPS",
-    "number_at": "@Four"
+    "scene": "horizon",
+    "pins": [
+     {
+      "text": "1"
+     },
+     {
+      "text": "2"
+     },
+     {
+      "text": "3"
+     },
+     {
+      "text": "4"
+     },
+     {
+      "text": "<div class=\"jo gold\">JAPANESE BATTLESHIPS</div><div style=\"font-size:130px;font-weight:700;line-height:1\">4</div>"
+     }
+    ],
+    "opts": {
+     "n": 4,
+     "at": 0.3,
+     "stagger": 0.85,
+     "number_at": "@Four",
+     "pins": [
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    }
    }
   },
   {
@@ -411,262 +610,278 @@
    "id": "s21",
    "start": "t65.28",
    "sfx": false,
-   "template": "map_tracks",
-   "variant": "draw",
-   "clip": {
-    "file": "m_c02_taffy.mp4",
-    "push": null
-   },
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.",
    "params": {
-    "from": [
-     600,
-     30
-    ],
-    "to": [
-     [
-      628,
-      205
-     ]
-    ],
-    "at": 0.05,
-    "dur": 0.9,
-    "color": "#D9572B",
-    "dot_color": "#D9572B",
-    "stamp": "7 ESCORTS",
-    "stamp_at": "@seven",
-    "stamp_top": 40,
-    "label": {
-     "text": "JAPANESE FLEET",
-     "x": 640,
-     "y": 120,
-     "at": 0.3
-    },
-    "sets": [
+    "scene": "map_flight",
+    "pins": [
      {
-      "from": [
-       584,
-       60
-      ],
-      "to": [
-       [
-        584,
-        60
-       ]
-      ],
-      "at": "0.05",
-      "dur": 0.05,
-      "color": "#D9572B",
-      "dot_color": "#D9572B"
+      "text": "<span style=\"font-size:64px;font-weight:700\">7 ESCORTS</span>"
      },
      {
-      "from": [
-       592,
-       88
-      ],
-      "to": [
-       [
-        592,
-        88
-       ]
-      ],
-      "at": "0.13",
-      "dur": 0.05,
-      "color": "#D9572B",
-      "dot_color": "#D9572B"
+      "text": "<i></i>JAPANESE FLEET"
      },
      {
-      "from": [
-       600,
-       116
-      ],
-      "to": [
-       [
-        600,
-        116
-       ]
-      ],
-      "at": "0.21",
-      "dur": 0.05,
-      "color": "#D9572B",
-      "dot_color": "#D9572B"
-     },
-     {
-      "from": [
-       608,
-       144
-      ],
-      "to": [
-       [
-        608,
-        144
-       ]
-      ],
-      "at": "0.29",
-      "dur": 0.05,
-      "color": "#D9572B",
-      "dot_color": "#D9572B"
-     },
-     {
-      "from": [
-       616,
-       172
-      ],
-      "to": [
-       [
-        616,
-        172
-       ]
-      ],
-      "at": "0.37",
-      "dur": 0.05,
-      "color": "#D9572B",
-      "dot_color": "#D9572B"
-     },
-     {
-      "from": [
-       560,
-       92
-      ],
-      "to": [
-       [
-        560,
-        92
-       ]
-      ],
-      "at": "0.45",
-      "dur": 0.05,
-      "color": "#D9572B",
-      "dot_color": "#D9572B"
-     },
-     {
-      "from": [
-       572,
-       130
-      ],
-      "to": [
-       [
-        572,
-        130
-       ]
-      ],
-      "at": "0.53",
-      "dur": 0.05,
-      "color": "#D9572B",
-      "dot_color": "#D9572B"
-     },
-     {
-      "from": [
-       559,
-       322
-      ],
-      "to": [
-       [
-        559,
-        322
-       ]
-      ],
-      "at": "@stand+0.00",
-      "dur": 0.05,
-      "color": "#9ec9ff",
-      "dot_color": "#9ec9ff"
-     },
-     {
-      "from": [
-       585,
-       292
-      ],
-      "to": [
-       [
-        585,
-        292
-       ]
-      ],
-      "at": "@stand+0.12",
-      "dur": 0.05,
-      "color": "#9ec9ff",
-      "dot_color": "#9ec9ff"
-     },
-     {
-      "from": [
-       618,
-       275
-      ],
-      "to": [
-       [
-        618,
-        275
-       ]
-      ],
-      "at": "@stand+0.24",
-      "dur": 0.05,
-      "color": "#9ec9ff",
-      "dot_color": "#9ec9ff"
-     },
-     {
-      "from": [
-       650,
-       270
-      ],
-      "to": [
-       [
-        650,
-        270
-       ]
-      ],
-      "at": "@stand+0.36",
-      "dur": 0.05,
-      "color": "#9ec9ff",
-      "dot_color": "#9ec9ff"
-     },
-     {
-      "from": [
-       682,
-       275
-      ],
-      "to": [
-       [
-        682,
-        275
-       ]
-      ],
-      "at": "@stand+0.48",
-      "dur": 0.05,
-      "color": "#9ec9ff",
-      "dot_color": "#9ec9ff"
-     },
-     {
-      "from": [
-       715,
-       292
-      ],
-      "to": [
-       [
-        715,
-        292
-       ]
-      ],
-      "at": "@stand+0.60",
-      "dur": 0.05,
-      "color": "#9ec9ff",
-      "dot_color": "#9ec9ff"
-     },
-     {
-      "from": [
-       741,
-       322
-      ],
-      "to": [
-       [
-        741,
-        322
-       ]
-      ],
-      "at": "@stand+0.72",
-      "dur": 0.05,
-      "color": "#9ec9ff",
-      "dot_color": "#9ec9ff"
+      "text": "TAFFY 3",
+      "cls": "c"
      }
-    ]
+    ],
+    "opts": {
+     "map": "philippine_sea",
+     "exag": 1.6,
+     "sea": 0.62,
+     "exposure": 0.9,
+     "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
+     "sun": {
+      "az": 95,
+      "el": 9
+     },
+     "fog": [
+      11118490,
+      0.0009
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "lon": 126.32,
+       "lat": 11.38,
+       "alt": 26,
+       "look": [
+        125.98,
+        11.86
+       ],
+       "fov": 36
+      },
+      {
+       "t": 3.6,
+       "lon": 126.28,
+       "lat": 11.44,
+       "alt": 22,
+       "look": [
+        125.98,
+        11.86
+       ],
+       "fov": 33
+      }
+     ],
+     "ships": [
+      {
+       "lon": 126.085,
+       "lat": 11.72,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 30,
+       "at": 0
+      },
+      {
+       "lon": 126.0675,
+       "lat": 11.746,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 31,
+       "at": 0
+      },
+      {
+       "lon": 126.0325,
+       "lat": 11.746,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 32,
+       "at": 0
+      },
+      {
+       "lon": 126.015,
+       "lat": 11.72,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 33,
+       "at": 0
+      },
+      {
+       "lon": 126.0325,
+       "lat": 11.694,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 34,
+       "at": 0
+      },
+      {
+       "lon": 126.0675,
+       "lat": 11.694,
+       "heading": 90,
+       "kind": "cruiser",
+       "scale": 9,
+       "color": 14015456,
+       "seed": 35,
+       "at": 0
+      },
+      {
+       "lon": 125.86,
+       "lat": 12.02,
+       "heading": -35,
+       "kind": "battleship",
+       "scale": 12,
+       "color": 9186076,
+       "seed": 50,
+       "at": 0
+      },
+      {
+       "lon": 125.895,
+       "lat": 11.995,
+       "heading": -35,
+       "kind": "battleship",
+       "scale": 12,
+       "color": 9186076,
+       "seed": 51,
+       "at": 0
+      },
+      {
+       "lon": 125.93,
+       "lat": 11.97,
+       "heading": -35,
+       "kind": "battleship",
+       "scale": 12,
+       "color": 9186076,
+       "seed": 52,
+       "at": 0
+      },
+      {
+       "lon": 125.965,
+       "lat": 11.945,
+       "heading": -35,
+       "kind": "battleship",
+       "scale": 12,
+       "color": 9186076,
+       "seed": 53,
+       "at": 0
+      },
+      {
+       "lon": 126.0,
+       "lat": 11.92,
+       "heading": -35,
+       "kind": "cruiser",
+       "scale": 12,
+       "color": 9186076,
+       "seed": 54,
+       "at": 0
+      },
+      {
+       "lon": 126.035,
+       "lat": 11.895,
+       "heading": -35,
+       "kind": "cruiser",
+       "scale": 12,
+       "color": 9186076,
+       "seed": 55,
+       "at": 0
+      },
+      {
+       "lon": 126.07,
+       "lat": 11.87,
+       "heading": -35,
+       "kind": "cruiser",
+       "scale": 12,
+       "color": 9186076,
+       "seed": 56,
+       "at": 0
+      },
+      {
+       "lon": 125.9909,
+       "lat": 11.8467,
+       "heading": 140,
+       "kind": "escort",
+       "scale": 14,
+       "color": 10406399,
+       "at": "@stand+0.00"
+      },
+      {
+       "lon": 125.9517,
+       "lat": 11.8346,
+       "heading": 140,
+       "kind": "escort",
+       "scale": 14,
+       "color": 10406399,
+       "at": "@stand+0.12"
+      },
+      {
+       "lon": 125.921,
+       "lat": 11.8117,
+       "heading": 140,
+       "kind": "escort",
+       "scale": 14,
+       "color": 10406399,
+       "at": "@stand+0.24"
+      },
+      {
+       "lon": 125.9033,
+       "lat": 11.7813,
+       "heading": 140,
+       "kind": "escort",
+       "scale": 14,
+       "color": 10406399,
+       "at": "@stand+0.36"
+      },
+      {
+       "lon": 125.9011,
+       "lat": 11.7478,
+       "heading": 140,
+       "kind": "escort",
+       "scale": 14,
+       "color": 10406399,
+       "at": "@stand+0.48"
+      },
+      {
+       "lon": 125.9147,
+       "lat": 11.716,
+       "heading": 140,
+       "kind": "escort",
+       "scale": 14,
+       "color": 10406399,
+       "at": "@stand+0.60"
+      },
+      {
+       "lon": 125.9423,
+       "lat": 11.6907,
+       "heading": 140,
+       "kind": "escort",
+       "scale": 14,
+       "color": 10406399,
+       "at": "@stand+0.72"
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        470,
+        40
+       ],
+       "at": "@seven"
+      },
+      {
+       "lon": 125.95,
+       "lat": 12.0,
+       "y": 2,
+       "at": 0.2
+      },
+      {
+       "lon": 126.05,
+       "lat": 11.69,
+       "y": 1.5,
+       "at": 0.2
+      }
+     ]
+    }
    }
   },
   {
@@ -795,19 +1010,143 @@
    "id": "s28",
    "start": "t87.18",
    "sfx": false,
-   "template": "number_clip",
-   "variant": "right",
-   "clip": {
-    "file": "n_run2.mp4",
-    "push": null
-   },
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.",
    "params": {
-    "kicker": "CLOSES TO",
-    "number": "2",
-    "number_at": "@two",
-    "unit": "mi",
-    "size": 90,
-    "side": "left"
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "<div class=\"jo gold\">CLOSES TO</div><div style=\"font-size:96px;font-weight:700;line-height:1\">2 <i style=\"font-size:60px\">mi</i></div>"
+     },
+     {
+      "text": "<i></i>SAMUEL B. ROBERTS"
+     },
+     {
+      "text": "HEAVY CRUISERS",
+      "cls": "c"
+     }
+    ],
+    "opts": {
+     "map": "philippine_sea",
+     "exag": 1.6,
+     "sea": 0.62,
+     "exposure": 0.9,
+     "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
+     "sun": {
+      "az": 95,
+      "el": 9
+     },
+     "fog": [
+      11118490,
+      0.0009
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "lon": 126.2,
+       "lat": 11.7,
+       "alt": 9,
+       "look": [
+        126.03,
+        11.93
+       ],
+       "fov": 34
+      },
+      {
+       "t": 3.7,
+       "lon": 126.16,
+       "lat": 11.76,
+       "alt": 7,
+       "look": [
+        126.02,
+        11.95
+       ],
+       "fov": 32
+      }
+     ],
+     "ships": [
+      {
+       "lon": 126.07,
+       "lat": 11.83,
+       "to": [
+        126.04,
+        11.9
+       ],
+       "t0": 0,
+       "dur": 3.7,
+       "heading": 115,
+       "kind": "escort",
+       "scale": 6,
+       "color": 10406399
+      },
+      {
+       "lon": 125.98,
+       "lat": 11.97,
+       "heading": -30,
+       "kind": "cruiser",
+       "scale": 5,
+       "color": 9186076,
+       "seed": 61
+      },
+      {
+       "lon": 126.02,
+       "lat": 11.96,
+       "heading": -30,
+       "kind": "cruiser",
+       "scale": 5,
+       "color": 9186076,
+       "seed": 62
+      },
+      {
+       "lon": 126.06,
+       "lat": 11.95,
+       "heading": -30,
+       "kind": "cruiser",
+       "scale": 5,
+       "color": 9186076,
+       "seed": 63
+      }
+     ],
+     "tracks": [
+      {
+       "pts": [
+        [
+         126.07,
+         11.83
+        ],
+        [
+         126.04,
+         11.9
+        ]
+       ],
+       "t0": 0,
+       "dur": 3.7,
+       "color": 10406399
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        80,
+        470
+       ],
+       "at": "@two"
+      },
+      {
+       "lon": 126.06,
+       "lat": 11.86,
+       "y": 0.4,
+       "at": 0.2
+      },
+      {
+       "lon": 126.02,
+       "lat": 11.985,
+       "y": 0.5,
+       "at": 0.3
+      }
+     ]
+    }
    }
   },
   {
@@ -835,109 +1174,205 @@
    "id": "s30",
    "start": "t92.28",
    "sfx": false,
-   "template": "map_tracks",
-   "variant": "draw",
-   "clip": {
-    "file": "n_run_hold.mp4",
-    "push": null
-   },
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.",
    "params": {
-    "from": [
-     622,
-     318
-    ],
-    "to": [
-     [
-      560,
-      190
-     ],
-     [
-      604,
-      178
-     ],
-     [
-      650,
-      192
-     ]
-    ],
-    "at": 0.0,
-    "dur": 0.6,
-    "stagger": 0.12,
-    "stamp": "3 TORPEDOES",
-    "stamp_at": 0.05,
-    "stamp_top": 40,
-    "sets": [
+    "scene": "map_flight",
+    "pins": [
      {
-      "from": [
-       560,
-       190
-      ],
-      "to": [
-       [
-        618,
-        312
-       ]
-      ],
-      "at": "@Japanese",
-      "dur": 0.45
-     },
-     {
-      "from": [
-       604,
-       178
-      ],
-      "to": [
-       [
-        626,
-        322
-       ]
-      ],
-      "at": "@Japanese+0.15",
-      "dur": 0.45
-     },
-     {
-      "from": [
-       650,
-       192
-      ],
-      "to": [
-       [
-        620,
-        326
-       ]
-      ],
-      "at": "@Japanese+0.3",
-      "dur": 0.45
-     },
-     {
-      "from": [
-       585,
-       184
-      ],
-      "to": [
-       [
-        628,
-        316
-       ]
-      ],
-      "at": "@guns",
-      "dur": 0.4
-     },
-     {
-      "from": [
-       630,
-       186
-      ],
-      "to": [
-       [
-        616,
-        320
-       ]
-      ],
-      "at": "@guns+0.12",
-      "dur": 0.4
+      "text": "<span style=\"font-size:64px;font-weight:700\">3 TORPEDOES</span>"
      }
-    ]
+    ],
+    "opts": {
+     "map": "philippine_sea",
+     "exag": 1.6,
+     "sea": 0.62,
+     "exposure": 0.9,
+     "sky": "linear-gradient(180deg,#3a4a5a 0%,#8f9aa0 55%,#d8c7a8 100%)",
+     "sun": {
+      "az": 95,
+      "el": 9
+     },
+     "fog": [
+      11118490,
+      0.0009
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "lon": 126.14,
+       "lat": 11.8,
+       "alt": 6.5,
+       "look": [
+        126.025,
+        11.935
+       ],
+       "fov": 32
+      },
+      {
+       "t": 4.6,
+       "lon": 126.12,
+       "lat": 11.82,
+       "alt": 5.5,
+       "look": [
+        126.02,
+        11.94
+       ],
+       "fov": 30
+      }
+     ],
+     "ships": [
+      {
+       "lon": 126.04,
+       "lat": 11.9,
+       "heading": 115,
+       "kind": "escort",
+       "scale": 6,
+       "color": 10406399
+      },
+      {
+       "lon": 125.98,
+       "lat": 11.97,
+       "heading": -30,
+       "kind": "cruiser",
+       "scale": 5,
+       "color": 9186076,
+       "seed": 61
+      },
+      {
+       "lon": 126.02,
+       "lat": 11.96,
+       "heading": -30,
+       "kind": "cruiser",
+       "scale": 5,
+       "color": 9186076,
+       "seed": 62
+      },
+      {
+       "lon": 126.06,
+       "lat": 11.95,
+       "heading": -30,
+       "kind": "cruiser",
+       "scale": 5,
+       "color": 9186076,
+       "seed": 63
+      }
+     ],
+     "tracks": [
+      {
+       "pts": [
+        [
+         126.04,
+         11.9
+        ],
+        [
+         125.99,
+         11.965
+        ]
+       ],
+       "t0": 0.0,
+       "dur": 0.8
+      },
+      {
+       "pts": [
+        [
+         126.04,
+         11.9
+        ],
+        [
+         126.02,
+         11.958
+        ]
+       ],
+       "t0": 0.12,
+       "dur": 0.8
+      },
+      {
+       "pts": [
+        [
+         126.04,
+         11.9
+        ],
+        [
+         126.055,
+         11.948
+        ]
+       ],
+       "t0": 0.24,
+       "dur": 0.8
+      },
+      {
+       "pts": [
+        [
+         125.98,
+         11.97
+        ],
+        [
+         126.04,
+         11.902
+        ]
+       ],
+       "t0": "@Japanese",
+       "dur": 0.45,
+       "color": 14243627
+      },
+      {
+       "pts": [
+        [
+         126.02,
+         11.96
+        ],
+        [
+         126.041,
+         11.9
+        ]
+       ],
+       "t0": "@Japanese+0.15",
+       "dur": 0.45,
+       "color": 14243627
+      },
+      {
+       "pts": [
+        [
+         126.06,
+         11.95
+        ],
+        [
+         126.04,
+         11.898
+        ]
+       ],
+       "t0": "@Japanese+0.3",
+       "dur": 0.45,
+       "color": 14243627
+      },
+      {
+       "pts": [
+        [
+         125.99,
+         11.968
+        ],
+        [
+         126.039,
+         11.901
+        ]
+       ],
+       "t0": "@guns",
+       "dur": 0.4,
+       "color": 14243627
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        450,
+        40
+       ],
+       "at": 0.05
+      }
+     ]
+    }
    }
   },
   {
