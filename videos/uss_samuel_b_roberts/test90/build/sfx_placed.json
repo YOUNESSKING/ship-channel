@@ -197,17 +197,17 @@
    "note": "destroyer fires (film)"
   },
   {
-   "event": 33.323,
+   "event": 33.327,
    "shot": "c01:s10",
-   "at": 0.7333,
+   "at": 2.2667,
    "role": "hit",
    "file": "boom_a__2f0a40ab.wav",
    "src": 0.0,
-   "start": 33.208,
-   "end": 34.608,
-   "end_allowed": 34.823,
+   "start": 33.212,
+   "end": 34.612,
+   "end_allowed": 34.827,
    "ring_max": 1.5,
-   "audible_end": 34.522,
+   "audible_end": 34.526,
    "event_shot": "c01:s10",
    "cut": 34.84,
    "at_cut": false,
@@ -220,7 +220,7 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 33.323,
+   "measured": 33.327,
    "offset_frames": 0.0,
    "note": "DISPUTED"
   },
@@ -477,17 +477,17 @@
    "note": "2 mi"
   },
   {
-   "event": 91.067,
+   "event": 91.1,
    "shot": "c01:s29",
-   "at": 0.2667,
+   "at": 0.3,
    "role": "impact",
    "file": "charges_b__0ecb5c38.wav",
    "src": 17.45,
-   "start": 90.922,
+   "start": 90.955,
    "end": 92.28,
    "end_allowed": 92.28,
    "ring_max": 1.5,
-   "audible_end": 92.209,
+   "audible_end": 92.203,
    "event_shot": "c01:s29",
    "cut": 92.28,
    "at_cut": true,
@@ -500,9 +500,9 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": true,
-   "measured": 91.067,
+   "measured": 91.1,
    "offset_frames": 0.0,
-   "note": "torpedo leaves the tube"
+   "note": "torpedo leaves the launcher (film)"
   },
   {
    "event": 94.91,
@@ -548,12 +548,23 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
+   "start": 29.06,
+   "end": 31.06,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c01:s09",
+   "end_shot": "c01:s09",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
    "start": 71.34,
-   "end": 74.64,
+   "end": 78.65,
    "level_db": -29,
    "fade": 0.25,
    "shot": "c01:s23",
-   "end_shot": "c01:s24",
+   "end_shot": "c01:s25",
    "note": "projector loop under archive film"
   },
   {
@@ -623,11 +634,11 @@
   [
    "c01:s09",
    29.06,
-   32.59
+   31.06
   ],
   [
    "c01:s10",
-   32.59,
+   31.06,
    34.84
   ],
   [
