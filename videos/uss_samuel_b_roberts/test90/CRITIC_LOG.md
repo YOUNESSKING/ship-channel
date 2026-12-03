@@ -23,3 +23,4 @@ Delivered r8: https://gofile.io/d/k0J6HPG4 (uss_samuel_b_roberts_test90.mp4, 96.
 -14 LUFS; LRA 1.9 LU is under the 5 LU short-test floor, inside the 1.7 full-master floor).
 
 Delivered r9 (owner asked): https://gofile.io/d/xfeSOOdu (sbr_test90_round9.mp4, md5 5615c954a4f02bc9b605a4554abade0d checked).
+Delivered r10 (first render, before the splash fix; owner asked): https://gofile.io/d/uhftChmy (sbr_test90_round10.mp4, md5 69c3492e7204c4698373ece2005ca192 checked).
