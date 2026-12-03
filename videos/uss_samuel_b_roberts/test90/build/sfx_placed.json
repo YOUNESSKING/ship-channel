@@ -421,17 +421,17 @@
    "note": "torpedo leaves the tube"
   },
   {
-   "event": 92.21,
+   "event": 92.277,
    "shot": "c01:s26",
-   "at": 0.4,
+   "at": 0.4667,
    "role": "explosion",
    "file": "charges_a__955e7371.wav",
    "src": 17.0,
-   "start": 91.905,
-   "end": 93.71,
-   "end_allowed": 93.71,
+   "start": 91.972,
+   "end": 93.777,
+   "end_allowed": 93.777,
    "ring_max": 1.5,
-   "audible_end": 93.545,
+   "audible_end": 93.611,
    "event_shot": "c01:s26",
    "cut": 95.259,
    "at_cut": false,
@@ -444,7 +444,7 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": true,
-   "measured": 92.21,
+   "measured": 92.277,
    "offset_frames": 0.0,
    "note": "shells fall around her"
   }
