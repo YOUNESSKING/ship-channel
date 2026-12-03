@@ -30,6 +30,7 @@ for i, s in enumerate(sh):
     if tp == 'doc_quote': kind, cat = 'document/plan page: camera moves into a detail, which is highlighted as it is spoken', 'document'
     elif tp == 'anim_gauge': kind, cat = 'animated depth gauge over moving deep-sea film', 'graphic over film'
     elif tp == 'hull_break': kind, cat = 'animated reconstruction: glowing line drawing of the ship (1944 class plan) lying on an animated sea floor (marine snow drifting), splits in two on "broken"', 'animation'
+    elif tp == 'action_clip': kind, cat = 'archive film of guns/torpedo firing, cut so the muzzle flash lands on its word: punch-in on the gun, short camera shake' + (' + number' if (s.get('params') or {}).get('number') else ''), 'film'
     elif tp == 'charge': kind, cat = 'ANIMATION: hazy dawn sea, a line of big warship silhouettes on the horizon; a small escort races toward them with bow wave and wake while shell splashes rise around her', 'animation'
     elif tp == 'kinetic': kind, cat = 'kinetic type: lines write in one by one on their spoken words, over dimmed moving film / page: ' + ' / '.join(l['text'] for l in (s.get('params') or {}).get('lines', [])), 'kinetic text over film'
     elif tp == 'abyss': kind, cat = 'ANIMATION: deep ocean, camera sinks (marine snow rising, light fading), depth counter runs to 22,600 FT, sea floor comes into view, big line lands', 'animation'

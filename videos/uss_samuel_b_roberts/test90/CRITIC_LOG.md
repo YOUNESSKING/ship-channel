@@ -13,6 +13,7 @@ Owner ask: film-first, stills only where right (portraits still), torpedo on "to
 | r6 | 7.5 | 7 | depth_bars block (depth goes down), escorts drawn |
 | r7 | 7.5 | 7 | 2 questions not 3, red fire lines ending, 1.8x |
 | r8 | 7 | 7 | roadmap line, Kitkun Bay real photo (stills 43 %) |
+| r11 | 7 | 7 | quote once, Japanese fleet on the escort map, real straddle photo ending |
 | r10 | 7 | 7 | charge + kinetic quote animations, stills 27 % |
 | r9 | 7 | 7 | owner: no creature film, no irrelevant text, use animation -> abyss + horizon_ships animations |
 
@@ -26,3 +27,4 @@ Delivered r8: https://gofile.io/d/k0J6HPG4 (uss_samuel_b_roberts_test90.mp4, 96.
 Delivered r9 (owner asked): https://gofile.io/d/xfeSOOdu (sbr_test90_round9.mp4, md5 5615c954a4f02bc9b605a4554abade0d checked).
 Delivered r10 (first render, before the splash fix; owner asked): https://gofile.io/d/uhftChmy (sbr_test90_round10.mp4, md5 69c3492e7204c4698373ece2005ca192 checked).
 Delivered r11: https://gofile.io/d/9sk3MPUm (sbr_test90_round11.mp4, md5 3ff6d1086f144cc25778e3804e4cede4 checked).
+Delivered r12 (real firing film cut on the flash, report highlight restored): https://gofile.io/d/YepFSkOf (md5 493c32184b6264a6019c73e18512546e checked).
