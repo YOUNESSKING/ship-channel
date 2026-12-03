@@ -33,9 +33,8 @@ SHOTS = [
                                   {'t': 3.6, 'lon': 126.95, 'lat': 10.55, 'alt': 150, 'look': [126.3, 11.6], 'lookAlt': -40, 'fov': 34}],
                          'drop': {'lon': 126.3, 'lat': 11.6, 't0': 0.9, 'dur': 1.4},
                          'pins': [{'lon': 128.3, 'lat': 12.4, 'y': 1, 'at': 0.1}, {'lon': 125.0, 'lat': 12.0, 'y': 3, 'at': 0.1}, {'lon': 126.3, 'lat': 11.6, 'y': 0.5, 'at': 1.9}]}})),
- ('a small American warship', dict(template='three_scene', variant='scene', tag='ANIMATION · RECONSTRUCTION FROM THE 1944 CLASS PLAN',
-        params={'scene': 'wreck', 'pins': [{'text': '<span style="font-size:72px;font-weight:700">BROKEN IN TWO</span>'}],
-                'opts': {'mode': 'break', 'split_at': '@broken', 'pins': [{'at': '@broken', 'fixed': [70, 90]}]}})),
+ ('a small American warship', dict(template='hull_break', variant='split', tag='ANIMATION',      # owner 2026-12-03: the 2D class-plan drawing snapping in two beats the 3D wreck here
+        params={'bg': 'abyss', 'image': '../assets/de_lineart.png', 'split': 0.30, 'at': '@broken', 'text': 'BROKEN IN TWO'})),
  ('Her torpedo launcher', dict(template='doc_quote', variant='page', params={'image': '../../footage/src/photos/cm_John_C_Butler_class_destroyer_escort_outboard_pr.jpg', 'kicker': '1944 CLASS PLAN · TRIPLE TORPEDO MOUNT',
         'boxes': [[0.395, 0.625, 0.47, 0.675]], 'at': '@launcher', 'line_dur': 0.6, 'move_at': 0.0, 'move': 1.0, 'zoom': 3.6, 'color': 'rgba(217,87,43,.55)',
         'stamp': '3 TORPEDOES', 'stamp_at': '@All-0.4', 'strike_at': '@gone', 'stamp_new': 'GONE'})),
