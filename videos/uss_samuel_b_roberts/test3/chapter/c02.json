@@ -199,17 +199,13 @@
    "id": "s13",
    "start": "t32.53",
    "sfx": false,
-   "template": "lower_third",
-   "variant": "kicker_line",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
     "file": "p_c02_s14.mp4",
     "push": null
    },
-   "params": {
-    "kicker": "VICE ADMIRAL",
-    "text": "TAKEO KURITA",
-    "at": "@Japanese"
-   }
+   "params": {}
   },
   {
    "id": "s14",
@@ -390,17 +386,13 @@
    "id": "s25",
    "start": "t72.69",
    "sfx": false,
-   "template": "lower_third",
-   "variant": "kicker_line",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
     "file": "p_c04_s01.mp4",
     "push": null
    },
-   "params": {
-    "kicker": "REAR ADMIRAL",
-    "text": "CLIFTON SPRAGUE",
-    "at": "@Clifton"
-   }
+   "params": {}
   },
   {
    "id": "s26",
@@ -442,17 +434,13 @@
    "id": "s29",
    "start": "t81.84",
    "sfx": false,
-   "template": "lower_third",
-   "variant": "kicker_line",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
     "file": "p_c03_s21.mp4",
     "push": null
    },
-   "params": {
-    "kicker": "LT CDR",
-    "text": "ROBERT W. COPELAND",
-    "at": "@Robert"
-   }
+   "params": {}
   },
   {
    "id": "s30",

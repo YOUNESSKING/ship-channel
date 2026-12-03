@@ -54,8 +54,10 @@
    "id": "s04",
    "start": "t8.22",
    "sfx": false,
-   "template": "lower_third",
-   "variant": "kicker_line",
+   "template": "text_card",
+   "variant": "line",
+   "card": true,
+   "card_bg": true,
    "clip": {
     "file": "p_c02_s26.mp4",
     "push": null
@@ -63,7 +65,8 @@
    "params": {
     "kicker": "2022 DIVES",
     "text": "BROKEN IN TWO",
-    "at": "@broken"
+    "at": "@broken",
+    "kicker_at": 0.15
    }
   },
   {
@@ -86,8 +89,10 @@
    "id": "s06",
    "start": "t13.50",
    "sfx": false,
-   "template": "lower_third",
-   "variant": "kicker_line",
+   "template": "text_card",
+   "variant": "line",
+   "card": true,
+   "card_bg": true,
    "clip": {
     "file": "p_c03_s03.mp4",
     "push": null
@@ -95,7 +100,8 @@
    "params": {
     "kicker": "2022 DIVES",
     "text": "DEPTH CHARGES STILL IN THE RACKS",
-    "at": "@still"
+    "at": "@still",
+    "kicker_at": 0.15
    }
   },
   {
