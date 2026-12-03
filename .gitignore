@@ -123,3 +123,4 @@ videos/*/test90/chapter/media_cache/
 videos/*/test90/chapter/*.log
 videos/*/test90/chapter/join_list.txt
 videos/uss_samuel_b_roberts/test90/render_*.log
+assets/maps3d/*/cache/

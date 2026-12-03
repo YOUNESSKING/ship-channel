@@ -44,3 +44,7 @@ html,body{width:1280px;height:720px;overflow:hidden;background:#000}
 .cursor{position:absolute;left:0;top:0;filter:drop-shadow(0 3px 3px rgba(0,0,0,.6))}
 .ring{position:absolute;left:-20px;top:-20px;width:40px;height:40px;border:2px solid #c9a45c;border-radius:50%;opacity:0}
 .shade.dk{background:radial-gradient(ellipse at center,rgba(0,0,0,.5),rgba(0,0,0,.78))}
+/* 3D scene pins (three_scene): labels projected onto real coordinates */
+.pin3d{font:600 18px Oswald,sans-serif;letter-spacing:.14em;color:#fff;text-shadow:0 2px 8px #000,0 0 2px #000;z-index:6}
+.pin3d.c{font-weight:500;font-size:16px;color:#e8eef2}
+.pin3d i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#D9572B;border:2px solid #fff;margin-right:10px;vertical-align:-1px;box-shadow:0 0 12px #D9572B}

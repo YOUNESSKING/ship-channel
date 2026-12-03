@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#000}#st{position:relative;width:1280px;height:720px;transform:scale(1.5);transform-origin:0 0;overflow:hidden;
+background:linear-gradient(180deg,#5d7f99 0%,#a9bfcc 55%,#d7dfe2 100%)}canvas{position:absolute;left:0;top:0;width:1280px;height:720px}
+.pin{position:absolute;left:0;top:0;font:600 18px Oswald;letter-spacing:.14em;color:#fff;text-shadow:0 2px 8px #000;white-space:nowrap;opacity:0}
+.pin i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#D9572B;border:2px solid #fff;margin-right:10px;vertical-align:-1px;box-shadow:0 0 12px #D9572B}
+.pin.c{font-weight:500;font-size:16px;color:#e8eef2}</style>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.min.js"}}</script></head>
+<body><div id="st"><canvas id="c"></canvas>
+<div class="pin" id="p1"><i></i>SAMUEL B. ROBERTS · 22,621 FT</div><div class="pin c" id="p2">SAMAR</div><div class="pin c" id="p3">PHILIPPINE SEA</div><div class="pin c" id="p4">LEYTE</div></div>
+<script type="module">
+import { THREE } from '../ship3d.js';
+import { makeMap, lights, cameraPath, pins, dropLine } from '../map3d.js';
+const r = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1); r.setSize(1920, 1080, false); r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.0;
+const scene = new THREE.Scene(); scene.fog = new THREE.FogExp2(0x9fb6c6, 0.0006);
+const map = await makeMap(scene, '../../../assets/maps3d/philippine_sea/', { exag: 7, sea: 0.42 });
+lights(scene);
+const cam = new THREE.PerspectiveCamera(38, 16/9, 1, 6000);
+const WRECK = [126.3, 11.6];
+const path = cameraPath(cam, map, [
+  { t: 0, lon: 124.5, lat: 8.6, alt: 420, look: [125.6, 11.6], fov: 40 },
+  { t: 3.2, lon: 126.95, lat: 10.6, alt: 150, look: WRECK, lookAlt: -40, fov: 34 }]);
+const dl = dropLine(scene, map, WRECK[0], WRECK[1], { t0: 1.2, dur: 1.4 });
+const pn = pins(cam, map, [{ lon: WRECK[0], lat: WRECK[1], y: 0.5, at: 2.4, el: document.getElementById('p1') },
+  { lon: 125.0, lat: 12.0, y: 3, at: 0.2, el: document.getElementById('p2') }, { lon: 128.3, lat: 12.6, y: 1, at: 0.2, el: document.getElementById('p3') },
+  { lon: 124.8, lat: 10.9, y: 3, at: 0.2, el: document.getElementById('p4') }]);
+window.render = (t) => { path(t); dl(t); r.render(scene, cam); pn(t); };
+window.render(0); window.ready = true;
+</script></body></html>

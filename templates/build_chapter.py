@@ -316,6 +316,7 @@ class Builder:
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={RW}, height={RH}"/>
 <title>{title}</title>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script type="importmap">{{"imports":{{"three":"./assets/lib3d/vendor/three/three.module.min.js"}}}}</script>
 <style>{css}</style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total:.3f}" data-width="{RW}" data-height="{RH}">

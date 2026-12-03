@@ -26,7 +26,13 @@ def gauge(i, **chg):
     s = json.loads(json.dumps(OLD[i])); s.pop('id'); s.pop('start'); s['params'].update(chg); return s
 
 SHOTS = [
- ('Almost twenty', mp('m_c01_open.mp4')),
+ ('Almost twenty', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · DEPTHS EXAGGERATED',
+        params={'scene': 'map_flight', 'pins': [{'text': 'PHILIPPINE SEA', 'cls': 'c'}, {'text': 'SAMAR', 'cls': 'c'}, {'text': '<i></i>22,621 FT DOWN'}],
+                'opts': {'map': 'philippine_sea', 'exag': 7, 'sea': 0.42,
+                         'keys': [{'t': 0, 'lon': 124.6, 'lat': 8.4, 'alt': 430, 'look': [125.9, 11.6], 'fov': 40},
+                                  {'t': 3.6, 'lon': 126.95, 'lat': 10.55, 'alt': 150, 'look': [126.3, 11.6], 'lookAlt': -40, 'fov': 34}],
+                         'drop': {'lon': 126.3, 'lat': 11.6, 't0': 0.9, 'dur': 1.4},
+                         'pins': [{'lon': 128.3, 'lat': 12.4, 'y': 1, 'at': 0.1}, {'lon': 125.0, 'lat': 12.0, 'y': 3, 'at': 0.1}, {'lon': 126.3, 'lat': 11.6, 'y': 0.5, 'at': 1.9}]}})),
  ('a small American warship', dict(template='hull_break', variant='split', tag='ANIMATION',
         params={'bg': 'abyss', 'image': '../assets/de_lineart.png', 'split': 0.30, 'at': '@broken', 'text': 'BROKEN IN TWO'})),
  ('Her torpedo launcher', dict(template='doc_quote', variant='page', params={'image': '../../footage/src/photos/cm_John_C_Butler_class_destroyer_escort_outboard_pr.jpg', 'kicker': '1944 CLASS PLAN · TRIPLE TORPEDO MOUNT',
