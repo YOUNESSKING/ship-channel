@@ -73,7 +73,7 @@ SHOTS = [
                  {'text': '<b></b>TAFFY 3 · 6 SMALL CARRIERS', 'cls': 'sym us'}, {'text': INSET, 'cls': 'inset'}],
                 'opts': dict(DOCLOOK, keys=[{'t': 0, 'lon': 126.75, 'lat': 9.4, 'alt': 330, 'look': [125.75, 12.05], 'fov': 36}, {'t': 4.8, 'lon': 126.55, 'lat': 10.6, 'alt': 135, 'look': [125.8, 11.98], 'fov': 33}],
                              rings=[{'lon': T3[0], 'lat': T3[1], 'color': 0x3f8fe0, 'radius': 9, 'at': '@carriers'}],
-                             pins=[{'fixed': [36, 34], 'at': 0}, {'lon': 125.0, 'lat': 12.1, 'at': 0.2}, {'lon': 126.75, 'lat': 12.35, 'at': 0.4}, {'lon': T3[0], 'lat': T3[1], 'at': '@carriers'}, {'fixed': [36, 480], 'at': 0.3}])})),
+                             pins=[{'fixed': [36, 64], 'at': 0}, {'lon': 125.0, 'lat': 12.1, 'at': 0.2}, {'lon': 126.75, 'lat': 12.35, 'at': 0.4}, {'lon': T3[0], 'lat': T3[1], 'at': '@carriers'}, {'fixed': [36, 480], 'at': 0.3}])})),
  ('A group of small', clip('n_kitkun.mp4')),                         # real: Taffy 3 carrier deck, splashes on the horizon
  ('sees masts', dict(template='three_scene', variant='scene', tag='ANIMATION',
         params={'scene': 'horizon', 'pins': [{'text': '1'}, {'text': '2'}, {'text': '3'}, {'text': '4'},
@@ -89,8 +89,8 @@ SHOTS = [
                 'opts': dict(DOCLOOK, keys=[{'t': 0, 'lon': 126.6, 'lat': 10.5, 'alt': 140, 'look': [125.78, 12.02], 'fov': 33}, {'t': 3.6, 'lon': 126.5, 'lat': 10.75, 'alt': 105, 'look': [125.85, 11.95], 'fov': 31}],
                              dashed=[{'pts': KU_TRACK, 't0': 0, 'dur': 0.9, 'color': 0xff5a26, 'dash': 3, 'gap': 1.6, 'width': 1.5}],
                              rings=[{'lon': T3[0], 'lat': T3[1], 'color': 0x3f8fe0, 'radius': 9, 'at': 0.3}],
-                             pins=[{'fixed': [36, 34], 'at': 0}, {'lon': KU[0], 'lat': KU[1], 'at': 0.6}, {'lon': KU[0] - 0.75, 'lat': KU[1] + 0.55, 'at': 0.8}, {'lon': T3[0], 'lat': T3[1], 'at': 0.3}]
-                                  + [{'lon': e[0], 'lat': e[1], 'at': f'@stand+{0.12 * k:.2f}'} for k, e in enumerate(ESC)] + [{'fixed': [860, 300], 'at': '@seven'}])})),
+                             pins=[{'fixed': [36, 64], 'at': 0}, {'lon': KU[0], 'lat': KU[1], 'at': 0.6}, {'lon': KU[0] - 0.75, 'lat': KU[1] + 0.55, 'at': 0.8}, {'lon': T3[0], 'lat': T3[1], 'at': 0.3}]
+                                  + [{'lon': e[0], 'lat': e[1], 'at': f'@stand+{0.12 * k:.2f}'} for k, e in enumerate(ESC)] + [{'fixed': [790, 150], 'at': '@seven'}])})),
  ('them is the', clip('n_roberts.mp4')),                              # the real ship
  ('She has two', dict(template='action_clip', variant='hits', clip={'file': 'n_fire_5in.mp4', 'push': None},
         params={'hits': [{'at': '@five-0.1', 'origin': '72% 80%', 'punch': 1.1, 'shake': 7, 'flash': True}], 'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two'})),

@@ -24,7 +24,7 @@
       if (getComputedStyle(e).display === 'inline' && !e.querySelector('*') && /\b(it|cg|jo)\b/.test(e.className || '')) { lines.add(e); return; }
       while (L && L !== root && getComputedStyle(L).display === 'inline') L = L.parentElement; if (L && L !== root) lines.add(L); });
     lines.forEach((L) => {
-      if (L.dataset.fit) return;
+      if (L.dataset.fit || L.closest('.pin3d')) return;   // 3D-scene labels are placed by their scene every frame
       const rg = document.createRange(); rg.selectNodeContents(L); const rt = rg.getBoundingClientRect(), rr = root.getBoundingClientRect();
       if (!rt.width) return;
       const c = blockOf(L), cr = c.getBoundingClientRect(), hasW = !!(c.style && c.style.width);
