@@ -24,7 +24,7 @@ def _ship(i, x, w):
 
 def build(ctx):
     p = ctx.id; n = int(ctx.p('n', 4)); at = ctx.t(ctx.p('at'), .2); sg = float(ctx.p('stagger', .55))
-    xs = [560, 720, 880, 1040][:n]; ws = [150, 170, 190, 210][:n]
+    xs = [470, 660, 850, 1040][:n]; ws = [170, 190, 205, 225][:n]
     shimmer = ''.join(f'<div style="position:absolute;left:{-200 + (k * 137) % 1300}px;top:{440 + k * 13}px;width:{120 + (k * 53) % 200}px;height:2px;'
                       f'background:rgba(220,230,235,{.10 + (k % 3) * .05:.2f})"></div>' for k, _ in enumerate(range(20)))
     ships = ''.join(f'<div id="{p}-w{k}" style="position:absolute;left:0;top:0;width:1280px;height:430px;overflow:hidden">'
@@ -43,6 +43,7 @@ def build(ctx):
           f"tl.fromTo('#{p}-cam',{{scale:1}},{{scale:1.06,duration:{ctx.dur:.3f},ease:'none',transformOrigin:'70% 60%',immediateRender:false}},{ctx.a:.3f});"]
     for k in range(n):
         t = at + k * sg; hgt = ws[k] * .4
+        js.append(f"tl.set('#{p}-s{k}',{{y:{hgt + 4:.0f}}},{ctx.a:.3f});tl.set('#{p}-c{k}',{{opacity:0}},{ctx.a:.3f});")
         js.append(f"tl.fromTo('#{p}-s{k}',{{y:{hgt:.0f}}},{{y:{hgt * .55:.0f},duration:.5,ease:'power1.out',immediateRender:false}},{t:.3f});"    # masts first
                   f"tl.to('#{p}-s{k}',{{y:0,duration:.9,ease:'power2.out'}},{t + .5:.3f});"
                   f"tl.fromTo('#{p}-c{k}',{{opacity:0,y:8}},{{opacity:1,y:0,duration:.25,immediateRender:false}},{t + .7:.3f});")

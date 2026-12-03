@@ -20,7 +20,8 @@ def build(ctx):
     bx = sp * w
     piece = lambda pid, clip: (f'<div id="{p}-{pid}" style="position:absolute;left:{L:.1f}px;top:{T:.1f}px;width:{w:.1f}px;height:{h:.1f}px;'
                                f'clip-path:{clip};filter:brightness(1.35) drop-shadow(0 0 4px rgba(170,225,255,.85)) drop-shadow(0 0 14px rgba(120,200,255,.45))"><img src="{src}" style="width:100%;height:100%;display:block"/></div>')
-    inner = ('<div style="position:absolute;left:0;top:0;width:1280px;height:720px;background:radial-gradient(ellipse at 50% 65%,rgba(2,10,18,.55),rgba(2,8,14,.9))"></div>'
+    ov = 'rgba(2,10,18,.12),rgba(2,8,14,.55)' if ctx.p('bg') == 'abyss' else 'rgba(2,10,18,.55),rgba(2,8,14,.9)'
+    inner = (f'<div style="position:absolute;left:0;top:0;width:1280px;height:720px;background:radial-gradient(ellipse at 50% 65%,{ov})"></div>'
              + f'<div id="{p}-hull" style="position:absolute;left:0;top:0;width:1280px;height:720px;opacity:0">'
              + piece('st', f'inset(0 {100 - sp * 100:.2f}% 0 0)') + piece('bw', f'inset(0 0 0 {sp * 100:.2f}%)')
              + f'<div id="{p}-puff" style="position:absolute;left:{L + bx - 160:.1f}px;top:{T + h * .55:.1f}px;width:320px;height:200px;border-radius:50%;'

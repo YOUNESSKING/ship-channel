@@ -14,7 +14,7 @@ META = dict(name='abyss', about='Animated deep ocean: sinking camera, marine sno
           'count_dur': 'count length (default: to the big line)', 'text': 'big line, e.g. "4 MILES DOWN"', 'text_at': 'when it lands',
           'floor': 'show the sea floor at the end (default true)'})
 
-def scene(ctx, floor=False, light=True, rise=1100, seed=7, track=1):
+def scene(ctx, floor=False, light=True, rise=1100, seed=7, track=1, floor_in=None):
     """Background html for the current shot; appends its js to ctx.js."""
     p = ctx.id; a, d = ctx.a, ctx.dur; R = random.Random(seed)
     layers = ''
@@ -38,6 +38,8 @@ def scene(ctx, floor=False, light=True, rise=1100, seed=7, track=1):
         fl = (f'<div id="{p}-floor" style="position:absolute;left:-40px;top:470px;width:1360px;height:300px;'
               f'background:linear-gradient(180deg,rgba(40,50,52,0),rgba(52,62,62,.95) 18%,rgba(34,40,40,1));">{nod}</div>'
               f'<div style="position:absolute;left:0;top:0;width:1280px;height:720px;background:radial-gradient(ellipse 55% 42% at 50% 66%,rgba(170,210,225,.20),rgba(0,0,0,0) 70%)"></div>')
+    if floor and floor_in is not None:   # the sea floor comes up into view at the end of a descent
+        ctx.js.append(f"tl.set('#{p}-floor',{{y:330}},{a:.3f});tl.to('#{p}-floor',{{y:0,duration:{max(.4, a + d - floor_in):.3f},ease:'power2.out'}},{floor_in:.3f});")
     dark = f'<div id="{p}-dk" style="position:absolute;left:0;top:0;width:1280px;height:720px;background:#000;opacity:0"></div>'
     ctx.js.append(f"tl.fromTo('#{p}-dk',{{opacity:0}},{{opacity:{.15 if floor else .45},duration:{d:.3f},ease:'none',immediateRender:false}},{a:.3f});")
     ctx.js.append(f"tl.fromTo('#{p}-ab',{{scale:1}},{{scale:1.05,duration:{d:.3f},ease:'none',transformOrigin:'50% 60%',immediateRender:false}},{a:.3f});")
@@ -48,7 +50,7 @@ def scene(ctx, floor=False, light=True, rise=1100, seed=7, track=1):
 def build(ctx):
     p = ctx.id; to = float(ctx.p('to', 22600)); unit = ctx.p('unit', 'FT')
     tat = ctx.t(ctx.p('text_at'), ctx.dur - 1.0); cat = ctx.t(ctx.p('count_at'), .1); cd = float(ctx.p('count_dur', max(.8, tat - cat)))
-    h = scene(ctx, floor=bool(ctx.p('floor', True)), light=True, rise=1400)
+    h = scene(ctx, floor=bool(ctx.p('floor', True)), light=True, rise=1400, floor_in=cat + cd * .6)
     inner = (f'<div id="{p}-n" class="cg" style="position:absolute;left:0;top:250px;width:1280px;text-align:center;font-size:120px;color:#fff;text-shadow:0 4px 30px #000">0</div>'
              f'<div id="{p}-t" class="blk op0" style="left:0;top:410px;width:1280px;text-align:center"><span class="cg" style="font-size:64px;color:#D9572B;text-shadow:0 3px 20px #000">{rich(ctx.p("text", ""))}</span></div>')
     ctx.js.append(f"counter('#{p}-n',{cat:.3f},{cd:.3f},0,{to:.0f},v=>Math.round(v).toLocaleString('en-US')+' {unit}','power1.in');"
