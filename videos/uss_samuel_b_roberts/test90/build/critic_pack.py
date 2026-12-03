@@ -31,7 +31,7 @@ for i, s in enumerate(sh):
     elif tp == 'anim_gauge': kind, cat = 'animated depth gauge over moving deep-sea film', 'graphic over film'
     elif tp == 'hull_break': kind, cat = 'animated reconstruction: glowing line drawing of the ship (1944 class plan) lying on moving deep-sea film, splits in two on "broken"', 'graphic over film'
     elif tp == 'depth_bars': kind, cat = 'animated depth graphic over moving deep-sea film: columns grow DOWN from a surface line with counters; big title + "2x"', 'graphic over film'
-    elif tp == 'map_tracks': kind, cat = 'animated map: tracks draw from one point to targets, dots land, + stamp "' + str((s.get('params') or {}).get('stamp', '')) + '"', 'map'
+    elif tp == 'map_tracks': kind, cat = 'animated map: tracks draw from one point to targets, dots land, + stamp "' + str((s.get('params') or {}).get('stamp', '')) + '"' + (' ; then red fire lines from the cruisers converge on the Roberts icon' if (s.get('params') or {}).get('sets') else ''), 'map'
     elif f.startswith('m_'): kind, cat = 'animated map', 'map'
     elif j and j['kind'] == 'photo': kind, cat = ('still photo, held still' if j.get('move') == 'still' else 'still photo, slow push toward the ship'), 'still photo'
     else: kind, cat = 'archive/NOAA film (moving)', 'film'
