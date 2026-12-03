@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 96.837,
+ "duration": 106.194,
  "fade_out": 0.5,
  "res": 1080,
  "anim_theme": {
@@ -198,8 +198,8 @@
       },
       {
        "fixed": [
-        740,
-        230
+        70,
+        150
        ],
        "at": "@twice"
       }
@@ -298,19 +298,22 @@
    "id": "s11",
    "start": "t34.84",
    "sfx": false,
-   "template": "text_card",
-   "variant": "line",
-   "card": true,
-   "card_bg": true,
+   "template": "kinetic",
+   "variant": "lines",
    "clip": {
     "file": "n_roberts_boston.mp4",
     "push": null
    },
    "params": {
-    "kicker": "",
-    "text": "WHAT DID SHE REALLY DO?",
-    "at": "@what",
-    "kicker_at": 0.15
+    "dim": 0.3,
+    "top": 70,
+    "lines": [
+     {
+      "text": "WHAT DID SHE REALLY DO?",
+      "at": "@what",
+      "size": 76
+     }
+    ]
    }
   },
   {
@@ -348,11 +351,12 @@
     "push": null
    },
    "params": {
-    "dim": 0.45,
+    "dim": 0.7,
     "lines": [
      {
       "text": "JAPANESE RECORDS",
-      "at": "@Japanese"
+      "at": "@Japanese",
+      "size": 80
      }
     ]
    }
@@ -373,8 +377,12 @@
     ],
     "opts": {
      "mode": "rest",
-     "cam0": -26,
+     "cam0": -34,
      "camv": 3.0,
+     "exposure": 1.9,
+     "beam": 0.85,
+     "key_dx": 14,
+     "key_y": 3,
      "pins": [
       {
        "at": "@four",
@@ -528,16 +536,16 @@
     "scene": "horizon",
     "pins": [
      {
-      "text": "1"
+      "text": "<span style=\"font-size:44px;font-weight:700\">1</span>"
      },
      {
-      "text": "2"
+      "text": "<span style=\"font-size:44px;font-weight:700\">2</span>"
      },
      {
-      "text": "3"
+      "text": "<span style=\"font-size:44px;font-weight:700\">3</span>"
      },
      {
-      "text": "4"
+      "text": "<span style=\"font-size:44px;font-weight:700\">4</span>"
      },
      {
       "text": "<div class=\"jo gold\">JAPANESE BATTLESHIPS</div><div style=\"font-size:130px;font-weight:700;line-height:1\">4</div>"
@@ -545,9 +553,13 @@
     ],
     "opts": {
      "n": 4,
-     "at": 0.3,
+     "at": 0.15,
      "stagger": 0.85,
      "number_at": "@Four",
+     "big_xy": [
+      430,
+      40
+     ],
      "pins": [
       {},
       {},
@@ -844,31 +856,50 @@
   },
   {
    "id": "s24",
-   "start": "t72.80",
+   "start": "t73.41",
    "sfx": false,
-   "template": "action_clip",
-   "variant": "hits",
+   "template": "number_clip",
+   "variant": "right",
    "clip": {
-    "file": "n_torp_launch.mp4",
+    "file": "n_yamato3.mp4",
     "push": null
    },
    "params": {
-    "hits": [
-     {
-      "at": "@three",
-      "origin": "55% 62%",
-      "punch": 1.07,
-      "shake": 4
-     }
-    ],
-    "kicker": "TORPEDOES",
-    "number": "3",
-    "number_at": "@three"
+    "kicker": "THE YAMATO",
+    "number": "3×",
+    "number_at": "@three",
+    "unit": "HER LENGTH"
    }
   },
   {
    "id": "s25",
-   "start": "t74.64",
+   "start": "t76.18",
+   "sfx": false,
+   "template": "kinetic",
+   "variant": "lines",
+   "clip": {
+    "file": "n_de_side.mp4",
+    "push": null
+   },
+   "params": {
+    "dim": 0.55,
+    "kicker": "LT CDR ROBERT W. COPELAND",
+    "lines": [
+     {
+      "text": "RESERVE OFFICER",
+      "at": "@reserve"
+     },
+     {
+      "text": "PEACETIME LAWYER",
+      "at": "@practised",
+      "color": "#D9572B"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s26",
+   "start": "t82.09",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -879,8 +910,8 @@
    "params": {}
   },
   {
-   "id": "s26",
-   "start": "t78.65",
+   "id": "s27",
+   "start": "t84.70",
    "sfx": false,
    "template": "doc_quote",
    "variant": "page",
@@ -915,21 +946,32 @@
    }
   },
   {
-   "id": "s27",
-   "start": "t84.54",
+   "id": "s28",
+   "start": "t89.98",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "f_c04_s05.mp4",
+    "file": "n_smoke.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
+   "params": {}
   },
   {
-   "id": "s28",
-   "start": "t87.18",
+   "id": "s29",
+   "start": "t92.91",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_de_far.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t96.54",
    "sfx": false,
    "template": "three_scene",
    "variant": "scene",
@@ -1076,8 +1118,8 @@
    }
   },
   {
-   "id": "s29",
-   "start": "t90.80",
+   "id": "s31",
+   "start": "t100.16",
    "sfx": false,
    "template": "action_clip",
    "variant": "hits",
@@ -1097,8 +1139,8 @@
    }
   },
   {
-   "id": "s30",
-   "start": "t92.28",
+   "id": "s32",
+   "start": "t101.64",
    "sfx": false,
    "template": "three_scene",
    "variant": "scene",
@@ -1307,8 +1349,8 @@
    }
   },
   {
-   "id": "s31",
-   "start": "t94.81",
+   "id": "s33",
+   "start": "t104.16",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",

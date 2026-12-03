@@ -20,7 +20,7 @@
   "kind": "film",
   "src": "nara_76510.mp4",
   "ss": 68.2,
-  "dur": 4.2,
+  "dur": 6.2,
   "crop": "700:356:10:4",
   "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER ESCORT AT SEA, 1944"
  },
@@ -264,7 +264,7 @@
   "file": "n_yamato3.mp4",
   "kind": "photo",
   "src": "cm_L42_09_06_03.jpg",
-  "dur": 2.2,
+  "dur": 3.2,
   "move": "in_s",
   "focus": [
    0.5,
@@ -324,5 +324,17 @@
   "ss": 23.4,
   "dur": 3.8,
   "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+ },
+ {
+  "file": "n_smoke.mp4",
+  "kind": "photo",
+  "src": "cm_80_G_288885.jpg",
+  "dur": 4.0,
+  "move": "in_s",
+  "focus": [
+   0.35,
+   0.68
+  ],
+  "label": "USS HEERMANN AND A DESTROYER ESCORT LAY SMOKE, OFF SAMAR, 25 OCT 1944"
  }
 ]

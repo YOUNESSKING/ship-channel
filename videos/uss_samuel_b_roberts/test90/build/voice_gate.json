@@ -128,42 +128,66 @@
  {
   "i": 21,
   "start": 71.46,
-  "text": "She has two five-inch guns, and three torpedoes.",
-  "heard": "She has two 5-inch guns and three torpedoes."
+  "text": "She has two five-inch guns.",
+  "heard": "She has two 5-inch guns."
  },
  {
   "i": 22,
-  "start": 74.764,
-  "text": "Her captain, Robert Copeland, tells his crew what to expect.",
-  "heard": "Her captain, Robert Copeland, tells his crew what to expect."
+  "start": 73.535,
+  "text": "The Yamato is almost three times her length.",
+  "heard": "The Yamato is almost three times her length."
  },
  {
   "i": 23,
-  "start": 78.773,
+  "start": 76.303,
+  "text": "Her captain, Robert Copeland, is a reserve officer.",
+  "heard": "Her captain, Robert Copeland, is a reserve officer."
+ },
+ {
+  "i": 24,
+  "start": 79.93,
+  "text": "Before the war, he practised law.",
+  "heard": "Before the war, he practiced law."
+ },
+ {
+  "i": 25,
+  "start": 82.206,
+  "text": "Now he tells his crew what to expect.",
+  "heard": "Now he tells his crew what to expect."
+ },
+ {
+  "i": 26,
+  "start": 84.818,
   "text": "A fight against overwhelming odds, from which survival could not be expected.",
   "heard": "a fight against overwhelming odds from which survival could not be expected."
  },
  {
-  "i": 24,
-  "start": 84.058,
-  "text": "She charges through the smoke screen at full speed.",
-  "heard": "She charges through the smoke screen at full speed."
+  "i": 27,
+  "start": 90.103,
+  "text": "The escorts lay smoke to hide the carriers.",
+  "heard": "The escorts lay smoke to hide the carriers."
  },
  {
-  "i": 25,
-  "start": 87.3,
+  "i": 28,
+  "start": 93.028,
+  "text": "Then the Roberts charges out of the smoke, at full speed.",
+  "heard": "then the Roberts charges out of the smoke at full speed."
+ },
+ {
+  "i": 29,
+  "start": 96.657,
   "text": "She closes to two miles of the Japanese heavy cruisers.",
   "heard": "She closes to two miles of the Japanese heavy cruisers."
  },
  {
-  "i": 26,
-  "start": 90.919,
+  "i": 30,
+  "start": 100.276,
   "text": "And she fires all three torpedoes.",
   "heard": "and she fires all three torpedoes."
  },
  {
-  "i": 27,
-  "start": 93.507,
+  "i": 31,
+  "start": 102.864,
   "text": "Now the Japanese guns turn on her.",
   "heard": "Now the Japanese guns turn on her."
  }

@@ -4,17 +4,17 @@
 import { THREE, makeRenderer, makeSeaSky, makeCapitalShip, makeSmoke } from '../ship3d.js';
 
 export async function setup({ canvas, base, opts, dur }) {
-  const r = makeRenderer(canvas); r.toneMappingExposure = opts.exposure ?? 0.75;
+  const r = makeRenderer(canvas); r.toneMappingExposure = opts.exposure ?? 0.95;
   const scene = new THREE.Scene();
   const sea = await makeSeaSky(scene, r, { base, sunElev: opts.sunElev ?? 3, sunAzim: opts.sunAzim ?? 165, haze: opts.haze ?? 0.00011, fogColor: 0x8e9496,
-    gradient: opts.gradient ?? { zenith: 1652264, horizon: 6056314, glow: 9466720 } });   // critics r16: darker storm-grey dawn (r17 red glow was too strong)
-  const cam = new THREE.PerspectiveCamera(opts.fov ?? 5.4, 16 / 9, 1, 60000);
+    gradient: opts.gradient ?? { zenith: 0x1d262e, horizon: 0x9aa3a6, glow: 0xd8b48e } });   // r18: dark sky, bright dawn band at the horizon so the masts read as silhouettes
+  const cam = new THREE.PerspectiveCamera(opts.fov ?? 3.6, 16 / 9, 1, 60000);
   const n = opts.n ?? 4, at = opts.at ?? 0.3, sg = opts.stagger ?? 0.85;
   const ships = [];
   for (let i = 0; i < n; i++) {
     const s = makeCapitalShip({ L: 255 + (i % 2) * 10, kind: opts.kind ?? 'battleship', seed: 11 + i, color: 0x23272b });
-    const x = -310 + i * (620 / Math.max(1, n - 1)), z = -4800 - (i % 2) * 350;
-    s.position.set(x, -90, z); s.rotation.y = Math.PI * 0.94; scene.add(s); ships.push({ s, x, z, t0: at + i * sg });
+    const x = -190 + i * (380 / Math.max(1, n - 1)), z = -4800 - (i % 2) * 350;
+    s.position.set(x, -90, z); s.rotation.y = Math.PI * (opts.yaw ?? 0.84); scene.add(s); ships.push({ s, x, z, t0: at + i * sg });
   }
   const smoke = makeSmoke(scene, { x: 0, z: -5300, y: 30, n: 22, spread: 2600, height: 40, color: 0x2c3134, size: 260, opacity: 0.3, seed: 3, wind: [10, 0, 0] });
   // gun flashes once a ship is up (critics r16: 'more threatening'): an additive glow sprite at a turret, ~0.12 s, seeded times
@@ -28,16 +28,16 @@ export async function setup({ canvas, base, opts, dur }) {
     sea.update(t); smoke(t);
     cam.position.set(-20 + t * 4, 9 + Math.sin(t * 0.9) * 0.3, 300); cam.lookAt(t * 4, 60, -4800);
     ships.forEach(({ s, t0 }, i) => {
-      const k = Math.max(0, Math.min(1, (t - t0) / 1.5)); const e = 1 - Math.pow(1 - k, 2.2);
-      s.position.y = -90 + e * 90;                         // masts first, then the pagoda, then the hull
+      const k = Math.max(0, Math.min(1, (t - t0) / 1.2)); const e = 1 - Math.pow(1 - k, 1.6);
+      s.position.y = -60 + e * 60;                         // r18: masts break the horizon at once (was -90 over 1.5 s)                         // masts first, then the pagoda, then the hull
       if (pins[i]) { v.set(s.position.x + 20, s.position.y + 95, s.position.z).project(cam);
-        pins[i].el.style.opacity = t >= t0 + 0.7 ? Math.min(1, (t - t0 - 0.7) / 0.25) : 0;
+        pins[i].el.style.opacity = t >= t0 + 0.35 ? Math.min(1, (t - t0 - 0.35) / 0.2) : 0;
         pins[i].el.style.transform = `translate(${(v.x * .5 + .5) * 1280 - 8}px, ${(-v.y * .5 + .5) * 720 - 34}px)`; }
     });
     for (const f of flashes) { const u = t - f.t; const on = opts.flashes !== false && u >= 0 && u < 0.14; f.sp.visible = on;
       if (on) { f.sp.position.set(f.sh.s.position.x + f.dx, f.sh.s.position.y + 22, f.sh.s.position.z + 30); f.sp.material.opacity = 1 - u / 0.14; f.sp.scale.set(70 + u * 400, 40 + u * 200, 1); } }
     const big = pins[n]; if (big) { const tb = opts.number_at ?? (at + n * sg); big.el.style.opacity = t >= tb ? Math.min(1, (t - tb) / 0.2) : 0;
-      big.el.style.transform = `translate(80px, 470px) scale(${t >= tb ? 1 + 0.3 * Math.max(0, 1 - (t - tb) / 0.3) : 1.3})`; }
+      big.el.style.transform = `translate(${opts.big_xy?.[0] ?? 560}px, ${opts.big_xy?.[1] ?? 70}px) scale(${t >= tb ? 1 + 0.3 * Math.max(0, 1 - (t - tb) / 0.3) : 1.3})`; }
     r.render(scene, cam);
   };
   render(0); return render;

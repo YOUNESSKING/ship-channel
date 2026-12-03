@@ -49,7 +49,7 @@ export async function setup({ canvas, opts, dur }) {
   const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
   const snow = new THREE.Points(sg, new THREE.PointsMaterial({ color: 0xcfe0e6, size: 0.18, transparent: true, opacity: 0.75, depthWrite: false })); scene.add(snow);
   // ROV lights: a key spot with a visible beam cone, and a dim fill
-  const key = new THREE.SpotLight(0xdfefff, 1400, 220, 0.5, 0.75, 1.2); scene.add(key); scene.add(key.target);
+  const key = new THREE.SpotLight(0xdfefff, 1400, 260, opts.beam ?? 0.5, 0.75, 1.2); scene.add(key); scene.add(key.target);
   const fill = new THREE.SpotLight(0x8fb3c8, 160, 120, 0.7, 0.9, 1.4); scene.add(fill); scene.add(fill.target);
   const beamGeo = new THREE.ConeGeometry(14, 60, 32, 1, true); beamGeo.translate(0, -30, 0); beamGeo.rotateX(-Math.PI / 2);
   const beam = new THREE.Mesh(beamGeo, new THREE.MeshBasicMaterial({ color: 0xbfd8e6, transparent: true, opacity: 0.018, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, side: THREE.DoubleSide }));
@@ -65,7 +65,7 @@ export async function setup({ canvas, opts, dur }) {
       cam.position.set(cx, cy, cz); cam.lookAt(bx + 16, Math.max(0, cy - 120 * (1 - e)) * 0.2 - 2, 0);
       scene.fog.density = (opts.fog ?? 0.012) * (0.5 + 0.5 * e); scene.background.setRGB(0.02 * (1 - e) + 0.004, 0.08 * (1 - e) + 0.02, 0.12 * (1 - e) + 0.035); }
     else { cx = (opts.cam0 ?? -30) + t * (opts.camv ?? 2.4); cy = 24 + Math.sin(t * 0.7) * 0.4; cz = 78 - t * 1.0; cam.position.set(cx, cy, cz); cam.lookAt(bx + 14 + t * 1.0, -2, 0); }
-    key.position.set(cam.position.x + 3, cam.position.y + 4, cam.position.z + 2); key.target.position.set(bx + 2, -1, 0);
+    key.position.set(cam.position.x + 3, cam.position.y + 4, cam.position.z + 2); key.target.position.set(bx + (opts.key_dx ?? 2), opts.key_y ?? -1, 0);
     fill.position.set(cam.position.x - 8, cam.position.y + 2, cam.position.z); fill.target.position.set(bx + 18, -1, 0);
     beam.position.copy(key.position); beam.lookAt(key.target.position);
     const pk = mode === 'break' ? t - brk : -1;

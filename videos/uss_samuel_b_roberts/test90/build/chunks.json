@@ -3,7 +3,7 @@
  "style_md5": "c9ce4988",
  "speed": 0.92,
  "question_speed": 0.8522,
- "duration": 96.837,
+ "duration": 106.194,
  "chunks": [
   {
    "text": "Almost twenty-three thousand feet under the Philippine Sea, a small American warship lies broken in two.",
@@ -195,45 +195,81 @@
    "file": "311e651f16f7.wav"
   },
   {
-   "text": "She has two five-inch guns, and three torpedoes.",
+   "text": "She has two five-inch guns.",
    "start": 71.46,
-   "end": 74.464,
+   "end": 73.235,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
-   "file": "c2147ae48486.wav"
+   "file": "9729f1e3626e.wav"
   },
   {
-   "text": "Her captain, Robert Copeland, tells his crew what to expect.",
-   "start": 74.764,
-   "end": 78.473,
+   "text": "The Yamato is almost three times her length.",
+   "start": 73.535,
+   "end": 76.003,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
-   "file": "dbe4a88dac0f.wav"
+   "file": "a322f798858e.wav"
+  },
+  {
+   "text": "Her captain, Robert Copeland, is a reserve officer.",
+   "start": 76.303,
+   "end": 79.63,
+   "chapter": "c01",
+   "para": 5,
+   "speed": 0.92,
+   "file": "fba6ad436cee.wav"
+  },
+  {
+   "text": "Before the war, he practised law.",
+   "start": 79.93,
+   "end": 81.906,
+   "chapter": "c01",
+   "para": 5,
+   "speed": 0.92,
+   "file": "aa14f391296e.wav"
+  },
+  {
+   "text": "Now he tells his crew what to expect.",
+   "start": 82.206,
+   "end": 84.518,
+   "chapter": "c01",
+   "para": 5,
+   "speed": 0.92,
+   "file": "b8ce824b905a.wav"
   },
   {
    "text": "A fight against overwhelming odds, from which survival could not be expected.",
-   "start": 78.773,
-   "end": 83.458,
+   "start": 84.818,
+   "end": 89.503,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
    "file": "d87f41001ffd.wav"
   },
   {
-   "text": "She charges through the smoke screen at full speed.",
-   "start": 84.058,
-   "end": 87.0,
+   "text": "The escorts lay smoke to hide the carriers.",
+   "start": 90.103,
+   "end": 92.728,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
-   "file": "7a7238656155.wav"
+   "file": "4c131747a110.wav"
+  },
+  {
+   "text": "Then the Roberts charges out of the smoke, at full speed.",
+   "start": 93.028,
+   "end": 96.357,
+   "chapter": "c01",
+   "para": 6,
+   "speed": 0.92,
+   "file": "14904e3f18f0.wav"
   },
   {
    "text": "She closes to two miles of the Japanese heavy cruisers.",
-   "start": 87.3,
-   "end": 90.619,
+   "start": 96.657,
+   "end": 99.976,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -241,8 +277,8 @@
   },
   {
    "text": "And she fires all three torpedoes.",
-   "start": 90.919,
-   "end": 93.207,
+   "start": 100.276,
+   "end": 102.564,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -250,8 +286,8 @@
   },
   {
    "text": "Now the Japanese guns turn on her.",
-   "start": 93.507,
-   "end": 95.837,
+   "start": 102.864,
+   "end": 105.194,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
