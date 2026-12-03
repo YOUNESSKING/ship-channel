@@ -113,17 +113,17 @@
    "note": "3 TORPEDOES struck: GONE"
   },
   {
-   "event": 17.333,
+   "event": 18.4,
    "shot": "c01:s04",
-   "at": 3.4333,
+   "at": 4.5,
    "role": "hit",
    "file": "boom_a__2f0a40ab.wav",
    "src": 0.0,
-   "start": 17.218,
-   "end": 18.618,
-   "end_allowed": 18.833,
+   "start": 18.285,
+   "end": 19.685,
+   "end_allowed": 19.86,
    "ring_max": 1.5,
-   "audible_end": 18.531,
+   "audible_end": 19.598,
    "event_shot": "c01:s04",
    "cut": 19.86,
    "at_cut": false,
@@ -136,9 +136,9 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 17.333,
+   "measured": 18.4,
    "offset_frames": 0.0,
-   "note": "2x Titanic"
+   "note": "NEARLY 2x lands (cutaway)"
   },
   {
    "event": 20.46,
@@ -197,20 +197,20 @@
    "note": "destroyer fires (film)"
   },
   {
-   "event": 33.327,
-   "shot": "c01:s10",
-   "at": 2.2667,
+   "event": 33.827,
+   "shot": "c01:s09",
+   "at": 4.7667,
    "role": "hit",
    "file": "boom_a__2f0a40ab.wav",
    "src": 0.0,
-   "start": 33.212,
-   "end": 34.612,
-   "end_allowed": 34.827,
+   "start": 33.712,
+   "end": 34.84,
+   "end_allowed": 34.84,
    "ring_max": 1.5,
-   "audible_end": 34.526,
-   "event_shot": "c01:s10",
+   "audible_end": 34.757,
+   "event_shot": "c01:s09",
    "cut": 34.84,
-   "at_cut": false,
+   "at_cut": true,
    "transition": false,
    "level_db": -10.8,
    "gain_db": -3.0,
@@ -220,13 +220,13 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 33.327,
+   "measured": 33.827,
    "offset_frames": 0.0,
    "note": "DISPUTED"
   },
   {
    "event": 35.207,
-   "shot": "c01:s11",
+   "shot": "c01:s10",
    "at": 0.3667,
    "role": "hit",
    "file": "boom_a__2f0a40ab.wav",
@@ -236,7 +236,7 @@
    "end_allowed": 36.707,
    "ring_max": 1.5,
    "audible_end": 36.405,
-   "event_shot": "c01:s11",
+   "event_shot": "c01:s10",
    "cut": 38.22,
    "at_cut": false,
    "transition": false,
@@ -253,20 +253,20 @@
    "note": "WHAT DID SHE REALLY DO?"
   },
   {
-   "event": 46.513,
-   "shot": "c01:s15",
-   "at": 0.7333,
+   "event": 46.047,
+   "shot": "c01:s14",
+   "at": 0.2667,
    "role": "boom",
    "file": "boom_a__2f0a40ab.wav",
    "src": 0.0,
-   "start": 46.398,
-   "end": 47.72,
-   "end_allowed": 47.72,
+   "start": 45.932,
+   "end": 47.332,
+   "end_allowed": 47.547,
    "ring_max": 1.5,
-   "audible_end": 47.576,
-   "event_shot": "c01:s15",
+   "audible_end": 47.155,
+   "event_shot": "c01:s14",
    "cut": 47.72,
-   "at_cut": true,
+   "at_cut": false,
    "transition": false,
    "level_db": -14.3,
    "gain_db": -2.0,
@@ -276,13 +276,13 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": true,
-   "measured": 46.513,
+   "measured": 46.047,
    "offset_frames": 0.0,
    "note": "four miles down (wreck)"
   },
   {
    "event": 56.79,
-   "shot": "c01:s18",
+   "shot": "c01:s17",
    "at": 4.2,
    "role": "pop",
    "file": "pop_b__844f57e0.wav",
@@ -292,7 +292,7 @@
    "end_allowed": 57.91,
    "ring_max": 1.5,
    "audible_end": 56.956,
-   "event_shot": "c01:s18",
+   "event_shot": "c01:s17",
    "cut": 57.91,
    "at_cut": false,
    "transition": false,
@@ -310,7 +310,7 @@
   },
   {
    "event": 62.523,
-   "shot": "c01:s20",
+   "shot": "c01:s19",
    "at": 0.9333,
    "role": "boom",
    "file": "boom_a__2f0a40ab.wav",
@@ -320,7 +320,7 @@
    "end_allowed": 64.023,
    "ring_max": 1.5,
    "audible_end": 63.631,
-   "event_shot": "c01:s20",
+   "event_shot": "c01:s19",
    "cut": 65.28,
    "at_cut": false,
    "transition": false,
@@ -338,7 +338,7 @@
   },
   {
    "event": 66.747,
-   "shot": "c01:s21",
+   "shot": "c01:s20",
    "at": 1.4667,
    "role": "tick",
    "file": "pop_a__9da883ac.wav",
@@ -348,7 +348,7 @@
    "end_allowed": 68.247,
    "ring_max": 1.5,
    "audible_end": 66.76,
-   "event_shot": "c01:s21",
+   "event_shot": "c01:s20",
    "cut": 68.86,
    "at_cut": false,
    "transition": false,
@@ -366,7 +366,7 @@
   },
   {
    "event": 71.973,
-   "shot": "c01:s23",
+   "shot": "c01:s22",
    "at": 0.6333,
    "role": "explosion",
    "file": "charges_a__955e7371.wav",
@@ -376,7 +376,7 @@
    "end_allowed": 73.41,
    "ring_max": 1.5,
    "audible_end": 73.308,
-   "event_shot": "c01:s23",
+   "event_shot": "c01:s22",
    "cut": 73.41,
    "at_cut": true,
    "transition": false,
@@ -394,7 +394,7 @@
   },
   {
    "event": 74.91,
-   "shot": "c01:s24",
+   "shot": "c01:s23",
    "at": 1.5,
    "role": "hit",
    "file": "boom_a__2f0a40ab.wav",
@@ -404,7 +404,7 @@
    "end_allowed": 76.18,
    "ring_max": 1.5,
    "audible_end": 76.019,
-   "event_shot": "c01:s24",
+   "event_shot": "c01:s23",
    "cut": 76.18,
    "at_cut": true,
    "transition": false,
@@ -422,7 +422,7 @@
   },
   {
    "event": 87.667,
-   "shot": "c01:s27",
+   "shot": "c01:s26",
    "at": 2.9667,
    "role": "hit",
    "file": "boom_a__2f0a40ab.wav",
@@ -432,7 +432,7 @@
    "end_allowed": 89.167,
    "ring_max": 1.5,
    "audible_end": 88.865,
-   "event_shot": "c01:s27",
+   "event_shot": "c01:s26",
    "cut": 89.98,
    "at_cut": false,
    "transition": false,
@@ -450,7 +450,7 @@
   },
   {
    "event": 97.44,
-   "shot": "c01:s30",
+   "shot": "c01:s29",
    "at": 0.9,
    "role": "tick",
    "file": "pop_a__9da883ac.wav",
@@ -460,7 +460,7 @@
    "end_allowed": 98.94,
    "ring_max": 1.5,
    "audible_end": 97.455,
-   "event_shot": "c01:s30",
+   "event_shot": "c01:s29",
    "cut": 100.16,
    "at_cut": false,
    "transition": false,
@@ -478,7 +478,7 @@
   },
   {
    "event": 100.46,
-   "shot": "c01:s31",
+   "shot": "c01:s30",
    "at": 0.3,
    "role": "impact",
    "file": "splash_a__1d6949d6.wav",
@@ -488,7 +488,7 @@
    "end_allowed": 101.64,
    "ring_max": 1.5,
    "audible_end": 101.486,
-   "event_shot": "c01:s31",
+   "event_shot": "c01:s30",
    "cut": 101.64,
    "at_cut": false,
    "transition": false,
@@ -506,7 +506,7 @@
   },
   {
    "event": 104.26,
-   "shot": "c01:s33",
+   "shot": "c01:s32",
    "at": 0.1,
    "role": "explosion",
    "file": "charges_b__0ecb5c38.wav",
@@ -516,7 +516,7 @@
    "end_allowed": 105.76,
    "ring_max": 1.5,
    "audible_end": 105.632,
-   "event_shot": "c01:s33",
+   "event_shot": "c01:s32",
    "cut": 106.194,
    "at_cut": false,
    "transition": false,
@@ -548,23 +548,12 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 29.06,
-   "end": 31.06,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c01:s09",
-   "end_shot": "c01:s09",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
    "start": 71.34,
    "end": 73.41,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s23",
-   "end_shot": "c01:s23",
+   "shot": "c01:s22",
+   "end_shot": "c01:s22",
    "note": "projector loop under archive film"
   },
   {
@@ -574,8 +563,8 @@
    "end": 84.7,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s25",
-   "end_shot": "c01:s26",
+   "shot": "c01:s24",
+   "end_shot": "c01:s25",
    "note": "projector loop under archive film"
   },
   {
@@ -585,8 +574,8 @@
    "end": 96.54,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s29",
-   "end_shot": "c01:s29",
+   "shot": "c01:s28",
+   "end_shot": "c01:s28",
    "note": "projector loop under archive film"
   },
   {
@@ -596,8 +585,8 @@
    "end": 101.64,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s31",
-   "end_shot": "c01:s31",
+   "shot": "c01:s30",
+   "end_shot": "c01:s30",
    "note": "projector loop under archive film"
   }
  ],
@@ -645,125 +634,120 @@
   [
    "c01:s09",
    29.06,
-   31.06
-  ],
-  [
-   "c01:s10",
-   31.06,
    34.84
   ],
   [
-   "c01:s11",
+   "c01:s10",
    34.84,
    38.22
   ],
   [
-   "c01:s12",
+   "c01:s11",
    38.22,
    42.2
   ],
   [
-   "c01:s13",
+   "c01:s12",
    42.2,
    44.2
   ],
   [
-   "c01:s14",
+   "c01:s13",
    44.2,
    45.78
   ],
   [
-   "c01:s15",
+   "c01:s14",
    45.78,
    47.72
   ],
   [
-   "c01:s16",
+   "c01:s15",
    47.72,
    50.41
   ],
   [
-   "c01:s17",
+   "c01:s16",
    50.41,
    52.59
   ],
   [
-   "c01:s18",
+   "c01:s17",
    52.59,
    57.91
   ],
   [
-   "c01:s19",
+   "c01:s18",
    57.91,
    61.59
   ],
   [
-   "c01:s20",
+   "c01:s19",
    61.59,
    65.28
   ],
   [
-   "c01:s21",
+   "c01:s20",
    65.28,
    68.86
   ],
   [
-   "c01:s22",
+   "c01:s21",
    68.86,
    71.34
   ],
   [
-   "c01:s23",
+   "c01:s22",
    71.34,
    73.41
   ],
   [
-   "c01:s24",
+   "c01:s23",
    73.41,
    76.18
   ],
   [
-   "c01:s25",
+   "c01:s24",
    76.18,
    82.09
   ],
   [
-   "c01:s26",
+   "c01:s25",
    82.09,
    84.7
   ],
   [
-   "c01:s27",
+   "c01:s26",
    84.7,
    89.98
   ],
   [
-   "c01:s28",
+   "c01:s27",
    89.98,
    92.91
   ],
   [
-   "c01:s29",
+   "c01:s28",
    92.91,
    96.54
   ],
   [
-   "c01:s30",
+   "c01:s29",
    96.54,
    100.16
   ],
   [
-   "c01:s31",
+   "c01:s30",
    100.16,
    101.64
   ],
   [
-   "c01:s32",
+   "c01:s31",
    101.64,
    104.16
   ],
   [
-   "c01:s33",
+   "c01:s32",
    104.16,
    106.194
   ]
