@@ -126,6 +126,17 @@ export function makeEscort({ color = 0x2f353a } = {}) {
   return g;
 }
 
+// RMS Titanic-type liner silhouette (~269 m): long hull, four raked funnels, two masts (generic; used for depth comparisons)
+export function makeLiner({ color = 0x34383b } = {}) {
+  const m = grey(color, 0.9), g = new THREE.Group(); const L = 269, B = 28, H = 19;
+  g.add(hull(L, B, H, m));
+  box(g, L * 0.62, 9, B * 0.8, L * 0.0, H * 0.5 + 4.5, 0, m);                              // superstructure decks
+  box(g, L * 0.5, 4, B * 0.7, L * 0.02, H * 0.5 + 11, 0, m);
+  [0.22, 0.09, -0.04, -0.17].forEach((f) => { const c = cyl(g, 3.6, 3.9, 19, L * f, H * 0.5 + 21, 0, m, 18); c.rotation.z = 0.1; });   // funnels
+  for (const x of [L * 0.38, -L * 0.36]) cyl(g, 0.5, 0.6, 50, x, H * 0.5 + 25, 0, m, 6);  // masts
+  return g;
+}
+
 // ---------- particles ----------
 function softTex(stops = [[0, 'rgba(255,255,255,1)'], [0.45, 'rgba(255,255,255,.55)'], [1, 'rgba(255,255,255,0)']], noise = 0, seed = 3) {
   const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
