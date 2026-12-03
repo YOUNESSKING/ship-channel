@@ -15,6 +15,7 @@ Owner ask: film-first, stills only where right (portraits still), torpedo on "to
 | r8 | 7 | 7 | roadmap line, Kitkun Bay real photo (stills 43 %) |
 | r12 | 7.5 | 7 | real firing film cut on the flash (action_clip), report highlight restored |
 | r11 | 7 | 7 | quote once, Japanese fleet on the escort map, real straddle photo ending |
+| r16 | 6.5 | 6.5 | documentary maps praised (7 escorts between fleets); hits: gold question card, black 14,584 FT frame + 3rd depth beat at 0:44-0:47, repeated Copeland portrait + 6 s page at 1:15-1:24, Chokai twice, weak first frame, flat horizon animation, unreadable torpedo/gun clips, counter/label collision at 0:18 |
 | r10 | 7 | 7 | charge + kinetic quote animations, stills 27 % |
 | r9 | 7 | 7 | owner: no creature film, no irrelevant text, use animation -> abyss + horizon_ships animations |
 
