@@ -12,5 +12,5 @@
 | role | start | end | dB |
 |---|---|---|---|
 | projector | 19.86 | 25.35 | -29 |
-| projector | 84.54 | 87.18 | -29 |
+| projector | 76.46 | 87.18 | -29 |
 | projector | 90.80 | 92.28 | -29 |

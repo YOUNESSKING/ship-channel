@@ -194,7 +194,7 @@
    "punch": true,
    "measured": 26.617,
    "offset_frames": 0.0,
-   "note": "Yamato"
+   "note": "shells fall around her (animation)"
   },
   {
    "event": 33.323,
@@ -254,7 +254,7 @@
   },
   {
    "event": 46.613,
-   "shot": "c01:s14",
+   "shot": "c01:s13",
    "at": 0.8333,
    "role": "boom",
    "file": "boom_a__2f0a40ab.wav",
@@ -264,7 +264,7 @@
    "end_allowed": 47.72,
    "ring_max": 1.5,
    "audible_end": 47.6,
-   "event_shot": "c01:s14",
+   "event_shot": "c01:s13",
    "cut": 47.72,
    "at_cut": true,
    "transition": false,
@@ -282,7 +282,7 @@
   },
   {
    "event": 56.79,
-   "shot": "c01:s17",
+   "shot": "c01:s16",
    "at": 4.2,
    "role": "pop",
    "file": "pop_b__844f57e0.wav",
@@ -292,7 +292,7 @@
    "end_allowed": 57.91,
    "ring_max": 1.5,
    "audible_end": 56.956,
-   "event_shot": "c01:s17",
+   "event_shot": "c01:s16",
    "cut": 57.91,
    "at_cut": false,
    "transition": false,
@@ -310,7 +310,7 @@
   },
   {
    "event": 62.523,
-   "shot": "c01:s19",
+   "shot": "c01:s18",
    "at": 0.9333,
    "role": "boom",
    "file": "boom_a__2f0a40ab.wav",
@@ -320,7 +320,7 @@
    "end_allowed": 64.023,
    "ring_max": 1.5,
    "audible_end": 63.631,
-   "event_shot": "c01:s19",
+   "event_shot": "c01:s18",
    "cut": 65.28,
    "at_cut": false,
    "transition": false,
@@ -338,7 +338,7 @@
   },
   {
    "event": 66.747,
-   "shot": "c01:s20",
+   "shot": "c01:s19",
    "at": 1.4667,
    "role": "tick",
    "file": "pop_a__9da883ac.wav",
@@ -348,7 +348,7 @@
    "end_allowed": 68.247,
    "ring_max": 1.5,
    "audible_end": 66.76,
-   "event_shot": "c01:s20",
+   "event_shot": "c01:s19",
    "cut": 68.86,
    "at_cut": false,
    "transition": false,
@@ -366,7 +366,7 @@
   },
   {
    "event": 71.793,
-   "shot": "c01:s21",
+   "shot": "c01:s20",
    "at": 2.9333,
    "role": "pop",
    "file": "pop_b__844f57e0.wav",
@@ -376,7 +376,7 @@
    "end_allowed": 73.293,
    "ring_max": 1.5,
    "audible_end": 71.96,
-   "event_shot": "c01:s21",
+   "event_shot": "c01:s20",
    "cut": 74.64,
    "at_cut": false,
    "transition": false,
@@ -393,17 +393,17 @@
    "note": "2"
   },
   {
-   "event": 81.617,
+   "event": 82.083,
    "shot": "c01:s23",
-   "at": 2.9667,
+   "at": 3.4333,
    "role": "hit",
    "file": "boom_a__2f0a40ab.wav",
    "src": 0.0,
-   "start": 81.502,
-   "end": 82.902,
-   "end_allowed": 83.117,
+   "start": 81.968,
+   "end": 83.368,
+   "end_allowed": 83.583,
    "ring_max": 1.5,
-   "audible_end": 82.815,
+   "audible_end": 83.282,
    "event_shot": "c01:s23",
    "cut": 84.54,
    "at_cut": false,
@@ -416,9 +416,9 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 81.617,
+   "measured": 82.083,
    "offset_frames": 0.0,
-   "note": "survival could not be expected"
+   "note": "could not be expected"
   },
   {
    "event": 88.08,
@@ -520,11 +520,11 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 84.54,
+   "start": 76.46,
    "end": 87.18,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s24",
+   "shot": "c01:s22",
    "end_shot": "c01:s24",
    "note": "projector loop under archive film"
   },
@@ -599,56 +599,56 @@
   [
    "c01:s12",
    42.2,
-   44.2
-  ],
-  [
-   "c01:s13",
-   44.2,
    45.78
   ],
   [
-   "c01:s14",
+   "c01:s13",
    45.78,
    47.72
   ],
   [
-   "c01:s15",
+   "c01:s14",
    47.72,
    50.41
   ],
   [
-   "c01:s16",
+   "c01:s15",
    50.41,
    52.59
   ],
   [
-   "c01:s17",
+   "c01:s16",
    52.59,
    57.91
   ],
   [
-   "c01:s18",
+   "c01:s17",
    57.91,
    61.59
   ],
   [
-   "c01:s19",
+   "c01:s18",
    61.59,
    65.28
   ],
   [
-   "c01:s20",
+   "c01:s19",
    65.28,
    68.86
   ],
   [
-   "c01:s21",
+   "c01:s20",
    68.86,
    74.64
   ],
   [
-   "c01:s22",
+   "c01:s21",
    74.64,
+   76.46
+  ],
+  [
+   "c01:s22",
+   76.46,
    78.65
   ],
   [
