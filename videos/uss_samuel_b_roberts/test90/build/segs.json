@@ -223,8 +223,8 @@
   "file": "n_doc1.mp4",
   "kind": "photo",
   "src": "nara_78682556_p01.jpg",
-  "dur": 2.9,
-  "move": "still",
+  "dur": 4.2,
+  "move": "in_s",
   "focus": [
    0.5,
    0.3
@@ -243,16 +243,20 @@
   "file": "n_torp_end.mp4",
   "kind": "film",
   "src": "nara_76161.mp4",
-  "ss": 521.6,
-  "dur": 1.2,
+  "ss": 521.9,
+  "dur": 1.8,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO LEAVES ITS TUBE, 1944"
  },
  {
-  "file": "n_talker.mp4",
-  "kind": "film",
-  "src": "nara_76965.mp4",
-  "ss": 10.0,
-  "dur": 2.4,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PHONE TALKER PASSES ORDERS, 1943"
+  "file": "n_kitkun.mp4",
+  "kind": "photo",
+  "src": "cm_80_G_287497.jpg",
+  "dur": 4.6,
+  "move": "in_s",
+  "focus": [
+   0.6,
+   0.12
+  ],
+  "label": "USS KITKUN BAY (TAFFY 3), OFF SAMAR, 25 OCT 1944 · SHELL SPLASHES ON THE HORIZON"
  }
 ]

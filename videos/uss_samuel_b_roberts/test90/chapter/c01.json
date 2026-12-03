@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 91.497,
+ "duration": 96.837,
  "fade_out": 0.5,
  "res": 1080,
  "anim_theme": {
@@ -125,30 +125,14 @@
    "id": "s06",
    "start": "t22.11",
    "sfx": false,
-   "template": "timeline_bar",
-   "variant": "top",
+   "template": "clip_plain",
+   "variant": "push",
    "clip": {
     "file": "f_c05_s09.mp4",
     "push": null
    },
-   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944",
-   "params": {
-    "span": [
-     1941,
-     1945
-    ],
-    "ticks": [
-     1941,
-     1942,
-     1943,
-     1944,
-     1945
-    ],
-    "from": 1941,
-    "mark": 1944.82,
-    "label": "25 OCT 1944",
-    "at": "@October-0.2"
-   }
+   "params": {},
+   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944"
   },
   {
    "id": "s07",
@@ -195,13 +179,20 @@
    "id": "s10",
    "start": "t34.84",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
+   "template": "text_card",
+   "variant": "line",
+   "card": true,
+   "card_bg": true,
    "clip": {
-    "file": "n_de_far.mp4",
+    "file": "n_roberts_boston.mp4",
     "push": null
    },
-   "params": {}
+   "params": {
+    "kicker": "USS SAMUEL B. ROBERTS",
+    "text": "WHAT DID SHE REALLY DO?",
+    "at": "@really",
+    "kicker_at": 0.15
+   }
   },
   {
    "id": "s11",
@@ -210,14 +201,32 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_dd_wake.mp4",
+    "file": "n_doc1.mp4",
     "push": null
    },
    "params": {}
   },
   {
    "id": "s12",
-   "start": "t42.38",
+   "start": "t42.20",
+   "sfx": false,
+   "template": "number_clip",
+   "variant": "right",
+   "clip": {
+    "file": "f_c07_s42.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "DOWN",
+    "number": "4",
+    "number_at": "@four",
+    "unit": "miles"
+   },
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, NOT THE WRECK"
+  },
+  {
+   "id": "s13",
+   "start": "t47.72",
    "sfx": false,
    "template": "lower_third",
    "variant": "kicker_line",
@@ -232,8 +241,20 @@
    }
   },
   {
-   "id": "s13",
-   "start": "t47.25",
+   "id": "s14",
+   "start": "t50.41",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_kitkun.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t54.74",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -248,8 +269,8 @@
    }
   },
   {
-   "id": "s14",
-   "start": "t52.57",
+   "id": "s16",
+   "start": "t57.91",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -260,8 +281,8 @@
    "params": {}
   },
   {
-   "id": "s15",
-   "start": "t56.25",
+   "id": "s17",
+   "start": "t61.59",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -277,8 +298,8 @@
    }
   },
   {
-   "id": "s16",
-   "start": "t59.94",
+   "id": "s18",
+   "start": "t65.28",
    "sfx": false,
    "template": "map_tracks",
    "variant": "draw",
@@ -331,8 +352,8 @@
    }
   },
   {
-   "id": "s17",
-   "start": "t63.52",
+   "id": "s19",
+   "start": "t68.86",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -350,8 +371,8 @@
    }
   },
   {
-   "id": "s18",
-   "start": "t69.30",
+   "id": "s20",
+   "start": "t74.64",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -362,20 +383,8 @@
    "params": {}
   },
   {
-   "id": "s19",
-   "start": "t71.94",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_talker.mp4",
-    "push": null
-   },
-   "params": {}
-  },
-  {
-   "id": "s20",
-   "start": "t73.31",
+   "id": "s21",
+   "start": "t78.65",
    "sfx": false,
    "template": "doc_quote",
    "variant": "page",
@@ -410,8 +419,8 @@
    }
   },
   {
-   "id": "s21",
-   "start": "t79.20",
+   "id": "s22",
+   "start": "t84.54",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -423,8 +432,8 @@
    "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
   },
   {
-   "id": "s22",
-   "start": "t81.84",
+   "id": "s23",
+   "start": "t87.18",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -442,8 +451,8 @@
    }
   },
   {
-   "id": "s23",
-   "start": "t85.46",
+   "id": "s24",
+   "start": "t90.80",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -454,8 +463,8 @@
    "params": {}
   },
   {
-   "id": "s24",
-   "start": "t86.54",
+   "id": "s25",
+   "start": "t92.28",
    "sfx": false,
    "template": "map_tracks",
    "variant": "draw",

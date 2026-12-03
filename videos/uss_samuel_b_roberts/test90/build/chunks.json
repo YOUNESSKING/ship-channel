@@ -3,7 +3,7 @@
  "style_md5": "c9ce4988",
  "speed": 0.92,
  "question_speed": 0.8522,
- "duration": 91.497,
+ "duration": 96.837,
  "chunks": [
   {
    "text": "Almost twenty-three thousand feet under the Philippine Sea, a small American warship lies broken in two.",
@@ -114,9 +114,18 @@
    "file": "9a362043dbc0.wav"
   },
   {
+   "text": "The answers are in his own report, in Japanese records, and four miles down.",
+   "start": 42.197,
+   "end": 47.237,
+   "chapter": "c01",
+   "para": 3,
+   "speed": 0.92,
+   "file": "92892a667524.wav"
+  },
+  {
    "text": "Dawn, off Samar, in the Philippines.",
-   "start": 42.497,
-   "end": 44.889,
+   "start": 47.837,
+   "end": 50.229,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -124,8 +133,8 @@
   },
   {
    "text": "A group of small American carriers sees masts on the horizon.",
-   "start": 45.189,
-   "end": 49.216,
+   "start": 50.529,
+   "end": 54.556,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -133,8 +142,8 @@
   },
   {
    "text": "Japanese battleships.",
-   "start": 49.516,
-   "end": 51.157,
+   "start": 54.856,
+   "end": 56.497,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -142,8 +151,8 @@
   },
   {
    "text": "Four of them.",
-   "start": 51.457,
-   "end": 52.393,
+   "start": 56.797,
+   "end": 57.733,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -151,8 +160,8 @@
   },
   {
    "text": "Led by the Yamato, the biggest battleship ever built.",
-   "start": 52.693,
-   "end": 56.071,
+   "start": 58.033,
+   "end": 61.411,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -160,8 +169,8 @@
   },
   {
    "text": "Her shells are eighteen inches wide.",
-   "start": 56.371,
-   "end": 58.583,
+   "start": 61.711,
+   "end": 63.923,
    "chapter": "c01",
    "para": 4,
    "speed": 0.92,
@@ -169,8 +178,8 @@
   },
   {
    "text": "Between those guns and the carriers stand seven small escorts.",
-   "start": 59.183,
-   "end": 62.999,
+   "start": 64.523,
+   "end": 68.339,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -178,8 +187,8 @@
   },
   {
    "text": "One of them is the Samuel B Roberts.",
-   "start": 63.299,
-   "end": 65.82,
+   "start": 68.639,
+   "end": 71.16,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -187,8 +196,8 @@
   },
   {
    "text": "She has two five-inch guns, and three torpedoes.",
-   "start": 66.12,
-   "end": 69.124,
+   "start": 71.46,
+   "end": 74.464,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -196,8 +205,8 @@
   },
   {
    "text": "Her captain, Robert Copeland, tells his crew what to expect.",
-   "start": 69.424,
-   "end": 73.134,
+   "start": 74.764,
+   "end": 78.473,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -205,8 +214,8 @@
   },
   {
    "text": "A fight against overwhelming odds, from which survival could not be expected.",
-   "start": 73.434,
-   "end": 78.118,
+   "start": 78.773,
+   "end": 83.458,
    "chapter": "c01",
    "para": 5,
    "speed": 0.92,
@@ -214,8 +223,8 @@
   },
   {
    "text": "She charges through the smoke screen at full speed.",
-   "start": 78.718,
-   "end": 81.66,
+   "start": 84.058,
+   "end": 87.0,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -223,8 +232,8 @@
   },
   {
    "text": "She closes to two miles of the Japanese heavy cruisers.",
-   "start": 81.96,
-   "end": 85.279,
+   "start": 87.3,
+   "end": 90.619,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -232,8 +241,8 @@
   },
   {
    "text": "And she fires all three torpedoes.",
-   "start": 85.579,
-   "end": 87.867,
+   "start": 90.919,
+   "end": 93.207,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,
@@ -241,8 +250,8 @@
   },
   {
    "text": "Now the Japanese guns turn on her.",
-   "start": 88.167,
-   "end": 90.497,
+   "start": 93.507,
+   "end": 95.837,
    "chapter": "c01",
    "para": 6,
    "speed": 0.92,

@@ -32,12 +32,6 @@
    "note": "depth charge"
   },
   {
-   "shot": "s06",
-   "at": "@nineteen",
-   "role": "tick",
-   "note": "timeline lands"
-  },
-  {
    "shot": "s07",
    "at": "@battleships",
    "role": "boom",
@@ -57,55 +51,67 @@
    "note": "DISPUTED"
   },
   {
-   "shot": "s13",
+   "shot": "s10",
+   "at": "@really",
+   "role": "hit",
+   "note": "WHAT DID SHE REALLY DO?"
+  },
+  {
+   "shot": "s12",
+   "at": "@four",
+   "role": "boom",
+   "note": "4 miles down"
+  },
+  {
+   "shot": "s15",
    "at": "@Four",
    "role": "pop",
    "note": "4"
   },
   {
-   "shot": "s15",
+   "shot": "s17",
    "at": "@eighteen",
    "role": "boom",
    "note": "18 in"
   },
   {
-   "shot": "s16",
+   "shot": "s18",
    "at": "@seven",
    "role": "tick",
    "note": "7 escorts"
   },
   {
-   "shot": "s17",
+   "shot": "s19",
    "at": "@two",
    "role": "pop",
    "note": "2"
   },
   {
-   "shot": "s20",
+   "shot": "s21",
    "at": "@survival",
    "role": "hit",
    "note": "survival could not be expected"
   },
   {
-   "shot": "s22",
+   "shot": "s23",
    "at": "@two",
    "role": "tick",
    "note": "2 mi"
   },
   {
-   "shot": "s23",
+   "shot": "s24",
    "at": 0.25,
    "role": "impact",
    "note": "torpedo leaves the tube"
   },
   {
-   "shot": "s24",
+   "shot": "s25",
    "at": 0.0,
    "role": "whoosh",
    "note": "tracks run"
   },
   {
-   "shot": "s24",
+   "shot": "s25",
    "at": "@Japanese+0.4",
    "role": "explosion",
    "note": "Japanese guns turn on her"
