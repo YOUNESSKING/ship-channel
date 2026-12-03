@@ -16,8 +16,8 @@ html,body{width:1280px;height:720px;overflow:hidden;background:#000}
 .cg{font-family:"Cormorant Garamond",serif;font-weight:600;color:#f6efe0;font-variant-numeric:lining-nums;text-shadow:0 2px 24px rgba(0,0,0,.6);white-space:nowrap;line-height:1}
 .cg i{font-style:italic;font-weight:600}
 .deg{font-family:Jost,sans-serif;font-weight:500;font-size:.62em;vertical-align:.52em;margin:0 .02em 0 .06em}
-.jo{font-family:Jost,sans-serif;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:#e9dcc0;text-shadow:0 2px 14px rgba(0,0,0,.7);white-space:nowrap;font-size:19px}
-.jo.gold{color:#9fb6c9}   /* Fleet's End: no gold/yellow (CLAUDE.md); steel-blue accent */
+.jo{font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#e9dcc0;text-shadow:0 2px 14px rgba(0,0,0,.7);white-space:nowrap;font-size:25px}   /* r23 (critics: 4 type systems, kickers too small): Oswald like the rest, larger */
+.jo.gold{color:#cfe0ec}   /* Fleet's End: no gold/yellow (CLAUDE.md); steel-blue accent */
 .it{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:#f4f1ea;text-shadow:0 2px 16px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.5);white-space:nowrap;line-height:1.1}
 .gr{height:2px;width:64px;background:#D9572B;margin:20px auto}
 .gr.l{margin-left:0}

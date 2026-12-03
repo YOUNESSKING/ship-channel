@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Four Miles Down (sonar, line art)</title>
 <style>
-@font-face{font-family:"InterL";src:url("fonts/Inter-Light.otf") format("opentype");font-weight:300}
-@font-face{font-family:"JBM";src:url("fonts/JBM-Light.ttf") format("truetype");font-weight:300}
+@font-face{font-family:"InterL";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2");font-weight:300}
+@font-face{font-family:"JBM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2");font-weight:300}
 html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
 <script type="module">
@@ -23,7 +23,7 @@ const wreck = (() => { const c = document.createElement('canvas'); c.width = W; 
 let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
 function scanWrite(txt, x, y, font, sp, col, a, k, eh) {
   if (k <= 0) return 0; g.font = font; let w = 0; for (const ch of txt) w += g.measureText(ch).width + sp; const xe = x - 4 + (w + 8) * eo(k);
-  g.save(); g.beginPath(); g.rect(x - 6, y - eh * 1.1, xe - x + 6, eh * 1.6); g.clip(); g.fillStyle = rgba(col, a); let xx = x; for (const ch of txt) { g.fillText(ch, xx, y); xx += g.measureText(ch).width + sp; } g.restore();
+  g.save(); g.beginPath(); g.rect(x - 6, y - eh * 1.25, xe - x + 6, eh * 1.75); g.clip(); g.fillStyle = rgba(col, a); let xx = x; for (const ch of txt) { g.fillText(ch, xx, y); xx += g.measureText(ch).width + sp; } g.restore();
   if (k < 1) { g.fillStyle = rgba([235, 245, 255], Math.sin(Math.PI * k) * 0.9); g.fillRect(xe, y - eh * 1.05, 1.2, eh * 1.45); } return w;
 }
 window.render = (t) => {
@@ -41,10 +41,10 @@ window.render = (t) => {
     g.fillStyle = gr; g.fillRect(S - 260, 0, 264, H); }
   // the break: a warm ring when the front has passed it
   const bx = 200 + 1500 * 0.305, by = 770; const bk = seg(S, bx, bx + 300); if (bk > 0) { g.strokeStyle = rgba(WARM, 0.9 * bk); g.lineWidth = 2.5; g.beginPath(); g.arc(bx, by, 46 + 20 * (1 - bk), 0, Math.PI * 2); g.stroke();
-    g.strokeStyle = rgba(WARM, 0.7 * bk); g.lineWidth = 1; g.beginPath(); g.moveTo(bx, by + 46); g.lineTo(bx + 40, by + 120); g.stroke(); scanWrite('BROKEN IN TWO', bx + 50, by + 136, '300 20px JBM', 2.4, WARM, 1, seg(t, 0.9, 1.3), 16); }
-  const wT = scanWrite('Four miles down', 96, 150, '300 66px InterL', 0.5, [238, 242, 246], 1, seg(t, 0.2, 0.75), 52);
-  scanWrite('DEPTH  22,621 FT', 99, 196, '300 18px JBM', 2.4, [196, 206, 216], 1, seg(t, 0.55, 0.95), 14);
-  scanWrite('ANIMATION  ·  RECONSTRUCTION FROM THE 1944 CLASS PLAN', 99, 930, '300 14px JBM', 1.6, [150, 162, 176], 0.85, seg(t, 0.1, 0.6), 11);
+    g.strokeStyle = rgba(WARM, 0.7 * bk); g.lineWidth = 1; g.beginPath(); g.moveTo(bx, by + 46); g.lineTo(bx + 40, by + 120); g.stroke(); scanWrite('BROKEN IN TWO', bx + 50, by + 140, '300 34px JBM', 2.4, WARM, 1, seg(t, 0.9, 1.3), 30); }
+  const wT = scanWrite('Four miles down', 96, 150, '300 84px InterL', 1.0, [238, 242, 246], 1, seg(t, 0.2, 0.75), 80);
+  scanWrite('DEPTH  22,621 FT', 99, 206, '300 30px JBM', 2.4, [196, 206, 216], 1, seg(t, 0.55, 0.95), 28);
+  scanWrite('ANIMATION  ·  RECONSTRUCTION FROM THE 1944 CLASS PLAN', 99, 262, '300 22px JBM', 1.6, [170, 182, 196], 0.9, seg(t, 0.1, 0.6), 20);
   if (t > 0.75) push('t', 'Four miles down', 96, 100, 96 + wT, 162);
 };
 window.TEXTS = (t) => { window.render(t); return TX; };

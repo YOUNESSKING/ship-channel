@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Chokai short</title>
 <style>
-@font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
-@font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2");font-weight:400}
 @font-face{font-family:"SI";src:url("fonts/LiberationSerif-Italic.ttf") format("truetype");font-style:italic}
 html,body{margin:0;background:#0B0C0E;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
@@ -20,7 +20,7 @@ await document.fonts.load('700 70px IB'); await document.fonts.load('20px JM'); 
 let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
 const cutA = (t, a) => clamp((t - a) / 0.1);
 function flash(t, a) { const k = (t - a) / 0.12; if (k < 0 || k > 1) return; g.fillStyle = `rgba(255,255,255,${(0.4 * (1 - k)).toFixed(3)})`; g.fillRect(0, 0, W, H); }
-function tag(x, y, text, a) { g.globalAlpha = a; g.fillStyle = COL.red; g.fillRect(x, y - 16, 8, 16); g.font = '22px JM'; g.fillStyle = '#C9CDD2'; g.fillText(text, x + 18, y); g.globalAlpha = 1; }
+function tag(x, y, text, a) { g.globalAlpha = a; g.fillStyle = COL.red; g.fillRect(x, y - 16, 8, 16); g.font = '32px JM'; g.fillStyle = '#E4E6EA'; g.fillText(text.toUpperCase(), x + 18, y); g.globalAlpha = 1; }
 function cover(img, x, y, w, h, k, fx = 0.5, fy = 0.5) { const s = Math.max(w / img.width, h / img.height) * k, dw = img.width * s, dh = img.height * s, dx = x + (w - dw) * fx, dy = y + (h - dh) * fy;
   g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.drawImage(img, dx, dy, dw, dh); g.restore(); return (u, v) => [dx + u * dw, dy + v * dh]; }
 window.render = (t) => {

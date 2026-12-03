@@ -194,16 +194,16 @@
    "len": 1.4
   },
   {
-   "shot": "s24",
+   "shot": "s25",
    "at": "@practised",
    "role": "tick",
-   "note": "PEACETIME LAWYER: typewriter",
+   "note": "A LAWYER: typewriter",
    "file": "ov:typewriter",
    "len": 1.0,
    "pan": -0.2
   },
   {
-   "shot": "s26",
+   "shot": "s27",
    "at": "@survival",
    "role": "riser",
    "note": "build into \"survival could not be expected\"",
@@ -211,7 +211,7 @@
    "lead": true
   },
   {
-   "shot": "s28",
+   "shot": "s29",
    "at": 0.3,
    "role": "whoosh",
    "note": "charges out of the smoke: pass-by",
@@ -219,7 +219,7 @@
    "pan": 0.3
   },
   {
-   "shot": "s29",
+   "shot": "s30",
    "at": "@two",
    "role": "pop",
    "note": "2 mi",
@@ -227,7 +227,7 @@
    "pan": -0.2
   },
   {
-   "shot": "s30",
+   "shot": "s31",
    "at": 0.5,
    "role": "whoosh",
    "note": "torpedo launched: compressed air",
@@ -237,7 +237,7 @@
    "pan": 0.25
   },
   {
-   "shot": "s30",
+   "shot": "s31",
    "at": 1.2,
    "role": "impact",
    "note": "torpedo hits the water",
@@ -245,7 +245,7 @@
    "pan": 0.3
   },
   {
-   "shot": "s31",
+   "shot": "s32",
    "at": 2.4,
    "role": "riser",
    "note": "incoming shell whistle into the straddle",
@@ -256,13 +256,13 @@
    "pan": -0.3
   },
   {
-   "shot": "s32",
+   "shot": "s33",
    "at": 0.1,
    "role": "explosion",
    "note": "shells straddle (real photo)"
   },
   {
-   "shot": "s32",
+   "shot": "s33",
    "at": 0.45,
    "role": "impact",
    "note": "shell splash",

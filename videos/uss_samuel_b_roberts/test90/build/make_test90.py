@@ -85,7 +85,9 @@ SHOTS = [
  ('She has two', clip('l_guns.mp4')),                          # r23 (critic B: film showed a twin mount): her 1944 plan, both single mounts circled, lemo/sbr-guns
  ('The Yamato is almost', clip('l_scale.mp4')),             # r19: Blueprint scale sheet (Lemo-Opuscar), lemo/sbr-scale
  ('Her captain, Robert', dict(template='kinetic', variant='lines', clip={'file': 'n_de_side.mp4', 'push': None},
-        params={'dim': .42, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': 0.2}, {'text': 'PEACETIME LAWYER', 'at': '@practised', 'color': '#D9572B'}]})),
+        params={'dim': .42, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': 0.2}]})),
+ ('Before the war', dict(template='kinetic', variant='lines', clip={'file': 'n_de_far.mp4', 'push': None},   # r23 (critic A: 5.9 s card): split, new picture on 'Before the war'
+        params={'dim': .45, 'kicker': 'BEFORE THE WAR', 'lines': [{'text': 'A LAWYER', 'at': '@practised', 'color': '#D9572B', 'size': 96}]})),
  ('Now he tells', clip('n_dd_wake.mp4')),                             # 'his crew' = a gun crew at sea
  ('A fight against', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
         'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 3.05})),

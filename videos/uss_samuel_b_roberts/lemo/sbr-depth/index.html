@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Deepest Wreck Ever Found</title>
 <style>
-@font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
-@font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype")}
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
 html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
 <script type="module">
@@ -51,13 +51,13 @@ window.render = (t) => {
   const ta = seg(t, T.title, T.title + 0.1); g.globalAlpha = ta; g.fillStyle = C.ink; g.font = '700 62px IB'; g.fillText('DEEPEST WRECK EVER FOUND', 300, 120); g.globalAlpha = 1; push('t', 'DEEPEST WRECK EVER FOUND', 300, 70, 1180, 130);
   // Titanic: a dashed reference line at 12,500 ft
   const tk = eo(seg(t, T.titanic, T.titanic + 0.5)); if (tk > 0) { const y = yOf(12500); g.strokeStyle = C.ink; g.lineWidth = 2; g.setLineDash([14, 10]); g.beginPath(); g.moveTo(AX, y); g.lineTo(lerp(AX, 1760, tk), y); g.stroke(); g.setLineDash([]);
-    g.globalAlpha = seg(t, T.titanic + 0.2, T.titanic + 0.3); g.fillStyle = C.ink; g.font = '700 34px IB'; g.fillText('TITANIC', 1460, y - 18); g.font = '20px JM'; g.fillStyle = C.graph; g.fillText('12,500 FT', 1650, y - 20); g.globalAlpha = 1; push('ti', 'TITANIC 12,500 FT', 1460, y - 52, 1780, y - 12); }
+    g.globalAlpha = seg(t, T.titanic + 0.2, T.titanic + 0.3); g.fillStyle = C.ink; g.font = '700 34px IB'; g.fillText('TITANIC', 1460, y - 18); g.font = '28px JM'; g.fillStyle = C.graph; g.fillText('12,500 FT', 1650, y - 20); g.globalAlpha = 1; push('ti', 'TITANIC 12,500 FT', 1460, y - 52, 1780, y - 12); }
   // the bracket: surface → Titanic and surface → Roberts, the ratio on the accent
   const bk = eo(seg(t, T.bracket, T.bracket + 0.45)); if (bk > 0) { const x = 1840, y1 = yOf(12500), y2 = lerp(SURF, FLOOR, bk);
     g.strokeStyle = C.acc; g.lineWidth = 3; g.beginPath(); g.moveTo(x, SURF); g.lineTo(x, y2); g.moveTo(x - 14, SURF); g.lineTo(x + 14, SURF); if (bk >= 1) { g.moveTo(x - 14, FLOOR); g.lineTo(x + 14, FLOOR); } g.stroke();
     g.strokeStyle = C.ink; g.lineWidth = 2; g.beginPath(); g.moveTo(x - 40, SURF); g.lineTo(x - 40, y1); g.moveTo(x - 52, y1); g.lineTo(x - 28, y1); g.stroke(); }
   const ra = seg(t, T.ratio, T.ratio + 0.1); if (ra > 0) { g.globalAlpha = ra; g.fillStyle = C.acc; g.font = '700 110px IB'; g.fillText('NEARLY 2×', 1060, 470); g.globalAlpha = 1; push('r', 'NEARLY 2×', 1060, 380, 1640, 480); }
-  g.globalAlpha = 0.8; g.font = '20px JM'; g.fillStyle = C.graph; g.fillText('ANIMATION · DEPTHS TO SCALE · SHIP ENLARGED', 300, 165); g.globalAlpha = 1;
+  g.globalAlpha = 0.9; g.font = '26px JM'; g.fillStyle = C.graph; g.fillText('ANIMATION · DEPTHS TO SCALE · SHIP ENLARGED', 300, 165); g.globalAlpha = 1;
 };
 window.TEXTS = (t) => { window.render(t); return TX; };
 window.EV = [{ t: T.label, type: 'hit' }, { t: T.ratio, type: 'hit' }];

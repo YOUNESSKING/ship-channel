@@ -639,18 +639,18 @@
    "note": "~3x lands: deep thunder"
   },
   {
-   "event": 80.947,
-   "shot": "c01:s24",
-   "at": 4.7667,
+   "event": 80.943,
+   "shot": "c01:s25",
+   "at": 1.1333,
    "role": "tick",
    "file": "/home/user/ship-channel/assets/sfx/openverse/typewriter.wav",
    "src": 0.0,
-   "start": 80.482,
-   "end": 81.482,
+   "start": 80.478,
+   "end": 81.478,
    "end_allowed": 82.09,
    "ring_max": 1.5,
-   "audible_end": 81.389,
-   "event_shot": "c01:s24",
+   "audible_end": 81.385,
+   "event_shot": "c01:s25",
    "cut": 82.09,
    "at_cut": false,
    "transition": false,
@@ -662,14 +662,14 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 80.947,
+   "measured": 80.943,
    "offset_frames": 0.0,
    "pan": -0.2,
-   "note": "PEACETIME LAWYER: typewriter"
+   "note": "A LAWYER: typewriter"
   },
   {
    "event": 87.667,
-   "shot": "c01:s26",
+   "shot": "c01:s27",
    "at": 2.9667,
    "role": "riser",
    "file": "riser_b__dbd5c65b.wav",
@@ -679,7 +679,7 @@
    "end_allowed": 89.167,
    "ring_max": 1.5,
    "audible_end": 87.691,
-   "event_shot": "c01:s26",
+   "event_shot": "c01:s27",
    "cut": 89.98,
    "at_cut": false,
    "transition": false,
@@ -698,7 +698,7 @@
   },
   {
    "event": 93.21,
-   "shot": "c01:s28",
+   "shot": "c01:s29",
    "at": 0.3,
    "role": "whoosh",
    "file": "whoosh_b__8d9712d2.wav",
@@ -708,7 +708,7 @@
    "end_allowed": 94.71,
    "ring_max": 1.5,
    "audible_end": 94.602,
-   "event_shot": "c01:s28",
+   "event_shot": "c01:s29",
    "cut": 96.54,
    "at_cut": false,
    "transition": false,
@@ -727,7 +727,7 @@
   },
   {
    "event": 97.44,
-   "shot": "c01:s29",
+   "shot": "c01:s30",
    "at": 0.9,
    "role": "pop",
    "file": "pop_b__844f57e0.wav",
@@ -737,7 +737,7 @@
    "end_allowed": 98.94,
    "ring_max": 1.5,
    "audible_end": 97.593,
-   "event_shot": "c01:s29",
+   "event_shot": "c01:s30",
    "cut": 100.16,
    "at_cut": false,
    "transition": false,
@@ -756,7 +756,7 @@
   },
   {
    "event": 100.66,
-   "shot": "c01:s30",
+   "shot": "c01:s31",
    "at": 0.5,
    "role": "whoosh",
    "file": "/home/user/ship-channel/assets/sfx/openverse/airblast.wav",
@@ -766,7 +766,7 @@
    "end_allowed": 101.64,
    "ring_max": 1.5,
    "audible_end": 101.609,
-   "event_shot": "c01:s30",
+   "event_shot": "c01:s31",
    "cut": 101.64,
    "at_cut": true,
    "transition": false,
@@ -785,7 +785,7 @@
   },
   {
    "event": 101.36,
-   "shot": "c01:s30",
+   "shot": "c01:s31",
    "at": 1.2,
    "role": "impact",
    "file": "splash_b__3ba7bd2a.wav",
@@ -795,7 +795,7 @@
    "end_allowed": 101.64,
    "ring_max": 1.5,
    "audible_end": 101.629,
-   "event_shot": "c01:s30",
+   "event_shot": "c01:s31",
    "cut": 101.64,
    "at_cut": true,
    "transition": false,
@@ -814,7 +814,7 @@
   },
   {
    "event": 104.04,
-   "shot": "c01:s31",
+   "shot": "c01:s32",
    "at": 2.4,
    "role": "riser",
    "file": "/home/user/ship-channel/assets/sfx/openverse/whistle.wav",
@@ -824,7 +824,7 @@
    "end_allowed": 104.16,
    "ring_max": 1.5,
    "audible_end": 104.153,
-   "event_shot": "c01:s31",
+   "event_shot": "c01:s32",
    "cut": 104.16,
    "at_cut": true,
    "transition": false,
@@ -843,7 +843,7 @@
   },
   {
    "event": 104.26,
-   "shot": "c01:s32",
+   "shot": "c01:s33",
    "at": 0.1,
    "role": "explosion",
    "file": "charges_a__955e7371.wav",
@@ -853,7 +853,7 @@
    "end_allowed": 105.76,
    "ring_max": 1.5,
    "audible_end": 105.595,
-   "event_shot": "c01:s32",
+   "event_shot": "c01:s33",
    "cut": 106.194,
    "at_cut": false,
    "transition": false,
@@ -872,7 +872,7 @@
   },
   {
    "event": 104.627,
-   "shot": "c01:s32",
+   "shot": "c01:s33",
    "at": 0.4667,
    "role": "impact",
    "file": "splash_c__abc500c8.wav",
@@ -882,7 +882,7 @@
    "end_allowed": 106.127,
    "ring_max": 1.5,
    "audible_end": 106.116,
-   "event_shot": "c01:s32",
+   "event_shot": "c01:s33",
    "cut": 106.194,
    "at_cut": false,
    "transition": false,
@@ -937,23 +937,12 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 71.34,
-   "end": 73.41,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c01:s22",
-   "end_shot": "c01:s22",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
    "start": 76.18,
    "end": 84.7,
    "level_db": -29,
    "fade": 0.25,
    "shot": "c01:s24",
-   "end_shot": "c01:s25",
+   "end_shot": "c01:s26",
    "note": "projector loop under archive film"
   },
   {
@@ -963,8 +952,8 @@
    "end": 101.64,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s30",
-   "end_shot": "c01:s30",
+   "shot": "c01:s31",
+   "end_shot": "c01:s31",
    "note": "projector loop under archive film"
   }
  ],
@@ -1087,45 +1076,50 @@
   [
    "c01:s24",
    76.18,
-   82.09
+   79.81
   ],
   [
    "c01:s25",
+   79.81,
+   82.09
+  ],
+  [
+   "c01:s26",
    82.09,
    84.7
   ],
   [
-   "c01:s26",
+   "c01:s27",
    84.7,
    89.98
   ],
   [
-   "c01:s27",
+   "c01:s28",
    89.98,
    92.91
   ],
   [
-   "c01:s28",
+   "c01:s29",
    92.91,
    96.54
   ],
   [
-   "c01:s29",
+   "c01:s30",
    96.54,
    100.16
   ],
   [
-   "c01:s30",
+   "c01:s31",
    100.16,
    101.64
   ],
   [
-   "c01:s31",
+   "c01:s32",
    101.64,
    104.16
   ],
   [
-   "c01:s32",
+   "c01:s33",
    104.16,
    106.194
   ]

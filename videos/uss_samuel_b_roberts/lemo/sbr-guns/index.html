@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Two Five-Inch Guns</title>
 <style>
-@font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
-@font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype")}
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
 html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
 <script type="module">
@@ -26,7 +26,7 @@ window.render = (t) => {
     g.strokeStyle = ACC; g.lineWidth = 5; g.beginPath(); g.arc(x, y, 62, -Math.PI / 2, -Math.PI / 2 + k * Math.PI * 2); g.stroke();
     g.globalAlpha = seg(t, G.t + 0.15, G.t + 0.3); g.font = '700 34px IB'; g.fillStyle = ACC; g.textAlign = 'center'; g.fillText(G.lab, x, y - 82); g.textAlign = 'left'; g.globalAlpha = 1; });
   g.restore();
-  g.font = '700 40px IB'; g.fillStyle = LN; g.fillText('SAMUEL B. ROBERTS · 1944 PLAN', 60, 110); g.font = '22px JM'; g.fillStyle = '#7FA6BA'; g.fillText('TWO SINGLE 5-INCH / 38 MOUNTS', 62, 150);
+  g.font = '700 40px IB'; g.fillStyle = LN; g.fillText('SAMUEL B. ROBERTS · 1944 PLAN', 60, 110); g.font = '30px JM'; g.fillStyle = '#9FB6C9'; g.fillText('TWO SINGLE 5-INCH / 38 MOUNTS', 62, 152);
   push('t', 'SAMUEL B. ROBERTS · 1944 PLAN', 60, 75, 760, 115);
   const na = seg(t, 0.40, 0.5); if (na > 0) { const sc = 1 + 0.2 * (1 - eo(seg(t, 0.4, 0.65))); g.save(); g.translate(1480, 230); g.scale(sc, sc); g.globalAlpha = na; g.font = '700 150px IB'; g.fillStyle = ACC; g.textAlign = 'center'; g.fillText('2', -170, 0);
     g.font = '700 54px IB'; g.fillStyle = LN; g.textAlign = 'left'; g.fillText('5-INCH GUNS', -100, -18); g.restore(); g.globalAlpha = 1; push('n', '2 5-INCH GUNS', 1250, 110, 1800, 240); }

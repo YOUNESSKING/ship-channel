@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Three Times Her Length</title>
 <style>
-@font-face{font-family:"IB";src:url("fonts/Inter-Bold.otf") format("opentype");font-weight:700}
-@font-face{font-family:"JM";src:url("fonts/JetBrainsMono-Regular.ttf") format("truetype")}
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
 html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
 <script type="module">
@@ -39,7 +39,7 @@ function yamato(x, y, len, k) {                                     // schematic
 window.render = (t) => {
   TX = []; const gr = g.createRadialGradient(800, 450, 100, 900, 500, 1300); gr.addColorStop(0, '#12304A'); gr.addColorStop(1, '#0B1A2C'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
   g.strokeStyle = 'rgba(159,220,240,0.08)'; g.lineWidth = 1; for (let x = 0; x < W; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); } for (let y = 0; y < H; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
-  g.font = '700 40px IB'; g.fillStyle = LN; g.fillText('TO ONE SCALE', X0, 110); g.font = '22px JM'; g.fillText('SCHEMATIC · 1 SQUARE = 22 FT', X0, 150); push('t', 'TO ONE SCALE', X0, 75, X0 + 330, 115);
+  g.font = '700 40px IB'; g.fillStyle = LN; g.fillText('TO ONE SCALE', X0, 110); g.font = '28px JM'; g.fillText('SCHEMATIC · 1 SQUARE = 22 FT', X0, 152); push('t', 'TO ONE SCALE', X0, 75, X0 + 330, 115);
   // Roberts: the real class plan, 306 ft
   const rl = 306 * PX, rh = rl * ship.height / ship.width; g.drawImage(white, X0, 470 - rh, rl, rh);
   g.font = '700 30px IB'; g.fillStyle = LN; g.fillText('SAMUEL B. ROBERTS', X0, 470 - rh - 20); push('r', 'SAMUEL B. ROBERTS', X0, 470 - rh - 50, X0 + 330, 470 - rh - 14);
