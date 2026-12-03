@@ -80,14 +80,6 @@
   "label": "JAPANESE CENTER FORCE, 22 OCT 1944"
  },
  {
-  "file": "n_yamato.mp4",
-  "kind": "photo",
-  "src": "cm_80_G_48888.jpg",
-  "dur": 4.0,
-  "move": "in_s",
-  "label": "YAMATO OFF SAMAR, 25 OCT 1944"
- },
- {
   "file": "n_copeland.mp4",
   "kind": "photo",
   "src": "cm_Robert_W_Copeland.jpg",
@@ -204,5 +196,49 @@
   "src": "noaa_29866.mp4",
   "ss": 183.65,
   "dur": 6.0
+ },
+ {
+  "file": "n_dc.mp4",
+  "kind": "film",
+  "src": "nara_80597.mp4",
+  "ss": 326.3,
+  "dur": 2.6,
+  "grade": "none",
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 DEPTH-CHARGE ATTACK ON A SUBMARINE, ULITHI, NOV 1944"
+ },
+ {
+  "file": "n_deep2.mp4",
+  "kind": "film",
+  "src": "noaa_29866.mp4",
+  "ss": 190.0,
+  "dur": 6.3
+ },
+ {
+  "file": "n_doc1.mp4",
+  "kind": "photo",
+  "src": "nara_78682556_p01.jpg",
+  "dur": 2.9,
+  "move": "still",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "label": "COPELAND'S ACTION REPORT, 20 NOV 1944"
+ },
+ {
+  "file": "n_yamato.mp4",
+  "kind": "photo",
+  "src": "cm_80_G_48888.jpg",
+  "dur": 3.9,
+  "move": "in",
+  "label": "YAMATO OFF SAMAR, 25 OCT 1944"
+ },
+ {
+  "file": "n_torp_end.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 520.6,
+  "dur": 2.4,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A TORPEDO LEAVES ITS TUBE, 1944"
  }
 ]

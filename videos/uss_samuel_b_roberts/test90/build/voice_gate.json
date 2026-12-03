@@ -2,150 +2,144 @@
  {
   "i": 0,
   "start": 0.35,
-  "text": "Almost twenty-three thousand feet under the Philippine Sea, a small American warship, the Samuel B.",
-  "heard": "Almost 23,000 feet under the Philippine Sea, a small American warship, the Samuel B."
+  "text": "Almost twenty-three thousand feet under the Philippine Sea, a small American warship, the Samuel B Roberts, lies broken in two.",
+  "heard": "Almost 23,000 feet under the Philippine Sea, a small American warship, the Samuel B. Roberts, lies broken in two."
  },
  {
   "i": 1,
-  "start": 6.796,
-  "text": "Roberts, lies broken in two.",
-  "heard": "Roberts lies broken in two."
- },
- {
-  "i": 2,
-  "start": 9.18,
+  "start": 8.812,
   "text": "Her torpedo launcher is still on deck.",
   "heard": "her torpedo launcher is still on deck."
  },
  {
-  "i": 3,
-  "start": 11.774,
+  "i": 2,
+  "start": 11.406,
   "text": "All three torpedoes are gone.",
   "heard": "All three torpedoes are gone."
  },
  {
-  "i": 4,
-  "start": 14.27,
+  "i": 3,
+  "start": 13.902,
   "text": "She is the deepest shipwreck ever found.",
   "heard": "She is the deepest shipwreck ever found."
  },
  {
-  "i": 5,
-  "start": 16.975,
+  "i": 4,
+  "start": 16.607,
   "text": "Nearly twice as deep as the Titanic.",
   "heard": "nearly twice as deep as the Titanic."
  },
  {
-  "i": 6,
-  "start": 20.223,
-  "text": "But the strange part is how she got there.",
-  "heard": "But the strange part is how she got there."
- },
- {
-  "i": 7,
-  "start": 23.025,
+  "i": 5,
+  "start": 19.855,
   "text": "She was built to hunt submarines.",
   "heard": "She was built to hunt submarines."
  },
  {
-  "i": 8,
-  "start": 25.279,
-  "text": "And one October morning in nineteen forty-four, she charged a fleet of battleships.",
-  "heard": "and one October morning in 1944, she charged a fleet of battleships."
+  "i": 6,
+  "start": 22.108,
+  "text": "Yet one October morning in nineteen forty-four, she charged a fleet of battleships.",
+  "heard": "Yet one October morning in 1944, she charged a fleet of battleships."
  },
  {
-  "i": 9,
-  "start": 31.029,
+  "i": 7,
+  "start": 27.978,
   "text": "Her crew swore one of her torpedoes hit a Japanese cruiser.",
   "heard": "her crew swore one of her torpedoes hit a Japanese cruiser."
  },
  {
-  "i": 10,
-  "start": 35.204,
-  "text": "Almost nobody knows that it may never have happened.",
-  "heard": "Almost nobody knows that it may never have happened."
+  "i": 8,
+  "start": 32.153,
+  "text": "Japanese records don't back it up.",
+  "heard": "Japanese records don't back it up."
  },
  {
-  "i": 11,
-  "start": 38.623,
+  "i": 9,
+  "start": 34.769,
   "text": "So what did this tiny ship really do that morning?",
   "heard": "So what did this tiny ship really do that morning?"
  },
  {
+  "i": 10,
+  "start": 38.145,
+  "text": "And how did she end up four miles down?",
+  "heard": "And how did she end up four miles down?"
+ },
+ {
+  "i": 11,
+  "start": 40.888,
+  "text": "Her captain's own report tells us.",
+  "heard": "Her captain's own report tells us."
+ },
+ {
   "i": 12,
-  "start": 42.299,
+  "start": 43.507,
   "text": "Dawn, the twenty-fifth of October, nineteen forty-four.",
   "heard": "Dawn, 25th October 1944"
  },
  {
   "i": 13,
-  "start": 46.063,
+  "start": 47.27,
   "text": "Off Samar, in the Philippines, a group of small American carriers sees masts on the horizon.",
   "heard": "Off Samar in the Philippines, a group of small American carriers sees masts on the horizon."
  },
  {
   "i": 14,
-  "start": 52.364,
+  "start": 53.571,
   "text": "Japanese battleships.",
   "heard": "Japanese battleships."
  },
  {
   "i": 15,
-  "start": 54.305,
+  "start": 55.513,
   "text": "Four of them.",
   "heard": "Four of them."
  },
  {
   "i": 16,
-  "start": 55.541,
+  "start": 56.749,
   "text": "Led by the Yamato, the biggest battleship ever built.",
   "heard": "Led by the Yamato, the biggest battleship ever built."
  },
  {
   "i": 17,
-  "start": 59.218,
+  "start": 60.426,
   "text": "Her shells are eighteen inches wide.",
   "heard": "Her shells are 18 inches wide."
  },
  {
   "i": 18,
-  "start": 62.031,
-  "text": "The Samuel B.",
-  "heard": "the Samuel B."
+  "start": 63.238,
+  "text": "The Samuel B Roberts has two five-inch guns, and three torpedoes.",
+  "heard": "The Samuel B. Roberts has two 5-inch guns and three torpedoes."
  },
  {
   "i": 19,
-  "start": 63.475,
-  "text": "Roberts has two five-inch guns, and three torpedoes.",
-  "heard": "Roberts has two 5-inch guns and three torpedoes."
- },
- {
-  "i": 20,
-  "start": 67.21,
+  "start": 67.767,
   "text": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect.",
   "heard": "Her captain, Robert Copeland, tells his crew over the loudspeaker what to expect."
  },
  {
-  "i": 21,
-  "start": 72.405,
+  "i": 20,
+  "start": 72.962,
   "text": "A fight against overwhelming odds, from which survival could not be expected.",
   "heard": "a fight against overwhelming odds from which survival could not be expected."
  },
  {
-  "i": 22,
-  "start": 77.69,
+  "i": 21,
+  "start": 78.246,
   "text": "She comes out of the smoke at full speed.",
   "heard": "She comes out of the smoke at full speed."
  },
  {
-  "i": 23,
-  "start": 80.238,
+  "i": 22,
+  "start": 80.794,
   "text": "She closes to two miles of a heavy cruiser.",
   "heard": "She closes to two miles of a heavy cruiser."
  },
  {
-  "i": 24,
-  "start": 83.309,
+  "i": 23,
+  "start": 83.865,
   "text": "And she fires all three torpedoes.",
   "heard": "and she fires all three torpedoes."
  }

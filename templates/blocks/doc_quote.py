@@ -17,7 +17,9 @@ META = dict(name='doc_quote',
           'zoom': 'scale on the line (default: the widest box fills ~78 % of the frame width)',
           'move_at': 'when the move into the line starts (default 0.25 s)', 'move': 'move length in s (default 1.5)',
           'kicker': 'source line on top, e.g. "LT CDR R. W. COPELAND · ACTION REPORT · 20 NOV 1944"',
-          'color': 'marker colour (default warm amber)'})
+          'color': 'marker colour (default warm amber)',
+          'stamp': 'optional big line at the bottom, e.g. "3 TORPEDOES"', 'stamp_at': 'when it appears', 'strike_at': 'when a red line strikes it out',
+          'stamp_new': 'word that replaces it after the strike, e.g. "GONE"'})
 
 def build(ctx):
     p = ctx.id; a, b = ctx.a, ctx.b
@@ -41,6 +43,7 @@ def build(ctx):
     page = (f'<div id="{p}_doc" class="clip" data-start="{a:.3f}" data-duration="{ctx.dur:.3f}" data-track-index="2" '
             f'style="position:absolute;left:{L:.1f}px;top:{T:.1f}px;width:{W:.1f}px;height:{H:.1f}px;transform-origin:0 0;z-index:5">'
             f'<img src="{src}" style="width:100%;height:100%;display:block;box-shadow:0 12px 70px rgba(0,0,0,.85)"/>{hl}</div>')
+    html_extra = []
     kick = ctx.p('kicker', '')
     ov = ctx.overlay(f'<div style="position:absolute;left:0;top:0;width:1280px;height:190px;background:linear-gradient(180deg,rgba(0,0,0,.75),rgba(0,0,0,0))"></div>'
                      f'<div id="{p}-k" class="blk op0" style="left:70px;top:96px;width:900px;text-align:left"><div class="jo" style="color:#fff">{rich(kick)}</div></div>', z=20, track=3) if kick else ''
@@ -54,6 +57,18 @@ def build(ctx):
         if isinstance(lat, list) and k < len(lat): t = ctx.t(lat[k])
         js.append(f"tl.to('#{p}-h{k}',{{scaleX:1,duration:{float(d):.3f},ease:'none'}},{t:.3f});")
         t += float(d)
+    st = ctx.p('stamp')
+    if st:
+        sa = ctx.t(ctx.p('stamp_at'), 1.0); sk = ctx.p('strike_at'); nw = ctx.p('stamp_new', '')
+        ov_s = (f'<div style="position:absolute;left:0;top:470px;width:1280px;height:200px;background:linear-gradient(0deg,rgba(4,8,12,.85),rgba(4,8,12,0))"></div>'
+                f'<div id="{p}-sb" class="blk op0" style="left:0;top:520px;width:1280px;text-align:center"><span id="{p}-s" class="cg" style="font-size:78px;color:#fff;position:relative">{rich(st)}'
+                f'<span id="{p}-sl" style="position:absolute;left:-2%;top:52%;width:104%;height:8px;background:#D9572B;transform:scaleX(0);transform-origin:0 50%"></span></span>'
+                + (f'<span id="{p}-sn" class="cg" style="font-size:78px;color:#D9572B;margin-left:.4em;opacity:0">{rich(nw)}</span>' if nw else '') + '</div>')
+        html_extra.append(f'<div id="ovs-{p}" class="clip ov" data-start="{ctx.a:.3f}" data-duration="{ctx.dur:.3f}" data-track-index="4" style="z-index:21;">{ov_s}</div>')
+        js.append(f"drop('#{p}-sb',{sa - .1:.3f});")
+        if sk is not None:
+            kt = ctx.t(sk); js.append(f"tl.to('#{p}-sl',{{scaleX:1,duration:.3,ease:'power2.out'}},{kt - .1:.3f});tl.to('#{p}-s',{{opacity:.55,duration:.3}},{kt + .15:.3f});")
+            if nw: js.append(f"tl.fromTo('#{p}-sn',{{opacity:0,y:10}},{{opacity:1,y:0,duration:.4,ease:'power2.out',immediateRender:false}},{kt + .2:.3f});")
     ctx.js.append('\n'.join(js))
     ctx.sfx('marker', ctx.t(ctx.p('at'), 1.6), .35)
-    return dict(html=bg + page + ov)
+    return dict(html=bg + page + ov + ''.join(html_extra))

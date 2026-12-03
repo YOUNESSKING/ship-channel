@@ -22,37 +22,37 @@
   {
    "shot": "s03",
    "at": "@gone",
-   "role": "pop",
-   "note": "all three gone"
+   "role": "hit",
+   "note": "3 TORPEDOES struck: GONE"
   },
   {
    "shot": "s04",
-   "at": "@deepest",
-   "role": "pop",
-   "note": "gauge"
-  },
-  {
-   "shot": "s05",
    "at": "@twice",
    "role": "hit",
    "note": "Titanic bar lands",
    "offset_after": 0.9
   },
   {
-   "shot": "s08",
+   "shot": "s05",
+   "at": 0.6,
+   "role": "explosion",
+   "note": "depth charge"
+  },
+  {
+   "shot": "s06",
    "at": "@nineteen",
    "role": "tick",
    "note": "timeline lands"
   },
   {
-   "shot": "s09",
+   "shot": "s07",
    "at": "@battleships",
    "role": "boom",
    "note": "Yamato"
   },
   {
-   "shot": "s11",
-   "at": "@never",
+   "shot": "s09",
+   "at": "@back",
    "role": "hit",
    "note": "DISPUTED"
   },
@@ -75,16 +75,34 @@
    "note": "18 in"
   },
   {
-   "shot": "s23",
+   "shot": "s20",
+   "at": "@two",
+   "role": "pop",
+   "note": "2"
+  },
+  {
+   "shot": "s21",
+   "at": "@three",
+   "role": "pop",
+   "note": "3"
+  },
+  {
+   "shot": "s24",
    "at": "@survival",
    "role": "hit",
    "note": "survival could not be expected"
   },
   {
-   "shot": "s26",
-   "at": "@three",
+   "shot": "s27",
+   "at": "@fires",
+   "role": "whoosh",
+   "note": "tracks run"
+  },
+  {
+   "shot": "s28",
+   "at": 0.5,
    "role": "impact",
-   "note": "torpedo launch"
+   "note": "torpedo leaves the tube"
   }
  ]
 }
