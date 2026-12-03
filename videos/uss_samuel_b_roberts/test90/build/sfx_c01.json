@@ -57,61 +57,61 @@
    "note": "WHAT DID SHE REALLY DO?"
   },
   {
-   "shot": "s12",
-   "at": "@four",
+   "shot": "s14",
+   "at": "@down-0.1",
    "role": "boom",
    "note": "4 miles down"
   },
   {
-   "shot": "s15",
+   "shot": "s17",
    "at": "@Four",
    "role": "pop",
    "note": "4"
   },
   {
-   "shot": "s17",
+   "shot": "s19",
    "at": "@eighteen",
    "role": "boom",
    "note": "18 in"
   },
   {
-   "shot": "s18",
+   "shot": "s20",
    "at": "@seven",
    "role": "tick",
    "note": "7 escorts"
   },
   {
-   "shot": "s19",
+   "shot": "s21",
    "at": "@two",
    "role": "pop",
    "note": "2"
   },
   {
-   "shot": "s21",
+   "shot": "s23",
    "at": "@survival",
    "role": "hit",
    "note": "survival could not be expected"
   },
   {
-   "shot": "s23",
+   "shot": "s25",
    "at": "@two",
    "role": "tick",
    "note": "2 mi"
   },
   {
-   "shot": "s24",
+   "shot": "s26",
    "at": 0.25,
    "role": "impact",
    "note": "torpedo leaves the tube"
   },
   {
-   "shot": "s25",
+   "shot": "s27",
    "at": 0.0,
    "role": "whoosh",
    "note": "tracks run"
   },
   {
-   "shot": "s25",
+   "shot": "s27",
    "at": "@Japanese+0.4",
    "role": "explosion",
    "note": "Japanese guns turn on her"

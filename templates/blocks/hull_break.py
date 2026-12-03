@@ -2,6 +2,7 @@
 made from a public-domain plan) lies on a moving deep-sea clip; on the cue word it splits into two pieces (the stern piece tilts and slides
 away, the bow settles), with a silt puff on the break. Always labelled as an illustrative reconstruction."""
 from .common import rich
+from .abyss import scene
 from PIL import Image
 
 LONG_OK = ('split',)
@@ -26,7 +27,7 @@ def build(ctx):
                f'background:radial-gradient(ellipse at center,rgba(200,215,220,.55),rgba(200,215,220,0) 70%);opacity:0;filter:blur(6px)"></div></div>'
              + f'<div id="{p}-k" class="blk op0" style="left:70px;top:70px;width:1100px;text-align:left"><div class="jo">{rich(ctx.p("kicker", ""))}</div></div>'
              + f'<div id="{p}-t" class="blk op0" style="left:70px;top:120px;width:1100px;text-align:left"><span class="cg" style="font-size:72px;color:#fff">{rich(ctx.p("text", ""))}</span></div>')
-    h_ = ctx.video((1.0, 1.06, '50% 60%')) + ctx.overlay(inner)
+    h_ = (scene(ctx, floor=True, light=False, rise=500) if ctx.p('bg') == 'abyss' else ctx.video((1.0, 1.06, '50% 60%'))) + ctx.overlay(inner)
     ox, oy = L + bx, T + h * .9   # pivot of the stern piece: the bottom of the break
     js = f"""tl.fromTo('#{p}-hull',{{opacity:0}},{{opacity:1,duration:.6,ease:'power1.out'}},{ctx.a + .1:.3f});
 drop('#{p}-k',{ctx.a + .2:.3f});

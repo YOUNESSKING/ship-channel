@@ -1,7 +1,8 @@
 """Depth comparison that goes DOWN (ship channel v6, 2026-12-03; critics: "the horizontal depth bars read like a spreadsheet; deep should
 feel like going down"). Over a dimmed moving deep-sea clip: a surface line, then one column per item grows downward from it to scale,
 with a counter at its tip; a big title line writes in on top, and an optional big comparison ("2x") lands on its word."""
-from .common import rich, esc
+from .common import rich
+from .abyss import scene, esc
 
 META = dict(name='depth_bars', about='Vertical depth columns growing down from a surface line, counters at the tips, big title and comparison.',
   variants=['down'],
@@ -35,4 +36,4 @@ def build(ctx):
     if title: js.append(f"write('#{p}-t',{ctx.t(ctx.p('title_at'), .1):.3f},.5);")
     inner = ('<div style="position:absolute;left:0;top:0;width:1280px;height:720px;background:rgba(2,10,18,.55)"></div>' + surf + cols + tt + bg)
     ctx.js.append('\n'.join(js))
-    return dict(html=ctx.video((1.0, 1.06, '50% 70%')) + ctx.overlay(inner))
+    return dict(html=(scene(ctx, floor=False, light=True, rise=1100) if ctx.p('bg') == 'abyss' else ctx.video((1.0, 1.06, '50% 70%'))) + ctx.overlay(inner))

@@ -27,13 +27,13 @@ def gauge(i, **chg):
 
 SHOTS = [
  ('Almost twenty', mp('m_c01_open.mp4')),
- ('a small American warship', dict(template='hull_break', variant='split', clip={'file': 'n_deep.mp4', 'push': None}, tag=NOAA,
-        params={'image': '../assets/de_lineart.png', 'split': 0.30, 'at': '@broken', 'kicker': '2022 DIVES · RECONSTRUCTION FROM THE 1944 CLASS PLAN · 306 FT', 'text': 'BROKEN IN TWO'})),
+ ('a small American warship', dict(template='hull_break', variant='split', tag='ANIMATION',
+        params={'bg': 'abyss', 'image': '../assets/de_lineart.png', 'split': 0.30, 'at': '@broken', 'text': 'BROKEN IN TWO'})),
  ('Her torpedo launcher', dict(template='doc_quote', variant='page', params={'image': '../../footage/src/photos/cm_John_C_Butler_class_destroyer_escort_outboard_pr.jpg', 'kicker': '1944 CLASS PLAN · TRIPLE TORPEDO MOUNT',
         'boxes': [[0.395, 0.625, 0.47, 0.675]], 'at': '@launcher', 'line_dur': 0.6, 'move_at': 0.0, 'move': 1.0, 'zoom': 3.6, 'color': 'rgba(217,87,43,.55)',
         'stamp': '3 TORPEDOES', 'stamp_at': '@All-0.4', 'strike_at': '@gone', 'stamp_new': 'GONE'})),
- ('She is the deepest', dict(template='depth_bars', variant='down', clip={'file': 'n_deep2.mp4', 'push': None}, tag=NOAA,
-        params={'title': 'DEEPEST WRECK EVER FOUND', 'title_at': 0.05, 'max': 23000, 'unit': 'ft',
+ ('She is the deepest', dict(template='depth_bars', variant='down',
+        params={'bg': 'abyss', 'title': 'DEEPEST WRECK EVER FOUND', 'title_at': 0.05, 'max': 23000, 'unit': 'ft',
                 'items': [{"label": "TITANIC", "value": 12500, "at": "@twice", "dur": 0.8},
                           {"label": "SAMUEL B. ROBERTS", "value": 22600, "at": 0.2, "dur": 1.3, "hero": True}],
                 'big': '1.8×', 'big_sub': 'AS DEEP AS TITANIC', 'big_at': '@deep'})),
@@ -43,11 +43,14 @@ SHOTS = [
  ('swore one', clip('n_chokai_fire.mp4')),
  ('Japanese records', dict(num('n_chokai.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', '@disagree'), params={'kicker': 'THE TORPEDO HIT ON CHOKAI', 'number': 'DISPUTED', 'number_at': '@disagree-0.6', 'size': 96})),
  ('So what did', card('n_roberts_boston.mp4', 'USS SAMUEL B. ROBERTS', 'WHAT DID SHE REALLY DO?', '@really')),
-  ('And why did', clip('n_doc1.mp4')),                                # tease: his own report
- ('answers are', dict(num('f_c07_s42.mp4', 'DOWN', '4', '@four', unit='miles'), tag=NOAA)),
+  ('And why did', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
+        'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@they', '@survive'], 'line_dur': [1.0, 0.4], 'move_at': 0.0, 'move': 0.6, 'zoom': 2.9})),   # tease, paid off at the quote
+ ('answers are', clip('n_doc1.mp4')),                                  # "his own report"
+ ('in Japanese records', clip('n_yamato3.mp4')),                       # "Japanese records"
+ ('and four miles', dict(template='abyss', variant='descent', tag='ANIMATION', params={'to': 22600, 'count_at': 0.0, 'count_dur': 1.1, 'text': '4 MILES DOWN', 'text_at': '@down-0.1'})),
  ('Dawn, off', dict(template='lower_third', variant='kicker_line', clip={'file': 'm_c02_contact.mp4', 'push': None}, params={'kicker': 'DAWN · OFF SAMAR', 'text': 'THE PHILIPPINES', 'at': '@Samar'})),
  ('A group of small', clip('n_kitkun.mp4')),                         # real: Taffy 3 carrier deck, splashes on the horizon
- ('Japanese battleships', num('n_fleet.mp4', 'JAPANESE BATTLESHIPS', '4', '@Four')),
+ ('sees masts', dict(template='horizon_ships', variant='rise', tag='ANIMATION', params={'n': 4, 'at': 0.3, 'stagger': 0.85, 'kicker': 'JAPANESE BATTLESHIPS', 'number_at': '@Four'})),
  ('Led by the Yamato', clip('n_yamato.mp4')),
  ('Her shells are', num('n_musashi.mp4', "YAMATO'S SHELLS", '18', '@eighteen', unit='in')),
  ('and the carriers', dict(template='map_tracks', variant='draw', clip={'file': 'm_c02_taffy.mp4', 'push': None},

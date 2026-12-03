@@ -258,5 +258,17 @@
    0.12
   ],
   "label": "USS KITKUN BAY (TAFFY 3), OFF SAMAR, 25 OCT 1944 · SHELL SPLASHES ON THE HORIZON"
+ },
+ {
+  "file": "n_yamato3.mp4",
+  "kind": "photo",
+  "src": "cm_L42_09_06_03.jpg",
+  "dur": 2.2,
+  "move": "in_s",
+  "focus": [
+   0.5,
+   0.47
+  ],
+  "label": "JAPANESE BATTLESHIP YAMATO OFF SAMAR, 25 OCT 1944"
  }
 ]
