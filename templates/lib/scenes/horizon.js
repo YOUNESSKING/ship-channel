@@ -7,7 +7,7 @@ export async function setup({ canvas, base, opts, dur }) {
   const r = makeRenderer(canvas); r.toneMappingExposure = opts.exposure ?? 0.75;
   const scene = new THREE.Scene();
   const sea = await makeSeaSky(scene, r, { base, sunElev: opts.sunElev ?? 3, sunAzim: opts.sunAzim ?? 165, haze: opts.haze ?? 0.00011, fogColor: 0x8e9496,
-    gradient: opts.gradient ?? { zenith: 0x1c2329, horizon: 0x6f7476, glow: 0xc2683c } });   // critics r16: darker, dawn glow (was flat brown haze)
+    gradient: opts.gradient ?? { zenith: 1652264, horizon: 6056314, glow: 9466720 } });   // critics r16: darker storm-grey dawn (r17 red glow was too strong)
   const cam = new THREE.PerspectiveCamera(opts.fov ?? 5.4, 16 / 9, 1, 60000);
   const n = opts.n ?? 4, at = opts.at ?? 0.3, sg = opts.stagger ?? 0.85;
   const ships = [];
