@@ -33,7 +33,7 @@ def build(ctx):
         return o
     opts = tres(opts)
     key = f'three-{p}'
-    pin_html = ''.join(f'<div id="{p}-pin{k}" class="pin3d {pi.get("cls", "")}" style="position:absolute;left:0;top:0;opacity:0;white-space:nowrap">{rich(pi["text"])}</div>'
+    pin_html = ''.join(f'<div id="{p}-pin{k}" class="pin3d {pi.get("cls", "")}" style="position:absolute;left:0;top:0;opacity:0;white-space:nowrap">{pi["text"]}</div>'
                        for k, pi in enumerate(pins))
     grade = ctx.p('grade', '')
     html = (f'<div id="{p}-3d" class="clip" data-start="{ctx.a:.3f}" data-duration="{ctx.dur:.3f}" data-track-index="1" '
