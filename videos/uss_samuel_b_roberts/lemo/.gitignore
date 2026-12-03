@@ -4,3 +4,7 @@ stills/
 events.json
 assets/
 *.log
+prerender/assets
+prerender/lib
+prerender/three_specs
+prerender/out_*
