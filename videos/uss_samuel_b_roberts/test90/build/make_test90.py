@@ -42,7 +42,7 @@ SHOTS = [
  ('She is the deepest', dict(template='three_scene', variant='scene', tag='ANIMATION · DEPTHS TO SCALE, SHIPS ENLARGED',
         params={'scene': 'depth3d', 'pins': [{'text': '<span style="font-size:60px;font-weight:700">DEEPEST WRECK EVER FOUND</span>'}, {'text': '0 FT', 'cls': 'depth'},
                  {'text': 'TITANIC · 12,500 FT'}, {'text': '<i></i>SAMUEL B. ROBERTS · 22,621 FT'}, {'text': '<span style="font-size:120px;font-weight:700;color:#D9572B">1.8×</span><div class="jo gold">AS DEEP AS TITANIC</div>'}],
-                'opts': {'sink_end': 2.6, 'pull_at': 2.8, 'pins': [{'fixed': [70, 70], 'at': 0.05}, {'counter': True, 'fixed': [930, 560], 'at': 0.1}, {'kind': 'ref', 'at': 1.2},
+                'opts': {'sink_end': 2.6, 'pull_at': 2.8, 'pins': [{'fixed': [70, 70], 'at': 0.05}, {'counter': True, 'fixed': [760, 560], 'at': 0.1}, {'kind': 'ref', 'at': 1.2},
                                                                   {'kind': 'hero', 'at': 2.3}, {'fixed': [880, 250], 'at': '@twice'}]}})),
  ('She was built', clip('n_dc.mp4')),
  ('Yet one October', clip('f_c05_s09.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944')),

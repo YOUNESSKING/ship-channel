@@ -52,7 +52,7 @@ export async function setup({ canvas, opts, dur }) {
       if (p.fixed) p.el.style.transform = `translate(${p.fixed[0]}px, ${p.fixed[1]}px)`;
       else { const yy = p.kind === 'ref' ? refY : heroY, xx = p.kind === 'ref' ? -22 : 24; v.set(xx + 4, yy + 4, 0).project(cam);
         p.el.style.transform = `translate(${(v.x * .5 + .5) * 1280}px, ${(-v.y * .5 + .5) * 720}px)`; }
-      if (p.counter) p.el.textContent = Math.round(Math.max(0, -(Math.min(y, 0)) * 100 * (t < pullAt ? 1 : 1))).toLocaleString('en-US') + ' FT';
+      if (p.counter) p.el.textContent = Math.round((opts.hero_ft ?? 22621) * k).toLocaleString('en-US') + ' FT';   // lands exactly on the hero depth
     }
     window.__dbg = { y: cam.position.y, z: cam.position.z, k, pk };
     r.render(scene, cam);
