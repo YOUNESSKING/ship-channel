@@ -62,7 +62,8 @@
   "src": "nara_76965.mp4",
   "ss": 377.6,
   "dur": 3.6,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · JAPANESE SHELLS FALL AROUND U.S. DESTROYERS, 1943"
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · JAPANESE SHELLS FALL AROUND U.S. DESTROYERS, 1943",
+  "crop": "480:270:60:150"
  },
  {
   "file": "n_chokai.mp4",
@@ -151,7 +152,7 @@
   "file": "n_roberts_boston.mp4",
   "kind": "photo",
   "src": "cm_NH_90603.jpg",
-  "dur": 3.8,
+  "dur": 6.0,
   "move": "in_s",
   "focus": [
    0.43,
@@ -239,7 +240,7 @@
   "kind": "film",
   "src": "nara_76161.mp4",
   "ss": 521.6,
-  "dur": 1.4,
+  "dur": 1.6,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TORPEDO LEAVES ITS TUBE, 1944"
  }
 ]

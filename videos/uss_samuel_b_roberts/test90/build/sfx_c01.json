@@ -26,13 +26,6 @@
    "note": "3 TORPEDOES struck: GONE"
   },
   {
-   "shot": "s04",
-   "at": "@twice",
-   "role": "hit",
-   "note": "Titanic bar lands",
-   "offset_after": 0.9
-  },
-  {
    "shot": "s05",
    "at": 0.6,
    "role": "explosion",
@@ -51,22 +44,41 @@
    "note": "Yamato"
   },
   {
-   "shot": "s08",
-   "at": "@disagree",
+   "shot": "s04",
+   "at": "@twice",
+   "role": "hit",
+   "note": "2x Titanic",
+   "offset_after": 0.3
+  },
+  {
+   "shot": "s09",
+   "at": "@disagree-0.5",
    "role": "hit",
    "note": "DISPUTED"
   },
   {
-   "shot": "s13",
+   "shot": "s11",
+   "at": "@four",
+   "role": "boom",
+   "note": "4 miles down"
+  },
+  {
+   "shot": "s14",
    "at": "@Four",
    "role": "pop",
    "note": "4"
   },
   {
-   "shot": "s15",
+   "shot": "s16",
    "at": "@eighteen",
    "role": "boom",
    "note": "18 in"
+  },
+  {
+   "shot": "s17",
+   "at": "@seven",
+   "role": "tick",
+   "note": "7 escorts"
   },
   {
    "shot": "s18",
@@ -94,7 +106,7 @@
   },
   {
    "shot": "s25",
-   "at": 0.05,
+   "at": 0.0,
    "role": "whoosh",
    "note": "tracks run"
   },
