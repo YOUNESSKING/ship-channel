@@ -113,3 +113,6 @@ upload reply: **https://gofile.io/d/fxwCBlSe**
   `_v1` file name: the v2 file is that output renamed.)
 - Delivered: **https://gofile.io/d/ai2odVrH** (master v2 + both critiques + CHANGES_v2 + upload kit PDF + thumbnails V1-V4; every md5 checked).
 - Re-uploaded 2026-12-02 (owner asked): https://gofile.io/d/utqr2BhT (same files, every md5 checked).
+
+## 3-min test (new script gate + visuals v2), 2026-12-03
+- Draft 2 (labels de-duplicated; 5 lower thirds still overlap burned-in captions): https://gofile.io/d/crFEDGOM (md5 a72e7493d14111641181216d25c13527 checked). -14.0 LUFS, TP -1.7, LRA 1.9, blackdetect 0.
