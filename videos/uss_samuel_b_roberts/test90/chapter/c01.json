@@ -659,7 +659,7 @@
       "cls": "sym us esc"
      },
      {
-      "text": "7 ESCORTS<small>3 DESTROYERS · 4 DESTROYER ESCORTS</small>",
+      "text": "7 ESCORTS<small>3 DESTROYERS · 4 DE</small>",
       "cls": "big7"
      }
     ],
@@ -762,8 +762,10 @@
        "at": 0.6
       },
       {
-       "lon": 125.13,
-       "lat": 12.450000000000001,
+       "fixed": [
+        36,
+        178
+       ],
        "at": 0.8
       },
       {
@@ -808,8 +810,8 @@
       },
       {
        "fixed": [
-        790,
-        150
+        700,
+        250
        ],
        "at": "@seven"
       }

@@ -68,3 +68,5 @@ html,body{width:1280px;height:720px;overflow:hidden;background:#000}
 .pin3d.esc b{width:11px;height:11px;margin:0}
 .pin3d.big7{font:700 58px Oswald,sans-serif;letter-spacing:.06em}
 .pin3d.big7 small{display:block;font:500 17px Oswald,sans-serif;letter-spacing:.24em;color:#9fb6c9}
+.pin3d.sym{margin-top:-0.62em}                       /* symbol centre sits on its lon/lat point */
+.pin3d.big7 small{letter-spacing:.12em}
