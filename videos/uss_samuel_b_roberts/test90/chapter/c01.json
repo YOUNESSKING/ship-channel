@@ -209,7 +209,7 @@
     "push": null
    },
    "params": {
-    "dim": 0.7,
+    "dim": 0.55,
     "lines": [
      {
       "text": "JAPANESE RECORDS",
@@ -226,7 +226,7 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "l_sonar.mp4",
+    "file": "l_sonar2.mp4",
     "push": null
    },
    "params": {}
@@ -263,11 +263,10 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "p_s17.mp4",
+    "file": "l_horizon.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "ANIMATION"
+   "params": {}
   },
   {
    "id": "s18",
@@ -371,12 +370,12 @@
     "push": null
    },
    "params": {
-    "dim": 0.55,
+    "dim": 0.42,
     "kicker": "LT CDR ROBERT W. COPELAND",
     "lines": [
      {
       "text": "RESERVE OFFICER",
-      "at": "@reserve"
+      "at": 0.2
      },
      {
       "text": "PEACETIME LAWYER",
@@ -453,7 +452,7 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_de_far.mp4",
+    "file": "n_dennis.mp4",
     "push": null
    },
    "params": {}
@@ -478,14 +477,14 @@
    "template": "action_clip",
    "variant": "hits",
    "clip": {
-    "file": "n_torp_side_t.mp4",
+    "file": "n_torp_side_c2.mp4",
     "push": null
    },
    "params": {
     "hits": [
      {
-      "at": 0.3,
-      "origin": "30% 80%",
+      "at": 0.6,
+      "origin": "75% 55%",
       "punch": 1.08,
       "shake": 5
      }
