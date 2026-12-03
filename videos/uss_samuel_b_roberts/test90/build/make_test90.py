@@ -40,11 +40,12 @@ SHOTS = [
  ('She was built', clip('n_dc.mp4')),
  ('Yet one October', clip('f_c05_s09.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SPEED, 1944')),
  ('she charged a fleet', dict(template='action_clip', variant='hits', clip={'file': 'n_fire_dd_bow.mp4', 'push': None},
-        params={'hits': [{'at': '@battleships', 'origin': '42% 45%', 'punch': 1.09, 'shake': 6}]})),
+        params={'hits': [{'at': '@fleet', 'origin': '42% 45%', 'punch': 1.09, 'shake': 6}]})),
+ ('battleships and cruisers', clip('n_yamato2.mp4')),                 # real: Yamato off Samar, 25 Oct 1944 (the Goliath, on the word)
  ('swore one', clip('n_chokai_fire.mp4')),
  ('Japanese records', dict(num('n_chokai.mp4', 'THE TORPEDO HIT ON CHOKAI', 'DISPUTED', '@disagree'), params={'kicker': 'THE TORPEDO HIT ON CHOKAI', 'number': 'DISPUTED', 'number_at': '@disagree-0.6', 'size': 96})),
- ('So what did', card('n_roberts_boston.mp4', '', 'WHAT DID SHE REALLY DO?', '@really')),
-  ('And why did', clip('n_dd_wake.mp4')),                             # his crew
+ ('So what did', card('n_roberts_boston.mp4', '', 'WHAT DID SHE REALLY DO?', '@what')),
+  ('And why did', clip('n_copeland.mp4')),                             # the captain's face on the captain question (portrait: still)
  ('answers are', clip('n_doc1.mp4')),                                  # his own report (real)
  ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_yamato3.mp4', 'push': None}, params={'dim': .5, 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese'}]})),
  ('and four miles', dict(template='hull_break', variant='split', tag='ANIMATION', params={'bg': 'abyss', 'image': '../assets/de_lineart.png', 'split': 0.30, 'at': 0.05, 'text': 'FOUR MILES DOWN', 'text_at': '@down-0.2'})),
@@ -55,16 +56,15 @@ SHOTS = [
  ('Her shells are', num('n_musashi.mp4', "YAMATO'S SHELLS", '18', '@eighteen', unit='in')),
  ('and the carriers', dict(template='map_tracks', variant='draw', clip={'file': 'm_c02_taffy.mp4', 'push': None},
         params={'from': [600, 30], 'to': [[628, 205]], 'at': 0.05, 'dur': 0.9, 'color': '#D9572B', 'dot_color': '#D9572B', 'stamp': '7 ESCORTS', 'stamp_at': '@seven', 'stamp_top': 40,
-                'label': {'text': 'JAPANESE FLEET', 'x': 640, 'y': 120, 'at': 0.3}, 'sets': [{'from': [559, 322], 'to': [[559, 322]], 'at': '@stand+0.00', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [585, 292], 'to': [[585, 292]], 'at': '@stand+0.12', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [618, 275], 'to': [[618, 275]], 'at': '@stand+0.24', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [650, 270], 'to': [[650, 270]], 'at': '@stand+0.36', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [682, 275], 'to': [[682, 275]], 'at': '@stand+0.48', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [715, 292], 'to': [[715, 292]], 'at': '@stand+0.60', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [741, 322], 'to': [[741, 322]], 'at': '@stand+0.72', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}]})),
+                'label': {'text': 'JAPANESE FLEET', 'x': 640, 'y': 120, 'at': 0.3}, 'sets': [{'from': q, 'to': [q], 'at': f'{0.05 + 0.08 * k:.2f}', 'dur': 0.05, 'color': '#D9572B', 'dot_color': '#D9572B'} for k, q in enumerate([[584, 60], [592, 88], [600, 116], [608, 144], [616, 172], [560, 92], [572, 130]])] + [{'from': [559, 322], 'to': [[559, 322]], 'at': '@stand+0.00', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [585, 292], 'to': [[585, 292]], 'at': '@stand+0.12', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [618, 275], 'to': [[618, 275]], 'at': '@stand+0.24', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [650, 270], 'to': [[650, 270]], 'at': '@stand+0.36', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [682, 275], 'to': [[682, 275]], 'at': '@stand+0.48', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [715, 292], 'to': [[715, 292]], 'at': '@stand+0.60', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}, {'from': [741, 322], 'to': [[741, 322]], 'at': '@stand+0.72', 'dur': 0.05, 'color': '#9ec9ff', 'dot_color': '#9ec9ff'}]})),
  ('them is the', clip('n_roberts.mp4')),                              # the real ship
  ('She has two', dict(template='action_clip', variant='hits', clip={'file': 'n_fire_5in.mp4', 'push': None},
         params={'hits': [{'at': '@five-0.1', 'origin': '72% 80%', 'punch': 1.1, 'shake': 7, 'flash': True}], 'kicker': '5-INCH GUNS', 'number': '2', 'number_at': '@two'})),
  ('and three torpedoes', dict(template='action_clip', variant='hits', clip={'file': 'n_torp_launch.mp4', 'push': None},
         params={'hits': [{'at': '@three', 'origin': '55% 62%', 'punch': 1.07, 'shake': 4}], 'kicker': 'TORPEDOES', 'number': '3', 'number_at': '@three'})),
  ('Her captain, Robert', clip('n_copeland.mp4')),                   # portrait: still (owner)
- ('tells his crew', clip('n_dd_wake2.mp4')),
  ('A fight against', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
-        'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 2.9})),
+        'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 3.05})),
  ('through the smoke', clip('f_c04_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944')),
  ('She closes', dict(num('n_run2.mp4', 'CLOSES TO', '2', '@two', unit='mi'), params={'kicker': 'CLOSES TO', 'number': '2', 'number_at': '@two', 'unit': 'mi', 'size': 90, 'side': 'left'})),
  ('And she fires', dict(template='action_clip', variant='hits', clip={'file': 'n_torp_end.mp4', 'push': None},

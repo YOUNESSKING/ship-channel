@@ -39,55 +39,55 @@
    "offset_after": 0.3
   },
   {
-   "shot": "s09",
-   "at": "@disagree-0.5",
-   "role": "hit",
-   "note": "DISPUTED"
-  },
-  {
    "shot": "s07",
-   "at": "@battleships",
+   "at": "@fleet",
    "role": "boom",
    "note": "destroyer fires (film)"
   },
   {
    "shot": "s10",
-   "at": "@really",
+   "at": "@disagree-0.5",
+   "role": "hit",
+   "note": "DISPUTED"
+  },
+  {
+   "shot": "s11",
+   "at": "@what",
    "role": "hit",
    "note": "WHAT DID SHE REALLY DO?"
   },
   {
-   "shot": "s14",
+   "shot": "s15",
    "at": "@down-0.2",
    "role": "boom",
    "note": "four miles down (wreck)"
   },
   {
-   "shot": "s17",
+   "shot": "s18",
    "at": "@Four",
    "role": "pop",
    "note": "4"
   },
   {
-   "shot": "s19",
+   "shot": "s20",
    "at": "@eighteen",
    "role": "boom",
    "note": "18 in"
   },
   {
-   "shot": "s20",
+   "shot": "s21",
    "at": "@seven",
    "role": "tick",
    "note": "7 escorts"
   },
   {
-   "shot": "s22",
+   "shot": "s23",
    "at": "@five-0.1",
    "role": "explosion",
-   "note": "5-inch guns fire on \"two\""
+   "note": "5-inch guns fire"
   },
   {
-   "shot": "s23",
+   "shot": "s24",
    "at": "@three",
    "role": "impact",
    "note": "torpedo fired on \"three\""

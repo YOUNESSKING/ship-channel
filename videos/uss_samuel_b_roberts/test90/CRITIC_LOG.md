@@ -13,6 +13,7 @@ Owner ask: film-first, stills only where right (portraits still), torpedo on "to
 | r6 | 7.5 | 7 | depth_bars block (depth goes down), escorts drawn |
 | r7 | 7.5 | 7 | 2 questions not 3, red fire lines ending, 1.8x |
 | r8 | 7 | 7 | roadmap line, Kitkun Bay real photo (stills 43 %) |
+| r12 | 7.5 | 7 | real firing film cut on the flash (action_clip), report highlight restored |
 | r11 | 7 | 7 | quote once, Japanese fleet on the escort map, real straddle photo ending |
 | r10 | 7 | 7 | charge + kinetic quote animations, stills 27 % |
 | r9 | 7 | 7 | owner: no creature film, no irrelevant text, use animation -> abyss + horizon_ships animations |

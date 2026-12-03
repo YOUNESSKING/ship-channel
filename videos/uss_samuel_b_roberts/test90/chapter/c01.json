@@ -139,7 +139,7 @@
    "params": {
     "hits": [
      {
-      "at": "@battleships",
+      "at": "@fleet",
       "origin": "42% 45%",
       "punch": 1.09,
       "shake": 6
@@ -149,6 +149,18 @@
   },
   {
    "id": "s08",
+   "start": "t26.49",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_yamato2.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s09",
    "start": "t29.06",
    "sfx": false,
    "template": "clip_plain",
@@ -160,7 +172,7 @@
    "params": {}
   },
   {
-   "id": "s09",
+   "id": "s10",
    "start": "t32.59",
    "sfx": false,
    "template": "number_clip",
@@ -177,7 +189,7 @@
    }
   },
   {
-   "id": "s10",
+   "id": "s11",
    "start": "t34.84",
    "sfx": false,
    "template": "text_card",
@@ -191,24 +203,24 @@
    "params": {
     "kicker": "",
     "text": "WHAT DID SHE REALLY DO?",
-    "at": "@really",
+    "at": "@what",
     "kicker_at": 0.15
    }
   },
   {
-   "id": "s11",
+   "id": "s12",
    "start": "t38.22",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_dd_wake.mp4",
+    "file": "n_copeland.mp4",
     "push": null
    },
    "params": {}
   },
   {
-   "id": "s12",
+   "id": "s13",
    "start": "t42.20",
    "sfx": false,
    "template": "clip_plain",
@@ -220,7 +232,7 @@
    "params": {}
   },
   {
-   "id": "s13",
+   "id": "s14",
    "start": "t44.20",
    "sfx": false,
    "template": "kinetic",
@@ -240,7 +252,7 @@
    }
   },
   {
-   "id": "s14",
+   "id": "s15",
    "start": "t45.78",
    "sfx": false,
    "template": "hull_break",
@@ -256,7 +268,7 @@
    }
   },
   {
-   "id": "s15",
+   "id": "s16",
    "start": "t47.72",
    "sfx": false,
    "template": "lower_third",
@@ -272,7 +284,7 @@
    }
   },
   {
-   "id": "s16",
+   "id": "s17",
    "start": "t50.41",
    "sfx": false,
    "template": "clip_plain",
@@ -284,7 +296,7 @@
    "params": {}
   },
   {
-   "id": "s17",
+   "id": "s18",
    "start": "t52.59",
    "sfx": false,
    "template": "horizon_ships",
@@ -299,7 +311,7 @@
    }
   },
   {
-   "id": "s18",
+   "id": "s19",
    "start": "t57.91",
    "sfx": false,
    "template": "clip_plain",
@@ -311,7 +323,7 @@
    "params": {}
   },
   {
-   "id": "s19",
+   "id": "s20",
    "start": "t61.59",
    "sfx": false,
    "template": "number_clip",
@@ -328,7 +340,7 @@
    }
   },
   {
-   "id": "s20",
+   "id": "s21",
    "start": "t65.28",
    "sfx": false,
    "template": "map_tracks",
@@ -362,6 +374,118 @@
      "at": 0.3
     },
     "sets": [
+     {
+      "from": [
+       584,
+       60
+      ],
+      "to": [
+       [
+        584,
+        60
+       ]
+      ],
+      "at": "0.05",
+      "dur": 0.05,
+      "color": "#D9572B",
+      "dot_color": "#D9572B"
+     },
+     {
+      "from": [
+       592,
+       88
+      ],
+      "to": [
+       [
+        592,
+        88
+       ]
+      ],
+      "at": "0.13",
+      "dur": 0.05,
+      "color": "#D9572B",
+      "dot_color": "#D9572B"
+     },
+     {
+      "from": [
+       600,
+       116
+      ],
+      "to": [
+       [
+        600,
+        116
+       ]
+      ],
+      "at": "0.21",
+      "dur": 0.05,
+      "color": "#D9572B",
+      "dot_color": "#D9572B"
+     },
+     {
+      "from": [
+       608,
+       144
+      ],
+      "to": [
+       [
+        608,
+        144
+       ]
+      ],
+      "at": "0.29",
+      "dur": 0.05,
+      "color": "#D9572B",
+      "dot_color": "#D9572B"
+     },
+     {
+      "from": [
+       616,
+       172
+      ],
+      "to": [
+       [
+        616,
+        172
+       ]
+      ],
+      "at": "0.37",
+      "dur": 0.05,
+      "color": "#D9572B",
+      "dot_color": "#D9572B"
+     },
+     {
+      "from": [
+       560,
+       92
+      ],
+      "to": [
+       [
+        560,
+        92
+       ]
+      ],
+      "at": "0.45",
+      "dur": 0.05,
+      "color": "#D9572B",
+      "dot_color": "#D9572B"
+     },
+     {
+      "from": [
+       572,
+       130
+      ],
+      "to": [
+       [
+        572,
+        130
+       ]
+      ],
+      "at": "0.53",
+      "dur": 0.05,
+      "color": "#D9572B",
+      "dot_color": "#D9572B"
+     },
      {
       "from": [
        559,
@@ -478,7 +602,7 @@
    }
   },
   {
-   "id": "s21",
+   "id": "s22",
    "start": "t68.86",
    "sfx": false,
    "template": "clip_plain",
@@ -490,7 +614,7 @@
    "params": {}
   },
   {
-   "id": "s22",
+   "id": "s23",
    "start": "t71.34",
    "sfx": false,
    "template": "action_clip",
@@ -515,7 +639,7 @@
    }
   },
   {
-   "id": "s23",
+   "id": "s24",
    "start": "t72.80",
    "sfx": false,
    "template": "action_clip",
@@ -539,25 +663,13 @@
    }
   },
   {
-   "id": "s24",
+   "id": "s25",
    "start": "t74.64",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
    "clip": {
     "file": "n_copeland.mp4",
-    "push": null
-   },
-   "params": {}
-  },
-  {
-   "id": "s25",
-   "start": "t76.46",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "n_dd_wake2.mp4",
     "push": null
    },
    "params": {}
@@ -595,7 +707,7 @@
     ],
     "move_at": 0.0,
     "move": 0.5,
-    "zoom": 2.9
+    "zoom": 3.05
    }
   },
   {

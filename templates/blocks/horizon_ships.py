@@ -24,7 +24,7 @@ def _ship(i, x, w):
 
 def build(ctx):
     p = ctx.id; n = int(ctx.p('n', 4)); at = ctx.t(ctx.p('at'), .2); sg = float(ctx.p('stagger', .55))
-    xs = [470, 660, 850, 1040][:n]; ws = [170, 190, 205, 225][:n]
+    xs = [40, 330, 620, 910][:n]; ws = [250, 270, 290, 320][:n]
     shimmer = ''.join(f'<div style="position:absolute;left:{-200 + (k * 137) % 1300}px;top:{440 + k * 13}px;width:{120 + (k * 53) % 200}px;height:2px;'
                       f'background:rgba(220,230,235,{.10 + (k % 3) * .05:.2f})"></div>' for k, _ in enumerate(range(20)))
     ships = ''.join(f'<div id="{p}-w{k}" style="position:absolute;left:0;top:0;width:1280px;height:430px;overflow:hidden">'
@@ -32,7 +32,7 @@ def build(ctx):
                     f'<div id="{p}-c{k}" class="cg" style="position:absolute;left:{xs[k] + ws[k] * .45 - 20:.0f}px;top:{430 - ws[k] * .4 - 60:.0f}px;width:40px;'
                     f'text-align:center;font-size:30px;color:#fff;opacity:0;text-shadow:0 2px 10px #000">{k + 1}</div>' for k in range(n))
     sky = ('<div style="position:absolute;left:0;top:0;width:1280px;height:430px;background:linear-gradient(180deg,#59626b 0%,#9aa3a8 70%,#c9c7bd 100%)"></div>'
-           '<div style="position:absolute;left:0;top:0;width:1280px;height:430px;background:radial-gradient(ellipse 30% 20% at 25% 98%,rgba(255,226,190,.55),rgba(0,0,0,0))"></div>'
+           '<div style="position:absolute;left:0;top:0;width:1280px;height:430px;background:radial-gradient(ellipse 45% 30% at 30% 98%,rgba(255,214,170,.85),rgba(0,0,0,0))"></div>'
            '<div style="position:absolute;left:0;top:430px;width:1280px;height:290px;background:linear-gradient(180deg,#5d6870 0%,#2b343b 40%,#141a1f 100%)"></div>'
            f'<div id="{p}-sh" style="position:absolute;left:0;top:0;width:1280px;height:720px">{shimmer}</div>'
            '<div style="position:absolute;left:0;top:428px;width:1280px;height:3px;background:rgba(235,235,225,.35);filter:blur(1px)"></div>')
