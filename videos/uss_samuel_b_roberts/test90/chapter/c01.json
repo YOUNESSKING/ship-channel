@@ -427,7 +427,8 @@
     "number": "2",
     "number_at": "@two",
     "unit": "mi",
-    "size": 90
+    "size": 90,
+    "side": "left"
    }
   },
   {

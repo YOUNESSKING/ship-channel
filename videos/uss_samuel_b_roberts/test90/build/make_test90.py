@@ -57,7 +57,7 @@ SHOTS = [
  ('A fight against', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
         'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 2.9})),
  ('She comes out', clip('f_c04_s05.mp4', 'ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944')),
- ('She closes', dict(num('m_c04_run.mp4', 'CLOSES TO', '2', '@two', unit='mi'), params={'kicker': 'CLOSES TO', 'number': '2', 'number_at': '@two', 'unit': 'mi', 'size': 90})),
+ ('She closes', dict(num('m_c04_run.mp4', 'CLOSES TO', '2', '@two', unit='mi'), params={'kicker': 'CLOSES TO', 'number': '2', 'number_at': '@two', 'unit': 'mi', 'size': 90, 'side': 'left'})),
  ('And she fires', clip('n_torp_end.mp4')),
  ('Did one', dict(template='map_tracks', variant='draw', clip={'file': 'n_run_hold.mp4', 'push': None},
         params={'from': [622, 318], 'to': [[560, 190], [604, 178], [650, 192]], 'at': 0.15, 'dur': 1.0, 'stagger': 0.25, 'stamp': '3 TORPEDOES', 'stamp_at': 0.1, 'stamp_top': 40})),
