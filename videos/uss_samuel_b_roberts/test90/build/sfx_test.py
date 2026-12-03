@@ -93,7 +93,7 @@ def bed_of(k, s):
     # owner 2026-12-03 ("remove the sound of the water, it is annoying"): no waves bed; maps, sea photos and the horizon get no bed
     if tpl == "three_scene" or clip.startswith("p_") or clip in ("l_horizon.mp4",): return None
     if seg and seg["kind"] == "photo" and not any(w in clip for w in ("doc", "copeland")): return None
-    return "drone"
+    return None   # owner 2026-12-03: no drone bed ("I don't like it"); boards, cards and documents get no bed
 SRC = {"projector": 0.0, "waves": 0.0, "drone": 0.0, "underwater": 0.0}
 for k in KEYS:
     run = None

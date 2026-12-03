@@ -902,17 +902,6 @@
  ],
  "beds": [
   {
-   "role": "drone",
-   "file": "drone_a__244a55e9.wav",
-   "start": 3.59,
-   "end": 13.9,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s02",
-   "end_shot": "c01:s03",
-   "note": "low tension drone (gauges)"
-  },
-  {
    "role": "underwater",
    "file": "underwater_a__127d88ce.wav",
    "start": 13.9,
@@ -933,28 +922,6 @@
    "shot": "c01:s05",
    "end_shot": "c01:s07",
    "note": "projector loop under archive film"
-  },
-  {
-   "role": "drone",
-   "file": "drone_a__244a55e9.wav",
-   "start": 29.06,
-   "end": 34.84,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s09",
-   "end_shot": "c01:s09",
-   "note": "low tension drone (gauges)"
-  },
-  {
-   "role": "drone",
-   "file": "drone_a__244a55e9.wav",
-   "start": 38.22,
-   "end": 44.2,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s11",
-   "end_shot": "c01:s12",
-   "note": "low tension drone (gauges)"
   },
   {
    "role": "underwater",
@@ -979,17 +946,6 @@
    "note": "projector loop under archive film"
   },
   {
-   "role": "drone",
-   "file": "drone_a__244a55e9.wav",
-   "start": 73.41,
-   "end": 76.18,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s23",
-   "end_shot": "c01:s23",
-   "note": "low tension drone (gauges)"
-  },
-  {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
    "start": 76.18,
@@ -999,17 +955,6 @@
    "shot": "c01:s24",
    "end_shot": "c01:s25",
    "note": "projector loop under archive film"
-  },
-  {
-   "role": "drone",
-   "file": "drone_a__244a55e9.wav",
-   "start": 84.7,
-   "end": 89.98,
-   "level_db": -32,
-   "fade": 0.25,
-   "shot": "c01:s26",
-   "end_shot": "c01:s26",
-   "note": "low tension drone (gauges)"
   },
   {
    "role": "projector",
