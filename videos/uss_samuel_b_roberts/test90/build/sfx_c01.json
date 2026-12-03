@@ -11,9 +11,8 @@
    "shot": "s02",
    "at": "@broken",
    "role": "boom",
-   "note": "hull broken in two: a deep underwater thud",
-   "file": "ov:sub_thunder",
-   "len": 1.6
+   "note": "hull broken in two: real underwater thump",
+   "file": "charges_a__955e7371.wav"
   },
   {
    "shot": "s03",
@@ -89,8 +88,9 @@
    "shot": "s09",
    "at": 4.75,
    "role": "hit",
-   "note": "DISPUTED",
-   "file": "boom_b__240e5b47.wav"
+   "note": "DISPUTED: rubber stamp",
+   "file": "ov:stamp",
+   "len": 0.6
   },
   {
    "shot": "s10",
@@ -144,17 +144,19 @@
    "shot": "s17",
    "at": "@Four",
    "role": "hit",
-   "note": "4: deep thud",
-   "file": "ov:sub_thunder",
-   "len": 1.2
+   "note": "4: hit",
+   "file": "boom_b__240e5b47.wav"
   },
   {
    "shot": "s19",
    "at": "@eighteen",
    "role": "boom",
-   "note": "18-inch gun (film)",
-   "file": "ov:gun_big",
-   "pan": 0.1
+   "note": "18 in: distant gun rumble (photo is not firing)",
+   "file": "ov:gun_distant",
+   "pan": 0.1,
+   "src": 18.65,
+   "len": 2.0,
+   "lowpass": 1500
   },
   {
    "shot": "s20",
@@ -186,9 +188,10 @@
    "shot": "s23",
    "at": "@three",
    "role": "hit",
-   "note": "~3x lands",
-   "file": "boom_b__240e5b47.wav",
-   "pan": 0.25
+   "note": "~3x lands: deep thunder",
+   "file": "ov:sub_thunder",
+   "pan": 0.25,
+   "len": 1.4
   },
   {
    "shot": "s24",

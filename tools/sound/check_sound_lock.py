@@ -50,7 +50,7 @@ GAP_CARRY_MAX = 0.25
 LRA_MIN_FULL = 1.7               # full-length masters: LRA 1.7-8 LU (was 2-8)
 BEAT_MIN_LU = 1.0                # every big beat's momentary max >= +1 LU over the speech median (was +3)
 CHAIN = ["MUSIC_VOL = 0.08", "afade=t=in:d=2", "afade=t=out:st={total - 3:.3f}:d=3",
-         "sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400",
+         "sidechaincompress=threshold=0.03:ratio={A.music_ratio:g}:attack=20:release=400",
          "sidechaincompress=threshold=0.03:ratio=3:attack=10:release=300", "alimiter=limit=0.5:level=false",
          'LN = "loudnorm=I=-14:TP=-1.5:LRA=11"', '"-b:a", "192k"',
          # v2 fixes

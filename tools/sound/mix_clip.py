@@ -71,6 +71,9 @@ def prep_voice(voice, chunks, out):
 def main():
     ap = argparse.ArgumentParser()
     for k in ("video", "voice", "chunks", "sfx", "music", "out", "work"): ap.add_argument("--" + k, required=True)
+    # owner 2026-12-03 (SBR r23, critics + earshot: "music heard in 32 % of the film"): a video may lift its music (trim, dB, <= 0)
+    # and soften the duck (sidechain ratio) so one bed runs under the whole film; defaults = the locked section-5 values
+    ap.add_argument("--music-trim", type=float, default=None); ap.add_argument("--music-ratio", type=float, default=6)
     ap.add_argument("--beds"); ap.add_argument("--punch")
     A = ap.parse_args(); W = A.work; os.makedirs(W, exist_ok=True)
     global VOICE_LUFS, MUSIC_TRIM_DB   # calibration runs only (the defaults above are what the lock checks)
@@ -87,13 +90,13 @@ def main():
     if not A.beds: sf.write(beds, np.zeros((int(total * SR), 2), "float32"), SR, subtype="FLOAT")
     punch = A.punch or os.path.join(W, "_silence.wav")
     if not A.punch and not os.path.exists(punch): sf.write(punch, np.zeros((int(total * SR), 2), "float32"), SR, subtype="FLOAT")
-    mus_gain = MUSIC_VOL * 10 ** (MUSIC_TRIM_DB / 20)
+    mus_gain = MUSIC_VOL * 10 ** (min(0.0, MUSIC_TRIM_DB if A.music_trim is None else A.music_trim) / 20)
     f = [f"[0:a]{voice_chain},asplit=5[vo][k1][k2][k3][vs]",
          f"[1:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=35,lowshelf=f=100:g=-3,apad=whole_dur={total:.3f},atrim=0:{total:.3f}[sfxin]",
          "[sfxin][k1]sidechaincompress=threshold=0.03:ratio=3:attack=10:release=300,asplit=2[sfx][ss]",
          f"[2:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f={BED_HPF},apad=whole_dur={total:.3f},atrim=0:{total:.3f},"
          f"volume={mus_gain:.4f},afade=t=in:d=2,afade=t=out:st={total - 3:.3f}:d=3[mus]",
-         "[mus][k2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400,asplit=2[musd][ms]",
+         f"[mus][k2]sidechaincompress=threshold=0.03:ratio={A.music_ratio:g}:attack=20:release=400,asplit=2[musd][ms]",
          f"[3:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f={BED_HPF},apad=whole_dur={total:.3f},atrim=0:{total:.3f}[bd]",
          "[bd][k3]sidechaincompress=threshold=0.03:ratio=3:attack=10:release=300,asplit=2[bedd][bs]",
          f"[4:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=35,lowshelf=f=100:g=-3,apad=whole_dur={total:.3f},atrim=0:{total:.3f},asplit=2[pun][ps]",

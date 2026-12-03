@@ -39,7 +39,8 @@ if __name__ == "__main__":
     os.makedirs(WK, exist_ok=True)
     video = join(); py(os.path.join(HERE, "sfx_test.py")); music()
     py(os.path.join(SND, "mix_clip.py"), "--video", video, "--voice", f"{A}/voice_archive.wav", "--chunks", f"{HERE}/chunks.json",
-       "--sfx", f"{A}/sfx.wav", "--beds", f"{A}/beds.wav", "--punch", f"{A}/punch.wav", "--music", f"{A}/music_bed.wav", "--out", OUT, "--work", WK)
+       "--sfx", f"{A}/sfx.wav", "--beds", f"{A}/beds.wav", "--punch", f"{A}/punch.wav", "--music", f"{A}/music_bed.wav", "--out", OUT, "--work", WK,
+       "--music-trim", "-0.5", "--music-ratio", "3")   # owner 2026-12-03: one music bed heard under the whole film, ducked gently
     py(os.path.join(SND, "measure_mix.py"), "--out", OUT, "--work", WK, "--words", f"{HERE}/words.json", "--cues", f"{HERE}/sfx_placed.json", "--ref", "")
     # the lock's LRA >= 5 LU floor is for short hook tests; this 3-min body sample is judged on the full-master range (1.7-8 LU)
     r = subprocess.run([sys.executable, os.path.join(SND, "check_sound_lock.py"), "--render", f"{WK}/master.json", "--cues", f"{HERE}/sfx_placed.json",
