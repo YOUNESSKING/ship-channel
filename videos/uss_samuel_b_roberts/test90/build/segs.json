@@ -1,0 +1,110 @@
+[
+ {
+  "file": "n_torp_tube.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 517.5,
+  "dur": 5.4,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+ },
+ {
+  "file": "n_torp_side.mp4",
+  "kind": "film",
+  "src": "nara_76161.mp4",
+  "ss": 23.4,
+  "dur": 3.8,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+ },
+ {
+  "file": "n_de_side.mp4",
+  "kind": "film",
+  "src": "nara_76510.mp4",
+  "ss": 68.2,
+  "dur": 4.2,
+  "crop": "700:356:10:4",
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER ESCORT AT SEA, 1944"
+ },
+ {
+  "file": "n_dd_wake.mp4",
+  "kind": "film",
+  "src": "nara_76966.mp4",
+  "ss": 110.0,
+  "dur": 4.5,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A DESTROYER AT SPEED, 1944"
+ },
+ {
+  "file": "n_bb_fire1.mp4",
+  "kind": "film",
+  "src": "nara_78299.mp4",
+  "ss": 36.0,
+  "dur": 4.0,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A U.S. BATTLESHIP FIRES, 1945"
+ },
+ {
+  "file": "n_bb_fire2.mp4",
+  "kind": "film",
+  "src": "nara_78299.mp4",
+  "ss": 60.0,
+  "dur": 4.0,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 A U.S. BATTLESHIP FIRES, 1945"
+ },
+ {
+  "file": "n_dd_guns.mp4",
+  "kind": "film",
+  "src": "nara_76116.mp4",
+  "ss": 285.0,
+  "dur": 4.0,
+  "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 DESTROYER GUNS FIRING, 1944"
+ },
+ {
+  "file": "n_splash.mp4",
+  "kind": "film",
+  "src": "nara_76965.mp4",
+  "ss": 377.0,
+  "dur": 5.0
+ },
+ {
+  "file": "n_chokai.mp4",
+  "kind": "photo",
+  "src": "cm_NH_73023.jpg",
+  "dur": 4.6,
+  "move": "in_s",
+  "label": "JAPANESE HEAVY CRUISER CHOKAI (PRE-WAR)"
+ },
+ {
+  "file": "n_fleet.mp4",
+  "kind": "photo",
+  "src": "cm_NH_63435.jpg",
+  "dur": 3.6,
+  "move": "in_s",
+  "label": "JAPANESE CENTER FORCE, 22 OCT 1944"
+ },
+ {
+  "file": "n_yamato.mp4",
+  "kind": "photo",
+  "src": "cm_80_G_48888.jpg",
+  "dur": 4.0,
+  "move": "in_s",
+  "label": "YAMATO OFF SAMAR, 25 OCT 1944"
+ },
+ {
+  "file": "n_roberts.mp4",
+  "kind": "photo",
+  "src": "cm_NH_96011.jpg",
+  "dur": 2.6,
+  "move": "in_s",
+  "label": "USS SAMUEL B. ROBERTS, OCTOBER 1944"
+ },
+ {
+  "file": "n_copeland.mp4",
+  "kind": "photo",
+  "src": "cm_Robert_W_Copeland.jpg",
+  "dur": 2.4,
+  "move": "still",
+  "focus": [
+   0.5,
+   0.32
+  ],
+  "label": "LT CDR ROBERT W. COPELAND"
+ }
+]

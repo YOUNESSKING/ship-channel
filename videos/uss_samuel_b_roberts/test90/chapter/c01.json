@@ -1,0 +1,497 @@
+{
+ "key": "c01",
+ "title": "SBR test 90 s",
+ "words": "../build/words.json",
+ "audio_offset": 0.0,
+ "clips_dir": "../segments",
+ "duration": 87.388,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c01_open.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.59",
+   "sfx": false,
+   "template": "text_card",
+   "variant": "line",
+   "card": true,
+   "card_bg": true,
+   "clip": {
+    "file": "f_c07_s32.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "2022 DIVES",
+    "text": "BROKEN IN TWO",
+    "at": "@broken",
+    "kicker_at": 0.15
+   },
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, NOT THE WRECK"
+  },
+  {
+   "id": "s03",
+   "start": "t6.95",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_de_side.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.72",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_torp_tube.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t14.81",
+   "sfx": false,
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, 2026",
+   "template": "anim_gauge",
+   "variant": "meter",
+   "params": {
+    "kicker": "Depth of the *wreck*",
+    "value": 22600,
+    "label": "FEET DOWN (APPROX.)",
+    "unit": "ft",
+    "decimals": 0,
+    "max": 23000,
+    "count_at": "@deepest",
+    "dur": 1.0
+   },
+   "bg_clip": {
+    "file": "b_c01_s05.mp4",
+    "show": 0.8
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t17.51",
+   "sfx": false,
+   "tag": "ILLUSTRATIVE · NOAA OCEAN EXPLORATION · DEEP-SEA FLOOR, 2026",
+   "template": "anim_gauge",
+   "variant": "bars",
+   "params": {
+    "kicker": "Depth, *feet*",
+    "unit": "ft",
+    "decimals": 0,
+    "max": 23000,
+    "items": [
+     {
+      "label": "SAMUEL B. ROBERTS",
+      "value": 22600,
+      "at": 0.05,
+      "count_at": 0.05,
+      "dur": 0.3
+     },
+     {
+      "label": "TITANIC",
+      "value": 12500,
+      "at": 0.3,
+      "count_at": "@twice",
+      "dur": 0.9,
+      "hero": true
+     }
+    ],
+    "note": "nearly twice as deep"
+   },
+   "bg_clip": {
+    "file": "b_c01_s06.mp4",
+    "show": 0.8
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t20.76",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c05_s24.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · AN ESCORT CARRIER UNDER ATTACK, LEYTE GULF, OCT 1944"
+  },
+  {
+   "id": "s08",
+   "start": "t23.56",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c06_s05.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER IN HEAVY SEA, 1944"
+  },
+  {
+   "id": "s09",
+   "start": "t25.81",
+   "sfx": false,
+   "template": "timeline_bar",
+   "variant": "top",
+   "clip": {
+    "file": "n_dd_wake.mp4",
+    "push": null
+   },
+   "params": {
+    "span": [
+     1941,
+     1945
+    ],
+    "ticks": [
+     1941,
+     1942,
+     1943,
+     1944,
+     1945
+    ],
+    "from": 1941,
+    "mark": 1944.82,
+    "label": "25 OCT 1944",
+    "at": "@October-0.2"
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t28.89",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_bb_fire1.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t31.57",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c07_deep.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t35.08",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_chokai.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t39.25",
+   "sfx": false,
+   "template": "text_card",
+   "variant": "line",
+   "card": true,
+   "card_bg": true,
+   "clip": {
+    "file": "n_splash.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "THE TORPEDO HIT ON CHOKAI",
+    "text": "DISPUTED",
+    "at": "@never",
+    "kicker_at": 0.15
+   },
+   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · NEAR MISSES, 1944"
+  },
+  {
+   "id": "s14",
+   "start": "t42.97",
+   "sfx": false,
+   "template": "timeline_bar",
+   "variant": "top",
+   "clip": {
+    "file": "f_c03_s01.mp4",
+    "push": null
+   },
+   "tag": "U.S. NAVY FILM · USS KALININ BAY (TAFFY 3), 1944",
+   "params": {
+    "span": [
+     1941,
+     1945
+    ],
+    "ticks": [
+     1941,
+     1942,
+     1943,
+     1944,
+     1945
+    ],
+    "from": 1944.3,
+    "mark": 1944.82,
+    "label": "25 OCT 1944",
+    "at": "@twenty-0.3"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t46.73",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c02_samar.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t48.95",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c02_s11.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "U.S. NAVY FILM · USS KITKUN BAY (TAFFY 3), MAY 1944"
+  },
+  {
+   "id": "s17",
+   "start": "t51.19",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c02_contact.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t53.04",
+   "sfx": false,
+   "template": "number_clip",
+   "variant": "right",
+   "clip": {
+    "file": "n_fleet.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "JAPANESE BATTLESHIPS",
+    "number": "4",
+    "number_at": "@Four"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t56.21",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_yamato.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t59.89",
+   "sfx": false,
+   "template": "number_clip",
+   "variant": "right",
+   "clip": {
+    "file": "n_bb_fire2.mp4",
+    "push": null
+   },
+   "params": {
+    "kicker": "YAMATO'S SHELLS",
+    "number": "18",
+    "number_at": "@eighteen",
+    "unit": "in"
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t62.70",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_roberts.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t64.57",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_dd_guns.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t67.88",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_copeland.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t69.78",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/src/photos/nara_78682556_p14.jpg",
+    "kicker": "ACTION REPORT · 20 NOV 1944",
+    "boxes": [
+     [
+      0.539,
+      0.613,
+      0.905,
+      0.629
+     ],
+     [
+      0.136,
+      0.629,
+      0.49,
+      0.644
+     ]
+    ],
+    "line_at": [
+     "@crew",
+     "@loudspeaker"
+    ],
+    "line_dur": [
+     0.9,
+     1.0
+    ],
+    "move_at": 0.1,
+    "move": 1.2,
+    "zoom": 2.2
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t73.08",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/src/photos/nara_78682556_p14.jpg",
+    "kicker": "LT CDR R. W. COPELAND · ACTION REPORT",
+    "boxes": [
+     [
+      0.136,
+      0.658,
+      0.905,
+      0.675
+     ],
+     [
+      0.136,
+      0.675,
+      0.305,
+      0.69
+     ]
+    ],
+    "line_at": [
+     "@fight",
+     "@be"
+    ],
+    "line_dur": [
+     2.7,
+     0.6
+    ],
+    "move_at": 0.0,
+    "move": 0.5,
+    "zoom": 2.6
+   }
+  },
+  {
+   "id": "s26",
+   "start": "t78.36",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "f_c04_s05.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER MAKES SMOKE, 1944"
+  },
+  {
+   "id": "s27",
+   "start": "t80.91",
+   "sfx": false,
+   "template": "map_clip",
+   "variant": "baked",
+   "clip": {
+    "file": "m_c04_run.mp4",
+    "push": null
+   },
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t83.98",
+   "sfx": false,
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "n_torp_side.mp4",
+    "push": null
+   },
+   "params": {}
+  }
+ ]
+}

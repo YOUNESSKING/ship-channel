@@ -16,7 +16,7 @@ for j in json.load(open(os.path.join(HERE, "segs.json"))):
         src = j["src"] if os.path.isabs(j["src"]) else os.path.join(FT, "film", j["src"])
         sh = {"film": src, "ss": j["ss"], "grade": j.get("grade", "none" if "noaa" in j["src"] else "ship")}
         if j.get("crop"): sh["crop"] = j["crop"]
-        elif os.path.basename(src).startswith("nara_7") and "76144" not in src: sh["crop"] = "700:380:10:22"   # NARA Betacam timecode
+        elif os.path.basename(src).startswith("nara_77"): sh["crop"] = "700:380:10:22"   # the old NARA Betacam copies (77xxx) carry timecode
         if j.get("label"): sh["label"] = j["label"]
         A.film_shot(sh, j["dur"], out, 1920, 1080, ENC)
     else:

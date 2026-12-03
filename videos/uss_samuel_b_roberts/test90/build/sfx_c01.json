@@ -1,0 +1,97 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.0,
+   "role": "whoosh",
+   "note": "dive"
+  },
+  {
+   "shot": "s04",
+   "at": "@gone",
+   "role": "impact",
+   "note": "torpedo leaves the tube",
+   "offset_after": -0.1
+  },
+  {
+   "shot": "s05",
+   "at": "@deepest",
+   "role": "pop",
+   "note": "gauge"
+  },
+  {
+   "shot": "s06",
+   "at": "@twice",
+   "role": "hit",
+   "note": "Titanic bar lands",
+   "offset_after": 0.9
+  },
+  {
+   "shot": "s07",
+   "at": 0.3,
+   "role": "explosion",
+   "note": "carrier under attack"
+  },
+  {
+   "shot": "s09",
+   "at": "@nineteen",
+   "role": "tick",
+   "note": "timeline lands"
+  },
+  {
+   "shot": "s10",
+   "at": 0.35,
+   "role": "boom",
+   "note": "battleship broadside"
+  },
+  {
+   "shot": "s13",
+   "at": "@never",
+   "role": "hit",
+   "note": "DISPUTED"
+  },
+  {
+   "shot": "s14",
+   "at": "@twenty",
+   "role": "tick",
+   "note": "timeline callback"
+  },
+  {
+   "shot": "s17",
+   "at": "@masts",
+   "role": "tick",
+   "note": "red ships appear"
+  },
+  {
+   "shot": "s18",
+   "at": "@Four",
+   "role": "pop",
+   "note": "4"
+  },
+  {
+   "shot": "s20",
+   "at": 0.25,
+   "role": "boom",
+   "note": "broadside, 18 in"
+  },
+  {
+   "shot": "s22",
+   "at": 0.3,
+   "role": "impact",
+   "note": "destroyer guns fire"
+  },
+  {
+   "shot": "s25",
+   "at": "@survival",
+   "role": "hit",
+   "note": "survival could not be expected"
+  },
+  {
+   "shot": "s28",
+   "at": "@three",
+   "role": "impact",
+   "note": "torpedo launch"
+  }
+ ]
+}
