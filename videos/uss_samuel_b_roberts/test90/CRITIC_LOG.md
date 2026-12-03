@@ -30,3 +30,4 @@ Delivered r10 (first render, before the splash fix; owner asked): https://gofile
 Delivered r11: https://gofile.io/d/9sk3MPUm (sbr_test90_round11.mp4, md5 3ff6d1086f144cc25778e3804e4cede4 checked).
 Delivered r12 (real firing film cut on the flash, report highlight restored): https://gofile.io/d/YepFSkOf (md5 493c32184b6264a6019c73e18512546e checked).
 Delivered r15 (all animation in 3D, satellite maps): https://gofile.io/d/7qQHibzM (md5 22f35d373127f65e3164bd48b9b416ad checked). Known bug: depth counter ends at 21,821 (fixed in r16).
+Delivered r16 (documentary-style maps after the WW2-doc study; 2D hull break; depth counter 22,621): https://gofile.io/d/n3YtvpZN (sbr_test90_round16_docmaps.mp4, md5 200955312e7d7df65691ac4702e06c73 checked).
