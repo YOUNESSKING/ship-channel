@@ -31,6 +31,11 @@ window.render = (t) => {
   // heading
   g.font = '700 74px IB'; g.fillStyle = COL.text; g.fillText('Did her torpedo hit ', 70, 150); const w1 = g.measureText('Did her torpedo hit ').width; g.fillStyle = COL.red; g.fillText('Chokai?', 70 + w1, 150);
   push('h', 'Did her torpedo hit Chokai?', 70, 90, 70 + w1 + 300, 160);
+  // r24 (critics: cards too small on a phone): the camera moves in on each card as it is read, then pulls back for DISPUTED
+  const KEYS = [[0, 360, 450, 1.55], [2.3, 360, 450, 1.55], [2.6, 970, 450, 1.55], [3.4, 970, 450, 1.55], [3.7, 1570, 440, 1.55], [4.45, 1570, 440, 1.55], [4.75, 960, 560, 1.0]];
+  let cam = KEYS[KEYS.length - 1];
+  for (let i = 0; i < KEYS.length - 1; i++) { const [t0, x0, y0, z0] = KEYS[i], [t1, x1, y1, z1] = KEYS[i + 1]; if (t >= t0 && t < t1) { const k = eo(seg(t, t0, t1)); cam = [t, lerp(x0, x1, k), lerp(y0, y1, k), lerp(z0, z1, k)]; break; } }
+  g.save(); g.translate(960, 560); g.scale(cam[3], cam[3]); g.translate(-cam[1], -cam[2]);
   // A: the claim, in the ship history's words
   let hl = null;
   if (t >= T.A) { const a = cutA(t, T.A); tag(70, 262, 'DANFS · ship history', a); g.globalAlpha = a; g.fillStyle = COL.paper; g.fillRect(70, 280, 580, 300);
@@ -46,11 +51,12 @@ window.render = (t) => {
     const ck = eo(seg(t, T.circ, T.circ + 0.45)); if (ck > 0) { const [cx, cy] = map(0.56, 0.53); g.strokeStyle = COL.red; g.lineWidth = 3.5; g.beginPath(); g.ellipse(cx, cy, 170, 60, 0, -Math.PI / 2, -Math.PI / 2 + ck * Math.PI * 2); g.stroke(); }
     g.font = '700 40px IB'; g.fillStyle = COL.text; g.fillText('CHOKAI', 700, 640); push('b', 'CHOKAI', 700, 604, 880, 644); }
   // C: the record
-  if (t >= T.C) { const a = cutA(t, T.C); tag(1290, 262, 'modern account', a); g.globalAlpha = a; g.fillStyle = COL.paper; g.fillRect(1290, 280, 560, 300);
-    g.font = 'italic 50px SI'; g.fillStyle = COL.ink; g.fillText('“Chokai was not', 1326, 380); g.fillText('hit by a torpedo.”', 1326, 446); g.globalAlpha = 1; push('c', '“Chokai was not hit by a torpedo.”', 1290, 280, 1850, 580); }
+  if (t >= T.C) { const a = cutA(t, T.C); tag(1290, 262, 'Military Times · 2025', a); g.globalAlpha = a; g.fillStyle = COL.paper; g.fillRect(1290, 280, 560, 300);
+    g.font = 'italic 50px SI'; g.fillStyle = COL.ink; g.fillText('All three of her', 1326, 380); g.fillText('torpedoes missed.', 1326, 446); g.font = '24px JM'; g.fillStyle = '#5a5a55'; g.fillText('PARAPHRASED', 1326, 540); g.globalAlpha = 1; push('c', 'All three of her torpedoes missed.', 1290, 280, 1850, 580); }
   // the verdict, across the bottom
   if (t >= T.verdict) { const a = cutA(t, T.verdict); g.globalAlpha = a; g.strokeStyle = COL.red; g.lineWidth = 3; g.setLineDash([16, 11]); g.strokeRect(560, 690, 800, 190); g.setLineDash([]);
     g.font = '700 150px IB'; g.fillStyle = COL.red; g.textAlign = 'center'; g.fillText('DISPUTED', 960, 840); g.textAlign = 'left'; g.globalAlpha = 1; push('v', 'DISPUTED', 600, 700, 1320, 850); }
+  g.restore();
   flash(t, T.B); flash(t, T.C); flash(t, T.verdict);
 };
 window.TEXTS = (t) => { window.render(t); return TX; };

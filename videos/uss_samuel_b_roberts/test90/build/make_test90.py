@@ -59,7 +59,7 @@ SHOTS = [
  ('So what did', dict(template='kinetic', variant='lines', clip={'file': 'n_roberts_boston.mp4', 'push': None}, params={'dim': .3, 'top': 70, 'lines': [{'text': 'WHAT DID SHE REALLY DO?', 'at': '@what', 'size': 76}]})),   # critics r17: text in the sky, not over the hull
   ('And why did', clip('n_copeland.mp4')),                             # the captain's face on the captain question (portrait: still)
  ('answers are', clip('n_doc1.mp4')),                                  # his own report (real)
- ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_fleet.mp4', 'push': None}, params={'dim': .55, 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese', 'size': 80}]})),
+ ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_fleet.mp4', 'push': None}, params={'dim': .55, 'kicker': 'KURITA’S FLEET · 22 OCT 1944', 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese', 'size': 80}]})),
  ('and four miles', clip('l_sonar2.mp4')),                    # r21: 2D sonar sweep reveals the broken line-art hull, lemo/sbr-sonar2
  ('Dawn, off', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': 'OFF SAMAR<small>DAWN · 25 OCTOBER 1944</small>', 'cls': 'banner'}, {'text': 'SAMAR', 'cls': 'place'}, {'text': 'PHILIPPINE SEA', 'cls': 'place'},
@@ -84,13 +84,15 @@ SHOTS = [
  ('them is the', clip('n_roberts.mp4')),                              # the real ship
  ('She has two', clip('l_guns.mp4')),                          # r23 (critic B: film showed a twin mount): her 1944 plan, both single mounts circled, lemo/sbr-guns
  ('The Yamato is almost', clip('l_scale.mp4')),             # r19: Blueprint scale sheet (Lemo-Opuscar), lemo/sbr-scale
- ('Her captain, Robert', dict(template='kinetic', variant='lines', clip={'file': 'n_de_side.mp4', 'push': None},
-        params={'dim': .42, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': 0.2}]})),
- ('Before the war', dict(template='kinetic', variant='lines', clip={'file': 'n_de_far.mp4', 'push': None},   # r23 (critic A: 5.9 s card): split, new picture on 'Before the war'
-        params={'dim': .45, 'kicker': 'BEFORE THE WAR', 'lines': [{'text': 'A LAWYER', 'at': '@practised', 'color': '#D9572B', 'size': 96}]})),
+ ('Her captain, Robert', dict(template='kinetic', variant='lines', clip={'file': 'n_de_side_s.mp4', 'push': None},
+        params={'dim': .32, 'kicker': 'LT CDR ROBERT W. COPELAND', 'lines': [{'text': 'RESERVE OFFICER', 'at': 0.2}]})),
+ ('Before the war', dict(template='kinetic', variant='lines', clip={'file': 'n_de_far_s.mp4', 'push': None},   # r23 (critic A: 5.9 s card): split, new picture on 'Before the war'
+        params={'dim': .34, 'kicker': 'BEFORE THE WAR', 'lines': [{'text': 'A LAWYER', 'at': '@practised', 'color': '#D9572B', 'size': 96}]})),
  ('Now he tells', clip('n_dd_wake.mp4')),                             # 'his crew' = a gun crew at sea
  ('A fight against', dict(template='doc_quote', variant='page', params={'image': DOC, 'kicker': 'LT CDR R. W. COPELAND · ACTION REPORT',
-        'boxes': [[0.136, 0.658, 0.905, 0.675], [0.136, 0.675, 0.305, 0.690]], 'line_at': ['@fight', '@be'], 'line_dur': [2.7, 0.6], 'move_at': 0.0, 'move': 0.5, 'zoom': 3.05})),
+        'boxes': [[0.136, 0.658, 0.905, 0.675]], 'line_at': ['@fight'], 'line_dur': [1.7], 'move_at': 0.0, 'move': 0.5, 'zoom': 3.05})),
+ ('from which survival', dict(template='kinetic', variant='lines', clip={'file': 'n_report.mp4', 'push': None},   # r24 (critic A: page unreadable on a phone): the line pulled out as big type over the dimmed page
+        params={'dim': .62, 'kicker': 'COPELAND · ACTION REPORT', 'lines': [{'text': '“FROM WHICH SURVIVAL', 'at': '@which', 'size': 84}, {'text': 'COULD NOT BE EXPECTED.”', 'at': '@could', 'color': '#D9572B', 'size': 84}]})),
  ('The escorts lay', clip('n_smoke.mp4')),                             # real: Heermann and a DE laying smoke off Samar
  ('Then the Roberts', clip('n_dennis.mp4')),                         # r21: real - USS Dennis (a DE like her) makes smoke off Samar, 80-G-287459
  ('She closes', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',

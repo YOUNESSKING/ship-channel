@@ -13,5 +13,5 @@
 | underwater | 13.90 | 19.86 | -32 |
 | projector | 19.86 | 26.49 | -29 |
 | underwater | 45.78 | 47.72 | -32 |
-| projector | 76.18 | 84.70 | -29 |
+| projector | 82.09 | 84.70 | -29 |
 | projector | 100.16 | 101.64 | -29 |

@@ -20,7 +20,7 @@
    "role": "hit",
    "note": "3 TORPEDOES: GONE",
    "file": "boom_b__240e5b47.wav",
-   "pan": 0.15
+   "pan": 0.24
   },
   {
    "shot": "s04",
@@ -30,7 +30,7 @@
    "file": "ov:sonar",
    "src": 0.046,
    "len": 1.5,
-   "pan": -0.2
+   "pan": -0.32000000000000006
   },
   {
    "shot": "s04",
@@ -53,7 +53,7 @@
    "role": "boom",
    "note": "destroyer fires (film): real gun",
    "file": "ov:gun_mid",
-   "pan": -0.15
+   "pan": -0.24
   },
   {
    "shot": "s09",
@@ -63,7 +63,7 @@
    "file": "ov:shutter",
    "src": 0.43,
    "len": 0.4,
-   "pan": 0.1
+   "pan": 0.16000000000000003
   },
   {
    "shot": "s09",
@@ -73,7 +73,7 @@
    "file": "ov:page_turn",
    "src": 0.095,
    "len": 1.0,
-   "pan": 0.3
+   "pan": 0.48
   },
   {
    "shot": "s09",
@@ -82,7 +82,7 @@
    "note": "strike-through: pen",
    "file": "ov:pen",
    "len": 0.5,
-   "pan": -0.3
+   "pan": -0.48
   },
   {
    "shot": "s09",
@@ -108,7 +108,7 @@
    "file": "ov:page_turn",
    "src": 0.095,
    "len": 1.0,
-   "pan": -0.25
+   "pan": -0.4
   },
   {
    "shot": "s13",
@@ -117,7 +117,7 @@
    "note": "JAPANESE RECORDS: typewriter",
    "file": "ov:typewriter",
    "len": 1.0,
-   "pan": 0.2
+   "pan": 0.32000000000000006
   },
   {
    "shot": "s14",
@@ -127,7 +127,7 @@
    "file": "ov:sonar",
    "src": 0.046,
    "len": 1.5,
-   "pan": -0.3
+   "pan": -0.48
   },
   {
    "shot": "s17",
@@ -138,7 +138,7 @@
    "src": 18.65,
    "len": 2.0,
    "lowpass": 3000,
-   "pan": -0.25
+   "pan": -0.4
   },
   {
    "shot": "s17",
@@ -151,12 +151,9 @@
    "shot": "s19",
    "at": "@eighteen",
    "role": "boom",
-   "note": "18 in: distant gun rumble (photo is not firing)",
-   "file": "ov:gun_distant",
-   "pan": 0.1,
-   "src": 18.65,
-   "len": 2.0,
-   "lowpass": 1500
+   "file": "ov:sub_thunder",
+   "len": 1.4,
+   "note": "r24: 18 in lands: deep thud (critics: no gun rumble over a still photo)"
   },
   {
    "shot": "s20",
@@ -164,15 +161,17 @@
    "role": "pop",
    "note": "7 escorts",
    "file": "pop_b__844f57e0.wav",
-   "pan": 0.2
+   "pan": 0.32000000000000006
   },
   {
    "shot": "s22",
-   "at": "@five-0.1",
-   "role": "impact",
-   "note": "5-inch guns fire (film)",
-   "file": "ov:gun_small",
-   "pan": -0.2
+   "at": 0.42,
+   "role": "tick",
+   "file": "ov:pen",
+   "src": 0.0,
+   "len": 0.5,
+   "pan": -0.45,
+   "note": "r24: aft mount circled on the plan: pen (critics: no gun over a drawing)"
   },
   {
    "shot": "s23",
@@ -182,7 +181,7 @@
    "file": "ov:pen",
    "src": 1.5,
    "len": 0.8,
-   "pan": 0.2
+   "pan": 0.32000000000000006
   },
   {
    "shot": "s23",
@@ -190,7 +189,7 @@
    "role": "hit",
    "note": "~3x lands: deep thunder",
    "file": "ov:sub_thunder",
-   "pan": 0.25,
+   "pan": 0.4,
    "len": 1.4
   },
   {
@@ -200,10 +199,10 @@
    "note": "A LAWYER: typewriter",
    "file": "ov:typewriter",
    "len": 1.0,
-   "pan": -0.2
+   "pan": -0.32000000000000006
   },
   {
-   "shot": "s27",
+   "shot": "s28",
    "at": "@survival",
    "role": "riser",
    "note": "build into \"survival could not be expected\"",
@@ -211,41 +210,41 @@
    "lead": true
   },
   {
-   "shot": "s29",
+   "shot": "s30",
    "at": 0.3,
    "role": "whoosh",
    "note": "charges out of the smoke: pass-by",
    "file": "whoosh_b__8d9712d2.wav",
-   "pan": 0.3
+   "pan": 0.48
   },
   {
-   "shot": "s30",
+   "shot": "s31",
    "at": "@two",
    "role": "pop",
    "note": "2 mi",
    "file": "pop_b__844f57e0.wav",
-   "pan": -0.2
+   "pan": -0.32000000000000006
   },
   {
-   "shot": "s31",
+   "shot": "s32",
    "at": 0.5,
    "role": "whoosh",
    "note": "torpedo launched: compressed air",
    "file": "ov:airblast",
    "src": 0.02,
    "len": 1.0,
-   "pan": 0.25
+   "pan": 0.4
   },
   {
-   "shot": "s31",
+   "shot": "s32",
    "at": 1.2,
    "role": "impact",
    "note": "torpedo hits the water",
    "file": "splash_b__3ba7bd2a.wav",
-   "pan": 0.3
+   "pan": 0.48
   },
   {
-   "shot": "s32",
+   "shot": "s33",
    "at": 2.4,
    "role": "riser",
    "note": "incoming shell whistle into the straddle",
@@ -253,21 +252,21 @@
    "src": 0.3,
    "len": 1.3,
    "lead": true,
-   "pan": -0.3
+   "pan": -0.48
   },
   {
-   "shot": "s33",
+   "shot": "s34",
    "at": 0.1,
    "role": "explosion",
    "note": "shells straddle (real photo)"
   },
   {
-   "shot": "s33",
+   "shot": "s34",
    "at": 0.45,
    "role": "impact",
    "note": "shell splash",
    "file": "splash_c__abc500c8.wav",
-   "pan": 0.3
+   "pan": 0.48
   }
  ]
 }

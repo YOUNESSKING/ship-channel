@@ -84,7 +84,7 @@
    "punch": false,
    "measured": 12.953,
    "offset_frames": 0.0,
-   "pan": 0.15,
+   "pan": 0.24,
    "note": "3 TORPEDOES: GONE"
   },
   {
@@ -113,7 +113,7 @@
    "punch": false,
    "measured": 14.067,
    "offset_frames": 0.0,
-   "pan": -0.2,
+   "pan": -0.32000000000000006,
    "note": "depth sounding: one sonar ping"
   },
   {
@@ -200,7 +200,7 @@
    "punch": true,
    "measured": 26.183,
    "offset_frames": 0.0,
-   "pan": -0.15,
+   "pan": -0.24,
    "note": "destroyer fires (film): real gun"
   },
   {
@@ -229,7 +229,7 @@
    "punch": false,
    "measured": 31.627,
    "offset_frames": 0.0,
-   "pan": 0.1,
+   "pan": 0.16000000000000003,
    "note": "Chokai photo pinned: camera shutter"
   },
   {
@@ -258,7 +258,7 @@
    "punch": false,
    "measured": 32.627,
    "offset_frames": 0.0,
-   "pan": 0.3,
+   "pan": 0.48,
    "note": "modern account card: page turn"
   },
   {
@@ -287,7 +287,7 @@
    "punch": false,
    "measured": 33.66,
    "offset_frames": 0.0,
-   "pan": -0.3,
+   "pan": -0.48,
    "note": "strike-through: pen"
   },
   {
@@ -374,7 +374,7 @@
    "punch": false,
    "measured": 42.335,
    "offset_frames": 0.05,
-   "pan": -0.25,
+   "pan": -0.4,
    "note": "his own report: page turn"
   },
   {
@@ -403,7 +403,7 @@
    "punch": false,
    "measured": 44.435,
    "offset_frames": 0.05,
-   "pan": 0.2,
+   "pan": 0.32000000000000006,
    "note": "JAPANESE RECORDS: typewriter"
   },
   {
@@ -432,7 +432,7 @@
    "punch": false,
    "measured": 45.805,
    "offset_frames": 0.75,
-   "pan": -0.3,
+   "pan": -0.48,
    "note": "side-scan sonar ping"
   },
   {
@@ -461,7 +461,7 @@
    "punch": true,
    "measured": 55.623,
    "offset_frames": 0.0,
-   "pan": -0.25,
+   "pan": -0.4,
    "note": "distant battleship guns"
   },
   {
@@ -498,29 +498,29 @@
    "shot": "c01:s19",
    "at": 0.9333,
    "role": "boom",
-   "file": "/home/user/ship-channel/assets/sfx/openverse/gun_distant.wav",
-   "src": 18.65,
-   "start": 61.59,
-   "end": 62.838,
+   "file": "/home/user/ship-channel/assets/sfx/openverse/sub_thunder.wav",
+   "src": 0.0,
+   "start": 62.418,
+   "end": 63.818,
    "end_allowed": 64.023,
    "ring_max": 1.5,
-   "audible_end": 62.829,
+   "audible_end": 63.793,
    "event_shot": "c01:s19",
    "cut": 65.28,
    "at_cut": false,
    "transition": false,
    "level_db": -13.8,
    "gain_db": -2.0,
-   "lowpass": 1500,
+   "lowpass": null,
    "eq": null,
    "gap_carry": null,
    "cut_fade": null,
    "sync": "peak",
    "punch": true,
-   "measured": 62.525,
-   "offset_frames": 0.05,
-   "pan": 0.1,
-   "note": "18 in: distant gun rumble (photo is not firing)"
+   "measured": 62.523,
+   "offset_frames": 0.0,
+   "pan": -0.12,
+   "note": "r24: 18 in lands: deep thud (critics: no gun rumble over a still photo)"
   },
   {
    "event": 66.747,
@@ -548,37 +548,37 @@
    "punch": false,
    "measured": 66.747,
    "offset_frames": 0.0,
-   "pan": 0.2,
+   "pan": 0.32000000000000006,
    "note": "7 escorts"
   },
   {
-   "event": 71.973,
+   "event": 71.773,
    "shot": "c01:s22",
-   "at": 0.6333,
-   "role": "impact",
-   "file": "/home/user/ship-channel/assets/sfx/openverse/gun_small.wav",
+   "at": 0.4333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
    "src": 0.0,
-   "start": 71.608,
-   "end": 72.608,
-   "end_allowed": 73.41,
+   "start": 71.348,
+   "end": 71.848,
+   "end_allowed": 73.273,
    "ring_max": 1.5,
-   "audible_end": 72.446,
+   "audible_end": 71.843,
    "event_shot": "c01:s22",
    "cut": 73.41,
    "at_cut": false,
    "transition": false,
-   "level_db": -9.5,
-   "gain_db": -3.0,
+   "level_db": -22.5,
+   "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
    "gap_carry": null,
    "cut_fade": null,
    "sync": "peak",
-   "punch": true,
-   "measured": 71.973,
+   "punch": false,
+   "measured": 71.773,
    "offset_frames": 0.0,
-   "pan": -0.2,
-   "note": "5-inch guns fire (film)"
+   "pan": -0.45,
+   "note": "r24: aft mount circled on the plan: pen (critics: no gun over a drawing)"
   },
   {
    "event": 73.643,
@@ -591,7 +591,7 @@
    "end": 73.968,
    "end_allowed": 75.143,
    "ring_max": 1.5,
-   "audible_end": 73.93,
+   "audible_end": 73.91,
    "event_shot": "c01:s23",
    "cut": 76.18,
    "at_cut": false,
@@ -606,7 +606,7 @@
    "punch": false,
    "measured": 73.605,
    "offset_frames": -1.15,
-   "pan": 0.2,
+   "pan": 0.32000000000000006,
    "note": "Yamato drawn in: pen"
   },
   {
@@ -635,7 +635,7 @@
    "punch": false,
    "measured": 74.91,
    "offset_frames": 0.0,
-   "pan": 0.25,
+   "pan": 0.4,
    "note": "~3x lands: deep thunder"
   },
   {
@@ -664,22 +664,22 @@
    "punch": false,
    "measured": 80.943,
    "offset_frames": 0.0,
-   "pan": -0.2,
+   "pan": -0.32000000000000006,
    "note": "A LAWYER: typewriter"
   },
   {
-   "event": 87.667,
-   "shot": "c01:s27",
-   "at": 2.9667,
+   "event": 87.653,
+   "shot": "c01:s28",
+   "at": 0.9333,
    "role": "riser",
    "file": "riser_b__dbd5c65b.wav",
    "src": 0.0,
-   "start": 82.692,
-   "end": 87.692,
-   "end_allowed": 89.167,
+   "start": 82.678,
+   "end": 87.678,
+   "end_allowed": 89.153,
    "ring_max": 1.5,
-   "audible_end": 87.691,
-   "event_shot": "c01:s27",
+   "audible_end": 87.678,
+   "event_shot": "c01:s28",
    "cut": 89.98,
    "at_cut": false,
    "transition": false,
@@ -691,14 +691,14 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 87.667,
+   "measured": 87.653,
    "offset_frames": 0.0,
    "pan": 0.0,
    "note": "build into \"survival could not be expected\""
   },
   {
    "event": 93.21,
-   "shot": "c01:s29",
+   "shot": "c01:s30",
    "at": 0.3,
    "role": "whoosh",
    "file": "whoosh_b__8d9712d2.wav",
@@ -708,7 +708,7 @@
    "end_allowed": 94.71,
    "ring_max": 1.5,
    "audible_end": 94.602,
-   "event_shot": "c01:s29",
+   "event_shot": "c01:s30",
    "cut": 96.54,
    "at_cut": false,
    "transition": false,
@@ -720,14 +720,14 @@
    "cut_fade": null,
    "sync": "onset",
    "punch": false,
-   "measured": 93.21,
-   "offset_frames": 0.0,
-   "pan": 0.3,
+   "measured": 93.23,
+   "offset_frames": 0.6,
+   "pan": 0.48,
    "note": "charges out of the smoke: pass-by"
   },
   {
    "event": 97.44,
-   "shot": "c01:s30",
+   "shot": "c01:s31",
    "at": 0.9,
    "role": "pop",
    "file": "pop_b__844f57e0.wav",
@@ -737,7 +737,7 @@
    "end_allowed": 98.94,
    "ring_max": 1.5,
    "audible_end": 97.593,
-   "event_shot": "c01:s30",
+   "event_shot": "c01:s31",
    "cut": 100.16,
    "at_cut": false,
    "transition": false,
@@ -751,12 +751,12 @@
    "punch": false,
    "measured": 97.44,
    "offset_frames": 0.0,
-   "pan": -0.2,
+   "pan": -0.32000000000000006,
    "note": "2 mi"
   },
   {
    "event": 100.66,
-   "shot": "c01:s31",
+   "shot": "c01:s32",
    "at": 0.5,
    "role": "whoosh",
    "file": "/home/user/ship-channel/assets/sfx/openverse/airblast.wav",
@@ -766,7 +766,7 @@
    "end_allowed": 101.64,
    "ring_max": 1.5,
    "audible_end": 101.609,
-   "event_shot": "c01:s31",
+   "event_shot": "c01:s32",
    "cut": 101.64,
    "at_cut": true,
    "transition": false,
@@ -780,12 +780,12 @@
    "punch": false,
    "measured": 100.66,
    "offset_frames": 0.0,
-   "pan": 0.25,
+   "pan": 0.4,
    "note": "torpedo launched: compressed air"
   },
   {
    "event": 101.36,
-   "shot": "c01:s31",
+   "shot": "c01:s32",
    "at": 1.2,
    "role": "impact",
    "file": "splash_b__3ba7bd2a.wav",
@@ -795,7 +795,7 @@
    "end_allowed": 101.64,
    "ring_max": 1.5,
    "audible_end": 101.629,
-   "event_shot": "c01:s31",
+   "event_shot": "c01:s32",
    "cut": 101.64,
    "at_cut": true,
    "transition": false,
@@ -809,12 +809,12 @@
    "punch": true,
    "measured": 101.36,
    "offset_frames": 0.0,
-   "pan": 0.3,
+   "pan": 0.48,
    "note": "torpedo hits the water"
   },
   {
    "event": 104.04,
-   "shot": "c01:s32",
+   "shot": "c01:s33",
    "at": 2.4,
    "role": "riser",
    "file": "/home/user/ship-channel/assets/sfx/openverse/whistle.wav",
@@ -824,7 +824,7 @@
    "end_allowed": 104.16,
    "ring_max": 1.5,
    "audible_end": 104.153,
-   "event_shot": "c01:s32",
+   "event_shot": "c01:s33",
    "cut": 104.16,
    "at_cut": true,
    "transition": false,
@@ -838,12 +838,12 @@
    "punch": false,
    "measured": 104.04,
    "offset_frames": 0.0,
-   "pan": -0.3,
+   "pan": -0.48,
    "note": "incoming shell whistle into the straddle"
   },
   {
    "event": 104.26,
-   "shot": "c01:s33",
+   "shot": "c01:s34",
    "at": 0.1,
    "role": "explosion",
    "file": "charges_a__955e7371.wav",
@@ -853,7 +853,7 @@
    "end_allowed": 105.76,
    "ring_max": 1.5,
    "audible_end": 105.595,
-   "event_shot": "c01:s33",
+   "event_shot": "c01:s34",
    "cut": 106.194,
    "at_cut": false,
    "transition": false,
@@ -872,7 +872,7 @@
   },
   {
    "event": 104.627,
-   "shot": "c01:s33",
+   "shot": "c01:s34",
    "at": 0.4667,
    "role": "impact",
    "file": "splash_c__abc500c8.wav",
@@ -882,7 +882,7 @@
    "end_allowed": 106.127,
    "ring_max": 1.5,
    "audible_end": 106.116,
-   "event_shot": "c01:s33",
+   "event_shot": "c01:s34",
    "cut": 106.194,
    "at_cut": false,
    "transition": false,
@@ -896,7 +896,7 @@
    "punch": true,
    "measured": 104.627,
    "offset_frames": 0.0,
-   "pan": 0.3,
+   "pan": 0.48,
    "note": "shell splash"
   }
  ],
@@ -937,11 +937,11 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 76.18,
+   "start": 82.09,
    "end": 84.7,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s24",
+   "shot": "c01:s26",
    "end_shot": "c01:s26",
    "note": "projector loop under archive film"
   },
@@ -952,8 +952,8 @@
    "end": 101.64,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s31",
-   "end_shot": "c01:s31",
+   "shot": "c01:s32",
+   "end_shot": "c01:s32",
    "note": "projector loop under archive film"
   }
  ],
@@ -1091,35 +1091,40 @@
   [
    "c01:s27",
    84.7,
-   89.98
+   86.72
   ],
   [
    "c01:s28",
+   86.72,
+   89.98
+  ],
+  [
+   "c01:s29",
    89.98,
    92.91
   ],
   [
-   "c01:s29",
+   "c01:s30",
    92.91,
    96.54
   ],
   [
-   "c01:s30",
+   "c01:s31",
    96.54,
    100.16
   ],
   [
-   "c01:s31",
+   "c01:s32",
    100.16,
    101.64
   ],
   [
-   "c01:s32",
+   "c01:s33",
    101.64,
    104.16
   ],
   [
-   "c01:s33",
+   "c01:s34",
    104.16,
    106.194
   ]

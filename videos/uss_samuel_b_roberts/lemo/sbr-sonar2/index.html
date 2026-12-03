@@ -28,7 +28,7 @@ function scanWrite(txt, x, y, font, sp, col, a, k, eh) {
 }
 window.render = (t) => {
   TX = []; g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
-  const S = lerp(-60, 2000, eo(seg(t, 0.0, 1.55)));                       // the side-scan front, left to right
+  const S = lerp(-60, 2000, eo(seg(t, 0.0, 1.1)));                       // the side-scan front, left to right
   // floor echoes: contour arcs and range rings behind the front, decaying with distance behind it
   g.save(); g.beginPath(); g.rect(0, 0, Math.max(0, S), H); g.clip();
   for (let k = 0; k < 9; k++) { const r = 160 + k * 150; g.strokeStyle = rgba(ECHO, 0.12); g.lineWidth = 1; g.beginPath(); g.ellipse(980, 820, r, r * 0.22, 0, 0, Math.PI * 2); g.stroke(); }
@@ -41,11 +41,11 @@ window.render = (t) => {
     g.fillStyle = gr; g.fillRect(S - 260, 0, 264, H); }
   // the break: a warm ring when the front has passed it
   const bx = 200 + 1500 * 0.305, by = 770; const bk = seg(S, bx, bx + 300); if (bk > 0) { g.strokeStyle = rgba(WARM, 0.9 * bk); g.lineWidth = 2.5; g.beginPath(); g.arc(bx, by, 46 + 20 * (1 - bk), 0, Math.PI * 2); g.stroke();
-    g.strokeStyle = rgba(WARM, 0.7 * bk); g.lineWidth = 1; g.beginPath(); g.moveTo(bx, by + 46); g.lineTo(bx + 40, by + 120); g.stroke(); scanWrite('BROKEN IN TWO', bx + 50, by + 140, '300 34px JBM', 2.4, WARM, 1, seg(t, 0.9, 1.3), 30); }
-  const wT = scanWrite('Four miles down', 96, 150, '300 84px InterL', 1.0, [238, 242, 246], 1, seg(t, 0.2, 0.75), 80);
-  scanWrite('DEPTH  22,621 FT', 99, 206, '300 30px JBM', 2.4, [196, 206, 216], 1, seg(t, 0.55, 0.95), 28);
+    g.strokeStyle = rgba(WARM, 0.7 * bk); g.lineWidth = 1; g.beginPath(); g.moveTo(bx, by + 46); g.lineTo(bx + 40, by + 120); g.stroke(); scanWrite('BROKEN IN TWO', bx + 50, by + 140, '300 34px JBM', 2.4, WARM, 1, seg(t, 0.72, 1.0), 30); }
+  const wT = scanWrite('Four miles down', 96, 150, '300 84px InterL', 1.0, [238, 242, 246], 1, seg(t, 0.05, 0.42), 80);
+  scanWrite('DEPTH  22,621 FT', 99, 206, '300 30px JBM', 2.4, [196, 206, 216], 1, seg(t, 0.22, 0.55), 28);
   scanWrite('ANIMATION  ·  RECONSTRUCTION FROM THE 1944 CLASS PLAN', 99, 262, '300 22px JBM', 1.6, [170, 182, 196], 0.9, seg(t, 0.1, 0.6), 20);
-  if (t > 0.75) push('t', 'Four miles down', 96, 100, 96 + wT, 162);
+  if (t > 0.45) push('t', 'Four miles down', 96, 100, 96 + wT, 162);
 };
 window.TEXTS = (t) => { window.render(t); return TX; };
 window.EV = [{ t: 0.0, type: 'ping' }, { t: 0.95, type: 'ring' }];

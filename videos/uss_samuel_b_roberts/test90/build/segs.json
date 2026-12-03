@@ -354,5 +354,13 @@
   "dur": 2.9,
   "crop": "480:240:0:180",
   "label": "ILLUSTRATIVE \u00b7 U.S. NAVY FILM \u00b7 TORPEDO TEST LAUNCH, 1944"
+ },
+ {
+  "file": "n_report.mp4",
+  "kind": "photo",
+  "src": "nara_78682556_p14.jpg",
+  "dur": 3.6,
+  "move": "in_s",
+  "label": "LT CDR R. W. COPELAND'S ACTION REPORT, 20 NOV 1944 (NARA)"
  }
 ]
