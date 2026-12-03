@@ -502,7 +502,7 @@
    "params": {
     "hits": [
      {
-      "at": "@two",
+      "at": "@five-0.1",
       "origin": "72% 80%",
       "punch": 1.1,
       "shake": 7,
