@@ -1,6 +1,6 @@
 """Shared drawing helpers (copied from the approved v9 build, style C)."""
 import html as _html
-GOLD = '#c9a45c'; WARM = '#f6efe0'; SOFT = '#e9dcc0'; ITAL = '#d9bd7e'
+GOLD = '#9fb6c9'; WARM = '#f6efe0'; SOFT = '#e9dcc0'; ITAL = '#f4f1ea'   # Fleet's End: no gold/yellow (CLAUDE.md), names kept for the old blocks
 DEG = '<span class="deg">&deg;</span>'
 X0 = [140, 447, 753, 1060]          # timer bar stop positions (START, 1, 10, 30)
 DEFAULT_LABELS = ['START', '1 MIN', '10 MIN', '30 MIN']

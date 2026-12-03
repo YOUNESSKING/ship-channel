@@ -32,7 +32,7 @@
       "cls": "c"
      },
      {
-      "text": "<i></i>22,621 FT DOWN"
+      "text": "<i></i><span style=\"font-size:64px;font-weight:700\">22,621 FT</span>"
      }
     ],
     "opts": {
@@ -43,17 +43,18 @@
      "map": "philippine_sea",
      "exag": 7,
      "sea": 0.42,
+     "exposure": 1.35,
      "keys": [
       {
        "t": 0,
-       "lon": 124.6,
-       "lat": 8.4,
-       "alt": 430,
+       "lon": 125.3,
+       "lat": 9.3,
+       "alt": 260,
        "look": [
-        125.9,
+        126.1,
         11.6
        ],
-       "fov": 40
+       "fov": 38
       },
       {
        "t": 3.6,
@@ -91,7 +92,7 @@
        "lon": 126.3,
        "lat": 11.6,
        "y": 0.5,
-       "at": 1.9
+       "at": "@thousand"
       }
      ]
     }
@@ -182,7 +183,7 @@
       {
        "counter": true,
        "fixed": [
-        760,
+        80,
         560
        ],
        "at": 0.1
@@ -197,8 +198,8 @@
       },
       {
        "fixed": [
-        880,
-        250
+        740,
+        230
        ],
        "at": "@twice"
       }
@@ -271,14 +272,14 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_chokai_fire.mp4",
+    "file": "n_torp_side_c.mp4",
     "push": null
    },
    "params": {}
   },
   {
    "id": "s10",
-   "start": "t32.59",
+   "start": "t31.06",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -343,11 +344,11 @@
    "template": "kinetic",
    "variant": "lines",
    "clip": {
-    "file": "n_yamato3.mp4",
+    "file": "n_fleet.mp4",
     "push": null
    },
    "params": {
-    "dim": 0.5,
+    "dim": 0.45,
     "lines": [
      {
       "text": "JAPANESE RECORDS",
@@ -367,34 +368,19 @@
     "scene": "wreck",
     "pins": [
      {
-      "text": "0 FT",
-      "cls": "depth"
-     },
-     {
-      "text": "<span style=\"font-size:56px;font-weight:700;color:#D9572B\">FOUR MILES DOWN</span>"
+      "text": "<span style=\"font-size:64px;font-weight:700;color:#D9572B\">FOUR MILES DOWN</span>"
      }
     ],
     "opts": {
-     "mode": "descent",
+     "mode": "rest",
+     "cam0": -26,
+     "camv": 3.0,
      "pins": [
       {
-       "at": 0,
+       "at": "@four",
        "fixed": [
-        470,
-        290
-       ],
-       "counter": {
-        "to": 22621,
-        "t0": 0,
-        "dur": 1.7,
-        "suffix": " FT"
-       }
-      },
-      {
-       "at": "@down-0.2",
-       "fixed": [
-        395,
-        380
+        380,
+        300
        ]
       }
      ]
@@ -619,7 +605,7 @@
       "cls": "banner"
      },
      {
-      "text": "<b></b>CENTRE FORCE",
+      "text": "<b></b>JAPANESE FLEET",
       "cls": "sym jp"
      },
      {
@@ -627,7 +613,7 @@
       "cls": "badge"
      },
      {
-      "text": "<b></b>TAFFY 3",
+      "text": "<b></b>THE CARRIERS",
       "cls": "sym us"
      },
      {
@@ -659,7 +645,7 @@
       "cls": "sym us esc"
      },
      {
-      "text": "7 ESCORTS<small>3 DESTROYERS · 4 DE</small>",
+      "text": "7 SMALL ESCORTS",
       "cls": "big7"
      }
     ],
@@ -887,7 +873,7 @@
    "template": "clip_plain",
    "variant": "push",
    "clip": {
-    "file": "n_copeland.mp4",
+    "file": "n_dd_wake.mp4",
     "push": null
    },
    "params": {}
@@ -1096,13 +1082,13 @@
    "template": "action_clip",
    "variant": "hits",
    "clip": {
-    "file": "n_torp_end.mp4",
+    "file": "n_torp_side_t.mp4",
     "push": null
    },
    "params": {
     "hits": [
      {
-      "at": 0.25,
+      "at": 0.3,
       "origin": "30% 80%",
       "punch": 1.08,
       "shake": 5

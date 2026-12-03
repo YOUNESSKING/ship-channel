@@ -13,8 +13,8 @@ export async function setup({ canvas, opts, dur }) {
   // water-column backdrop: a tall plane behind everything, light at the surface, black at depth
   const bg = new THREE.Mesh(new THREE.PlaneGeometry(2000, 320), new THREE.ShaderMaterial({ depthWrite: false,
     vertexShader: 'varying float vy; void main(){ vy = (modelMatrix * vec4(position,1.0)).y; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-    fragmentShader: 'varying float vy; void main(){ float d = clamp(-(vy + 0.0) / 230.0, 0.0, 1.0); vec3 top = vec3(0.16,0.42,0.55); vec3 mid = vec3(0.02,0.10,0.17); vec3 bot = vec3(0.004,0.012,0.02);' +
-      ' vec3 c = vy > 0.0 ? vec3(0.55,0.62,0.66) : mix(mix(top, mid, smoothstep(0.0,0.25,d)), bot, smoothstep(0.25,0.9,d)); gl_FragColor = vec4(c,1.0); }' }));
+    fragmentShader: 'varying float vy; void main(){ float d = clamp(-(vy + 0.0) / 230.0, 0.0, 1.0); vec3 top = vec3(0.16,0.42,0.55); vec3 mid = vec3(0.04,0.17,0.26); vec3 bot = vec3(0.012,0.045,0.075);' +
+      ' vec3 c = vy > 0.0 ? vec3(0.55,0.62,0.66) : mix(mix(top, mid, smoothstep(0.0,0.35,d)), bot, smoothstep(0.35,1.0,d)); gl_FragColor = vec4(c,1.0); }' }));
   bg.position.set(0, -130, -60); scene.add(bg);
   // sea floor: dark ridge at the hero depth, a shelf near the reference depth
   const mound = (y, x, w) => { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 12), new THREE.MeshStandardMaterial({ color: 0x2c2b27, roughness: 1 }));
