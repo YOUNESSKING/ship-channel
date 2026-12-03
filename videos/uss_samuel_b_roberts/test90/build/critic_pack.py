@@ -37,6 +37,12 @@ for i, s in enumerate(sh):
     elif tp == 'horizon_ships': kind, cat = 'ANIMATION: dawn horizon, four battleship silhouettes rise over it one by one (masts first) with counts 1-4, big "4" lands on "Four"', 'animation'
     elif tp == 'depth_bars': kind, cat = 'animated depth graphic over moving deep-sea film: columns grow DOWN from a surface line with counters; big title + "1.8x", over animated deep water', 'animation'
     elif tp == 'map_tracks': kind, cat = 'animated map: tracks draw from one point to targets, dots land, + stamp "' + str((s.get('params') or {}).get('stamp', '')) + '"' + (' ; then red fire lines from the cruisers converge on the Roberts icon' if (s.get('params') or {}).get('sets') else ''), 'map'
+    elif tp == 'three_scene':
+        sc = (s.get('params') or {}).get('scene'); o = (s.get('params') or {}).get('opts') or {}
+        kind, cat = {'depth3d': ('3D ANIMATION: camera sinks through a cut-away ocean past the Titanic wreck to the Roberts wreck, depth counter, then pulls back to show both depths', 'animation'),
+                     'wreck': ('3D ANIMATION: ROV-lit descent to the broken hull on the sea floor, marine snow, depth counter to 22,621 FT', 'animation'),
+                     'horizon': ('3D ANIMATION: hazy dawn sea, four battleships rise over the horizon masts-first, counted 1-4, big "4" on "Four"', 'animation'),
+                     }.get(sc, ('3D map flight over real NASA satellite terrain' + (' in documentary-map style (title banner with date/time, blue/red fleet symbols, commander portrait badge, pulsing ring, dashed course drawing on, locator inset, film grain)' if o.get('dashed') or o.get('rings') else ' with 3D ship models, tracks drawing on'), 'map'))
     elif f.startswith('m_'): kind, cat = 'animated map', 'map'
     elif j and j['kind'] == 'photo': kind, cat = ('still photo, held still' if j.get('move') == 'still' else 'still photo, slow push toward the ship'), 'still photo'
     else: kind, cat = 'archive/NOAA film (moving)', 'film'
