@@ -51,7 +51,7 @@ CUES = [
  ("A shipyard in Washington State cuts out", "cuts", "ship", "grinder: the compartment is cut out", E("ov:grinder")),
  ("Her eight reactors sat inside one block", "block", "impact", "the 28,000-ton block", E("charges_b__0ecb5c38.wav")),
  ("Its start date slipped", "thirty", "hit", "start slips to 2034", {}),
- ("Two years later, the estimate was up", "billion", "impact", "more than doubled", E("charges_c__f6f10ea4.wav") | {"shift": 0.18}),
+ ("Two years later, the estimate was up", "billion", "explosion", "more than doubled", E("charges_c__f6f10ea4.wav")),
  ("It did not know how to bury eight", "eight", "hit", "EIGHT: NO stamp", E("ov:stamp")),
  # c07
  ("Then came the studies. A government audit", "audit", "tick", "pen on the audit figure", E("ov:pen")),
@@ -65,7 +65,7 @@ CUES = [
  ("Eleven days later, they brought her up", "Eleven", "whoosh", "tow map", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
  # c08 the answer
  ("So here is the bill", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
- ("Together, about one point three billion", "billion", "impact", "the $1.3 billion total", E("charges_c__f6f10ea4.wav") | {"shift": 0.8}),
+ ("Together, about one point three billion", "billion", "explosion", "the $1.3 billion total", E("charges_c__f6f10ea4.wav")),
  ("So yes, the bill to throw her away", "three", "tick", "pen: 3x bar", E("ov:pen")),
  ("Her funeral costs roughly a third", "third", "riser", "roughly a third", E("riser_b__dbd5c65b.wav")),
  ("It is cut into pieces in Mobile", "cut", "ship", "grinder: cut up in Mobile", E("ov:grinder")),

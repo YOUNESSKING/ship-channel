@@ -38,8 +38,8 @@
   },
   {
    "shot": "s32",
-   "at": 3.715,
-   "role": "impact",
+   "at": 3.535,
+   "role": "explosion",
    "note": "more than doubled",
    "file": "charges_c__f6f10ea4.wav"
   },
