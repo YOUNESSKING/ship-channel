@@ -13,7 +13,7 @@
    "ring_max": 1.5,
    "audible_end": 1.697,
    "event_shot": "c01:s01",
-   "cut": 3.07,
+   "cut": 3.15,
    "at_cut": false,
    "transition": false,
    "level_db": -15.1,
@@ -42,7 +42,7 @@
    "ring_max": 1.5,
    "audible_end": 12.539,
    "event_shot": "c01:s03",
-   "cut": 12.94,
+   "cut": 12.95,
    "at_cut": false,
    "transition": false,
    "level_db": -10.7,
@@ -59,49 +59,107 @@
    "note": "$1.3B lands"
   },
   {
-   "event": 16.173,
-   "shot": "c01:s04",
-   "at": 3.2333,
-   "role": "hit",
-   "file": "boom_b__240e5b47.wav",
-   "src": 0.0,
-   "start": 16.068,
-   "end": 17.26,
-   "end_allowed": 17.26,
+   "event": 59.726,
+   "shot": "c02:s01",
+   "at": 0.2667,
+   "role": "whoosh",
+   "file": "whoosh_b__8d9712d2.wav",
+   "src": 0.2,
+   "start": 59.586,
+   "end": 61.226,
+   "end_allowed": 61.226,
    "ring_max": 1.5,
-   "audible_end": 17.229,
-   "event_shot": "c01:s04",
-   "cut": 17.26,
-   "at_cut": true,
+   "audible_end": 61.13,
+   "event_shot": "c02:s01",
+   "cut": 63.319,
+   "at_cut": false,
    "transition": false,
-   "level_db": -10.8,
-   "gain_db": -3.0,
+   "level_db": -14.8,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "onset",
+   "punch": false,
+   "measured": 59.726,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "map: Newport News"
+  },
+  {
+   "event": 78.836,
+   "shot": "c02:s08",
+   "at": 1.8667,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/typewriter.wav",
+   "src": 0.0,
+   "start": 77.521,
+   "end": 79.521,
+   "end_allowed": 80.336,
+   "ring_max": 1.5,
+   "audible_end": 79.453,
+   "event_shot": "c02:s08",
+   "cut": 82.289,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.7,
+   "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
    "gap_carry": null,
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 16.173,
+   "measured": 78.836,
    "offset_frames": 0.0,
-   "pan": 0.15,
-   "note": "3x the 1961 invoice"
+   "pan": 0.0,
+   "note": "commissioning date typed"
   },
   {
-   "event": 17.693,
-   "shot": "c01:s05",
-   "at": 0.4333,
-   "role": "impact",
-   "file": "charges_b__0ecb5c38.wav",
-   "src": 17.45,
-   "start": 17.548,
-   "end": 19.148,
-   "end_allowed": 19.193,
+   "event": 90.742,
+   "shot": "c02:s10",
+   "at": 2.5333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
+   "src": 0.0,
+   "start": 88.767,
+   "end": 90.767,
+   "end_allowed": 91.049,
    "ring_max": 1.5,
-   "audible_end": 19.065,
-   "event_shot": "c01:s05",
-   "cut": 19.59,
+   "audible_end": 90.765,
+   "event_shot": "c02:s10",
+   "cut": 91.049,
    "at_cut": false,
+   "transition": false,
+   "level_db": -23.5,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 90.712,
+   "offset_frames": -0.9,
+   "pan": 0.0,
+   "note": "pen on the plan callout"
+  },
+  {
+   "event": 99.246,
+   "shot": "c02:s14",
+   "at": 0.8667,
+   "role": "hit",
+   "file": "boom_a__2f0a40ab.wav",
+   "src": 0.0,
+   "start": 99.131,
+   "end": 99.979,
+   "end_allowed": 99.979,
+   "ring_max": 1.5,
+   "audible_end": 99.882,
+   "event_shot": "c02:s14",
+   "cut": 99.979,
+   "at_cut": true,
    "transition": false,
    "level_db": -10.7,
    "gain_db": -3.0,
@@ -110,84 +168,26 @@
    "gap_carry": null,
    "cut_fade": null,
    "sync": "peak",
-   "punch": true,
-   "measured": 17.693,
-   "offset_frames": 0.0,
-   "pan": -0.12,
-   "note": "8 reactors light"
-  },
-  {
-   "event": 57.673,
-   "shot": "c01:s17",
-   "at": 4.5333,
-   "role": "hit",
-   "file": "/home/user/ship-channel/assets/sfx/openverse/stamp.wav",
-   "src": 0.0,
-   "start": 57.578,
-   "end": 58.16,
-   "end_allowed": 58.767,
-   "ring_max": 1.5,
-   "audible_end": 57.995,
-   "event_shot": "c01:s17",
-   "cut": 58.767,
-   "at_cut": false,
-   "transition": false,
-   "level_db": -11.5,
-   "gain_db": -3.0,
-   "lowpass": null,
-   "eq": null,
-   "gap_carry": null,
-   "cut_fade": null,
-   "sync": "peak",
    "punch": false,
-   "measured": 57.673,
+   "measured": 99.246,
    "offset_frames": 0.0,
    "pan": 0.15,
-   "note": "A LAWSUIT stamp"
+   "note": "the 8 to remember"
   },
   {
-   "event": 59.034,
-   "shot": "c02:s01",
-   "at": 0.2667,
-   "role": "whoosh",
-   "file": "whoosh_b__8d9712d2.wav",
-   "src": 0.2,
-   "start": 58.894,
-   "end": 60.534,
-   "end_allowed": 60.534,
-   "ring_max": 1.5,
-   "audible_end": 60.457,
-   "event_shot": "c02:s01",
-   "cut": 62.627,
-   "at_cut": false,
-   "transition": false,
-   "level_db": -14.7,
-   "gain_db": 0.0,
-   "lowpass": null,
-   "eq": null,
-   "gap_carry": null,
-   "cut_fade": null,
-   "sync": "onset",
-   "punch": false,
-   "measured": 59.034,
-   "offset_frames": 0.0,
-   "pan": 0.0,
-   "note": "map: Newport News"
-  },
-  {
-   "event": 77.444,
-   "shot": "c02:s08",
-   "at": 1.1667,
-   "role": "tick",
-   "file": "/home/user/ship-channel/assets/sfx/openverse/typewriter.wav",
+   "event": 115.386,
+   "shot": "c02:s19",
+   "at": 0.4667,
+   "role": "pop",
+   "file": "pop_b__844f57e0.wav",
    "src": 0.0,
-   "start": 76.277,
-   "end": 78.129,
-   "end_allowed": 78.944,
+   "start": 115.361,
+   "end": 115.611,
+   "end_allowed": 116.886,
    "ring_max": 1.5,
-   "audible_end": 78.061,
-   "event_shot": "c02:s08",
-   "cut": 81.597,
+   "audible_end": 115.552,
+   "event_shot": "c02:s19",
+   "cut": 117.939,
    "at_cut": false,
    "transition": false,
    "level_db": -24.0,
@@ -198,94 +198,7 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 77.442,
-   "offset_frames": -0.05,
-   "pan": 0.0,
-   "note": "commissioning date typed"
-  },
-  {
-   "event": 89.35,
-   "shot": "c02:s10",
-   "at": 1.8333,
-   "role": "tick",
-   "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
-   "src": 0.0,
-   "start": 87.517,
-   "end": 89.375,
-   "end_allowed": 90.357,
-   "ring_max": 1.5,
-   "audible_end": 89.374,
-   "event_shot": "c02:s10",
-   "cut": 90.357,
-   "at_cut": false,
-   "transition": false,
-   "level_db": -22.8,
-   "gain_db": 0.0,
-   "lowpass": null,
-   "eq": null,
-   "gap_carry": null,
-   "cut_fade": null,
-   "sync": "peak",
-   "punch": false,
-   "measured": 89.312,
-   "offset_frames": -1.15,
-   "pan": 0.0,
-   "note": "pen on the plan callout"
-  },
-  {
-   "event": 102.264,
-   "shot": "c02:s15",
-   "at": 0.8667,
-   "role": "hit",
-   "file": "boom_a__2f0a40ab.wav",
-   "src": 0.0,
-   "start": 102.149,
-   "end": 102.997,
-   "end_allowed": 102.997,
-   "ring_max": 1.5,
-   "audible_end": 102.9,
-   "event_shot": "c02:s15",
-   "cut": 102.997,
-   "at_cut": true,
-   "transition": false,
-   "level_db": -10.8,
-   "gain_db": -3.0,
-   "lowpass": null,
-   "eq": null,
-   "gap_carry": null,
-   "cut_fade": null,
-   "sync": "peak",
-   "punch": false,
-   "measured": 102.264,
-   "offset_frames": 0.0,
-   "pan": 0.15,
-   "note": "the 8 to remember"
-  },
-  {
-   "event": 115.11,
-   "shot": "c02:s20",
-   "at": 0.9333,
-   "role": "pop",
-   "file": "pop_b__844f57e0.wav",
-   "src": 0.0,
-   "start": 115.085,
-   "end": 115.335,
-   "end_allowed": 116.61,
-   "ring_max": 1.5,
-   "audible_end": 115.277,
-   "event_shot": "c02:s20",
-   "cut": 116.637,
-   "at_cut": false,
-   "transition": false,
-   "level_db": -23.3,
-   "gain_db": 0.0,
-   "lowpass": null,
-   "eq": null,
-   "gap_carry": null,
-   "cut_fade": null,
-   "sync": "peak",
-   "punch": false,
-   "measured": 115.11,
+   "measured": 115.386,
    "offset_frames": 0.0,
    "pan": 0.15,
    "note": "$451M"
@@ -295,19 +208,30 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 53.14,
-   "end": 58.767,
+   "start": 26.23,
+   "end": 29.0,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c01:s17",
-   "end_shot": "c01:s17",
+   "shot": "c01:s08",
+   "end_shot": "c01:s08",
    "note": "projector loop under archive film"
   },
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 62.627,
-   "end": 65.507,
+   "start": 53.83,
+   "end": 56.13,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c01:s18",
+   "end_shot": "c01:s18",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 63.319,
+   "end": 66.199,
    "level_db": -29,
    "fade": 0.25,
    "shot": "c02:s02",
@@ -317,8 +241,8 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 69.057,
-   "end": 76.277,
+   "start": 69.749,
+   "end": 76.969,
    "level_db": -29,
    "fade": 0.25,
    "shot": "c02:s05",
@@ -328,23 +252,23 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 90.357,
-   "end": 106.627,
+   "start": 91.049,
+   "end": 103.609,
    "level_db": -29,
    "fade": 0.25,
    "shot": "c02:s11",
-   "end_shot": "c02:s16",
+   "end_shot": "c02:s15",
    "note": "projector loop under archive film"
   },
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 114.177,
-   "end": 123.946,
+   "start": 108.609,
+   "end": 122.277,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c02:s20",
-   "end_shot": "c02:s22",
+   "shot": "c02:s17",
+   "end_shot": "c02:s20",
    "note": "projector loop under archive film"
   }
  ],
@@ -352,198 +276,203 @@
   [
    "c01:s01",
    0.0,
-   3.07
+   3.15
   ],
   [
    "c01:s02",
-   3.07,
+   3.15,
    7.54
   ],
   [
    "c01:s03",
    7.54,
-   12.94
+   12.95
   ],
   [
    "c01:s04",
-   12.94,
-   17.26
+   12.95,
+   16.64
   ],
   [
    "c01:s05",
-   17.26,
-   19.59
+   16.64,
+   18.97
   ],
   [
    "c01:s06",
-   19.59,
-   22.65
+   18.97,
+   21.65
   ],
   [
    "c01:s07",
-   22.65,
-   28.31
+   21.65,
+   26.23
   ],
   [
    "c01:s08",
-   28.31,
-   31.97
+   26.23,
+   29.0
   ],
   [
    "c01:s09",
-   31.97,
-   33.59
+   29.0,
+   32.66
   ],
   [
    "c01:s10",
-   33.59,
-   36.0
+   32.66,
+   34.28
   ],
   [
    "c01:s11",
-   36.0,
-   39.36
+   34.28,
+   36.69
   ],
   [
    "c01:s12",
-   39.36,
-   42.23
+   36.69,
+   40.05
   ],
   [
    "c01:s13",
-   42.23,
-   44.43
+   40.05,
+   42.93
   ],
   [
    "c01:s14",
-   44.43,
-   49.53
+   42.93,
+   45.13
   ],
   [
    "c01:s15",
-   49.53,
-   51.34
+   45.13,
+   50.22
   ],
   [
    "c01:s16",
-   51.34,
-   53.14
+   50.22,
+   52.03
   ],
   [
    "c01:s17",
-   53.14,
-   58.767
+   52.03,
+   53.83
+  ],
+  [
+   "c01:s18",
+   53.83,
+   56.13
+  ],
+  [
+   "c01:s19",
+   56.13,
+   58.01
+  ],
+  [
+   "c01:s20",
+   58.01,
+   59.459
   ],
   [
    "c02:s01",
-   58.767,
-   62.627
+   59.459,
+   63.319
   ],
   [
    "c02:s02",
-   62.627,
-   65.507
+   63.319,
+   66.199
   ],
   [
    "c02:s03",
-   65.507,
-   67.407
+   66.199,
+   68.099
   ],
   [
    "c02:s04",
-   67.407,
-   69.057
+   68.099,
+   69.749
   ],
   [
    "c02:s05",
-   69.057,
-   72.757
+   69.749,
+   73.449
   ],
   [
    "c02:s06",
-   72.757,
-   74.567
+   73.449,
+   75.259
   ],
   [
    "c02:s07",
-   74.567,
-   76.277
+   75.259,
+   76.969
   ],
   [
    "c02:s08",
-   76.277,
-   81.597
+   76.969,
+   82.289
   ],
   [
    "c02:s09",
-   81.597,
-   87.517
+   82.289,
+   88.209
   ],
   [
    "c02:s10",
-   87.517,
-   90.357
+   88.209,
+   91.049
   ],
   [
    "c02:s11",
-   90.357,
-   93.427
+   91.049,
+   94.119
   ],
   [
    "c02:s12",
-   93.427,
-   95.787
+   94.119,
+   96.319
   ],
   [
    "c02:s13",
-   95.787,
-   98.387
+   96.319,
+   98.379
   ],
   [
    "c02:s14",
-   98.387,
-   101.397
+   98.379,
+   99.979
   ],
   [
    "c02:s15",
-   101.397,
-   102.997
+   99.979,
+   103.609
   ],
   [
    "c02:s16",
-   102.997,
-   106.627
+   103.609,
+   108.609
   ],
   [
    "c02:s17",
-   106.627,
-   109.227
+   108.609,
+   111.159
   ],
   [
    "c02:s18",
-   109.227,
-   111.627
+   111.159,
+   114.919
   ],
   [
    "c02:s19",
-   111.627,
-   114.177
+   114.919,
+   117.939
   ],
   [
    "c02:s20",
-   114.177,
-   116.637
-  ],
-  [
-   "c02:s21",
-   116.637,
-   119.607
-  ],
-  [
-   "c02:s22",
-   119.607,
-   123.946
+   117.939,
+   122.277
   ]
  ],
- "total": 123.946
+ "total": 122.277
 }
