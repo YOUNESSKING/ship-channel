@@ -34,12 +34,19 @@ def word_t(spec, a):
     raise SystemExit(f"word {spec} not found after {a:.2f}")
 
 # ---------------------------------------------------------------------------------------------- shot helpers
+_FJ = json.load(open(os.path.join(V, "footage", "footage.json")))
+STEM = {x["stem"]: os.path.basename(x["file"]) for x in _FJ["photos"] + _FJ["films"]}
+def _f(stem):
+    if stem not in STEM: raise SystemExit(f"unknown footage stem {stem}")
+    return STEM[stem]
 def F(src, ss, label, grade=None, crop=None, fit=None):
+    src = _f(src)
     return {"_seg": dict(kind="film", src=src, ss=ss, label=label, grade=grade or ("none" if src.startswith("dvids") else "ship"), crop=crop, fit=fit)}
 def P(photo, label, move="in", focus=None, grade=None):
+    photo = _f(photo)
     return {"_seg": dict(kind="photo", src=photo, label=label, move=move, focus=focus, grade=grade or "ship")}
-def L(scene, **p): return {"_lemo": dict(scene=scene, p=p)}
-def M(tag="MAP: NASA BLUE MARBLE / AWS TERRAIN TILES", pins=None, **opts): return {"_map": dict(tag=tag, pins=pins or [], opts=opts)}
+def L(scene, assets=None, **p): return {"_lemo": dict(scene=scene, p=p, assets=assets)}
+def M(tag="MAP: NASA BLUE MARBLE / AWS TERRAIN TILES", hpins=None, **opts): return {"_map": dict(tag=tag, pins=hpins or [], opts=opts)}
 def K(clip, lines, kicker=None, dim=.55, top=None):
     d = dict(clip, _tpl=("kinetic", "lines", dict(lines=lines, dim=dim, **({"kicker": kicker} if kicker else {}), **({"top": top} if top else {}))))
     return d
@@ -49,13 +56,31 @@ def N(clip, kicker, number, at, unit=None, sub=None):
     if sub: p["subline"] = sub
     return dict(clip, _tpl=("number_clip", "right", p))
 def DQ(image, boxes, kicker, **p): return {"_tpl": ("doc_quote", "page", dict(image=image, boxes=boxes, kicker=kicker, **p))}
+def LT(clip, kicker, text, at=0.3): return dict(clip, _tpl=("lower_third", "kicker_line", dict(kicker=kicker, text=text, at=at)))
 def T(clip, tag): return dict(clip, _tag=tag)          # an extra source tag drawn on top (e.g. map credit)
+
+def expand(ck, shots):
+    """a beat whose spec is a LIST of sources is split into one shot per source, cut on the word start nearest the even split
+    (pieces >= 1.5 s); the extra pieces get synthetic anchors '#<abs time>'"""
+    ch = CHS[ck]; c0 = ch["start"]; cend = ch["end"] + (END_SCREEN if ck == max(CHS) else 0.0)
+    after = c0; t0s = []
+    for n, (anchor, _) in enumerate(shots):
+        i = find(anchor, after); t0s.append(c0 if n == 0 else W[i]["start"] - 0.12); after = W[i]["start"] + 0.05
+    out = []
+    for n, (anchor, sp) in enumerate(shots):
+        a = t0s[n]; b = t0s[n + 1] if n + 1 < len(shots) else cend
+        if not isinstance(sp, list): out.append((a, sp)); continue
+        k = len(sp); cuts = [a]
+        for q in range(1, k):
+            tgt = a + (b - a) * q / k; ws = [x["start"] - 0.08 for x in W if cuts[-1] + 1.5 < x["start"] - 0.08 < b - 1.5]
+            if ws: cuts.append(min(ws, key=lambda s_: abs(s_ - tgt)))
+            elif tgt - cuts[-1] >= 1.5 and b - tgt >= 1.5: cuts.append(round(tgt, 3))   # end screen: no words, even split
+        for q, c in enumerate(cuts): out.append((c, sp[q]))
+    return out
 
 def build_chapter(ck, shots):
     ch = CHS[ck]; c0 = ch["start"]; cend = ch["end"] + (END_SCREEN if ck == max(CHS) else 0.0)
-    after = c0; starts = []
-    for n, (anchor, _) in enumerate(shots):
-        i = find(anchor, after); t = c0 if n == 0 else W[i]["start"] - 0.12; starts.append(t); after = W[i]["start"] + 0.05
+    ex = expand(ck, shots); starts = [t for t, _ in ex]; shots = [(None, sp) for _, sp in ex]
     out = []
     for n, (anchor, sp) in enumerate(shots):
         a = starts[n]; b = starts[n + 1] if n + 1 < len(shots) else cend; dur = round(b - a, 3); sid = f"s{n + 1:02d}"

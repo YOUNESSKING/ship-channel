@@ -1,0 +1,903 @@
+[
+ {
+  "file": "l_c01_s04.mp4",
+  "scene": "ent-bill",
+  "p": {
+   "title": "HER 1961 PRICE vs THE BILL TO GET RID OF HER",
+   "kicker": "NOMINAL DOLLARS · NAVY FIGURES (USNI, JULY 2026)",
+   "items": [
+    {
+     "label": "BUILT, 1961",
+     "value": 451,
+     "at": 0.15,
+     "dur": 0.5,
+     "text": "$451M"
+    },
+    {
+     "label": "GETTING RID OF HER",
+     "value": 1320,
+     "at": 0.38,
+     "dur": 0.6,
+     "hero": true,
+     "text": "≈$1.3B"
+    }
+   ],
+   "big": "≈ 3×",
+   "big_at": 3.22,
+   "dur": 4.66
+  }
+ },
+ {
+  "file": "l_c01_s05.mp4",
+  "scene": "ent-reactors",
+  "p": {
+   "lit": 0.05,
+   "step": 0.06,
+   "big": 0.44,
+   "dur": 2.68
+  }
+ },
+ {
+  "file": "l_c02_s09.mp4",
+  "scene": "ent-scale",
+  "p": {
+   "stand": 0.1,
+   "esb": 3.638,
+   "dims": 5.278,
+   "ship_ft": "1,100+ FT",
+   "dur": 6.27
+  }
+ },
+ {
+  "file": "l_c02_s10.mp4",
+  "scene": "ent-reactors",
+  "p": {
+   "lit": 0.2,
+   "step": 0.12,
+   "big": 1.7,
+   "kicker": "SCHEMATIC · 2 REACTORS PER SHAFT · 4 SHAFTS",
+   "dur": 3.19
+  }
+ },
+ {
+  "file": "l_c03_s13.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "t0": 0.1,
+   "t1": 4.3,
+   "pts": [
+    [
+     -5.6,
+     36.0
+    ],
+    [
+     -12,
+     28
+    ],
+    [
+     -18,
+     15
+    ],
+    [
+     -12,
+     2
+    ],
+    [
+     2,
+     -12
+    ],
+    [
+     10,
+     -28
+    ],
+    [
+     18.5,
+     -36.5
+    ],
+    [
+     32,
+     -32
+    ],
+    [
+     45,
+     -18
+    ],
+    [
+     55,
+     -5
+    ],
+    [
+     62,
+     15
+    ],
+    [
+     66.9,
+     24.0
+    ],
+    [
+     70,
+     15
+    ],
+    [
+     80,
+     2
+    ],
+    [
+     95,
+     -10
+    ],
+    [
+     110,
+     -25
+    ],
+    [
+     115.5,
+     -34.5
+    ],
+    [
+     130,
+     -38
+    ],
+    [
+     145,
+     -40
+    ],
+    [
+     160,
+     -45
+    ],
+    [
+     175,
+     -48
+    ],
+    [
+     -160,
+     -52
+    ],
+    [
+     -120,
+     -56
+    ],
+    [
+     -80,
+     -58
+    ],
+    [
+     -67.3,
+     -56.8
+    ],
+    [
+     -60,
+     -50
+    ],
+    [
+     -48,
+     -33
+    ],
+    [
+     -43.2,
+     -23.6
+    ],
+    [
+     -35,
+     -8
+    ],
+    [
+     -38,
+     5
+    ],
+    [
+     -55,
+     20
+    ],
+    [
+     -70,
+     32
+    ],
+    [
+     -75.6,
+     36.8
+    ]
+   ],
+   "count": {
+    "to": 30216,
+    "unit": "NAUTICAL MILES (NAVY HISTORY)"
+   },
+   "banner": "OPERATION SEA ORBIT · 1964",
+   "sub": "ENTERPRISE · LONG BEACH · BAINBRIDGE · 65 DAYS",
+   "end": "NO REFUELING",
+   "end_at": 3.06,
+   "dur": 5.27
+  }
+ },
+ {
+  "file": "l_c05_s06.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "view": [
+    96,
+    22,
+    122,
+    4
+   ],
+   "pts": [],
+   "count": null,
+   "banner": "THE FALL OF SAIGON",
+   "sub": "29 – 30 APRIL 1975",
+   "end": "",
+   "pins": [
+    {
+     "lon": 106.7,
+     "lat": 10.8,
+     "text": "SAIGON",
+     "at": 2.78,
+     "left": true
+    },
+    {
+     "lon": 108.4,
+     "lat": 9.3,
+     "text": "USS ENTERPRISE · ~90 MILES OFFSHORE",
+     "at": 4.12,
+     "red": true
+    }
+   ],
+   "dur": 5.88
+  }
+ },
+ {
+  "file": "l_c05_s13.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "view": [
+    35,
+    32,
+    85,
+    0
+   ],
+   "t0": 0.2,
+   "t1": 1.62,
+   "pts": [
+    [
+     57,
+     12
+    ],
+    [
+     60,
+     6
+    ],
+    [
+     61,
+     3
+    ],
+    [
+     63,
+     8
+    ],
+    [
+     62,
+     16
+    ]
+   ],
+   "count": null,
+   "banner": "11 SEPTEMBER 2001",
+   "sub": "HEADING HOME, SHE TURNED AROUND",
+   "end": "",
+   "pins": [
+    {
+     "lon": 57.5,
+     "lat": 15.5,
+     "text": "ARABIAN SEA",
+     "at": 0.3
+    },
+    {
+     "lon": 67,
+     "lat": 31,
+     "text": "AFGHANISTAN",
+     "at": 0.5
+    }
+   ],
+   "dur": 2.77
+  }
+ },
+ {
+  "file": "l_c06_s19.mp4",
+  "scene": "ent-cut",
+  "p": {
+   "cut": 0.15,
+   "apart": 0.9,
+   "lift": 1.8,
+   "label": "ONE COMPARTMENT, ONE PIECE",
+   "kicker": "ANIMATION · SCHEMATIC · THE STANDARD METHOD",
+   "dur": 3.6
+  }
+ },
+ {
+  "file": "l_c06_s24.mp4",
+  "scene": "ent-reactors",
+  "p": {
+   "lit": 0.0,
+   "step": 0.04,
+   "big": 0.3,
+   "block_at": 2.14,
+   "block_text": "≈28,000 TONS",
+   "kicker": "SCHEMATIC · HER PROPULSION SECTION (GAO)",
+   "dur": 5.92
+  }
+ },
+ {
+  "file": "l_c06_s25.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "view": [
+    -130,
+    52,
+    -40,
+    -60
+   ],
+   "pts": [],
+   "count": null,
+   "banner": "TOO WIDE FOR THE PANAMA CANAL",
+   "sub": "THE 2013 PLAN",
+   "end": "",
+   "pins": [
+    {
+     "lon": -79.6,
+     "lat": 9.1,
+     "text": "PANAMA CANAL",
+     "at": 2.22,
+     "red": true
+    },
+    {
+     "lon": -76.3,
+     "lat": 36.9,
+     "text": "NEWPORT NEWS",
+     "at": 0.2
+    }
+   ],
+   "dur": 5.78
+  }
+ },
+ {
+  "file": "l_c06_s26.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "view": [
+    -130,
+    52,
+    -40,
+    -60
+   ],
+   "t0": 0.2,
+   "t1": 2.92,
+   "pts": [
+    [
+     -76.3,
+     36.9
+    ],
+    [
+     -72,
+     30
+    ],
+    [
+     -62,
+     15
+    ],
+    [
+     -48,
+     0
+    ],
+    [
+     -38,
+     -10
+    ],
+    [
+     -42,
+     -25
+    ],
+    [
+     -55,
+     -40
+    ],
+    [
+     -65,
+     -54
+    ],
+    [
+     -67.3,
+     -56.8
+    ],
+    [
+     -75,
+     -53
+    ],
+    [
+     -76,
+     -45
+    ],
+    [
+     -75,
+     -30
+    ],
+    [
+     -80,
+     -12
+    ],
+    [
+     -88,
+     0
+    ],
+    [
+     -105,
+     15
+    ],
+    [
+     -118,
+     30
+    ],
+    [
+     -126,
+     42
+    ],
+    [
+     -124.6,
+     48.4
+    ],
+    [
+     -122.63,
+     47.56
+    ]
+   ],
+   "count": null,
+   "banner": "THE 2013 PLAN",
+   "sub": "TOW AROUND SOUTH AMERICA · ROUTE SCHEMATIC",
+   "end": "",
+   "pins": [
+    {
+     "lon": -76.3,
+     "lat": 36.9,
+     "text": "NEWPORT NEWS",
+     "at": 0
+    },
+    {
+     "lon": -122.63,
+     "lat": 47.56,
+     "text": "PUGET SOUND",
+     "at": 0.3,
+     "left": true
+    },
+    {
+     "lon": -67.3,
+     "lat": -56.8,
+     "text": "CAPE HORN",
+     "at": 2.58
+    }
+   ],
+   "dur": 4.41
+  }
+ },
+ {
+  "file": "l_c06_s28.mp4",
+  "scene": "ent-timeline",
+  "p": {
+   "y0": 2015,
+   "y1": 2037,
+   "title": "PUGET SOUND START DATE (GAO, 2018)",
+   "items": [
+    {
+     "year": 2019,
+     "label": "PLANNED",
+     "at": 2.593
+    },
+    {
+     "year": 2034,
+     "label": "SLIPPED TO",
+     "at": 4.353,
+     "red": true
+    }
+   ],
+   "span": {
+    "from": 2019,
+    "to": 2034,
+    "at": 4.353,
+    "text": "+15 YEARS"
+   },
+   "dur": 6.06
+  }
+ },
+ {
+  "file": "l_c06_s31.mp4",
+  "scene": "ent-bill",
+  "p": {
+   "title": "THE SHIPYARD PLAN'S PRICE (GAO-18-523)",
+   "kicker": "NAVY ESTIMATES",
+   "items": [
+    {
+     "label": "2011 ESTIMATE",
+     "value": 750,
+     "at": 2.2,
+     "dur": 0.6,
+     "text": "$500–750M",
+     "nocount": true
+    }
+   ],
+   "max": 1850,
+   "dur": 6.18
+  }
+ },
+ {
+  "file": "l_c06_s32.mp4",
+  "scene": "ent-bill",
+  "p": {
+   "title": "THE SHIPYARD PLAN'S PRICE (GAO-18-523)",
+   "kicker": "NAVY ESTIMATES",
+   "items": [
+    {
+     "label": "2011 ESTIMATE",
+     "value": 750,
+     "at": 0.0,
+     "dur": 0.05,
+     "text": "$500–750M",
+     "nocount": true
+    },
+    {
+     "label": "2013 ESTIMATE",
+     "value": 1850,
+     "at": 1.28,
+     "dur": 0.7,
+     "hero": true,
+     "text": "$1.25–1.85B",
+     "nocount": true
+    }
+   ],
+   "big": "MORE THAN DOUBLED",
+   "big_at": 3.54,
+   "dur": 4.82
+  }
+ },
+ {
+  "file": "l_c07_s05.mp4",
+  "scene": "ent-board",
+  "p": {
+   "head": "WHO IS IN CHARGE? ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "NAVAL REACTORS",
+     "at": 1.7,
+     "kind": "quote",
+     "lines": [
+      "The civilian",
+      "regulator should",
+      "oversee it."
+     ],
+     "small": "GAO-18-523, PARAPHRASED"
+    }
+   ],
+   "dur": 2.73
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6392366.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s06.mp4",
+  "scene": "ent-board",
+  "p": {
+   "head": "WHO IS IN CHARGE? ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "NAVAL REACTORS",
+     "at": 0.0,
+     "kind": "quote",
+     "lines": [
+      "The civilian",
+      "regulator should",
+      "oversee it."
+     ],
+     "small": "GAO-18-523, PARAPHRASED"
+    },
+    {
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "at": 1.76,
+     "kind": "quote",
+     "lines": [
+      "Not our",
+      "jurisdiction."
+     ],
+     "small": "FEB 2017 LETTER, PARAPHRASED"
+    }
+   ],
+   "dur": 5.26
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6392366.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s12.mp4",
+  "scene": "ent-bill",
+  "p": {
+   "title": "NAVY RECORD OF DECISION, 2023",
+   "kicker": "ESTIMATED TIME TO DISPOSE OF HER",
+   "items": [
+    {
+     "label": "COMMERCIAL DISMANTLING",
+     "value": 5,
+     "at": 0.42,
+     "dur": 0.5,
+     "text": "≈5 YEARS",
+     "hero": true,
+     "nocount": true
+    },
+    {
+     "label": "OTHER OPTIONS",
+     "value": 15,
+     "at": 1.8,
+     "dur": 0.6,
+     "text": "15+ YEARS",
+     "nocount": true
+    }
+   ],
+   "big": "≈ HALF THE COST",
+   "big_at": 3.5,
+   "dur": 5.33
+  }
+ },
+ {
+  "file": "l_c07_s14.mp4",
+  "scene": "ent-cut",
+  "p": {
+   "mode": "chop",
+   "cut": 0.1,
+   "apart": 1.0,
+   "lift": 9,
+   "label": "NOT IN ONE PIECE",
+   "kicker": "ANIMATION · SCHEMATIC · THE COMMERCIAL METHOD",
+   "dur": 3.4
+  }
+ },
+ {
+  "file": "l_c07_s15.mp4",
+  "scene": "ent-cut",
+  "p": {
+   "mode": "chop",
+   "cut": -2,
+   "apart": -1.5,
+   "lift": 0.44,
+   "label": "HUNDREDS OF SMALL CONTAINERS",
+   "kicker": "ANIMATION · SCHEMATIC · THE COMMERCIAL METHOD",
+   "dur": 4.72
+  }
+ },
+ {
+  "file": "l_c07_s21.mp4",
+  "scene": "ent-board",
+  "p": {
+   "head": "THE CITY SAID ",
+   "head_red": "NO",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE · NOV 2024",
+     "at": 0.1,
+     "kind": "quote",
+     "lines": [
+      "“…incompatible with",
+      "our vision for a",
+      "dynamic and sustainable",
+      "downtown.”"
+     ]
+    }
+   ],
+   "dur": 5.61
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_10094094.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s24.mp4",
+  "scene": "ent-board",
+  "p": {
+   "head": "WHAT WENT WRONG? ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "HII (COURT FILINGS)",
+     "at": 0.26,
+     "kind": "quote",
+     "lines": [
+      "Blamed the",
+      "Navy's bidding",
+      "website."
+     ],
+     "small": "PARAPHRASED"
+    },
+    {
+     "tag": "NAVY (COURT RECORD)",
+     "at": 2.619,
+     "kind": "quote",
+     "lines": [
+      "“No network",
+      "outages.”"
+     ]
+    }
+   ],
+   "verdict": "DISPUTED",
+   "verdict_at": 4.239,
+   "dur": 5.36
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6392351.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s33.mp4",
+  "scene": "ent-bill",
+  "p": {
+   "title": "THE CONTRACT TO TAKE HER APART",
+   "kicker": "NORTHSTAR · NAVY CONTRACT AWARDS",
+   "items": [
+    {
+     "label": "MAY 2025",
+     "value": 536.7,
+     "at": 0.2,
+     "dur": 0.5,
+     "text": "$536.7M"
+    },
+    {
+     "label": "JULY 2026",
+     "value": 418.5,
+     "at": 1.7,
+     "dur": 0.6,
+     "hero": true,
+     "text": "$418.5M"
+    }
+   ],
+   "big": "",
+   "big_at": 99,
+   "dur": 5.03
+  }
+ },
+ {
+  "file": "l_c08_s08.mp4",
+  "scene": "ent-bill",
+  "p": {
+   "title": "IN THE DOLLARS OF EACH DAY",
+   "kicker": "NOMINAL DOLLARS",
+   "items": [
+    {
+     "label": "BUILT, 1961",
+     "value": 451,
+     "at": 0.15,
+     "dur": 0.5,
+     "text": "$451M"
+    },
+    {
+     "label": "GETTING RID OF HER",
+     "value": 1431,
+     "at": 1.36,
+     "dur": 0.6,
+     "hero": true,
+     "text": "≈$1.43B"
+    }
+   ],
+   "big": "≈ 3×",
+   "big_at": 2.72,
+   "dur": 5.76
+  }
+ },
+ {
+  "file": "l_c08_s12.mp4",
+  "scene": "ent-bill",
+  "p": {
+   "title": "IN TODAY'S MONEY",
+   "kicker": "BLS CPI-U · OCT 2026 DOLLARS · DISPOSAL NOT ADJUSTED",
+   "items": [
+    {
+     "label": "BUILT",
+     "value": 5090,
+     "at": 0.1,
+     "dur": 0.5,
+     "text": "≈$5.1B"
+    },
+    {
+     "label": "GETTING RID OF HER",
+     "value": 1431,
+     "at": 0.24,
+     "dur": 0.6,
+     "hero": true,
+     "text": "≈$1.43B"
+    }
+   ],
+   "big": "ROUGHLY ⅓",
+   "big_at": 1.92,
+   "dur": 3.23
+  }
+ },
+ {
+  "file": "l_c08_s16.mp4",
+  "scene": "ent-timeline",
+  "p": {
+   "y0": 2010,
+   "y1": 2032,
+   "items": [
+    {
+     "year": 2012,
+     "label": "INACTIVATED",
+     "at": 0.2
+    },
+    {
+     "year": 2017,
+     "label": "DECOMMISSIONED",
+     "at": 0.6
+    },
+    {
+     "year": 2026,
+     "label": "TOWED TO MOBILE",
+     "at": 1.0,
+     "red": true
+    }
+   ],
+   "span": {
+    "from": 2012,
+    "to": 2026,
+    "at": 1.76,
+    "text": "14 YEARS"
+   },
+   "dur": 5.96
+  }
+ },
+ {
+  "file": "l_c08_s18.mp4",
+  "scene": "ent-reactors",
+  "p": {
+   "lit": 0.1,
+   "step": 0.1,
+   "big": 0.62,
+   "title": "BECAUSE...",
+   "kicker": "SCHEMATIC · 8 REACTORS, A METHOD BUILT FOR 1",
+   "dur": 4.45
+  }
+ },
+ {
+  "file": "l_c08_s24.mp4",
+  "scene": "ent-cut",
+  "p": {
+   "mode": "chop",
+   "cut": 0.1,
+   "apart": 0.5,
+   "lift": 0.9,
+   "label": "CUT UP IN MOBILE",
+   "kicker": "ANIMATION · SCHEMATIC",
+   "dur": 4.35
+  }
+ },
+ {
+  "file": "l_c08_s26.mp4",
+  "scene": "ent-timeline",
+  "p": {
+   "y0": 2024,
+   "y1": 2032,
+   "items": [
+    {
+     "year": 2026,
+     "label": "ARRIVED IN MOBILE",
+     "at": 0.15
+    },
+    {
+     "year": 2030,
+     "label": "PLANNED FINISH",
+     "at": 2.307,
+     "red": true
+    }
+   ],
+   "span": null,
+   "dur": 4.15
+  }
+ }
+]

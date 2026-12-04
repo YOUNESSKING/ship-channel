@@ -1,0 +1,78 @@
+{
+ "duration": 831.211,
+ "fps": 30,
+ "chapters": [
+  {
+   "key": "c01",
+   "title": "Hook",
+   "start": 0.0,
+   "voice_end": 830.211,
+   "words": 198,
+   "end": 58.767,
+   "duration": 58.767
+  },
+  {
+   "key": "c02",
+   "title": "The Atom Ship",
+   "start": 58.767,
+   "voice_end": 123.496,
+   "words": 171,
+   "end": 123.946,
+   "duration": 65.179
+  },
+  {
+   "key": "c03",
+   "title": "Proving It",
+   "start": 123.946,
+   "voice_end": 176.421,
+   "words": 144,
+   "end": 176.871,
+   "duration": 52.925
+  },
+  {
+   "key": "c04",
+   "title": "The Fire",
+   "start": 176.871,
+   "voice_end": 260.462,
+   "words": 226,
+   "end": 260.912,
+   "duration": 84.041
+  },
+  {
+   "key": "c05",
+   "title": "Fifty-One Years",
+   "start": 260.912,
+   "voice_end": 351.785,
+   "words": 245,
+   "end": 352.235,
+   "duration": 91.323
+  },
+  {
+   "key": "c06",
+   "title": "The Trap",
+   "start": 352.235,
+   "voice_end": 484.713,
+   "words": 364,
+   "end": 485.163,
+   "duration": 132.928
+  },
+  {
+   "key": "c07",
+   "title": "Fourteen Years",
+   "start": 485.163,
+   "voice_end": 648.448,
+   "words": 432,
+   "end": 648.898,
+   "duration": 163.735
+  },
+  {
+   "key": "c08",
+   "title": "The Bill",
+   "start": 648.898,
+   "voice_end": 817.327,
+   "words": 474,
+   "end": 831.211,
+   "duration": 182.313
+  }
+ ]
+}

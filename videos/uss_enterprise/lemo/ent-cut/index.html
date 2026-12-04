@@ -10,7 +10,7 @@ html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 // Params: dur, cut (cut lines start), apart (sections move), lift (packages lift), label, sub, kicker.
 import { plan, reactor, sheet, params, seg, eo, L, REACTORS } from './cvn65.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
-const P = params({ dur: 5.5, cut: 0.6, apart: 1.8, lift: 3.2, label: 'REACTOR COMPARTMENTS', sub: '', kicker: 'ANIMATION · SCHEMATIC' });
+const P = params({ dur: 5.5, cut: 0.6, apart: 1.8, lift: 3.2, label: 'REACTOR COMPARTMENTS', sub: '', kicker: 'ANIMATION · SCHEMATIC', mode: 'lift' });
 window.DUR = P.dur;
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 const S = 1500 / L, X0 = 210, Y0 = 520, CUTS = [160, 300, 760, 920];   // cut stations (ft from the stern)
@@ -32,7 +32,12 @@ window.render = (t) => {
     const x = X0 + CUTS[i] * S; g.save(); g.globalAlpha = 1 - ap; g.strokeStyle = '#D9572B'; g.lineWidth = 4; g.setLineDash([18, 12]); g.shadowColor = '#D9572B'; g.shadowBlur = 12;
     g.beginPath(); g.moveTo(x, Y0 - 170); g.lineTo(x, Y0 - 170 + 340 * k); g.stroke(); g.restore(); }
   // the 8 reactor compartments: blocks around each pair, lifting out
-  for (let i = 0; i < 4; i++) { const [x] = REACTORS[i * 2]; const cx = X0 + x * S, cy = Y0 - 260 * lf * (0.6 + 0.4 * (i % 2)), a = seg(t, P.apart - 0.3, P.apart + 0.2);
+  if (P.mode === 'chop') { for (let i = 0; i < 4; i++) { const [x] = REACTORS[i * 2]; const a = seg(t, P.apart - 0.3, P.apart + 0.2); if (a <= 0) continue;
+      for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) { const n = r * 3 + c, d = eo(seg(t, P.lift + n * 0.03 + i * 0.05, P.lift + 0.5 + n * 0.03 + i * 0.05));
+        const x0 = X0 + x * S - 50 + c * 34, y0 = Y0 - 60 + r * 30, x1 = 330 + (i * 12 + n) % 24 * 52, y1 = 700 + Math.floor((i * 12 + n) / 24) * 40;
+        g.save(); g.globalAlpha = a; g.strokeStyle = '#D9572B'; g.fillStyle = 'rgba(217,87,43,0.2)'; g.lineWidth = 2; g.shadowColor = '#D9572B'; g.shadowBlur = 8;
+        const bx = x0 + (x1 - x0) * d, by = y0 + (y1 - y0) * d; g.fillRect(bx, by, 30, 26); g.strokeRect(bx, by, 30, 26); g.restore(); } }
+  } else for (let i = 0; i < 4; i++) { const [x] = REACTORS[i * 2]; const cx = X0 + x * S, cy = Y0 - 260 * lf * (0.6 + 0.4 * (i % 2)), a = seg(t, P.apart - 0.3, P.apart + 0.2);
     if (a <= 0) continue; g.save(); g.globalAlpha = a; g.strokeStyle = '#D9572B'; g.lineWidth = 3; g.fillStyle = 'rgba(217,87,43,0.16)'; g.shadowColor = '#D9572B'; g.shadowBlur = 16;
     g.fillRect(cx - 52, cy - 62, 104, 124); g.strokeRect(cx - 52, cy - 62, 104, 124); g.restore();
     reactor(g, X0, cy - Y0 + Y0, S, i * 2, 1); reactor(g, X0, cy - Y0 + Y0, S, i * 2 + 1, 1); }

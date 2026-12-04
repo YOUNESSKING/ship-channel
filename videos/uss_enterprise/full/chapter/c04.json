@@ -1,0 +1,522 @@
+{
+ "key": "c04",
+ "title": "USS Enterprise · The Fire",
+ "words": "../build/words.json",
+ "audio_offset": 176.871,
+ "clips_dir": "../segments",
+ "duration": 84.041,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.81",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t4.98",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "OFF HAWAII<small>14 JANUARY 1969</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS ENTERPRISE",
+      "cls": ""
+     },
+     {
+      "text": "PEARL HARBOR",
+      "cls": "place"
+     },
+     {
+      "text": "OAHU",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "hawaii",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -158.8,
+       "lat": 18.4,
+       "alt": 260,
+       "look": [
+        -158.2,
+        21.0
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -158.5,
+       "lat": 19.2,
+       "alt": 150,
+       "look": [
+        -158.3,
+        20.9
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        40
+       ],
+       "at": 0
+      },
+      {
+       "lon": -158.55,
+       "lat": 20.55,
+       "at": "@Hawaii"
+      },
+      {
+       "lon": -157.95,
+       "lat": 21.36,
+       "at": 0.4
+      },
+      {
+       "lon": -157.9,
+       "lat": 21.65,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -158.55,
+       "lat": 20.55,
+       "color": 14243627,
+       "radius": 4,
+       "at": "@Hawaii"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t10.98",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.06",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t18.24",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t21.19",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t22.90",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s08.mp4",
+    "push": null
+   },
+   "template": "action_clip",
+   "variant": "hits",
+   "params": {
+    "hits": [
+     {
+      "at": 0.25,
+      "origin": "50% 45%",
+      "punch": 1.1,
+      "flash": true,
+      "shake": 8
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t25.17",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t27.43",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t30.07",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t32.90",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t36.18",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s13.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "HER CAPTAIN",
+    "text": "CAPT. KENT LEE",
+    "at": "@Kent"
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t41.66",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t43.59",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t45.87",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "28 KILLED",
+      "at": "@twenty",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6,
+    "kicker": "BY THE NAVY'S COUNT"
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t48.71",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s17.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "HURT",
+    "number": "300+",
+    "number_at": "@hundred"
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t50.95",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s18.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "AIRCRAFT DESTROYED",
+    "number": "15",
+    "number_at": "@Fifteen"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t53.63",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t55.09",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t58.47",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t61.78",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t63.65",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s23.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "USS FORRESTAL, 1967",
+      "at": "@Forrestal",
+      "size": 84
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t66.61",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s24.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "MORE THAN 130 KILLED",
+      "at": "@hundred",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6,
+    "kicker": "USS FORRESTAL, 1967"
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t69.73",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t71.52",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s26.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "OF HER CREW TRAINED TO FIGHT FIRE (NHHC)",
+    "number": "96%",
+    "number_at": "@almost"
+   }
+  },
+  {
+   "id": "s27",
+   "start": "t77.35",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t78.82",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t81.45",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s29.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "BACK TO SEA",
+    "number": "51",
+    "number_at": "@fifty",
+    "unit": "days"
+   }
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "key": "c05",
+ "title": "USS Enterprise · Fifty-One Years",
+ "words": "../build/words.json",
+ "audio_offset": 260.912,
+ "clips_dir": "../segments",
+ "duration": 91.323,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.98",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.63",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s03.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "FIRST NUCLEAR CARRIER",
+      "at": "@first",
+      "size": 76
+     },
+     {
+      "text": "IN COMBAT",
+      "at": "@combat",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "2 DECEMBER 1965"
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t11.89",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s04.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "STRIKE SORTIES IN ONE DAY",
+    "number": "165",
+    "number_at": "@hundred"
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t15.95",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t19.16",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t24.70",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s07.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REFUGEES ON HER DECK?",
+      "at": "@refugees",
+      "size": 84
+     },
+     {
+      "text": "NO.",
+      "at": "@not",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t29.35",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t34.33",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t36.68",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s10.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "EVACUEES TAKEN ABOARD (NAVY HISTORY)",
+    "number": "0",
+    "number_at": "@none"
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t39.31",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t44.11",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t46.62",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t49.04",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t52.48",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t56.38",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s16.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "DEPLOYMENTS",
+    "number": "25",
+    "number_at": "@twenty"
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t60.53",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s17.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "MILES ON NUCLEAR POWER",
+    "number": "1,000,000+",
+    "number_at": "@million"
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t64.14",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s18.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SAILORS AND MARINES SERVED",
+    "number": "100,000+",
+    "number_at": "@thousand"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t68.63",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s19.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "APART FROM THE SAILING SHIP CONSTITUTION",
+    "text": "OLDEST ACTIVE WARSHIP",
+    "at": "@oldest"
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t74.42",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s20.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "1 DECEMBER 2012 · NORFOLK",
+    "number": "≈12,000",
+    "number_at": "@twelve",
+    "subline": "PEOPLE CAME TO SAY GOODBYE"
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t79.10",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t81.35",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t84.20",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t89.01",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+"""c01 Hook (0:00-~0:50). First frame = a map (Mobile River). Sharpest sources only: 2012 DVIDS HD-ish video, the USACE 2026 still,
+the class-plan drawings, EIS figures. Every number lands on its word."""
+from shots_common import *
+
+SHOTS = [
+ ("Right now", mapshot("us_east_gulf",
+     [{"t": 0, "lon": -87.2, "lat": 26.8, "alt": 520, "look": [-88.0, 30.4], "fov": 38}, {"t": 4.2, "lon": -88.0, "lat": 29.6, "alt": 110, "look": [-88.04, 30.62], "fov": 34}],
+     [banner("MOBILE, ALABAMA", "NOVEMBER 2026"), pin("MOBILE RIVER", True), pin("GULF OF MEXICO")],
+     [{"fixed": [36, 40], "at": 0}, {"lon": -88.04, "lat": 30.69, "at": "@Mobile"}, {"lon": -88.3, "lat": 29.0, "at": 0.2}],
+     rings=[{"lon": -88.04, "lat": 30.69, "color": 0xD9572B, "radius": 6, "at": "@Mobile"}])),
+ ("the most famous aircraft carrier", P("dvids_img_10094094", "THE FORMER USS ENTERPRISE IS TOWED INTO MOBILE HARBOR, 13 NOV 2026 (USACE)", "in", [0.5, 0.5], grade="none")),
+ ("And getting rid of her", N(F("dvids_vid_144278", 3.2, f"{NAVY_V} · USS ENTERPRISE, MARCH 2012"), "TO GET RID OF HER", "$1.3B", "@billion")),
+ ("That is three times", L("ent-bill", title="HER 1961 PRICE vs THE BILL TO GET RID OF HER", kicker="NOMINAL DOLLARS · NAVY FIGURES (USNI, JULY 2026)",
+     items=[{"label": "BUILT, 1961", "value": 451, "at": 0.15, "dur": 0.5, "text": "$451M"}, {"label": "GETTING RID OF HER", "value": 1320, "at": "@three", "dur": 0.6, "hero": True, "text": "≈$1.3B"}],
+     big="≈ 3×", big_at="@invoice")),
+ ("She has eight", L("ent-reactors", lit=0.05, step=0.06, big="@eight")),
+ ("Every American carrier", K(F("dvids_vid_144258", 79.0, f"{ILL}{NAVY_V} · ENTERPRISE STRIKE GROUP, 2012"), [{"text": "EVERY CARRIER SINCE:", "at": 0.2, "size": 60}, {"text": "2 REACTORS", "at": "@two", "size": 96, "color": "#D9572B"}], dim=.5)),
+ ("She sat at a pier", N(P("dvids_img_1011936", "TUGS MOVE THE RETIRED ENTERPRISE TO NEWPORT NEWS, 20 JUN 2013", "in"), "WAITING AT A PIER", "≈14", "@fourteen", unit="years")),
+ ("The Navy's own plan", K(P("eis0524_fig_ES1_enterprise", "USS ENTERPRISE (NAVY PHOTO, DOE/EIS-0524 COVER FIGURE)", "out"), [{"text": "15 YEARS OR MORE", "at": "@fifteen", "size": 96, "color": "#D9572B"}], kicker="NAVY RECORD OF DECISION, 2023 · THE OTHER OPTIONS", dim=.5)),
+ ("Her own builder", [P("nara_24740487", "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959", "in"),
+                      K(F("dvids_vid_508338", 722.0, f"{ILL}{NAVY_V} · NEWPORT NEWS SHIPBUILDING, 2017"), [{"text": "THE FIGHT WENT TO COURT", "at": "@court", "size": 80}], kicker="U.S. COURT OF FEDERAL CLAIMS · 2025-2026", dim=.6)]),
+ ("And the radioactive steel", P("eis0524_fig_2_10_trench94_oct2021", "CRUISER AND SUBMARINE REACTOR COMPARTMENTS, TRENCH 94, HANFORD (DOE/EIS-0524)", "in", [0.5, 0.55])),
+ ("where the Navy buries", P("eis0524_fig_ES2_barge", "A REACTOR COMPARTMENT PACKAGE ON ITS WAY TO HANFORD (DOE/EIS-0524)", "out")),
+ ("It is going to Texas", mapshot("us_south",
+     [{"t": 0, "lon": -94.5, "lat": 25.6, "alt": 900, "look": [-95.5, 31.0], "fov": 40}, {"t": 3.0, "lon": -96.0, "lat": 26.4, "alt": 760, "look": [-96.5, 31.3], "fov": 38}],
+     [pin("MOBILE"), pin("ANDREWS, TEXAS", True)], [{"lon": MOBILE[0], "lat": MOBILE[1], "at": 0}, {"lon": ANDREWS[0], "lat": ANDREWS[1], "at": "@Texas"}],
+     dashed=[{"pts": TEXAS, "t0": 0.1, "dur": 1.1, "color": 0xD9572B, "dash": 14, "gap": 9, "width": 5}])),
+ ("So why does it cost", K(F("dvids_vid_141412", 110.5, f"{NAVY_V} · ENTERPRISE FLIGHT OPERATIONS, APRIL 2012"), [{"text": "WHY $1.3 BILLION", "at": "@billion", "size": 92}, {"text": "TO THROW AWAY ONE SHIP?", "at": "@throw", "size": 64}], dim=.5)),
+ ("Most people think", [F("dvids_vid_673790", 126.0, f"{NAVY_V} · STEEL FROM ENTERPRISE IS MACHINED, 2019"), F("dvids_vid_144278", 57.5, f"{NAVY_V} · USS ENTERPRISE, MARCH 2012")]),
+ ("The answer is in", K(F("nara_87571", 39.0, f"{NAVY_F} · USS ENTERPRISE, 1970"), [{"text": "8 REACTORS", "at": "@eight", "size": 84}, {"text": "A CANAL", "at": "@canal", "size": 84}, {"text": "A LAWSUIT", "at": "@lawsuit", "size": 84, "color": "#D9572B"}], dim=.55)),
+]

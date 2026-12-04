@@ -1,0 +1,712 @@
+{
+ "key": "c06",
+ "title": "USS Enterprise · The Trap",
+ "words": "../build/words.json",
+ "audio_offset": 352.235,
+ "clips_dir": "../segments",
+ "duration": 132.928,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.20",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s02.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE HARDEST JOB OF HER LIFE:",
+      "at": "@hardest",
+      "size": 60
+     },
+     {
+      "text": "DYING",
+      "at": "@Dying",
+      "size": 130,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t7.61",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.95",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s04.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A MUSEUM?",
+      "at": "@museum",
+      "size": 110
+     }
+    ],
+    "dim": 0.45
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t13.77",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NO MUSEUM",
+      "at": "@no",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t16.44",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“IT TAKES A LOT OF CUTTING",
+      "at": "@cutting",
+      "size": 70
+     },
+     {
+      "text": "AND HACKING ON THE SHIP”",
+      "at": "@hacking",
+      "size": 70,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6,
+    "kicker": "NAVY SPOKESMAN MIKE MAUS, 2012 (VIA CNN)"
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t22.43",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t26.46",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s08.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE REACTORS",
+      "at": "@reactors",
+      "size": 110
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t30.14",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t33.62",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t37.14",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s11.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SHIPBUILDERS DEFUELED ALL 8 REACTORS",
+    "number": "1,000+",
+    "number_at": "@thousand"
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t40.96",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t44.15",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s13.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "INACTIVATION, 2013-2017 (GAO)",
+    "number": "$863M",
+    "number_at": "@eight"
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t48.51",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t50.20",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "50 YEARS OF NEUTRONS",
+      "at": "@neutrons",
+      "size": 84
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t55.05",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE STEEL ITSELF",
+      "at": "@steel",
+      "size": 84
+     },
+     {
+      "text": "BECAME RADIOACTIVE",
+      "at": "@radioactive",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t57.95",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t60.69",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE NAVY'S METHOD<small>PUGET SOUND → COLUMBIA RIVER → HANFORD</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>PUGET SOUND NAVAL SHIPYARD",
+      "cls": ""
+     },
+     {
+      "text": "HANFORD",
+      "cls": "place"
+     },
+     {
+      "text": "COLUMBIA RIVER",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "pacific_nw",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.4,
+       "lat": 44.9,
+       "alt": 330,
+       "look": [
+        -121.9,
+        46.9
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": -121.2,
+       "lat": 45.0,
+       "alt": 260,
+       "look": [
+        -120.8,
+        46.5
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        40
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.63,
+       "lat": 47.56,
+       "at": "@shipyard"
+      },
+      {
+       "lon": -119.5,
+       "lat": 46.6,
+       "at": "@Hanford"
+      },
+      {
+       "lon": -121.6,
+       "lat": 45.55,
+       "at": "@Columbia"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -122.63,
+         47.56
+        ],
+        [
+         -122.55,
+         48.05
+        ],
+        [
+         -123.3,
+         48.22
+        ],
+        [
+         -124.6,
+         48.38
+        ],
+        [
+         -124.55,
+         47.4
+        ],
+        [
+         -124.2,
+         46.6
+        ],
+        [
+         -124.05,
+         46.25
+        ],
+        [
+         -123.4,
+         46.2
+        ],
+        [
+         -122.85,
+         46.1
+        ],
+        [
+         -122.4,
+         45.62
+        ],
+        [
+         -121.5,
+         45.68
+        ],
+        [
+         -120.6,
+         45.72
+        ],
+        [
+         -119.9,
+         45.94
+        ],
+        [
+         -119.3,
+         46.2
+        ],
+        [
+         -119.5,
+         46.55
+        ]
+       ],
+       "t0": "@shipyard",
+       "dur": 3.6,
+       "color": 14243627,
+       "dash": 3.2,
+       "gap": 2.0,
+       "width": 1.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t66.27",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t69.52",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t74.48",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t77.34",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s22.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "REACTOR COMPARTMENTS SHIPPED (2019)",
+    "number": "133",
+    "number_at": "@hundred"
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t82.82",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t85.47",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t91.04",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t96.47",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t100.53",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s27.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE ONLY YARD THAT COULD DO IT:",
+      "at": "@shipyard",
+      "size": 60
+     },
+     {
+      "text": "TOO BUSY",
+      "at": "@busy",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s28",
+   "start": "t106.46",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t112.17",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t114.03",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t115.99",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t121.83",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t126.30",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s33.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ONE REACTOR: YES",
+      "at": "@reactor",
+      "size": 96
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s34",
+   "start": "t130.40",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s34.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "EIGHT: NO",
+      "at": "@eight",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,1000 @@
+{
+ "key": "c08",
+ "title": "USS Enterprise · The Bill",
+ "words": "../build/words.json",
+ "audio_offset": 648.898,
+ "clips_dir": "../segments",
+ "duration": 194.313,
+ "fade_out": 0.6,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s01.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE BILL",
+      "at": "@bill",
+      "size": 120
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "IN THE NAVY'S OWN FIGURES"
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t3.59",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s02.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "TO PULL THE FUEL AND CLOSE HER DOWN",
+    "number": "$902M",
+    "number_at": "@nine"
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t8.22",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s03.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "TO TAKE HER APART",
+    "number": "$418.5M",
+    "number_at": "@four"
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t11.94",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s04.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "≈ $1.3 BILLION",
+      "at": "@billion",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "THE NAVY'S FIGURES (USNI NEWS, JULY 2026)"
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t15.08",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s05.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "WITH $111M OF STORAGE",
+    "number": "≈$1.43B",
+    "number_at": "@four"
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t19.33",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t22.54",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s07.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "BUILT, 1961",
+    "number": "≈$451M",
+    "number_at": "@fifty"
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t25.61",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t31.02",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE TWIST",
+      "at": "@twist",
+      "size": 120
+     }
+    ],
+    "dim": 0.45
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t32.85",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s10.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "1961 DOLLARS IN 2026 MONEY (BLS CPI)",
+    "number": "×11",
+    "number_at": "@eleven"
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t38.34",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s11.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "HER BUILD COST IN 2026 DOLLARS (BLS CPI)",
+    "number": "≈$5.1B",
+    "number_at": "@five"
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t43.26",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t46.14",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t49.38",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t52.65",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NOT THE MONEY",
+      "at": "@money",
+      "size": 96
+     },
+     {
+      "text": "THE TIME",
+      "at": "@time",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t56.54",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t62.15",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s17.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHY?",
+      "at": "@Why",
+      "size": 140
+     }
+    ],
+    "dim": 0.45
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t64.13",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t68.23",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "TOO BIG FOR THE CANAL",
+      "at": "@canal",
+      "size": 76
+     },
+     {
+      "text": "TOO BIG FOR THE TRENCH",
+      "at": "@trench",
+      "size": 76,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t73.30",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t76.30",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t80.24",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t84.09",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s23.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NOT HANFORD",
+      "at": "@Hanford",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t88.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t92.54",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "WASTE CONTROL SPECIALISTS<small>ANDREWS, TEXAS · NAMED BY THE NAVY, 2025</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MOBILE",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ANDREWS, TEXAS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_south",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -95.5,
+       "lat": 25.4,
+       "alt": 950,
+       "look": [
+        -96.0,
+        31.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.2,
+       "lon": -97.5,
+       "lat": 26.5,
+       "alt": 720,
+       "look": [
+        -98.5,
+        31.4
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        40
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0
+      },
+      {
+       "lon": -102.55,
+       "lat": 32.32,
+       "at": "@Andrews"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -88.04,
+         30.69
+        ],
+        [
+         -90.5,
+         30.5
+        ],
+        [
+         -94.0,
+         30.2
+        ],
+        [
+         -97.5,
+         30.6
+        ],
+        [
+         -100.5,
+         31.6
+        ],
+        [
+         -102.55,
+         32.32
+        ]
+       ],
+       "t0": 0.1,
+       "dur": 1.4,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s26",
+   "start": "t97.14",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t100.94",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t103.51",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s28.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NEXT: USS NIMITZ",
+      "at": "@Nimitz",
+      "size": 96
+     },
+     {
+      "text": "MARCH 2027",
+      "at": "@March",
+      "size": 72,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s29",
+   "start": "t109.15",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s29.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "2 REACTORS, NOT 8",
+      "at": "@two",
+      "size": 100
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s30",
+   "start": "t111.36",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s30.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "MORE NIMITZ-CLASS CARRIERS TO RETIRE",
+    "number": "9",
+    "number_at": "@nine"
+   }
+  },
+  {
+   "id": "s31",
+   "start": "t116.80",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t121.95",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s32.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "SEA ORBIT PARTNER",
+    "text": "USS LONG BEACH",
+    "at": "@Long"
+   }
+  },
+  {
+   "id": "s33",
+   "start": "t126.86",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s33.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "RETIRED",
+    "number": "1995",
+    "number_at": "@ninety"
+   }
+  },
+  {
+   "id": "s34",
+   "start": "t129.92",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t133.13",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s35.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s36",
+   "start": "t138.68",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s36.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "CVN-80 DELIVERY (NAVY, 2026)",
+    "number": "2031",
+    "number_at": "@thirty"
+   }
+  },
+  {
+   "id": "s37",
+   "start": "t142.16",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s37.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "LB OF HER STEEL IN CVN-80 (HII)",
+    "number": "35,000+",
+    "number_at": "@thousand"
+   }
+  },
+  {
+   "id": "s38",
+   "start": "t147.70",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s38.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s39",
+   "start": "t151.35",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s39.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "ONE OF HER ANCHORS",
+    "text": "NOW ON USS ABRAHAM LINCOLN",
+    "at": "@Lincoln"
+   }
+  },
+  {
+   "id": "s40",
+   "start": "t154.67",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s40.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s41",
+   "start": "t157.02",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s41.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SAVE ONE PIECE?",
+      "at": "@saved",
+      "size": 96
+     },
+     {
+      "text": "THE ISLAND · THE BOW",
+      "at": "@island",
+      "size": 64,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s42",
+   "start": "t162.30",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s42.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "OR HER STEEL",
+      "at": "@steel",
+      "size": 96
+     },
+     {
+      "text": "IN THE NEXT ENTERPRISE?",
+      "at": "@next",
+      "size": 76,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s43",
+   "start": "t166.91",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s43.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s44",
+   "start": "t169.21",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE, ALABAMA<small>2026 – 2030</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>EX-ENTERPRISE",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -88.1,
+       "lat": 29.9,
+       "alt": 90,
+       "look": [
+        -88.04,
+        30.66
+       ],
+       "fov": 34
+      },
+      {
+       "t": 4.5,
+       "lon": -88.0,
+       "lat": 30.2,
+       "alt": 55,
+       "look": [
+        -88.04,
+        30.69
+       ],
+       "fov": 32
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        40
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "color": 14243627,
+       "radius": 3,
+       "at": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s45",
+   "start": "t174.86",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s45.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "8 REACTORS",
+      "at": "@Eight",
+      "size": 96
+     },
+     {
+      "text": "$1.3 BILLION",
+      "at": "@billion",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s46",
+   "start": "t178.62",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s46.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s47",
+   "start": "t180.92",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s47.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s48",
+   "start": "t186.47",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s48.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "FLEET'S END",
+      "at": 0.4,
+      "size": 120
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s49",
+   "start": "t190.39",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s49.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

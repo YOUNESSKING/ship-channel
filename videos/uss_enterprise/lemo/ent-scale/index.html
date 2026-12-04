@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Stood on End</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Scale sheet (scene library): the CVN-65 schematic plan rotates up onto its stern beside an Empire State Building outline,
+// both to one scale, dimension lines 1,123 FT / 1,250 FT (to the roof). Params: dur, stand (rotation start), esb (tower draws), dims.
+import { plan, sheet, params, seg, eo, L } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const P = params({ dur: 4, stand: 0.2, esb: 0.9, dims: 1.6, ship_ft: '1,123 FT', esb_ft: '1,250 FT' });
+window.DUR = P.dur;
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+const GY = 1000, PX = 820 / 1250;                     // ground line, px per foot (the tower fills 820 px)
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function esb(x, k) {                                   // schematic setbacks of the Empire State Building (to the roof, 1,250 ft)
+  const S = [[0, 200, 0.0], [20, 160, 0.06], [35, 130, 0.25], [45, 110, 0.65], [52, 95, 0.83], [60, 0, 0.93]];
+  g.save(); g.beginPath(); g.rect(0, GY - 1250 * PX * k - 2, W, 1250 * PX * k + 4); g.clip(); g.strokeStyle = '#CFE8F2'; g.lineWidth = 2.5; g.shadowColor = '#9FDCF0'; g.shadowBlur = 10;
+  for (let i = 0; i < S.length - 1; i++) { const [ins, w] = S[i], y0 = GY - S[i][2] * 1250 * PX, y1 = GY - S[i + 1][2] * 1250 * PX, hw = (200 - ins * 2) / 2 * PX * 0.9;
+    g.strokeRect(x - hw, y1, hw * 2, y0 - y1); }
+  g.beginPath(); g.moveTo(x, GY - 0.93 * 1250 * PX); g.lineTo(x, GY - 1250 * PX); g.stroke(); g.restore();
+}
+function dim(x, y0, y1, label, a) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.strokeStyle = '#9FDCF0'; g.lineWidth = 2; g.beginPath(); g.moveTo(x - 14, y0); g.lineTo(x + 14, y0); g.moveTo(x, y0); g.lineTo(x, y1); g.moveTo(x - 14, y1); g.lineTo(x + 14, y1); g.stroke();
+  g.font = '700 52px IB'; g.fillStyle = '#FFFFFF'; g.fillText(label, x + 26, (y0 + y1) / 2 + 18); g.restore(); push(label, label, x + 26, (y0 + y1) / 2 - 30, x + 300, (y0 + y1) / 2 + 22); }
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  g.strokeStyle = 'rgba(207,232,242,0.6)'; g.lineWidth = 2; g.beginPath(); g.moveTo(80, GY); g.lineTo(1840, GY); g.stroke();
+  g.font = '700 44px IB'; g.fillStyle = '#CFE8F2'; g.fillText('TO ONE SCALE', 120, 120); g.font = '30px JM'; g.fillStyle = '#7FA6BA'; g.fillText('SCHEMATIC', 120, 166); push('t', 'TO ONE SCALE', 120, 82, 460, 126);
+  const r = eo(seg(t, P.stand, P.stand + 0.9)), ang = -Math.PI / 2 * r;  // the ship rotates up onto her stern
+  g.save(); g.translate(620, GY); g.rotate(ang); plan(g, 0, 0, PX * 1123 / L, { k: 1 }); g.restore();
+  g.font = '700 34px IB'; g.fillStyle = '#9FDCF0'; g.fillText('USS ENTERPRISE', 470, GY + 52); push('s', 'USS ENTERPRISE', 470, GY + 22, 760, GY + 56);
+  const e = eo(seg(t, P.esb, P.esb + 0.8)); if (e > 0) { esb(1220, e); g.font = '700 34px IB'; g.fillStyle = '#CFE8F2'; g.fillText('EMPIRE STATE BUILDING', 1040, GY + 52); push('e', 'EMPIRE STATE BUILDING', 1040, GY + 22, 1420, GY + 56); }
+  const da = seg(t, P.dims, P.dims + 0.25); dim(860, GY, GY - 1123 * PX, P.ship_ft, da * r); dim(1420, GY, GY - 1250 * PX, P.esb_ft, da * e);
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [{ t: P.stand, type: 'whoosh' }, { t: P.dims, type: 'tick' }];
+window.render(0); window.READY = true;
+</script></body></html>

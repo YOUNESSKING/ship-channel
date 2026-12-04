@@ -1,0 +1,388 @@
+{
+ "key": "c02",
+ "title": "USS Enterprise · The Atom Ship",
+ "words": "../build/words.json",
+ "audio_offset": 58.767,
+ "clips_dir": "../segments",
+ "duration": 65.179,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NEWPORT NEWS, VIRGINIA<small>1958</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>NEWPORT NEWS SHIPBUILDING",
+      "cls": ""
+     },
+     {
+      "text": "CHESAPEAKE BAY",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -75.6,
+       "lat": 35.6,
+       "alt": 260,
+       "look": [
+        -76.4,
+        36.9
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -76.1,
+       "lat": 36.4,
+       "alt": 90,
+       "look": [
+        -76.43,
+        36.97
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        40
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.43,
+       "lat": 36.98,
+       "at": "@Newport"
+      },
+      {
+       "lon": -76.1,
+       "lat": 37.5,
+       "at": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t3.86",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t6.74",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t8.64",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t10.29",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t13.99",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t15.80",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t17.51",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s08.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "COMMISSIONED",
+    "number": "25 NOV 1961",
+    "number_at": "@November"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t22.83",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t28.75",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t31.59",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t34.66",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t37.02",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t39.62",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t42.63",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "8",
+      "at": "@number",
+      "size": 220,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "REMEMBER THAT NUMBER"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t44.23",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t47.86",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t50.46",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t52.86",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t55.41",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s20.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "HER PRICE, 1961",
+    "number": "≈$451M",
+    "number_at": "@much"
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t57.87",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s21.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "OIL-FIRED AGAIN",
+      "at": "@oil",
+      "size": 92,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "THE NEXT CARRIER · USS JOHN F. KENNEDY"
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t60.84",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

@@ -37,7 +37,7 @@ HOOK = []
 CHAPTERS = [("c01", "Hook", "Right now, on the Mobile River"), ("c02", "The Atom Ship", "Start with what she was."),
             ("c03", "Proving It", "She was barely a year old"), ("c04", "The Fire", "The atom made the Enterprise fearless."),
             ("c05", "Fifty-One Years", "She had already made history in Vietnam."), ("c06", "The Trap", "It looked like a happy ending."),
-            ("c07", "Fourteen Years", "So for years, the Enterprise just sat at the pier."), ("c08", "The Bill", "So here is the bill.")]
+            ("c07", "Fourteen Years", "So for years, the Enterprise just sat at the pier."), ("c08", "The Bill", "So here is the bill")]
 SPLIT = lambda p: [s.strip() for s in re.findall(r"[^.?!]+[.?!]+[\"”]?(?:\s|$)", p + " ") if s.strip()]
 
 paras = [p.strip() for p in open(NARR).read().split("\n\n") if p.strip()]

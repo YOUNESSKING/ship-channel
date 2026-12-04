@@ -1,0 +1,488 @@
+{
+ "key": "c01",
+ "title": "USS Enterprise · Hook",
+ "words": "../build/words.json",
+ "audio_offset": 0.0,
+ "clips_dir": "../segments",
+ "duration": 58.767,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE, ALABAMA<small>NOVEMBER 2026</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>MOBILE RIVER",
+      "cls": ""
+     },
+     {
+      "text": "GULF OF MEXICO",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -87.2,
+       "lat": 26.8,
+       "alt": 520,
+       "look": [
+        -88.0,
+        30.4
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.2,
+       "lon": -88.0,
+       "lat": 29.6,
+       "alt": 110,
+       "look": [
+        -88.04,
+        30.62
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        40
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": "@Mobile"
+      },
+      {
+       "lon": -88.3,
+       "lat": 29.0,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@Mobile"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t3.07",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.54",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s03.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "TO GET RID OF HER",
+    "number": "$1.3B",
+    "number_at": "@billion"
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t12.94",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t17.26",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t19.59",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "EVERY CARRIER SINCE:",
+      "at": 0.2,
+      "size": 60
+     },
+     {
+      "text": "2 REACTORS",
+      "at": "@two",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t22.65",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s07.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "WAITING AT A PIER",
+    "number": "≈14",
+    "number_at": "@fourteen",
+    "unit": "years"
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t28.31",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s08.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "15 YEARS OR MORE",
+      "at": "@fifteen",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NAVY RECORD OF DECISION, 2023 · THE OTHER OPTIONS"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t31.97",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t33.59",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s10.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE FIGHT WENT TO COURT",
+      "at": "@court",
+      "size": 80
+     }
+    ],
+    "dim": 0.6,
+    "kicker": "U.S. COURT OF FEDERAL CLAIMS · 2025-2026"
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t36.00",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t39.36",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t42.23",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ANDREWS, TEXAS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_south",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -94.5,
+       "lat": 25.6,
+       "alt": 900,
+       "look": [
+        -95.5,
+        31.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.0,
+       "lon": -96.0,
+       "lat": 26.4,
+       "alt": 760,
+       "look": [
+        -96.5,
+        31.3
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0
+      },
+      {
+       "lon": -102.55,
+       "lat": 32.32,
+       "at": "@Texas"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -88.04,
+         30.69
+        ],
+        [
+         -90.5,
+         30.5
+        ],
+        [
+         -94.0,
+         30.2
+        ],
+        [
+         -97.5,
+         30.6
+        ],
+        [
+         -100.5,
+         31.6
+        ],
+        [
+         -102.55,
+         32.32
+        ]
+       ],
+       "t0": 0.1,
+       "dur": 1.1,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t44.43",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s14.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHY $1.3 BILLION",
+      "at": "@billion",
+      "size": 92
+     },
+     {
+      "text": "TO THROW AWAY ONE SHIP?",
+      "at": "@throw",
+      "size": 64
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t49.53",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t51.34",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t53.14",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s17.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "8 REACTORS",
+      "at": "@eight",
+      "size": 84
+     },
+     {
+      "text": "A CANAL",
+      "at": "@canal",
+      "size": 84
+     },
+     {
+      "text": "A LAWSUIT",
+      "at": "@lawsuit",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  }
+ ]
+}

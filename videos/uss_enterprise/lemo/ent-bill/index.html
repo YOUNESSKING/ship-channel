@@ -24,7 +24,7 @@ window.render = (t) => {
     if (it.sub) { g.font = '28px JM'; g.fillStyle = '#7FA6BA'; g.fillText(it.sub, XA + g.measureText(it.label).width + 260, y); }
     const gr = g.createLinearGradient(XA, 0, XA + w, 0); if (it.hero) { gr.addColorStop(0, 'rgba(150,40,20,.95)'); gr.addColorStop(1, 'rgba(217,87,43,.95)'); } else { gr.addColorStop(0, 'rgba(70,110,140,.9)'); gr.addColorStop(1, 'rgba(159,220,240,.9)'); }
     g.fillStyle = gr; g.fillRect(XA, y + 20, Math.max(2, w), BH);
-    g.font = '700 84px IB'; g.fillStyle = '#FFFFFF'; const lbl = k >= 1 ? it.text : '$' + Math.round(it.value * k).toLocaleString('en-US') + 'M'; g.fillText(lbl, XA + Math.max(2, w) + 28, y + 112); push('v' + i, it.text, XA + w + 28, y + 30, XA + w + 500, y + 118); g.globalAlpha = 1; });
+    g.font = '700 84px IB'; g.fillStyle = '#FFFFFF'; const lbl = (k >= 1 || it.nocount) ? it.text : '$' + Math.round(it.value * k).toLocaleString('en-US') + 'M'; g.fillText(lbl, XA + Math.max(2, w) + 28, y + 112); push('v' + i, it.text, XA + w + 28, y + 30, XA + w + 500, y + 118); g.globalAlpha = 1; });
   const ba = seg(t, P.big_at, P.big_at + 0.2); if (P.big && ba > 0) { g.globalAlpha = ba; g.font = '700 96px IB'; g.fillStyle = '#D9572B'; g.textAlign = 'right'; g.fillText(P.big, 1820, 900); g.textAlign = 'left'; g.globalAlpha = 1; push('big', P.big, 1100, 815, 1820, 905); }
 };
 window.TEXTS = (t) => { window.render(t); return TX; };

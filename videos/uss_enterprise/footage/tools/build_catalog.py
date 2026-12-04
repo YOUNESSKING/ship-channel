@@ -61,8 +61,21 @@ for m in J('nara_photos_meta.jsonl'):
     addphoto(stem=m['stem'], group=g, file=m['file'], title=f"{loc}: {t}", url='https://catalog.archives.gov/id/' + str(m['naId']),
              rights='NARA useRestriction: ' + json.dumps(m['use']), date=d or '', shows='NARA caption: ' + esc(m.get('note') or t)[:420], not_shows='', source='NARA')
 # Commons stills
+CCAT = {}
+for f in ('scratch/ccrawl.jsonl',):
+    for r in J(f):
+        if 'file' in r: CCAT.setdefault(r['file'], r['cat'])
 for m in J('commons_meta.jsonl'):
-    t = m['title'][5:]; g = grp_by(t + ' ' + (m.get('desc') or ''), m.get('date', ''))
+    t = m['title'][5:]; cat = CCAT.get(m['title'], ''); d = m.get('date', '') or ''
+    if re.search(r'\d{1,2}:\d{2}', d): d = ''  # Flickr/upload timestamp, not the photo date
+    dd = str(year(t) or year(m.get('desc', '')) or year(d) or '')
+    if re.search(r'CVAN|CVA\(N\)', t) and (not dd or int(dd) > 1975): dd = ''
+    g = grp_by(t + ' ' + (m.get('desc') or ''), dd)
+    if 'fire' in cat: g = 'C'
+    elif 'Sea Orbit' in cat: g = 'B'
+    elif 'CVN-80' in cat: g = 'I'
+    elif not dd and re.search(r'CVAN|CVA\(N\)', t): g = 'B'
+    m['date'] = m.get('date', '') if not re.search(r'\d{1,2}:\d{2}', m.get('date', '') or '') else ('(upload date only) ' + m['date'])
     addphoto(stem=m['stem'], group=g, file=m['file'], title=t, url=m['url'],
              rights='Commons licence markers: ' + ', '.join(m['pdcats'][:4]) + '. Page: ' + m['url'] + '. Commons source field: ' + esc(m.get('source'))[:140],
              date=esc(m.get('date', ''))[:40], shows='Commons title: ' + t + ('. Description: ' + esc(m.get('desc'))[:260] if m.get('desc') else ''),

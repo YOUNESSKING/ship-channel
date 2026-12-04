@@ -1,0 +1,310 @@
+{
+ "key": "c03",
+ "title": "USS Enterprise · Proving It",
+ "words": "../build/words.json",
+ "audio_offset": 123.946,
+ "clips_dir": "../segments",
+ "duration": 52.925,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.34",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.86",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "CUBAN MISSILE CRISIS<small>OCTOBER 1962</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "CUBA",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>GUANTANAMO BAY",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.5,
+       "lat": 17.4,
+       "alt": 520,
+       "look": [
+        -77.5,
+        21.5
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -75.6,
+       "lat": 18.3,
+       "alt": 300,
+       "look": [
+        -75.4,
+        20.2
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        40
+       ],
+       "at": 0
+      },
+      {
+       "lon": -79.5,
+       "lat": 22.0,
+       "at": "@Cuban"
+      },
+      {
+       "lon": -75.15,
+       "lat": 19.95,
+       "at": "@Guantanamo"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -75.15,
+       "lat": 19.95,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Guantanamo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t11.52",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s04.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SORTIES A DAY",
+    "number": "≈120",
+    "number_at": "@hundred"
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t15.72",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t18.95",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t23.01",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t26.00",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t28.18",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "E = mc²",
+      "at": "@Einstein's",
+      "size": 150
+     },
+     {
+      "text": "THE THING THAT DROVE THE SHIP",
+      "at": "@drove",
+      "size": 52
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t32.19",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t35.29",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t39.32",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s12.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "AROUND THE WORLD",
+    "number": "65",
+    "number_at": "@Sixty",
+    "unit": "days"
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t41.02",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t45.94",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t48.32",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s15.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "SEA ORBIT PARTNER",
+    "text": "USS LONG BEACH",
+    "at": "@Long"
+   }
+  }
+ ]
+}
