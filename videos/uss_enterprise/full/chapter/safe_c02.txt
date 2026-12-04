@@ -1,0 +1,7 @@
+safe_area.js adjusted:
+  size 25->25.4: COMMISSIONED
+  size 25->25.4: REMEMBER THAT NUMBER
+  size 25->25.4: HER PRICE, 1961
+  size 25->25.4: THE NEXT CARRIER · USS JOHN F.
+  fit x0.64: 25 NOV 1961
+PASS: no text breaks the size / safe-area / font rules (60.6 s checked every 0.5 s)
