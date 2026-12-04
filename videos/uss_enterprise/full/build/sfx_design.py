@@ -69,7 +69,7 @@ CUES = [
  ("Her funeral costs roughly a third", "third", "riser", "roughly a third", E("riser_b__dbd5c65b.wav")),
  ("It is cut into pieces in Mobile", "cut", "ship", "grinder: cut up in Mobile", E("ov:grinder")),
  ("The work is planned to finish around", "thirty", "tick", "2030 planned finish", E("ov:page_turn")),
- (None, None, "boom", "final button: last end-screen shot", E("boom_b__240e5b47.wav") | {"abs": 842.13}),
+ (None, None, "boom", "final button: last end-screen shot", E("boom_b__240e5b47.wav") | {"abs": 842.56}),
 ]
 
 if __name__ == "__main__":
