@@ -10,3 +10,7 @@ prerender/three_specs
 prerender/out_*
 prerender/.out_*
 ent-*/world.jpg
+.out_*
+out_*
+*/bg.jpg
+*.lock
