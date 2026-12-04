@@ -199,15 +199,6 @@
  {
   "kind": "film",
   "src": "nara_85867.mp4",
-  "ss": 262.0,
-  "label": "U.S. NAVY FILM · ENGINEERING GAUGES ABOARD ENTERPRISE, 1960s",
-  "grade": "ship",
-  "file": "c02_s10.mp4",
-  "dur": 3.42
- },
- {
-  "kind": "film",
-  "src": "nara_85867.mp4",
   "ss": 361.0,
   "label": "U.S. NAVY FILM · ENGINEERING WATCH ABOARD ENTERPRISE, 1960s",
   "grade": "ship",
@@ -1023,9 +1014,13 @@
  },
  {
   "kind": "photo",
-  "src": "dvids_img_725287.jpg",
-  "label": "ILLUSTRATIVE · SAILORS IN CATAPULT STEAM ON ENTERPRISE, OCT 2012",
+  "src": "cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg",
+  "label": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018",
   "move": "in",
+  "focus": [
+   0.28,
+   0.5
+  ],
   "grade": "none",
   "file": "c06_s17.mp4",
   "dur": 3.09
@@ -1581,6 +1576,15 @@
   "grade": "ship",
   "file": "c08_s23.mp4",
   "dur": 4.81
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_673790.mp4",
+  "ss": 128.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · GRINDING STEEL FROM ENTERPRISE, 2019",
+  "grade": "none",
+  "file": "c08_s24.mp4",
+  "dur": 4.34
  },
  {
   "kind": "film",

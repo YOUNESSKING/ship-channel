@@ -35,8 +35,8 @@ for src, js in sorted(used.items()):
     m = BYFILE.get(src, {}); ts = ", ".join(mmss(T.get(j["file"], 0)) for j in js)
     C.append(f"| {src} | {(m.get('title') or '')[:90]} | {m.get('url', '')} | {(m.get('rights') or '')[:140]} | {ts} |")
 C += ["", "## Maps and drawings", "",
-      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (us_east_gulf, us_south, caribbean, hawaii, pacific_nw).",
-      "- 2D world maps (Sea Orbit, Saigon, 9/11, Panama): NASA Blue Marble (public domain, NASA GIBS).",
+      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (us_east_gulf, us_south, caribbean, hawaii, pacific_nw, se_asia).",
+      "- 2D world maps (Sea Orbit, 9/11, Panama): NASA Blue Marble (public domain, NASA GIBS).",
       "- Line art of USS Enterprise (plan view, scale sheet, reactors, dismantling): original SCHEMATIC drawings for this video (`videos/uss_enterprise/lemo/common/cvn65.js`), labelled SCHEMATIC / ANIMATION; reactor positions approximate.",
       "", "## Music", "", "- Chris Zabriskie, *Music from Neptune Flux* (tracks 01, 02, 03), CC BY 4.0, https://chriszabriskie.com/ — credit in the description: \"Music: Chris Zabriskie, Neptune Flux, CC BY 4.0\".",
       "", "## Sound effects", "",

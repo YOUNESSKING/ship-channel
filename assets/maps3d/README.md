@@ -6,3 +6,4 @@ USS Enterprise (pacific_nw, Puget Sound / Hanford): python3 tools/maps/sat3d_fet
 Hawaii (USS Enterprise 1969 fire): python3 tools/maps/sat3d_fetch.py assets/maps3d/hawaii -161.5 18.0 -154.0 23.0 --hz 7
 US south (USS Enterprise, Mobile -> Andrews TX): python3 tools/maps/sat3d_fetch.py assets/maps3d/us_south -106.0 25.0 -85.0 37.0 --hz 7
 Caribbean (USS Enterprise, Cuba 1962): python3 tools/maps/sat3d_fetch.py assets/maps3d/caribbean -86.0 17.0 -70.0 27.5 --hz 7
+SE Asia (USS Enterprise, Saigon 1975): python3 tools/maps/sat3d_fetch.py assets/maps3d/se_asia 102.0 6.5 112.5 14.0 --hz 7

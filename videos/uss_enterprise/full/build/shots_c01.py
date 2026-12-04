@@ -17,7 +17,7 @@ SHOTS = [
  ("Every nuclear carrier", K(F("dvids_vid_144258", 132.5, f"{ILL}{NAVY_V} · ENTERPRISE AND HER ESCORTS, 2012"), [{"text": "EVERY NUCLEAR CARRIER SINCE:", "at": 0.2, "size": 60}, {"text": "2 REACTORS", "at": "@two", "size": 96, "color": "#D9572B"}], dim=.5)),
  ("Fourteen years after her last cruise", N(P("dvids_img_1011936", "THE RETIRED ENTERPRISE LEAVES NORFOLK FOR NEWPORT NEWS, 20 JUN 2013", "in", grade="none"), "STILL AT A PIER", "≈14", "@Fourteen", unit="years")),
  ("Her fuel was out by", K(F("dvids_vid_508338", 2992.0, f"{ILL}{NAVY_V} · NEWPORT NEWS SHIPBUILDING, 2017", grade="none"), [{"text": "FUEL OUT BY 2017", "at": "@seventeen", "size": 96}], dim=.5)),
- ("Then she waited", L("ent-cut", cut=0.2, apart=1.0, lift=2.0, label="THE ONLY METHOD: ONE PIECE", kicker="ANIMATION · SCHEMATIC · THE NAVY'S METHOD")),
+ ("Then she waited", L("ent-side", mode="fit", box=0.4, std="@method", nofit="@fit", kicker="ANIMATION · SCHEMATIC · SIDE VIEW · REACTOR POSITIONS APPROX.")),
  ("The Navy's own plan", K(P("eis0524_fig_ES1_enterprise", "USS ENTERPRISE (NAVY PHOTO, DOE/EIS-0524 COVER FIGURE)", "out"), [{"text": "15 YEARS OR MORE", "at": "@fifteen", "size": 96, "color": "#D9572B"}], kicker="NAVY RECORD OF DECISION, 2023 · THE OTHER OPTIONS", dim=.5)),
  ("Her own builder", [P("nara_24740487", "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959", "in"),
                       L("ent-board", head="THE FIGHT WENT TO ", head_red="COURT", bg="bg.jpg", cards=[{"tag": "CASE NO. · U.S. COURT OF FEDERAL CLAIMS", "at": 0.1, "kind": "number", "lines": ["25-1336", "BID PROTEST", "2025–2026"]}], assets={"bg.jpg": "footage/src/photos/nara_24740487.jpg"})]),

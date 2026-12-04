@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Side Profile</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Side profile of USS Enterprise (CVN-65), SCHEMATIC (owner 2026-12-04: the top-down plan was used too often, show "another side").
+// Glowing cyan line art: hull, waterline, flight deck, the 1960s square island; the 8 reactor plants drawn low amidships (positions
+// approximate, port/starboard pairs drawn one above the other), 4 shafts running aft to 4 propellers.
+// Modes (?p=json): mode 'reactors' (lit, step, big, shafts, one, title, kicker) or 'fit' (box, std, nofit, label).
+import { sheet, params, seg, eo, clamp } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const P = params({ dur: 5.0, mode: 'reactors', lit: 0.3, step: 0.1, big: 1.4, shafts: 99, one: 99, box: 0.6, std: 1.6, nofit: 2.6,
+  title: 'USS ENTERPRISE (CVN-65)', kicker: 'SCHEMATIC · SIDE VIEW · REACTOR POSITIONS APPROX.', word: 'REACTORS', label: 'DID NOT FIT', zoom0: 1.0, zoom1: 1.06, fx: 0.5, fy: 0.5 });
+window.DUR = P.dur;
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+const S = 1560 / 1123, X0 = 180, Y0 = 760;                          // feet -> px; (X0, Y0) = stern, keel
+const p = (x, z) => [X0 + x * S, Y0 - z * S];
+const HULL = [[18, 34], [6, 62], [0, 99], [1123, 99], [1110, 70], [1080, 40], [1050, 16], [1010, 2], [930, 0], [90, 0], [60, 6], [40, 20], [18, 34]];
+const DECKS = [[[0, 99], [1123, 99]], [[25, 64], [1085, 64]]];        // flight deck, hangar deck
+const ISL = [[470, 99], [470, 168], [490, 186], [540, 186], [560, 168], [560, 99]];   // square 1960s island, cone top
+const MAST = [[515, 186], [515, 232]];
+const WL = 39;                                                          // design waterline (ft)
+const RX = [330, 450, 570, 690], RZ = [20, 42];
+const PROPS = [[34, 10], [44, 18], [54, 26], [64, 34]];
+function line(pts, k = 1, col = '#9FDCF0', lw = 2.6, blur = 14) {
+  g.save(); g.strokeStyle = col; g.lineWidth = lw; g.lineJoin = 'round'; g.lineCap = 'round'; g.shadowColor = col; g.shadowBlur = blur;
+  let tot = 0; const L = []; for (let i = 0; i < pts.length - 1; i++) { const a = p(...pts[i]), b = p(...pts[i + 1]); const d = Math.hypot(b[0] - a[0], b[1] - a[1]); L.push([a, b, d]); tot += d; }
+  let left = tot * k; g.beginPath(); g.moveTo(...L[0][0]);
+  for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
+  g.stroke(); g.restore();
+}
+function reactor(i, a) { if (a <= 0) return; const [cx, cy] = p(RX[i >> 1], RZ[i & 1]); const r = 13;
+  g.save(); g.globalAlpha = Math.min(1, a); g.strokeStyle = '#D9572B'; g.fillStyle = '#D9572B'; g.shadowColor = '#D9572B'; g.shadowBlur = 22 * a; g.lineWidth = 2.5;
+  g.beginPath(); g.arc(cx, cy, r * (1.6 - 0.6 * Math.min(1, a)), 0, Math.PI * 2); g.stroke(); g.beginPath(); g.arc(cx, cy, r * 0.45, 0, Math.PI * 2); g.fill(); g.restore(); }
+function box(x0, z0, x1, z1, col, a, dash) { if (a <= 0) return; const [ax, ay] = p(x0, z1), [bx, by] = p(x1, z0);
+  g.save(); g.globalAlpha = a; g.strokeStyle = col; g.lineWidth = 4; if (dash) g.setLineDash([16, 10]); g.shadowColor = col; g.shadowBlur = 14; g.strokeRect(ax, ay, bx - ax, by - ay); g.restore(); }
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  const z = P.zoom0 + (P.zoom1 - P.zoom0) * seg(t, 0, P.dur), fx = W * P.fx, fy = H * P.fy;
+  g.save(); g.translate(fx, fy); g.scale(z, z); g.translate(-fx, -fy);
+  const k = eo(seg(t, 0, 1.0));
+  // waterline (dashed) and sea hatch
+  g.save(); g.globalAlpha = 0.5 * k; g.strokeStyle = '#7FA6BA'; g.setLineDash([14, 10]); g.lineWidth = 2; const [wx0, wy] = p(-60, WL), [wx1] = p(1190, WL);
+  g.beginPath(); g.moveTo(wx0, wy); g.lineTo(wx1, wy); g.stroke(); g.restore();
+  line(HULL, k); for (const d of DECKS) line(d, k, '#9FDCF0', 1.6, 8); line(ISL, k, '#9FDCF0', 2.2, 10); line(MAST, k, '#9FDCF0', 1.6, 8);
+  let n = 0;
+  if (P.mode === 'reactors') {
+    for (let i = 0; i < 8; i++) { const a = seg(t, P.lit + i * P.step, P.lit + i * P.step + 0.25); if (a > 0) n = i + 1; reactor(i, a); }
+    const sa = eo(seg(t, P.shafts, P.shafts + 0.8));                     // 4 shafts run aft to 4 propellers
+    if (sa > 0) for (let j = 0; j < 4; j++) { const [px, pz] = PROPS[j]; line([[RX[j] - 30, RZ[0] - 6 + j * 0], [px, pz]], sa, '#CFE8F2', 2, 8);
+      if (sa > 0.95) { const [cx, cy] = p(px, pz); g.save(); g.strokeStyle = '#CFE8F2'; g.shadowColor = '#CFE8F2'; g.shadowBlur = 10; g.lineWidth = 2; g.beginPath(); g.ellipse(cx, cy, 5, 16, 0, 0, Math.PI * 2); g.stroke(); g.restore(); } }
+    if (sa > 0) { g.globalAlpha = sa; g.font = '700 54px IB'; g.fillStyle = '#CFE8F2'; const [lx, ly] = p(40, -40); g.fillText('4 SHAFTS', lx, ly + 20); push('s', '4 SHAFTS', lx, ly - 30, lx + 260, ly + 25); g.globalAlpha = 1; }
+    const oa = seg(t, P.one, P.one + 0.4);                                // "a method built for one"
+    if (oa > 0) { box(RX[0] - 26, RZ[0] - 14, RX[0] + 26, RZ[0] + 14, '#CFE8F2', oa, false);
+      for (let i = 1; i < 8; i++) { const [cx, cy] = p(RX[i >> 1], RZ[i & 1]); g.save(); g.globalAlpha = 0.55 * oa; g.strokeStyle = '#D9572B'; g.lineWidth = 3; g.beginPath(); g.moveTo(cx - 16, cy - 16); g.lineTo(cx + 16, cy + 16); g.stroke(); g.restore(); }
+      const [lx, ly] = p(RX[0] - 26, RZ[1] + 40); g.globalAlpha = oa; g.font = '700 46px IB'; g.fillStyle = '#CFE8F2'; g.fillText('THE METHOD: 1', lx, ly - 20); push('o', 'THE METHOD: 1', lx, ly - 62, lx + 360, ly - 15); g.globalAlpha = 1; }
+  } else {                                                               // 'fit': the whole reactor section vs a standard one-piece package
+    for (let i = 0; i < 8; i++) reactor(i, seg(t, 0.2 + i * 0.03, 0.5 + i * 0.03));
+    const ba = seg(t, P.box, P.box + 0.4); box(270, 2, 750, 62, '#D9572B', ba, true);
+    const lift = eo(seg(t, P.std, P.std + 0.8));                         // a standard compartment package (one reactor) floats in above
+    if (lift > 0) { g.save(); g.globalAlpha = lift; const [ax, ay] = p(840, 150 + 60 * (1 - lift)); const w = 80 * S, h = 60 * S;
+      g.strokeStyle = '#CFE8F2'; g.fillStyle = 'rgba(159,220,240,0.12)'; g.lineWidth = 3; g.shadowColor = '#CFE8F2'; g.shadowBlur = 12; g.fillRect(ax, ay, w, h); g.strokeRect(ax, ay, w, h);
+      g.font = '30px JM'; g.fillStyle = '#CFE8F2'; g.fillText('THE NAVY’S METHOD:', ax - 40, ay - 52); g.fillText('ONE REACTOR, ONE PIECE', ax - 40, ay - 16); push('m', 'THE NAVY’S METHOD: ONE REACTOR, ONE PIECE', ax - 40, ay - 80, ax + 340, ay - 10); g.restore(); }
+    const na = seg(t, P.nofit, P.nofit + 0.3);
+    if (na > 0) { const [lx, ly] = p(270, -26); const s = 1 + 0.2 * (1 - eo(seg(t, P.nofit, P.nofit + 0.35))); g.save(); g.globalAlpha = na; g.translate(lx, ly + 40); g.scale(s, s);
+      g.font = '700 84px IB'; g.fillStyle = '#D9572B'; g.fillText(P.label, 0, 0); g.restore(); push('n', P.label, lx, ly - 40, lx + 560, ly + 50); }
+  }
+  g.restore();
+  g.font = '700 44px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.title, 120, 130); push('t', P.title, 120, 92, 760, 136);
+  g.font = '30px JM'; g.fillStyle = '#7FA6BA'; g.fillText(P.kicker, 120, 178); push('k', P.kicker, 120, 150, 1100, 184);
+  if (P.mode === 'reactors' && n === 8) { const a = seg(t, P.big, P.big + 0.12); g.font = '700 170px IB'; g.fillStyle = a > 0 ? '#D9572B' : '#CFE8F2';
+    const s = a > 0 ? 1 + 0.25 * (1 - eo(seg(t, P.big, P.big + 0.35))) : 1; g.save(); g.translate(1430, 1000); g.scale(s, s); g.fillText('8', -50, 0); g.restore();
+    g.font = '700 64px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.word, 1515, 995); push('n', '8 ' + P.word, 1380, 860, 1880, 1010); }
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [{ t: P.mode === 'reactors' ? P.big : P.nofit, type: 'hit' }];
+window.render(0); window.READY = true;
+</script></body></html>

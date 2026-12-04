@@ -39,13 +39,13 @@
  },
  {
   "file": "l_c01_s09.mp4",
-  "scene": "ent-cut",
+  "scene": "ent-side",
   "p": {
-   "cut": 0.2,
-   "apart": 1.0,
-   "lift": 2.0,
-   "label": "THE ONLY METHOD: ONE PIECE",
-   "kicker": "ANIMATION · SCHEMATIC · THE NAVY'S METHOD",
+   "mode": "fit",
+   "box": 0.4,
+   "std": 2.42,
+   "nofit": 3.46,
+   "kicker": "ANIMATION · SCHEMATIC · SIDE VIEW · REACTOR POSITIONS APPROX.",
    "dur": 4.55
   }
  },
@@ -103,13 +103,29 @@
  },
  {
   "file": "l_c02_s09.mp4",
-  "scene": "ent-reactors",
+  "scene": "ent-side",
   "p": {
    "lit": 0.05,
    "step": 0.08,
    "big": 1.7,
-   "kicker": "SCHEMATIC · 2 REACTORS PER SHAFT · 4 SHAFTS",
+   "kicker": "SCHEMATIC · SIDE VIEW · REACTOR POSITIONS APPROX.",
    "dur": 3.19
+  }
+ },
+ {
+  "file": "l_c02_s10.mp4",
+  "scene": "ent-side",
+  "p": {
+   "lit": -1,
+   "step": 0,
+   "big": -1,
+   "shafts": 1.26,
+   "zoom0": 1.35,
+   "zoom1": 1.45,
+   "fx": 0.22,
+   "fy": 0.62,
+   "kicker": "SCHEMATIC · 2 REACTORS PER SHAFT · 4 SHAFTS",
+   "dur": 3.42
   }
  },
  {
@@ -261,40 +277,6 @@
    "end": "NO REFUELING",
    "end_at": 3.059,
    "dur": 5.27
-  }
- },
- {
-  "file": "l_c05_s06.mp4",
-  "scene": "ent-orbit",
-  "p": {
-   "view": [
-    96,
-    22,
-    122,
-    4
-   ],
-   "pts": [],
-   "count": null,
-   "banner": "THE FALL OF SAIGON",
-   "sub": "29 – 30 APRIL 1975",
-   "end": "",
-   "pins": [
-    {
-     "lon": 106.7,
-     "lat": 10.8,
-     "text": "SAIGON",
-     "at": 2.78,
-     "left": true
-    },
-    {
-     "lon": 108.4,
-     "lat": 9.3,
-     "text": "USS ENTERPRISE · ~90 MILES OFFSHORE",
-     "at": 4.12,
-     "red": true
-    }
-   ],
-   "dur": 5.89
   }
  },
  {
@@ -932,27 +914,15 @@
  },
  {
   "file": "l_c08_s18.mp4",
-  "scene": "ent-reactors",
+  "scene": "ent-side",
   "p": {
    "lit": 0.1,
-   "step": 0.1,
+   "step": 0.06,
    "big": 0.62,
+   "one": 3.6,
    "title": "BECAUSE...",
-   "kicker": "SCHEMATIC · 8 REACTORS, A METHOD BUILT FOR 1",
+   "kicker": "SCHEMATIC · SIDE VIEW · 8 REACTORS, A METHOD BUILT FOR 1",
    "dur": 4.45
-  }
- },
- {
-  "file": "l_c08_s24.mp4",
-  "scene": "ent-cut",
-  "p": {
-   "mode": "chop",
-   "cut": 0.1,
-   "apart": 0.5,
-   "lift": 0.9,
-   "label": "CUT UP IN MOBILE",
-   "kicker": "ANIMATION · SCHEMATIC",
-   "dur": 4.34
   }
  },
  {

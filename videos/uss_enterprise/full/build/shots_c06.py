@@ -24,7 +24,7 @@ SHOTS = [
  ("The fuel was gone", F("ia_gov_dod_dimoc_25027", 461.0, f"{NAVY_F} · HOW A NAVAL REACTOR WORKS (ANIMATION), 1967")),
  ("But for fifty years", K(P("dvids_img_593980", f"{ILL}MACHINIST'S MATES ABOARD ENTERPRISE, MAY 2012", "in", grade="none"), [{"text": "50 YEARS OF NEUTRONS", "at": "@neutrons", "size": 84}], dim=.6)),
  ("That steel became radioactive", K(P("dvids_img_409687", f"{ILL}A SAILOR SECURES A PIPE VALVE ABOARD ENTERPRISE, 2010", "in", grade="none"), [{"text": "THE STEEL ITSELF", "at": "@steel", "size": 84}, {"text": "BECAME RADIOACTIVE", "at": "@radioactive", "size": 84, "color": "#D9572B"}], dim=.6)),
- ("It cannot simply go", P("dvids_img_725287", f"{ILL}SAILORS IN CATAPULT STEAM ON ENTERPRISE, OCT 2012", "in", grade="none")),
+ ("It cannot simply go", P("cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi", "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018", "in", [0.28, 0.5], grade="none")),
  ("For every other nuclear ship", mapshot("pacific_nw",
      [{"t": 0, "lon": -122.4, "lat": 44.9, "alt": 330, "look": [-121.9, 46.9], "fov": 40}, {"t": 5.0, "lon": -121.2, "lat": 45.0, "alt": 260, "look": [-120.8, 46.5], "fov": 37}],
      [banner("THE NAVY'S METHOD", "PUGET SOUND → COLUMBIA RIVER → HANFORD"), pin("PUGET SOUND NAVAL SHIPYARD", True), pin("HANFORD"), pin("COLUMBIA RIVER")],

@@ -397,25 +397,146 @@
    "start": "t89.11",
    "sfx": false,
    "clip": {
-    "file": "l_c08_s24.mp4",
+    "file": "c08_s24.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "CUT UP IN MOBILE",
+      "at": "@Mobile",
+      "size": 100
+     }
+    ],
+    "dim": 0.5
+   }
   },
   {
    "id": "s25",
    "start": "t93.11",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c08_s25.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "WASTE CONTROL SPECIALISTS<small>ANDREWS, TEXAS · NAMED BY THE NAVY, 2025</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MOBILE",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ANDREWS, TEXAS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_south",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -95.5,
+       "lat": 25.4,
+       "alt": 950,
+       "look": [
+        -96.0,
+        31.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.2,
+       "lon": -97.5,
+       "lat": 26.5,
+       "alt": 720,
+       "look": [
+        -98.5,
+        31.4
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0
+      },
+      {
+       "lon": -102.55,
+       "lat": 32.32,
+       "at": "@Andrews"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -88.04,
+         30.69
+        ],
+        [
+         -90.5,
+         30.5
+        ],
+        [
+         -94.0,
+         30.2
+        ],
+        [
+         -97.5,
+         30.6
+        ],
+        [
+         -100.5,
+         31.6
+        ],
+        [
+         -102.55,
+         32.32
+        ]
+       ],
+       "t0": 0.1,
+       "dur": 1.4,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s26",
@@ -715,14 +836,90 @@
    "id": "s44",
    "start": "t168.87",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c08_s44.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE, ALABAMA<small>2026 – 2030</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>EX-ENTERPRISE",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -88.1,
+       "lat": 29.9,
+       "alt": 90,
+       "look": [
+        -88.04,
+        30.66
+       ],
+       "fov": 34
+      },
+      {
+       "t": 4.5,
+       "lon": -88.0,
+       "lat": 30.2,
+       "alt": 55,
+       "look": [
+        -88.04,
+        30.69
+       ],
+       "fov": 32
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "color": 14243627,
+       "radius": 3,
+       "at": 0.3
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s45",
