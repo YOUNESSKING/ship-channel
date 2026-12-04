@@ -26,6 +26,6 @@ SHOTS = [
      [pin("MOBILE"), pin("ANDREWS, TEXAS", True)], [{"lon": MOBILE[0], "lat": MOBILE[1], "at": 0}, {"lon": ANDREWS[0], "lat": ANDREWS[1], "at": "@Texas"}],
      dashed=[{"pts": TEXAS, "t0": 0.1, "dur": 1.1, "color": 0xD9572B, "dash": 14, "gap": 9, "width": 5}])),
  ("So why does it cost", K(F("dvids_vid_141412", 110.5, f"{NAVY_V} · ENTERPRISE FLIGHT OPERATIONS, APRIL 2012"), [{"text": "WHY $1.3 BILLION", "at": "@billion", "size": 92}, {"text": "TO THROW AWAY ONE SHIP?", "at": "@throw", "size": 64}], dim=.5)),
- ("Most people think", [F("dvids_vid_144463", 145.0, f"{NAVY_V} · UNDER ENTERPRISE'S FLIGHT DECK, NORFOLK, MARCH 2012"), F("dvids_vid_144278", 57.5, f"{NAVY_V} · USS ENTERPRISE, MARCH 2012")]),
+ ("Most people think", [F("dvids_vid_144463", 145.0, f"{NAVY_V} · SAILORS MAN THE RAILS ABOARD ENTERPRISE, NORFOLK, MARCH 2012"), F("dvids_vid_144278", 57.5, f"{NAVY_V} · USS ENTERPRISE, MARCH 2012")]),
  ("The answer is in", K(F("nara_86122", 451.0, f"{NAVY_F} · USS ENTERPRISE, 1960s"), [{"text": "8 REACTORS", "at": "@eight", "size": 84}, {"text": "A CANAL", "at": "@canal", "size": 84}, {"text": "A LAWSUIT", "at": "@lawsuit", "size": 84, "color": "#D9572B"}], dim=.55)),
 ]
