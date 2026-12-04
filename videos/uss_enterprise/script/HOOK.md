@@ -1,0 +1,39 @@
+# USS Enterprise (CVN-65): hook (for the owner's morning review)
+
+Owner waiver (2026-12-04): this one video was built without waiting for hook approval. The hook below is what was voiced.
+Full script: `NARRATION_v1.txt` (2,2xx words, 8 chapters). Facts: `../research/FACT_SHEET.md` + `FACTCHECK_A/B/C`.
+
+**Working title:** Why It Cost $1.3 Billion to Throw Away the USS Enterprise
+
+## Hook (0:00 to ~0:50)
+> Right now, on the Mobile River in Alabama, the most famous aircraft carrier ever built is being taken apart. And getting rid
+> of her will cost the Navy about one point three billion dollars.
+>
+> That is three times the price on her nineteen sixty-one invoice. She has eight nuclear reactors. Every American carrier
+> built after her has two. She sat at a pier in Virginia for almost fourteen years, because nobody knew how to scrap her. The
+> Navy's own plan would have taken fifteen years or more. Her own builder was shut out of the job, and went to court. And the
+> radioactive steel from her heart will not be buried where the Navy buries every other reactor. It is going to Texas.
+>
+> So why does it cost one point three billion dollars to throw away one ship? Most people think it is the steel. It isn't.
+> The answer is in eight reactors, a canal she was too big to pass, and a lawsuit.
+
+## Gate check (research/SCRIPT_HOOK_STUDY.md §8)
+| rule | how |
+|---|---|
+| 1 topic today | towed to Mobile 2-13 Nov 2026, dismantling to ~2030 |
+| 2 line 1 | present-tense scene ("Right now, on the Mobile River...") + the paradox number |
+| 3 five shocks in 45 s | $1.3B · 3x the 1961 invoice · 8 reactors vs 2 · 14 years at a pier / "15 years or more" · builder shut out, court · radioactive steel to Texas |
+| 4 title as question by 0:45 + roadmap | "So why does it cost $1.3 billion to throw away one ship?" + "Most people think it is the steel. It isn't." + roadmap: eight reactors, a canal (strange), a lawsuit |
+| 5 set-ups (4+) | the number 8 (hook, c02 "Remember that number") -> c06 Hanford one-reactor method; Long Beach (c03 Sea Orbit, "keep the Long Beach in mind") -> c08 still waiting; the builder Newport News (c02) -> c07 shut out, sues; the 1961 invoice (hook) -> c08 inflation twist; the name passed to CVN-80 (c05) -> c08 her steel in the new ship; Texas (hook) -> c08 Andrews, Texas |
+| 6 twists ~1/min | It isn't the steel · next carrier went back to oil · fire: a starting cart, saved by Forrestal's lesson · Saigon myth (no refugees on her) · 9/11 turn-back · false happy ending (2012) · no museum · Hanford can't take her · too big for the canal · estimate doubled, start 2034 · never done before · her builder shut out, lawsuit cuts $118M · SS United States left 4 days earlier · inflation twist (real cost < 1/3) · Nimitz + 9 more · Long Beach still waiting |
+| 7 no résumé block | build facts only where they set up the 8 reactors / the cost |
+| 8 blocker in first 2 min | the reactors and the Navy's one-reactor burial method (named in the hook: "where the Navy buries every other reactor") |
+| 9 answer at 70-90 % | "So here is the bill" at ~73 %; "Why did it cost so much? Because... because..." recap at ~80 % |
+| 10 ending <= 45 s | closing question (museum piece vs steel in CVN-80), last line repeats the hook image (Mobile River, being taken apart) |
+| 11 voice | "you", 3x "Think about that", plain words |
+| 12 facts | every line on the fact sheet; the build-vs-disposal claim is stated nominally AND with the inflation correction (FACT_SHEET correction 2) |
+
+## Honesty notes
+- "$1.3 billion" = $902M inactivation + $418.5M dismantling (USNI line items); with $111M storage it is ~$1.43B: both said in c08.
+- "Three times the price on her 1961 invoice" is nominal; c08 says plainly that in today's money (~$5B, BLS CPI-U) the disposal is less than a third.
+- "Her own builder was shut out": HII's recycling arm missed the April 2025 deadline after problems with the Navy's bidding website (single secondary source, MED), sued, won a re-bid, lost again.
