@@ -36,6 +36,16 @@ follows the style I approved, I want a full video in the morning."
    make_render_plan, mix_full, voice) and the round-25 test chain of `videos/uss_samuel_b_roberts/test90/build/`
    (make_test90 pre-render swap, sfx_test with designed cues, mix_test with `--music-trim -0.5 --music-ratio 3` and the planned
    music silences). Copy into `videos/uss_enterprise/` and patch paths. Renders run detached and resumable.
+6a. **New sounds (owner's two sources + listening):** the Enterprise needs sounds the kit lacks (jet launch / catapult,
+   carrier deck, tug horn, harbour, cutting torch / scrapyard, reactor hum). Find them in the owner's two sources:
+   - **Openverse API** (no key): `curl -s "https://api.openverse.org/v1/audio/?q=<words>&license_type=commercial,modification&page_size=20"`.
+     Use curl, not Python urllib (the proxy certificate breaks urllib). It rate-limits: wait 8-15 s between searches and
+     retry empty results. Keep only CC0 / CC BY / CC BY-SA; download the Freesound preview mp3, convert to 48 kHz wav.
+   - **real-sound skill** (`.claude/skills/real-sound`): its workflow for sourcing, licence checks and the cue list.
+   - **Listen before using:** `earshot rank "<what it should sound like>" cand*.wav` to pick, `earshot find <file> "<desc>"`
+     for the best trim, `earshot critique <master.mp4>` on the mix. Never choose a sound you have not had earshot hear.
+   - Put chosen files in `assets/sfx/openverse/<name>.wav`, add a row (page, creator, licence) to `assets/sfx/OPENVERSE_SFX.md`,
+     credit CC BY ones in the video description, and use them with `"file": "ov:<name>"` in the cue sheet.
 6. **Sound:** design cues per moment, exactly as STYLE_LOCK_V6 "Sound" (no sound on every cut, no drone, no waves, no
    recording > 3 times, the music bed under the whole film with 2-3 planned silences).
 7. **QA:** `python3 tools/qa/check_video.py videos/uss_enterprise/<build dir> --listen` must show 0 fails. Then 2 critic
