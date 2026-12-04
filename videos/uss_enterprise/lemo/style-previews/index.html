@@ -14,7 +14,8 @@ const P = Object.assign({ id: 'A' }, JSON.parse(new URLSearchParams(location.sea
 window.DUR = 0.5;
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM'); await document.fonts.load('italic 40px SI');
 const img = (src) => new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src; });
-const IM = { barge: await img('barge.jpg'), trench: await img('trench.jpg'), yard: await img('yard.jpg'), mobile: await img('mobile.jpg') };
+const IM = { barge: await img('barge.jpg'), trench: await img('trench.jpg'), yard: await img('yard.jpg'), mobile: await img('mobile.jpg'), world: await img('world.jpg'), pier: await img('pier.jpg') };
+import { plan, REACTORS, DECK } from './cvn65.js';
 function T(s, x, y, font, col, align = 'left') { g.save(); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y); g.restore(); }
 function cover(im, x, y, w, h, filter = 'none') { if (!im) return; const s = Math.max(w / im.width, h / im.height); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = filter;
   g.drawImage(im, x + (w - im.width * s) / 2, y + (h - im.height * s) / 2, im.width * s, im.height * s); g.restore(); }
@@ -104,7 +105,64 @@ function P10() {
   T('TRENCH 94, HANFORD', 120, 130, '700 44px IB', C.ink); T('SCHEMATIC · PEN DRAWING · NOT TO EXACT SCALE', 120, 176, '30px JM', '#5a6a78');
   g.save(); g.fillStyle = C.red; g.translate(1680, 440); g.rotate(-0.5); g.fillRect(-14, -160, 28, 150); g.beginPath(); g.moveTo(-14, -10); g.lineTo(14, -10); g.lineTo(0, 30); g.fill(); g.restore();
 }
-const F = { A, B, C: Cm, '1': V1, '2': S2, '5': H5, '6': D6, '10': P10 };
+
+// bars -> editorial dataviz on paper (estimates, serif annotations)
+function DV() {
+  g.fillStyle = C.paper; g.fillRect(0, 0, W, H); T('The estimate', 120, 150, '700 72px IB', C.ink); T("PUGET SOUND SHIPYARD PLAN · NAVY ESTIMATES (GAO)", 120, 200, '30px JM', '#5a6a78');
+  const x0 = 260, y0 = 900; g.strokeStyle = '#9aa7b2'; g.lineWidth = 1.5; for (let v = 0; v <= 2000; v += 500) { const y = y0 - v * 0.3; g.beginPath(); g.moveTo(x0, y); g.lineTo(1700, y); g.stroke(); T(v ? `$${v / 1000}B` : '$0', x0 - 20, y + 10, '28px JM', '#5a6a78', 'right'); }
+  const bar = (x, lo, hi, col, lab, yr) => { g.fillStyle = col; g.globalAlpha = 0.25; g.fillRect(x, y0 - hi * 0.3, 260, (hi - lo) * 0.3); g.globalAlpha = 1; g.fillRect(x, y0 - lo * 0.3 - 6, 260, 6); g.fillRect(x, y0 - hi * 0.3, 260, 6);
+    T(lab, x + 130, y0 - hi * 0.3 - 24, '700 50px IB', col, 'center'); T(yr, x + 130, y0 + 50, '700 40px IB', C.ink, 'center'); };
+  bar(460, 500, 750, '#3d5a73', '$500–750M', '2011'); bar(1060, 1250, 1850, C.red, '$1.25–1.85B', '2013');
+  T('more than doubled', 820, 470, 'italic 46px SI', C.red); g.strokeStyle = C.red; g.lineWidth = 3; g.beginPath(); g.moveTo(760, 640); g.quadraticCurveTo(900, 540, 1040, 480); g.stroke();
+}
+// reactor plan -> X-ray of the hull
+function XR() {
+  g.fillStyle = '#04080e'; g.fillRect(0, 0, W, H); const S = 1500 / 1123, X0 = 210, Y0 = 560;
+  const hull = (sx, sy, dx) => { g.beginPath(); DECK.forEach(([x, y], i) => { const px = X0 + dx + x * S * sx, py = Y0 + y * S * sy; i ? g.lineTo(px, py) : g.moveTo(px, py); }); };
+  g.save(); g.filter = 'blur(6px)'; g.globalAlpha = 0.5; g.fillStyle = '#9FDCF0'; hull(1, 1, 0); g.fill(); g.restore();
+  g.save(); g.globalAlpha = 0.85; g.fillStyle = '#04080e'; hull(0.995, 0.92, 4); g.fill(); g.restore();
+  for (let i = 0; i < 18; i++) { const x = X0 + (80 + i * 58) * S; g.strokeStyle = 'rgba(159,220,240,0.18)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, Y0 - 110 * S); g.lineTo(x, Y0 + 110 * S); g.stroke(); }
+  REACTORS.forEach(([x, y]) => { const cx = X0 + x * S, cy = Y0 + y * S; const r = g.createRadialGradient(cx, cy, 2, cx, cy, 40); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(0.4, 'rgba(217,87,43,0.9)'); r.addColorStop(1, 'rgba(217,87,43,0)'); g.fillStyle = r; g.fillRect(cx - 42, cy - 42, 84, 84); });
+  for (let y = 0; y < H; y += 4) { g.fillStyle = 'rgba(0,0,0,0.18)'; g.fillRect(0, y, W, 1); }
+  T('USS ENTERPRISE (CVN-65) · X-RAY VIEW', 120, 130, '700 44px IB', C.ice); T('SCHEMATIC · REACTOR POSITIONS APPROX.', 120, 176, '30px JM', C.steel); T('8', 1380, 960, '700 170px IB', C.red); T('REACTORS', 1500, 955, '700 64px IB', C.ice);
+}
+// evidence board -> halftone dossier (case-file page)
+function HD() {
+  g.fillStyle = '#e9e5da'; g.fillRect(0, 0, W, H); g.save(); g.fillStyle = 'rgba(11,26,44,0.08)'; for (let y = 0; y < H; y += 12) for (let x = (y / 12) % 2 ? 6 : 0; x < W; x += 12) { g.beginPath(); g.arc(x, y, 2.2, 0, 7); g.fill(); } g.restore();
+  g.fillStyle = C.paper; g.fillRect(260, 140, 1400, 800); g.strokeStyle = C.ink; g.lineWidth = 2; g.strokeRect(260, 140, 1400, 800);
+  T('CASE FILE · USS ENTERPRISE (CVN-65)', 300, 200, '30px JM', '#5a6a78'); T('EXHIBIT C', 1620, 200, '700 34px IB', C.red, 'right'); g.fillStyle = C.ink; g.fillRect(300, 220, 1320, 3);
+  T('MOBILE AREA CHAMBER OF COMMERCE · NOV 2024', 300, 300, '700 44px IB', C.ink);
+  T('“incompatible with our vision', 340, 460, 'italic 72px SI', C.ink); T('for a dynamic and sustainable', 340, 560, 'italic 72px SI', C.ink); T('downtown.”', 340, 660, 'italic 72px SI', C.ink);
+  g.save(); g.translate(1350, 800); g.rotate(-0.12); g.strokeStyle = C.red; g.lineWidth = 6; g.strokeRect(-200, -60, 400, 100); T('AGAINST', 0, 18, '700 72px IB', C.red, 'center'); g.restore();
+  T('SOURCE: YELLOWHAMMER NEWS, 11 NOV 2024', 300, 900, '26px JM', '#5a6a78');
+}
+// flat world map -> satellite briefing (HUD over the imagery)
+function SB() {
+  cover(IM.world, 0, 0, W, H, 'saturate(.7) brightness(.7)'); g.fillStyle = 'rgba(11,26,44,0.35)'; g.fillRect(0, 0, W, H);
+  const pj = ([lo, la]) => [(lo + 180) / 360 * W, (90 - la) / 180 * H];
+  const R = [[-76, 37], [-40, 30], [-10, 36], [-17, 15], [5, -30], [20, -38], [45, -30], [75, -10], [110, -30], [150, -40], [175, -42], [-150, -55], [-75, -58], [-40, -35], [-30, 0], [-60, 25], [-76, 37]];
+  g.save(); g.strokeStyle = C.red; g.lineWidth = 5; g.setLineDash([16, 10]); g.beginPath(); R.forEach((q, i) => { const [x, y] = pj(q); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.stroke(); g.restore();
+  g.strokeStyle = 'rgba(207,232,242,0.7)'; g.lineWidth = 2; for (let x = 0; x < W; x += 160) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 14); g.stroke(); T(`${Math.round(x / W * 360 - 180)}°`, x + 4, 34, '20px JM', C.ice); }
+  g.fillStyle = 'rgba(11,26,44,0.85)'; g.fillRect(60, 60, 700, 150); g.fillStyle = C.red; g.fillRect(60, 60, 8, 150); T('OPERATION SEA ORBIT · 1964', 90, 120, '700 50px IB', C.ice); T('TASK FORCE ONE · 65 DAYS · NO REFUELLING', 90, 170, '30px JM', C.steel);
+  T('30,216 NM', 1800, 950, '700 110px IB', C.ice, 'right'); T('ROUTE SCHEMATIC', 1800, 850, '26px JM', C.steel, 'right');
+}
+// cutting -> flat pictogram motion
+function PG() {
+  g.fillStyle = '#12304A'; g.fillRect(0, 0, W, H); const r = (x, y, w, h, c) => { g.fillStyle = c; g.beginPath(); g.roundRect(x, y, w, h, 18); g.fill(); };
+  r(160, 520, 520, 160, '#9FDCF0'); r(1240, 520, 520, 160, '#9FDCF0'); r(760, 480, 400, 240, C.red); g.fillStyle = '#12304A'; [[860, 600], [960, 600], [1060, 600]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 34, 0, 7); g.fill(); });
+  g.strokeStyle = C.paper; g.lineWidth = 8; g.setLineDash([22, 16]); [[720, 430, 720, 770], [1200, 430, 1200, 770]].forEach(([a, b, c, d]) => { g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); }); g.setLineDash([]);
+  T('ONE COMPARTMENT, ONE PIECE', 960, 900, '700 72px IB', C.paper, 'center'); T("THE NAVY'S STANDARD METHOD", 120, 130, '700 44px IB', C.ice); T('ANIMATION · PICTOGRAM', 120, 176, '30px JM', C.steel);
+}
+// timeline -> telestrator over the real photo
+function TS() {
+  cover(IM.pier, 0, 0, W, H, 'saturate(.6) brightness(.75)'); g.fillStyle = 'rgba(11,26,44,0.25)'; g.fillRect(0, 0, W, H);
+  g.strokeStyle = C.red; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.ellipse(640, 560, 520, 210, -0.05, 0, 7); g.stroke();
+  g.beginPath(); g.moveTo(1100, 420); g.quadraticCurveTo(1200, 330, 1300, 300); g.stroke();
+  T('14 YEARS', 1310, 260, '700 120px IB', C.paper); T('AT A PIER, 2012 → 2026', 1316, 320, '700 44px IB', C.paper);
+  g.fillStyle = 'rgba(11,26,44,0.8)'; g.fillRect(40, 900, 960, 44); T('THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018', 56, 932, '26px JM', C.ice);
+}
+
+const F = { DV, XR, HD, SB, PG, TS, A, B, C: Cm, '1': V1, '2': S2, '5': H5, '6': D6, '10': P10 };
 window.render = () => { (F[P.id] || A)(); };
 window.TEXTS = () => []; window.EV = [];
 window.render(0); window.READY = true;
