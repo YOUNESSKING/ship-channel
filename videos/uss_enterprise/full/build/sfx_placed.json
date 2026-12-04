@@ -1437,17 +1437,6 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 515.807,
-   "end": 520.447,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c07:s10",
-   "end_shot": "c07:s10",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
    "start": 529.877,
    "end": 533.247,
    "level_db": -29,
@@ -1460,11 +1449,11 @@
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
    "start": 682.914,
-   "end": 695.154,
+   "end": 684.754,
    "level_db": -29,
    "fade": 0.25,
    "shot": "c08:s09",
-   "end_shot": "c08:s11",
+   "end_shot": "c08:s09",
    "note": "projector loop under archive film"
   },
   {
@@ -1487,28 +1476,6 @@
    "fade": 0.25,
    "shot": "c08:s17",
    "end_shot": "c08:s17",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
-   "start": 720.124,
-   "end": 725.204,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c08:s19",
-   "end_shot": "c08:s19",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
-   "start": 728.194,
-   "end": 732.134,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c08:s21",
-   "end_shot": "c08:s21",
    "note": "projector loop under archive film"
   },
   {
@@ -2585,11 +2552,11 @@
   [
    "c08:s21",
    728.194,
-   732.134
+   733.034
   ],
   [
    "c08:s22",
-   732.134,
+   733.034,
    735.984
   ],
   [

@@ -2,5 +2,6 @@ safe_area.js adjusted:
   size 25->25.4: NAVY SPOKESMAN MIKE MAUS, 2012
   size 25->25.4: REACTOR COMPARTMENTS SHIPPED (
   wrap: REACTOR COMPARTMENTS SHIPPED (
-  lift 39px: REACTOR COMPARTMENTS SHIPPED (
+  lift 26px: REACTOR COMPARTMENTS SHIPPED (
+  lift 12px: REACTOR COMPARTMENTS SHIPPED (
 PASS: no text breaks the size / safe-area / font rules (103.8 s checked every 0.5 s)
