@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Into the Wind</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 14 Jan 1969, overhead SCHEMATIC: Capt. Kent Lee turns the ship so the wind carries smoke and flames aft, off the deck (NHHC).
+import { sheet, params, seg, eo, clamp } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
+const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function txt(id, s, x, y, font, col, a = 1, align = 'left') { if (a <= 0 || !s) return 0; g.save(); g.globalAlpha = Math.min(1, a); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y);
+  const w = g.measureText(s).width, h = parseInt(font.match(/(\d+)px/)[1]); const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; g.restore(); push(id, s, x0, y - h, x0 + w, y + 8); return w; }
+function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
+  const P = close ? pts.concat([pts[0]]) : pts; g.save(); g.strokeStyle = col; g.lineWidth = lw; g.lineJoin = 'round'; g.lineCap = 'round'; g.shadowColor = col; g.shadowBlur = blur;
+  let tot = 0; const L = []; for (let i = 0; i < P.length - 1; i++) { const a = P[i], b = P[i + 1]; const d = Math.hypot(b[0] - a[0], b[1] - a[1]); L.push([a, b, d]); tot += d; }
+  let left = tot * k; g.beginPath(); g.moveTo(...L[0][0]);
+  for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
+  g.stroke(); g.restore(); }
+function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
+// Params: turn0, turn1 (when the ship swings), title, kicker.
+import { plan } from './cvn65.js';
+const P = params({ dur: 5, turn0: 0.4, turn1: 3.0, title: 'CAPT. KENT LEE TURNS THE SHIP', kicker: 'ANIMATION · SCHEMATIC · 14 JAN 1969 · WIND FROM AHEAD' });
+window.DUR = P.dur;
+const S = 0.95, LEN = 1123;
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  const ang = lerp(-0.62, 0, eo(seg(t, P.turn0, P.turn1)));           // heading: from 35 deg off the wind to straight into it
+  // wind streaks, right to left (from ahead once she has turned)
+  for (let i = 0; i < 26; i++) { const y = 240 + (i * 131) % 760, f = ((t * 0.55 + i * 0.173) % 1), x = 1900 - f * 2100; g.save(); g.globalAlpha = 0.45 * Math.sin(f * Math.PI);
+    g.strokeStyle = C.steel; g.lineWidth = 2; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 120, y); g.stroke(); g.restore(); }
+  g.save(); g.translate(1000, 600); g.rotate(ang); g.translate(-LEN * S / 2, 0);
+  plan(g, 0, 0, S, { k: eo(seg(t, 0, 0.6)) });
+  // fire on the after part of the flight deck; flames and smoke trail downwind (to screen-left in world space)
+  for (let i = 0; i < 40; i++) { const f = ((t * 0.9 + i * 0.071) % 1), bx = 140 + (i * 53) % 260, by = -60 + (i * 37) % 120; const wx = -f * 380 * (0.4 + 0.6 * (1 - Math.abs(ang) / 0.62));
+    const wy = f * 260 * (Math.abs(ang) / 0.62);                    // before the turn the smoke blows across the deck
+    g.save(); g.globalAlpha = (1 - f) * 0.8; g.fillStyle = f < 0.35 ? C.red : 'rgba(127,166,186,0.6)'; g.shadowColor = C.red; g.shadowBlur = f < 0.35 ? 16 : 0;
+    g.beginPath(); g.arc((bx + wx) * S, (by + wy) * S, 8 + f * 26, 0, 7); g.fill(); g.restore(); }
+  g.restore();
+  heads(t, P.title, P.kicker);
+  // wind arrow
+  g.save(); g.strokeStyle = C.ice; g.fillStyle = C.ice; g.lineWidth = 6; g.beginPath(); g.moveTo(1800, 940); g.lineTo(1560, 940); g.stroke(); g.beginPath(); g.moveTo(1540, 940); g.lineTo(1580, 915); g.lineTo(1580, 965); g.fill(); g.restore();
+  txt('w', 'WIND', 1800, 900, '700 54px IB', C.ice, 1, 'right');
+  const la = seg(t, P.turn1 - 0.2, P.turn1 + 0.2); txt('f', 'FLAMES BLOWN AFT, OFF THE DECK', 120, 950, '700 54px IB', C.red, la);
+};
+window.EV = [{ t: P.turn0, type: 'turn' }];
+
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.render(0); window.READY = true;
+</script></body></html>

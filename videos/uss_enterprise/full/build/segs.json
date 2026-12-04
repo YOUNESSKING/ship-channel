@@ -22,15 +22,6 @@
   "dur": 5.75
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_144258.mp4",
-  "ss": 132.5,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · ENTERPRISE AND HER ESCORTS, 2012",
-  "grade": "none",
-  "file": "c01_s06.mp4",
-  "dur": 3.03
- },
- {
   "kind": "photo",
   "src": "dvids_img_1011936.jpg",
   "label": "THE RETIRED ENTERPRISE LEAVES NORFOLK FOR NEWPORT NEWS, 20 JUN 2013",
@@ -198,29 +189,11 @@
  },
  {
   "kind": "film",
-  "src": "nara_85867.mp4",
-  "ss": 361.0,
-  "label": "U.S. NAVY FILM · ENGINEERING WATCH ABOARD ENTERPRISE, 1960s",
-  "grade": "ship",
-  "file": "c02_s11.mp4",
-  "dur": 2.55
- },
- {
-  "kind": "film",
-  "src": "nara_86437.mp4",
-  "ss": 371.0,
-  "label": "U.S. NAVY FILM · ENTERPRISE'S ISLAND, 1968",
-  "grade": "ship",
-  "file": "c02_s12.mp4",
-  "dur": 2.41
- },
- {
-  "kind": "film",
   "src": "nara_86437.mp4",
   "ss": 201.0,
   "label": "U.S. NAVY FILM · ENTERPRISE'S ISLAND, GULF OF TONKIN, 1968",
   "grade": "ship",
-  "file": "c02_s13.mp4",
+  "file": "c02_s12.mp4",
   "dur": 1.95
  },
  {
@@ -229,7 +202,7 @@
   "ss": 471.0,
   "label": "U.S. NAVY FILM · ENTERPRISE WITH HER ORIGINAL 'BEEHIVE' ISLAND, 1960s",
   "grade": "ship",
-  "file": "c02_s14.mp4",
+  "file": "c02_s13.mp4",
   "dur": 3.99
  },
  {
@@ -238,7 +211,7 @@
   "label": "ENTERPRISE ON BUILDER'S TRIALS, AUTUMN 1961",
   "move": "in",
   "grade": "ship",
-  "file": "c02_s15.mp4",
+  "file": "c02_s14.mp4",
   "dur": 5.35
  },
  {
@@ -247,7 +220,7 @@
   "ss": 366.0,
   "label": "U.S. NAVY FILM · USS ENTERPRISE, SEA OF JAPAN, JAN 1968",
   "grade": "ship",
-  "file": "c02_s16.mp4",
+  "file": "c02_s15.mp4",
   "dur": 2.9
  },
  {
@@ -256,7 +229,7 @@
   "ss": 22.3,
   "label": "U.S. NAVY FILM · ENTERPRISE LEAVES THE PIER, 1960s",
   "grade": "ship",
-  "file": "c02_s17.mp4",
+  "file": "c02_s16.mp4",
   "dur": 4.11
  },
  {
@@ -265,7 +238,7 @@
   "ss": 261.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · USS ENTERPRISE, FEB 1968",
   "grade": "ship",
-  "file": "c02_s18.mp4",
+  "file": "c02_s17.mp4",
   "dur": 3.37
  },
  {
@@ -274,7 +247,7 @@
   "ss": 1631.0,
   "label": "U.S. NAVY FILM · USS ENTERPRISE, 1969",
   "grade": "ship",
-  "file": "c02_s19.mp4",
+  "file": "c02_s18.mp4",
   "dur": 2.55
  },
  {
@@ -283,7 +256,7 @@
   "ss": 596.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · ENTERPRISE AT SEA, 1967",
   "grade": "ship",
-  "file": "c02_s20.mp4",
+  "file": "c02_s19.mp4",
   "dur": 4.31
  },
  {
@@ -430,24 +403,6 @@
   "dur": 4.43
  },
  {
-  "kind": "film",
-  "src": "nara_85148.mp4",
-  "ss": 551.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · F-4 PHANTOMS FROM ENTERPRISE, 1966",
-  "grade": "ship",
-  "file": "c04_s05.mp4",
-  "dur": 3.53
- },
- {
-  "kind": "film",
-  "src": "nara_86077.mp4",
-  "ss": 246.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TRACTOR AND AN A-4 ON ENTERPRISE'S DECK, 1968",
-  "grade": "ship",
-  "file": "c04_s06.mp4",
-  "dur": 3.3
- },
- {
   "kind": "photo",
   "src": "cm_USS_Enterprise_CVAN_65_fire_1969_explosions3.jpg",
   "label": "AN EXPLOSION ON ENTERPRISE'S FLIGHT DECK, 14 JAN 1969 (U.S. NAVY)",
@@ -512,15 +467,6 @@
   "grade": "ship",
   "file": "c04_s12.mp4",
   "dur": 3.62
- },
- {
-  "kind": "film",
-  "src": "nara_86865.mp4",
-  "ss": 50.5,
-  "label": "U.S. NAVY FILM · THE FIRE ON USS ENTERPRISE, 14 JAN 1969",
-  "grade": "ship",
-  "file": "c04_s13.mp4",
-  "dur": 5.83
  },
  {
   "kind": "film",
@@ -723,24 +669,6 @@
   "grade": "ship",
   "file": "c05_s07.mp4",
   "dur": 5.0
- },
- {
-  "kind": "film",
-  "src": "nara_87572.mp4",
-  "ss": 86.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A LAUNCH FROM ENTERPRISE, 1970",
-  "grade": "ship",
-  "file": "c05_s08.mp4",
-  "dur": 5.33
- },
- {
-  "kind": "film",
-  "src": "nara_87571.mp4",
-  "ss": 301.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · HELICOPTER AND JETS ON ENTERPRISE, 1970",
-  "grade": "ship",
-  "file": "c05_s09.mp4",
-  "dur": 2.7
  },
  {
   "kind": "film",
@@ -959,33 +887,6 @@
   "dur": 3.87
  },
  {
-  "kind": "photo",
-  "src": "dvids_img_1011931.jpg",
-  "label": "SAILORS AND CIVILIANS PREPARE ENTERPRISE FOR THE MOVE, 20 JUN 2013",
-  "move": "out",
-  "grade": "none",
-  "file": "c06_s11.mp4",
-  "dur": 4.17
- },
- {
-  "kind": "photo",
-  "src": "dvids_img_1011932.jpg",
-  "label": "ENTERPRISE IS PREPARED FOR THE MOVE TO NEWPORT NEWS, 20 JUN 2013",
-  "move": "in",
-  "grade": "none",
-  "file": "c06_s12.mp4",
-  "dur": 3.54
- },
- {
-  "kind": "photo",
-  "src": "dvids_img_1011933.jpg",
-  "label": "ENTERPRISE LEAVES NORFOLK FOR NEWPORT NEWS, 20 JUN 2013",
-  "move": "in",
-  "grade": "none",
-  "file": "c06_s13.mp4",
-  "dur": 4.71
- },
- {
   "kind": "film",
   "src": "ia_gov_dod_dimoc_25027.mpeg",
   "ss": 461.0,
@@ -993,24 +894,6 @@
   "grade": "ship",
   "file": "c06_s14.mp4",
   "dur": 2.05
- },
- {
-  "kind": "photo",
-  "src": "dvids_img_593980.jpg",
-  "label": "ILLUSTRATIVE · MACHINIST'S MATES ABOARD ENTERPRISE, MAY 2012",
-  "move": "in",
-  "grade": "none",
-  "file": "c06_s15.mp4",
-  "dur": 5.2
- },
- {
-  "kind": "photo",
-  "src": "dvids_img_409687.jpg",
-  "label": "ILLUSTRATIVE · A SAILOR SECURES A PIPE VALVE ABOARD ENTERPRISE, 2010",
-  "move": "in",
-  "grade": "none",
-  "file": "c06_s16.mp4",
-  "dur": 3.25
  },
  {
   "kind": "photo",
@@ -1091,24 +974,6 @@
   "grade": "ship",
   "file": "c06_s30.mp4",
   "dur": 2.31
- },
- {
-  "kind": "film",
-  "src": "nara_85867.mp4",
-  "ss": 621.0,
-  "label": "U.S. NAVY FILM · ENGINEERING GAUGES ABOARD ENTERPRISE, 1960s",
-  "grade": "ship",
-  "file": "c06_s33.mp4",
-  "dur": 4.45
- },
- {
-  "kind": "film",
-  "src": "nara_86437.mp4",
-  "ss": 531.0,
-  "label": "U.S. NAVY FILM · ENTERPRISE'S ISLAND, 1968",
-  "grade": "ship",
-  "file": "c06_s34.mp4",
-  "dur": 2.88
  },
  {
   "kind": "photo",
@@ -1211,120 +1076,12 @@
  },
  {
   "kind": "photo",
-  "src": "nara_6392351.jpg",
-  "label": "ILLUSTRATIVE · USS ENTERPRISE, 1983",
-  "move": "in",
-  "grade": "ship",
-  "file": "c07_s18.mp4",
-  "dur": 2.97
- },
- {
-  "kind": "photo",
-  "src": "nara_6392366.jpg",
-  "label": "ILLUSTRATIVE · USS ENTERPRISE, PEARL HARBOR, 1984",
-  "move": "in",
-  "grade": "ship",
-  "file": "c07_s19.mp4",
-  "dur": 4.53
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144463.mp4",
-  "ss": 157.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · ENTERPRISE AND A TUG, 2012",
-  "grade": "none",
-  "file": "c07_s20.mp4",
-  "dur": 4.8
- },
- {
-  "kind": "photo",
   "src": "nara_24740497.jpg",
   "label": "ENTERPRISE UNDER CONSTRUCTION AT NEWPORT NEWS SHIPBUILDING, c. 1959",
   "move": "in",
   "grade": "ship",
   "file": "c07_s22.mp4",
   "dur": 3.6
- },
- {
-  "kind": "film",
-  "src": "nara_85867.mp4",
-  "ss": 21.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SAILOR AT A TYPEWRITER ABOARD ENTERPRISE, 1960s",
-  "grade": "ship",
-  "file": "c07_s23.mp4",
-  "dur": 3.93
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_141429.mp4",
-  "ss": 148.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · ENTERPRISE IN THE SUEZ CANAL, 2012",
-  "grade": "none",
-  "file": "c07_s25.mp4",
-  "dur": 2.7
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_141429.mp4",
-  "ss": 218.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · ENTERPRISE IN THE SUEZ CANAL, 2012",
-  "grade": "none",
-  "file": "c07_s26.mp4",
-  "dur": 5.71
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_508338.mp4",
-  "ss": 2991.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · DECOMMISSIONING IN HER HANGAR BAY, NEWPORT NEWS, 3 FEB 2017",
-  "grade": "none",
-  "file": "c07_s28.mp4",
-  "dur": 5.19
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_508338.mp4",
-  "ss": 3362.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · DECOMMISSIONING IN HER HANGAR BAY, NEWPORT NEWS, 3 FEB 2017",
-  "grade": "none",
-  "file": "c07_s29.mp4",
-  "dur": 2.96
- },
- {
-  "kind": "film",
-  "src": "nara_85867.mp4",
-  "ss": 151.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SAILOR TYPES A REPORT ABOARD ENTERPRISE, 1960s",
-  "grade": "ship",
-  "file": "c07_s30.mp4",
-  "dur": 4.57
- },
- {
-  "kind": "film",
-  "src": "nara_85867.mp4",
-  "ss": 290.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · ENGINEERING WATCH ABOARD ENTERPRISE, 1960s",
-  "grade": "ship",
-  "file": "c07_s31.mp4",
-  "dur": 3.98
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144270.mp4",
-  "ss": 6.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · ENTERPRISE IN A HEAVY SEA, 2012",
-  "grade": "none",
-  "file": "c07_s32.mp4",
-  "dur": 4.5
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_141429.mp4",
-  "ss": 92.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · ENTERPRISE IN THE SUEZ CANAL, 2012",
-  "grade": "none",
-  "file": "c07_s34.mp4",
-  "dur": 4.53
  },
  {
   "kind": "photo",
@@ -1410,42 +1167,6 @@
   "grade": "none",
   "file": "c08_s01.mp4",
   "dur": 4.51
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_141412.mp4",
-  "ss": 7.5,
-  "label": "U.S. NAVY VIDEO · ENTERPRISE FLIGHT OPERATIONS, APRIL 2012",
-  "grade": "none",
-  "file": "c08_s02.mp4",
-  "dur": 4.98
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_141412.mp4",
-  "ss": 57.0,
-  "label": "U.S. NAVY VIDEO · ENTERPRISE FLIGHT OPERATIONS, APRIL 2012",
-  "grade": "none",
-  "file": "c08_s03.mp4",
-  "dur": 4.07
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144289.mp4",
-  "ss": 161.0,
-  "label": "U.S. NAVY VIDEO · ENTERPRISE FLIGHT OPERATIONS, MARCH 2012",
-  "grade": "none",
-  "file": "c08_s04.mp4",
-  "dur": 3.48
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144289.mp4",
-  "ss": 241.0,
-  "label": "U.S. NAVY VIDEO · ENTERPRISE FLIGHT OPERATIONS, MARCH 2012",
-  "grade": "none",
-  "file": "c08_s05.mp4",
-  "dur": 4.6
  },
  {
   "kind": "photo",
@@ -1594,33 +1315,6 @@
   "grade": "ship",
   "file": "c08_s27.mp4",
   "dur": 2.91
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144258.mp4",
-  "ss": 133.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · A CARRIER STRIKE GROUP (ENTERPRISE), 2012",
-  "grade": "none",
-  "file": "c08_s28.mp4",
-  "dur": 5.99
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144258.mp4",
-  "ss": 61.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · A CARRIER STRIKE GROUP (ENTERPRISE), 2012",
-  "grade": "none",
-  "file": "c08_s29.mp4",
-  "dur": 2.56
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144258.mp4",
-  "ss": 118.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · A CARRIER STRIKE GROUP (ENTERPRISE), 2012",
-  "grade": "none",
-  "file": "c08_s30.mp4",
-  "dur": 5.79
  },
  {
   "kind": "film",

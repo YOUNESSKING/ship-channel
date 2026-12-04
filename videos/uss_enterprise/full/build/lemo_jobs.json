@@ -38,6 +38,21 @@
   }
  },
  {
+  "file": "l_c01_s06.mp4",
+  "scene": "ent-side",
+  "p": {
+   "mode": "compare",
+   "hl": "nimitz",
+   "lit": -1,
+   "step": 0,
+   "big": -1,
+   "two": 2.02,
+   "title": "EVERY NUCLEAR CARRIER SINCE",
+   "kicker": "SCHEMATIC · SIDE VIEWS · REACTOR POSITIONS APPROX.",
+   "dur": 3.03
+  }
+ },
+ {
   "file": "l_c01_s09.mp4",
   "scene": "ent-side",
   "p": {
@@ -126,6 +141,20 @@
    "fy": 0.62,
    "kicker": "SCHEMATIC · 2 REACTORS PER SHAFT · 4 SHAFTS",
    "dur": 3.42
+  }
+ },
+ {
+  "file": "l_c02_s11.mp4",
+  "scene": "ent-side",
+  "p": {
+   "mode": "compare",
+   "lit": 0.05,
+   "step": 0.05,
+   "big": 0.3,
+   "two": 2.28,
+   "title": "8 THEN, 2 LATER",
+   "kicker": "SCHEMATIC · SIDE VIEWS · REACTOR POSITIONS APPROX.",
+   "dur": 4.61
   }
  },
  {
@@ -280,6 +309,35 @@
   }
  },
  {
+  "file": "l_c04_s05.mp4",
+  "scene": "ent-fire",
+  "p": {
+   "draw": 0.0,
+   "cart": 2.78,
+   "dur": 3.49
+  }
+ },
+ {
+  "file": "l_c04_s06.mp4",
+  "scene": "ent-fire",
+  "p": {
+   "draw": -5,
+   "cart": -5,
+   "heat": 0.28,
+   "glow": 1.64,
+   "dur": 3.34
+  }
+ },
+ {
+  "file": "l_c04_s13.mp4",
+  "scene": "ent-wind",
+  "p": {
+   "turn0": 1.82,
+   "turn1": 4.76,
+   "dur": 5.83
+  }
+ },
+ {
   "file": "l_c05_s13.mp4",
   "scene": "ent-orbit",
   "p": {
@@ -332,6 +390,85 @@
     }
    ],
    "dur": 2.77
+  }
+ },
+ {
+  "file": "l_c06_s11.mp4",
+  "scene": "ent-side",
+  "p": {
+   "mode": "defuel",
+   "cores": [
+    0,
+    4
+   ],
+   "y0": 2013,
+   "y1": 2015,
+   "title": "DEFUELLING AT NEWPORT NEWS",
+   "kicker": "SCHEMATIC · SIDE VIEW · 1,000+ SHIPBUILDERS, 2013–2017",
+   "dur": 4.17
+  }
+ },
+ {
+  "file": "l_c06_s12.mp4",
+  "scene": "ent-side",
+  "p": {
+   "mode": "defuel",
+   "cores": [
+    4,
+    8
+   ],
+   "y0": 2015,
+   "y1": 2017,
+   "zoom0": 1.15,
+   "zoom1": 1.22,
+   "fx": 0.45,
+   "fy": 0.62,
+   "title": "DEFUELLING AT NEWPORT NEWS",
+   "kicker": "SCHEMATIC · SIDE VIEW · 1,000+ SHIPBUILDERS, 2013–2017",
+   "dur": 3.54
+  }
+ },
+ {
+  "file": "l_c06_s13.mp4",
+  "scene": "ent-side",
+  "p": {
+   "mode": "defuel",
+   "cores": [
+    8,
+    8
+   ],
+   "y0": 2017,
+   "y1": 2017,
+   "money": "$863M",
+   "sub": "THE WHOLE INACTIVATION, 2013–2017 (GAO)",
+   "money_at": 1.84,
+   "title": "DEFUELLING AT NEWPORT NEWS",
+   "kicker": "SCHEMATIC · SIDE VIEW · 1,000+ SHIPBUILDERS, 2013–2017",
+   "dur": 4.71
+  }
+ },
+ {
+  "file": "l_c06_s15.mp4",
+  "scene": "ent-neutron",
+  "p": {
+   "y0": 0,
+   "y1": 50,
+   "h0": 0.0,
+   "h1": 0.55,
+   "dur": 5.2
+  }
+ },
+ {
+  "file": "l_c06_s16.mp4",
+  "scene": "ent-neutron",
+  "p": {
+   "y0": 50,
+   "y1": 50,
+   "h0": 0.55,
+   "h1": 0.95,
+   "label": "RADIOACTIVE STEEL",
+   "label_at": 1.14,
+   "dur": 3.25
   }
  },
  {
@@ -590,6 +727,26 @@
   }
  },
  {
+  "file": "l_c06_s33.mp4",
+  "scene": "ent-trench",
+  "p": {
+   "mode": "one",
+   "drop": 0.3,
+   "verdict_at": 3.3,
+   "dur": 4.45
+  }
+ },
+ {
+  "file": "l_c06_s34.mp4",
+  "scene": "ent-trench",
+  "p": {
+   "mode": "eight",
+   "drop": 0.0,
+   "verdict_at": 1.52,
+   "dur": 2.88
+  }
+ },
+ {
   "file": "l_c07_s05.mp4",
   "scene": "ent-board",
   "p": {
@@ -708,6 +865,210 @@
   }
  },
  {
+  "file": "l_c07_s18.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 0,
+   "dur": 2.97
+  }
+ },
+ {
+  "file": "l_c07_s19.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 0,
+   "stamp": "PUTS IN A BID",
+   "stamp_at": 3.64,
+   "dur": 4.53
+  }
+ },
+ {
+  "file": "l_c07_s20.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 1,
+   "from": 0,
+   "dur": 4.8
+  }
+ },
+ {
   "file": "l_c07_s21.mp4",
   "scene": "ent-board",
   "p": {
@@ -731,6 +1092,74 @@
   },
   "assets": {
    "bg.jpg": "footage/src/photos/dvids_img_10094094.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s23.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 2,
+   "from": 1,
+   "dur": 3.93
   }
  },
  {
@@ -771,6 +1200,143 @@
   }
  },
  {
+  "file": "l_c07_s25.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 3,
+   "from": 2,
+   "dur": 2.7
+  }
+ },
+ {
+  "file": "l_c07_s26.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 3,
+   "stamp": "FIRST AWARD",
+   "stamp_at": 0.827,
+   "dur": 5.71
+  }
+ },
+ {
   "file": "l_c07_s27.mp4",
   "scene": "ent-board",
   "p": {
@@ -793,6 +1359,350 @@
   },
   "assets": {
    "bg.jpg": "footage/src/photos/nara_24740493.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s28.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 4,
+   "from": 3,
+   "dur": 5.19
+  }
+ },
+ {
+  "file": "l_c07_s29.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 4,
+   "stamp": "NEW FINAL OFFERS",
+   "stamp_at": 0.98,
+   "dur": 2.96
+  }
+ },
+ {
+  "file": "l_c07_s30.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 5,
+   "from": 4,
+   "dur": 4.57
+  }
+ },
+ {
+  "file": "l_c07_s31.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 5,
+   "stamp": "RECOMMENDS HANDOVER",
+   "stamp_at": 0.78,
+   "dur": 3.98
+  }
+ },
+ {
+  "file": "l_c07_s32.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 6,
+   "from": 5,
+   "stamp": "AWARDED AGAIN",
+   "stamp_at": 0.94,
+   "dur": 4.5
   }
  },
  {
@@ -821,6 +1731,166 @@
    "big": "",
    "big_at": 99,
    "dur": 5.03
+  }
+ },
+ {
+  "file": "l_c07_s34.mp4",
+  "scene": "ent-case",
+  "p": {
+   "cards": [
+    {
+     "date": "THE BIDDER",
+     "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD",
+     "lines": [
+      "NORTHSTAR"
+     ],
+     "small": "TAKES APART NUCLEAR POWER STATIONS"
+    },
+    {
+     "date": "NOV 2024",
+     "tag": "MOBILE AREA CHAMBER OF COMMERCE",
+     "lines": [
+      "AGAINST"
+     ],
+     "red": true
+    },
+    {
+     "date": "APR 2025",
+     "tag": "HER BUILDER (HII)",
+     "lines": [
+      "BID DEADLINE",
+      "MISSED"
+     ]
+    },
+    {
+     "date": "30 MAY 2025",
+     "tag": "NAVY CONTRACT",
+     "lines": [
+      "NORTHSTAR",
+      "$536.7M"
+     ]
+    },
+    {
+     "date": "FEB 2026",
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "lines": [
+      "“ARBITRARY",
+      "AND CAPRICIOUS”"
+     ],
+     "red": true
+    },
+    {
+     "date": "13 FEB 2026",
+     "tag": "NUCLEAR REGULATORY COMMISSION",
+     "lines": [
+      "LOOKS AT",
+      "NORTHSTAR'S PLAN"
+     ]
+    },
+    {
+     "date": "15 JUL 2026",
+     "tag": "NAVY CONTRACT, AGAIN",
+     "lines": [
+      "NORTHSTAR",
+      "$418.5M"
+     ]
+    }
+   ],
+   "focus": 6,
+   "stamp": "−$118M",
+   "stamp_at": 1.905,
+   "dur": 4.53
+  }
+ },
+ {
+  "file": "l_c08_s02.mp4",
+  "scene": "ent-ledger",
+  "p": {
+   "rows": [
+    {
+     "label": "TO PULL THE FUEL AND CLOSE HER DOWN",
+     "value": "$902M",
+     "at": 0.54
+    }
+   ],
+   "dur": 4.98
+  }
+ },
+ {
+  "file": "l_c08_s03.mp4",
+  "scene": "ent-ledger",
+  "p": {
+   "rows": [
+    {
+     "label": "TO PULL THE FUEL AND CLOSE HER DOWN",
+     "value": "$902M",
+     "at": -1
+    },
+    {
+     "label": "TO TAKE HER APART",
+     "value": "$418.5M",
+     "at": 0.4
+    }
+   ],
+   "dur": 4.07
+  }
+ },
+ {
+  "file": "l_c08_s04.mp4",
+  "scene": "ent-ledger",
+  "p": {
+   "rows": [
+    {
+     "label": "TO PULL THE FUEL AND CLOSE HER DOWN",
+     "value": "$902M",
+     "at": -1
+    },
+    {
+     "label": "TO TAKE HER APART",
+     "value": "$418.5M",
+     "at": -1
+    }
+   ],
+   "total": {
+    "label": "TOGETHER",
+    "value": "≈ $1.3B",
+    "at": 1.94
+   },
+   "dur": 3.48
+  }
+ },
+ {
+  "file": "l_c08_s05.mp4",
+  "scene": "ent-ledger",
+  "p": {
+   "rows": [
+    {
+     "label": "TO PULL THE FUEL AND CLOSE HER DOWN",
+     "value": "$902M",
+     "at": -1
+    },
+    {
+     "label": "TO TAKE HER APART",
+     "value": "$418.5M",
+     "at": -1
+    }
+   ],
+   "total": {
+    "label": "TOGETHER",
+    "value": "≈ $1.3B",
+    "at": -1
+   },
+   "extra": {
+    "label": "PLUS YEARS OF STORAGE",
+    "value": "+$111M",
+    "at": 0.88
+   },
+   "grand": {
+    "label": "ALL IN",
+    "value": "≈ $1.43B",
+    "at": 3.34
+   },
+   "dur": 4.6
   }
  },
  {
@@ -946,6 +2016,36 @@
    ],
    "span": null,
    "dur": 4.16
+  }
+ },
+ {
+  "file": "l_c08_s28.mp4",
+  "scene": "ent-fleet",
+  "p": {
+   "mode": "one",
+   "date_at": 3.34,
+   "lit": 0.8,
+   "dur": 5.99
+  }
+ },
+ {
+  "file": "l_c08_s29.mp4",
+  "scene": "ent-fleet",
+  "p": {
+   "mode": "two",
+   "lit": 0.42,
+   "dur": 2.56
+  }
+ },
+ {
+  "file": "l_c08_s30.mp4",
+  "scene": "ent-fleet",
+  "p": {
+   "mode": "row",
+   "row_at": 0.1,
+   "step": 0.18,
+   "more_at": 0.24,
+   "dur": 5.79
   }
  }
 ]

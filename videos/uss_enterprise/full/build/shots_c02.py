@@ -15,7 +15,7 @@ SHOTS = [
  ("She was commissioned", N(P("nara_24740593", "ENTERPRISE ON BUILDER'S TRIALS, AUTUMN 1961", "in"), "COMMISSIONED", "25 NOV 1961", "@November")),
  ("And below her flight deck", L("ent-side", lit=0.05, step=0.08, big="@eight", kicker="SCHEMATIC · SIDE VIEW · REACTOR POSITIONS APPROX.")),
  ("Two for each", L("ent-side", lit=-1, step=0, big=-1, shafts="@four", zoom0=1.35, zoom1=1.45, fx=0.22, fy=0.62, kicker="SCHEMATIC · 2 REACTORS PER SHAFT · 4 SHAFTS")),
- ("Eight reactors, to do the work", [F("nara_85867", 361.0, f"{NAVY_F} · ENGINEERING WATCH ABOARD ENTERPRISE, 1960s"), K(F("nara_86437", 371.0, f"{NAVY_F} · ENTERPRISE'S ISLAND, 1968"), [{"text": "8 THEN · 2 LATER", "at": "@two", "size": 96}], dim=.55)]),
+ ("Eight reactors, to do the work", L("ent-side", mode="compare", lit=0.05, step=0.05, big=0.3, two="@two", title="8 THEN, 2 LATER", kicker="SCHEMATIC · SIDE VIEWS · REACTOR POSITIONS APPROX.")),
  ("Remember that number", K(F("nara_86437", 201.0, f"{NAVY_F} · ENTERPRISE'S ISLAND, GULF OF TONKIN, 1968"), [{"text": "8", "at": "@Remember", "size": 220, "color": "#D9572B"}], kicker="REMEMBER THAT NUMBER", dim=.4)),
  ("It will come back", F("nara_86122", 471.0, f"{NAVY_F} · ENTERPRISE WITH HER ORIGINAL 'BEEHIVE' ISLAND, 1960s")),
  ("On her first trials", K(P("nara_24740595", "ENTERPRISE ON BUILDER'S TRIALS, AUTUMN 1961", "in"), [{"text": "“SHE LITERALLY OUT-RAN", "at": "@outran", "size": 72}, {"text": "HER DESTROYER ESCORT”", "at": "@destroyer", "size": 72, "color": "#D9572B"}], kicker="NAVY SHIP HISTORY (DANFS) · TRIALS, 1961", dim=.5)),

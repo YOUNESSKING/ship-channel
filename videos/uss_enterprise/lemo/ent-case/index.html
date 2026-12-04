@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><title>The Fight</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// The bidding fight as one dated timeline (visual-investigation style): cards on a line, the camera slides to the card being read.
+import { sheet, params, seg, eo, clamp } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
+const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function txt(id, s, x, y, font, col, a = 1, align = 'left') { if (a <= 0 || !s) return 0; g.save(); g.globalAlpha = Math.min(1, a); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y);
+  const w = g.measureText(s).width, h = parseInt(font.match(/(\d+)px/)[1]); const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; g.restore(); push(id, s, x0, y - h, x0 + w, y + 8); return w; }
+function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
+  const P = close ? pts.concat([pts[0]]) : pts; g.save(); g.strokeStyle = col; g.lineWidth = lw; g.lineJoin = 'round'; g.lineCap = 'round'; g.shadowColor = col; g.shadowBlur = blur;
+  let tot = 0; const L = []; for (let i = 0; i < P.length - 1; i++) { const a = P[i], b = P[i + 1]; const d = Math.hypot(b[0] - a[0], b[1] - a[1]); L.push([a, b, d]); tot += d; }
+  let left = tot * k; g.beginPath(); g.moveTo(...L[0][0]);
+  for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
+  g.stroke(); g.restore(); }
+function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
+const P = params({ dur: 4, focus: 0, from: -1, slide: 0.6, at: 0.15, stamp: '', stamp_at: 99, title: 'THE FIGHT FOR THE JOB', kicker: 'SOURCES: NAVY, COURT OF FEDERAL CLAIMS, NRC, MOBILE CHAMBER', cards: [] });
+window.DUR = P.dur;
+// cards: [{date, tag, lines[], red}] ; every shot passes the whole list; cards up to `focus` are shown, `focus` appears at `at`.
+const SP = 760, CW = 600, CH = 400, LY = 760;
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  const from = P.from < 0 ? P.focus : P.from, k = eo(seg(t, 0, P.slide)), cx = lerp(from, P.focus, k) * SP;
+  g.save(); g.translate(960 - cx, 0);
+  // the time line
+  g.save(); g.strokeStyle = 'rgba(159,220,240,0.45)'; g.lineWidth = 3; g.beginPath(); g.moveTo(-1200, LY); g.lineTo(SP * (P.cards.length) + 1200, LY); g.stroke(); g.restore();
+  P.cards.forEach((c, i) => { if (i > P.focus) return; const a = i < P.focus ? 0.45 : clamp((t - P.at) / 0.2); if (a <= 0) return; const x = i * SP - CW / 2, y = LY - 60 - CH;
+    g.save(); g.globalAlpha = a; g.fillStyle = i === P.focus ? C.red : C.steel; g.beginPath(); g.arc(i * SP, LY, 14, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = g.fillStyle; g.lineWidth = 2; g.beginPath(); g.moveTo(i * SP, LY - 14); g.lineTo(i * SP, y + CH); g.stroke();
+    g.fillStyle = C.paper; g.fillRect(x, y, CW, CH); g.restore();
+    const da = i === P.focus ? a : 0.45, tx = x + 36;
+    txt('d' + i, c.date, i * SP, LY + 70, '700 46px IB', i === P.focus ? C.ice : C.steel, da, 'center');
+    g.save(); g.globalAlpha = da; g.fillStyle = C.red; g.fillRect(tx, y + 34, 8, 26); g.restore();
+    txt('g' + i, c.tag, tx + 20, y + 58, '28px JM', '#3a3a36', da);
+    c.lines.forEach((l, j) => txt('l' + i + j, l, tx, y + 140 + j * 76, '700 62px IB', (c.red && j === 0) ? C.red : C.ink, da));
+    if (c.small) txt('s' + i, c.small, tx, y + CH - 28, '26px JM', '#5a5a55', da); });
+  if (P.stamp && t >= P.stamp_at) { const a = clamp((t - P.stamp_at) / 0.12), s = 1 + 0.35 * (1 - eo(seg(t, P.stamp_at, P.stamp_at + 0.3)));
+    g.save(); g.globalAlpha = a; g.translate(P.focus * SP + 170, LY - 150); g.rotate(-0.12); g.scale(s, s); g.strokeStyle = C.red; g.lineWidth = 6; g.font = '700 72px IB';
+    const w = g.measureText(P.stamp).width; g.strokeRect(-w / 2 - 24, -66, w + 48, 92); g.fillStyle = C.red; g.textAlign = 'center'; g.fillText(P.stamp, 0, 0); g.restore();
+    push('st', P.stamp, 960 + 170 - 260, LY - 230, 960 + 170 + 260, LY - 120); }
+  g.restore();
+  heads(t, P.title, P.kicker);
+};
+window.EV = [{ t: P.at, type: 'card' }].concat(P.stamp ? [{ t: P.stamp_at, type: 'stamp' }] : []);
+
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.render(0); window.READY = true;
+</script></body></html>

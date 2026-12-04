@@ -17,14 +17,90 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NEWPORT NEWS, VIRGINIA<small>1958</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>NEWPORT NEWS SHIPBUILDING",
+      "cls": ""
+     },
+     {
+      "text": "CHESAPEAKE BAY",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -75.6,
+       "lat": 35.6,
+       "alt": 260,
+       "look": [
+        -76.4,
+        36.9
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -76.1,
+       "lat": 36.4,
+       "alt": 90,
+       "look": [
+        -76.43,
+        36.97
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.43,
+       "lat": 36.98,
+       "at": "@Newport"
+      },
+      {
+       "lon": -76.1,
+       "lat": 37.5,
+       "at": 0.3
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",
@@ -143,7 +219,7 @@
    "start": "t28.74",
    "sfx": false,
    "clip": {
-    "file": "c02_s11.mp4",
+    "file": "l_c02_s11.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -152,31 +228,10 @@
   },
   {
    "id": "s12",
-   "start": "t30.94",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s12.mp4",
-    "push": null
-   },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "8 THEN · 2 LATER",
-      "at": "@two",
-      "size": 96
-     }
-    ],
-    "dim": 0.55
-   }
-  },
-  {
-   "id": "s13",
    "start": "t33.00",
    "sfx": false,
    "clip": {
-    "file": "c02_s13.mp4",
+    "file": "c02_s12.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -195,11 +250,11 @@
    }
   },
   {
-   "id": "s14",
+   "id": "s13",
    "start": "t34.60",
    "sfx": false,
    "clip": {
-    "file": "c02_s14.mp4",
+    "file": "c02_s13.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -207,11 +262,11 @@
    "params": {}
   },
   {
-   "id": "s15",
+   "id": "s14",
    "start": "t38.24",
    "sfx": false,
    "clip": {
-    "file": "c02_s15.mp4",
+    "file": "c02_s14.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -235,8 +290,20 @@
    }
   },
   {
-   "id": "s16",
+   "id": "s15",
    "start": "t43.24",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t45.79",
    "sfx": false,
    "clip": {
     "file": "c02_s16.mp4",
@@ -248,22 +315,10 @@
   },
   {
    "id": "s17",
-   "start": "t45.79",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s17.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s18",
    "start": "t49.55",
    "sfx": false,
    "clip": {
-    "file": "c02_s18.mp4",
+    "file": "c02_s17.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -282,11 +337,11 @@
    }
   },
   {
-   "id": "s19",
+   "id": "s18",
    "start": "t52.57",
    "sfx": false,
    "clip": {
-    "file": "c02_s19.mp4",
+    "file": "c02_s18.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -294,11 +349,11 @@
    "params": {}
   },
   {
-   "id": "s20",
+   "id": "s19",
    "start": "t54.77",
    "sfx": false,
    "clip": {
-    "file": "c02_s20.mp4",
+    "file": "c02_s19.mp4",
     "push": null
    },
    "template": "kinetic",

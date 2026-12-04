@@ -14,7 +14,7 @@ SHOTS = [
      items=[{"label": "BUILT, 1961", "value": 451, "at": 0.15, "dur": 0.5, "text": "$451M"}, {"label": "GETTING RID OF HER", "value": 1320, "at": "@three", "dur": 0.6, "hero": True, "text": "≈$1.3B"}],
      big="≈ 3×", big_at="@tag")),
  ("She has eight", L("ent-reactors", lit=0.05, step=0.06, big="@eight")),
- ("Every nuclear carrier", K(F("dvids_vid_144258", 132.5, f"{ILL}{NAVY_V} · ENTERPRISE AND HER ESCORTS, 2012"), [{"text": "EVERY NUCLEAR CARRIER SINCE:", "at": 0.2, "size": 60}, {"text": "2 REACTORS", "at": "@two", "size": 96, "color": "#D9572B"}], dim=.5)),
+ ("Every nuclear carrier", L("ent-side", mode="compare", hl="nimitz", lit=-1, step=0, big=-1, two="@two", title="EVERY NUCLEAR CARRIER SINCE", kicker="SCHEMATIC · SIDE VIEWS · REACTOR POSITIONS APPROX.")),
  ("Fourteen years after her last cruise", N(P("dvids_img_1011936", "THE RETIRED ENTERPRISE LEAVES NORFOLK FOR NEWPORT NEWS, 20 JUN 2013", "in", grade="none"), "STILL AT A PIER", "≈14", "@Fourteen", unit="years")),
  ("Her fuel was out by", K(F("dvids_vid_508338", 2992.0, f"{ILL}{NAVY_V} · NEWPORT NEWS SHIPBUILDING, 2017", grade="none"), [{"text": "FUEL OUT BY 2017", "at": "@seventeen", "size": 96}], dim=.5)),
  ("Then she waited", L("ent-side", mode="fit", box=0.4, std="@method", nofit="@fit", kicker="ANIMATION · SCHEMATIC · SIDE VIEW · REACTOR POSITIONS APPROX.")),

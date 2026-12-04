@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><title>The Trench</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Trench 94 at Hanford, cross-section SCHEMATIC: a one-reactor compartment package slides in and fits; the 28,000-ton block that holds
+import { sheet, params, seg, eo, clamp } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
+const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function txt(id, s, x, y, font, col, a = 1, align = 'left') { if (a <= 0 || !s) return 0; g.save(); g.globalAlpha = Math.min(1, a); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y);
+  const w = g.measureText(s).width, h = parseInt(font.match(/(\d+)px/)[1]); const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; g.restore(); push(id, s, x0, y - h, x0 + w, y + 8); return w; }
+function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
+  const P = close ? pts.concat([pts[0]]) : pts; g.save(); g.strokeStyle = col; g.lineWidth = lw; g.lineJoin = 'round'; g.lineCap = 'round'; g.shadowColor = col; g.shadowBlur = blur;
+  let tot = 0; const L = []; for (let i = 0; i < P.length - 1; i++) { const a = P[i], b = P[i + 1]; const d = Math.hypot(b[0] - a[0], b[1] - a[1]); L.push([a, b, d]); tot += d; }
+  let left = tot * k; g.beginPath(); g.moveTo(...L[0][0]);
+  for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
+  g.stroke(); g.restore(); }
+function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
+// Enterprise's 8 reactors does not. Params: mode 'one' | 'eight', drop (when the piece comes down), verdict_at.
+const P = params({ dur: 4, mode: 'one', drop: 0.3, verdict_at: 1.8, title: 'TRENCH 94, HANFORD', kicker: 'SCHEMATIC · NOT TO EXACT SCALE' });
+window.DUR = P.dur;
+const GY = 620, TX0 = 400, TX1 = 1520, TD = 230;                     // ground level, trench edges, trench depth
+const GROUND = [[60, GY], [TX0, GY], [TX0 + 120, GY + TD], [TX1 - 120, GY + TD], [TX1, GY], [1860, GY]];
+function pkg(x, y, a = 1, col = C.ice) { g.save(); g.globalAlpha = a; g.strokeStyle = col; g.fillStyle = 'rgba(159,220,240,0.12)'; g.lineWidth = 3; g.shadowColor = col; g.shadowBlur = 12;
+  g.beginPath(); g.ellipse(x - 70, y, 22, 64, 0, 0, 7); g.stroke(); g.fillRect(x - 70, y - 64, 140, 128); g.beginPath(); g.moveTo(x - 70, y - 64); g.lineTo(x + 70, y - 64); g.moveTo(x - 70, y + 64); g.lineTo(x + 70, y + 64); g.stroke();
+  g.beginPath(); g.ellipse(x + 70, y, 22, 64, 0, 0, 7); g.stroke(); g.restore(); }
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  // desert hatch below ground
+  g.save(); g.strokeStyle = 'rgba(127,166,186,0.25)'; g.lineWidth = 1.5; for (let x = 60; x < 1900; x += 34) { g.beginPath(); g.moveTo(x, GY + 20); g.lineTo(x - 60, GY + 300); g.stroke(); } g.restore();
+  g.save(); g.fillStyle = '#0d2034'; g.beginPath(); g.moveTo(TX0, GY); g.lineTo(TX0 + 120, GY + TD); g.lineTo(TX1 - 120, GY + TD); g.lineTo(TX1, GY); g.fill(); g.restore();
+  poly(GROUND, 1, C.cyan, 3);
+  const bottom = GY + TD - 66;
+  // packages already in the trench
+  pkg(680, bottom, 0.5, C.steel); pkg(1240, bottom, 0.5, C.steel);
+  const d = eo(seg(t, P.drop, P.drop + 1.1));
+  if (P.mode === 'one') { pkg(960, lerp(200, bottom, d)); const a = seg(t, P.verdict_at, P.verdict_at + 0.15);
+    txt('v', 'ONE REACTOR: YES', 960, 955, '700 96px IB', C.ice, a, 'center'); txt('p', 'ONE COMPARTMENT PACKAGE', 960, lerp(200, bottom, d) - 90, '30px JM', C.ice, d > 0.05 ? 1 : 0, 'center'); }
+  else { pkg(960, bottom, 0.5, C.steel);     // the 8-reactor block: far wider than the trench, it comes down and stops on the rims
+    const w = 1500, h = 200, x = 960 - w / 2, y = lerp(150, GY - h, d) + (d >= 1 ? Math.sin(t * 40) * 2 * Math.max(0, 1 - (t - P.drop - 1.1) * 3) : 0);
+    g.save(); g.strokeStyle = C.red; g.fillStyle = 'rgba(217,87,43,0.14)'; g.lineWidth = 4; g.shadowColor = C.red; g.shadowBlur = 16; g.fillRect(x, y, w, h); g.strokeRect(x, y, w, h); g.restore();
+    for (let i = 0; i < 8; i++) { const cx = x + 190 + (i >> 1) * 370 + (i & 1) * 90, cy = y + h / 2; g.save(); g.strokeStyle = C.red; g.fillStyle = C.red; g.lineWidth = 2.5; g.beginPath(); g.arc(cx, cy, 24, 0, 7); g.stroke(); g.beginPath(); g.arc(cx, cy, 9, 0, 7); g.fill(); g.restore(); }
+    txt('b', '8 REACTORS · ≈28,000 TONS', 960, y - 24, '700 44px IB', C.ice, d > 0.05 ? 1 : 0, 'center');
+    const a = seg(t, P.verdict_at, P.verdict_at + 0.15); txt('v', 'EIGHT: NO', 960, 955, '700 110px IB', C.red, a, 'center'); }
+  heads(t, P.title, P.kicker);
+};
+window.EV = [{ t: P.verdict_at, type: 'hit' }];
+
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.render(0); window.READY = true;
+</script></body></html>

@@ -260,84 +260,126 @@
    "id": "s17",
    "start": "t58.02",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c07_s17.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE, ALABAMA<small>NORTHSTAR + MODERN AMERICAN RECYCLING</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>MOBILE",
+      "cls": ""
+     },
+     {
+      "text": "MOBILE BAY",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -88.6,
+       "lat": 28.6,
+       "alt": 260,
+       "look": [
+        -88.05,
+        30.55
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -88.2,
+       "lat": 29.8,
+       "alt": 70,
+       "look": [
+        -88.04,
+        30.68
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": "@Mobile"
+      },
+      {
+       "lon": -87.95,
+       "lat": 30.45,
+       "at": 0.3
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s18",
    "start": "t60.43",
    "sfx": false,
    "clip": {
-    "file": "c07_s18.mp4",
+    "file": "l_c07_s18.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "NORTHSTAR",
-      "at": "@NorthStar",
-      "size": 110
-     }
-    ],
-    "dim": 0.6
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s19",
    "start": "t63.05",
    "sfx": false,
    "clip": {
-    "file": "c07_s19.mp4",
+    "file": "l_c07_s19.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "PUT IN A BID",
-      "at": "@bid",
-      "size": 100
-     }
-    ],
-    "dim": 0.6,
-    "kicker": "NORTHSTAR · DECOMMISSIONS NUCLEAR POWER STATIONS"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s20",
    "start": "t67.23",
    "sfx": false,
    "clip": {
-    "file": "c07_s20.mp4",
+    "file": "l_c07_s20.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "THE CITY'S CHAMBER OF COMMERCE:",
-      "at": "@Chamber",
-      "size": 60
-     },
-     {
-      "text": "AGAINST",
-      "at": "@against",
-      "size": 120,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.55
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s21",
@@ -368,23 +410,12 @@
    "start": "t80.19",
    "sfx": false,
    "clip": {
-    "file": "c07_s23.mp4",
+    "file": "l_c07_s23.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "DEADLINE MISSED",
-      "at": "@deadline",
-      "size": 100,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.6,
-    "kicker": "HII SHIPCYCLE · APRIL 2025"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s24",
@@ -403,7 +434,7 @@
    "start": "t88.79",
    "sfx": false,
    "clip": {
-    "file": "c07_s25.mp4",
+    "file": "l_c07_s25.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -415,16 +446,12 @@
    "start": "t91.14",
    "sfx": false,
    "clip": {
-    "file": "c07_s26.mp4",
+    "file": "l_c07_s26.mp4",
     "push": null
    },
-   "template": "number_clip",
-   "variant": "right",
-   "params": {
-    "kicker": "FIRST AWARD · NORTHSTAR · MAY 2025",
-    "number": "$536.7M",
-    "number_at": "@thirty"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s27",
@@ -443,100 +470,55 @@
    "start": "t98.29",
    "sfx": false,
    "clip": {
-    "file": "c07_s28.mp4",
+    "file": "l_c07_s28.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "“ARBITRARY AND CAPRICIOUS”",
-      "at": "@wrong",
-      "size": 72,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.6,
-    "kicker": "THE JUDGE, FEB 2026"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s29",
    "start": "t103.13",
    "sfx": false,
    "clip": {
-    "file": "c07_s29.mp4",
+    "file": "l_c07_s29.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "NEW FINAL OFFERS",
-      "at": "@offers",
-      "size": 96
-     }
-    ],
-    "dim": 0.6
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s30",
    "start": "t105.75",
    "sfx": false,
    "clip": {
-    "file": "c07_s30.mp4",
+    "file": "l_c07_s30.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "THE NRC REVIEWS",
-      "at": "@regulator",
-      "size": 80
-     },
-     {
-      "text": "NORTHSTAR'S PLAN",
-      "at": "@plan",
-      "size": 80
-     }
-    ],
-    "dim": 0.6
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s31",
    "start": "t109.97",
    "sfx": false,
    "clip": {
-    "file": "c07_s31.mp4",
+    "file": "l_c07_s31.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "RECOMMENDS THE HANDOVER",
-      "at": "@recommended",
-      "size": 76,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.6,
-    "kicker": "NUCLEAR REGULATORY COMMISSION · 13 FEB 2026"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s32",
    "start": "t113.60",
    "sfx": false,
    "clip": {
-    "file": "c07_s32.mp4",
+    "file": "l_c07_s32.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -560,23 +542,12 @@
    "start": "t122.43",
    "sfx": false,
    "clip": {
-    "file": "c07_s34.mp4",
+    "file": "l_c07_s34.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "−$118 MILLION",
-      "at": "@hundred",
-      "size": 120,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.55,
-    "kicker": "WHAT THE LAWSUIT SAVED"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s35",
@@ -606,14 +577,158 @@
    "id": "s37",
    "start": "t133.75",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c07_s37.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE LAST TOW<small>2 – 13 NOVEMBER 2026</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "NEWPORT NEWS",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>MOBILE",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.2,
+       "lat": 19.8,
+       "alt": 1350,
+       "look": [
+        -82.0,
+        30.5
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.6,
+       "lon": -86.4,
+       "lat": 25.2,
+       "alt": 560,
+       "look": [
+        -87.8,
+        30.4
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.43,
+       "lat": 36.98,
+       "at": 0.1
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": "@Mobile"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -76.43,
+         36.98
+        ],
+        [
+         -76.0,
+         36.95
+        ],
+        [
+         -75.4,
+         36.2
+        ],
+        [
+         -75.2,
+         35.1
+        ],
+        [
+         -76.6,
+         33.8
+        ],
+        [
+         -79.2,
+         31.0
+        ],
+        [
+         -79.9,
+         27.0
+        ],
+        [
+         -79.9,
+         25.3
+        ],
+        [
+         -81.0,
+         24.2
+        ],
+        [
+         -82.6,
+         24.3
+        ],
+        [
+         -84.8,
+         26.3
+        ],
+        [
+         -86.6,
+         28.8
+        ],
+        [
+         -88.05,
+         30.15
+        ],
+        [
+         -88.04,
+         30.69
+        ]
+       ],
+       "t0": 0.1,
+       "dur": 3.2,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s38",
@@ -710,14 +825,118 @@
    "id": "s43",
    "start": "t157.27",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c07_s43.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SS UNITED STATES<small>TOWED OUT 9 NOV · SUNK AS A REEF 11 NOV 2026</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MOBILE",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>REEF SITE OFF DESTIN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -87.6,
+       "lat": 28.3,
+       "alt": 230,
+       "look": [
+        -87.5,
+        30.3
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -87.4,
+       "lat": 29.0,
+       "alt": 160,
+       "look": [
+        -87.4,
+        30.35
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0.1
+      },
+      {
+       "lon": -86.85,
+       "lat": 30.05,
+       "at": "@sunk"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -88.04,
+         30.69
+        ],
+        [
+         -88.05,
+         30.2
+        ],
+        [
+         -87.6,
+         30.05
+        ],
+        [
+         -86.85,
+         30.05
+        ]
+       ],
+       "t0": 0.3,
+       "dur": 2.0,
+       "color": 13625586,
+       "dash": 3,
+       "gap": 2,
+       "width": 1.2
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s44",

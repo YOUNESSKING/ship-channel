@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><title>The Next Ones</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Nimitz-class carriers, SCHEMATIC side profiles (2 reactor plants each, positions approximate). Modes: 'one' (USS Nimitz, her
+import { sheet, params, seg, eo, clamp } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
+const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function txt(id, s, x, y, font, col, a = 1, align = 'left') { if (a <= 0 || !s) return 0; g.save(); g.globalAlpha = Math.min(1, a); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y);
+  const w = g.measureText(s).width, h = parseInt(font.match(/(\d+)px/)[1]); const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; g.restore(); push(id, s, x0, y - h, x0 + w, y + 8); return w; }
+function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
+  const P = close ? pts.concat([pts[0]]) : pts; g.save(); g.strokeStyle = col; g.lineWidth = lw; g.lineJoin = 'round'; g.lineCap = 'round'; g.shadowColor = col; g.shadowBlur = blur;
+  let tot = 0; const L = []; for (let i = 0; i < P.length - 1; i++) { const a = P[i], b = P[i + 1]; const d = Math.hypot(b[0] - a[0], b[1] - a[1]); L.push([a, b, d]); tot += d; }
+  let left = tot * k; g.beginPath(); g.moveTo(...L[0][0]);
+  for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
+  g.stroke(); g.restore(); }
+function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
+// retirement date), 'two' (close on her 2 reactors: "2, not 8"), 'row' (Nimitz + the 9 sister ships that follow).
+const P = params({ dur: 4, mode: 'one', date: 'MARCH 2027', date_at: 0.6, lit: 0.8, row_at: 0.3, step: 0.22, more_at: 2.4, title: 'USS NIMITZ (CVN-68)', kicker: 'SCHEMATIC · SIDE VIEW · REACTOR POSITIONS APPROX.' });
+window.DUR = P.dur;
+const HULL = [[16, 32], [5, 60], [0, 99], [1092, 99], [1080, 70], [1050, 38], [1020, 14], [980, 2], [900, 0], [90, 0], [58, 6], [38, 20], [16, 32]];
+const ISL = [[400, 99], [400, 176], [415, 196], [470, 196], [485, 176], [485, 99]], MAST = [[445, 196], [445, 250]], RX = [[430, 30], [640, 30]];
+function ship(x0, y0, s, k, col, lit, a = 1) { const q = ([x, z]) => [x0 + x * s, y0 - z * s]; g.save(); g.globalAlpha = a;
+  poly(HULL.map(q), k, col, Math.max(1.4, 2.6 * s / 1.4)); poly(ISL.map(q), k, col, Math.max(1.2, 2.2 * s / 1.4), 10); poly(MAST.map(q), k, col, 1.4, 8); poly([[0, 64], [1060, 64]].map(q), k, col, 1.2, 6);
+  RX.forEach(([x, z], i) => { const la = clamp((lit - i * 0.15) / 0.25); if (la <= 0) return; const [cx, cy] = q([x, z]), r = Math.max(5, 13 * s / 1.4);
+    g.strokeStyle = C.red; g.fillStyle = C.red; g.shadowColor = C.red; g.shadowBlur = 18 * la; g.lineWidth = 2.2; g.beginPath(); g.arc(cx, cy, r * (1.6 - 0.6 * la), 0, 7); g.stroke(); g.beginPath(); g.arc(cx, cy, r * 0.45, 0, 7); g.fill(); });
+  g.restore(); }
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  if (P.mode === 'one' || P.mode === 'two') {
+    const z = P.mode === 'two' ? lerp(1.5, 1.65, seg(t, 0, P.dur)) : lerp(1.0, 1.05, seg(t, 0, P.dur)); g.save(); g.translate(P.mode === 'two' ? 760 : 960, 640); g.scale(z, z); g.translate(-960, -640);
+    ship(200, 760, 1.4, P.mode === 'two' ? 1 : eo(seg(t, 0, 1.0)), C.cyan, P.mode === 'two' ? 1 : (t - P.lit)); g.restore();
+    heads(t, P.title, P.kicker);
+    if (P.mode === 'one') { const a = seg(t, P.date_at, P.date_at + 0.15); txt('d', P.date, 1800, 950, '700 120px IB', C.red, a, 'right'); txt('dl', 'LEAVES SERVICE', 1800, 810, '700 46px IB', C.ice, a, 'right'); }
+    else { const a = seg(t, P.lit, P.lit + 0.15); txt('n2', '2 REACTORS', 120, 950, '700 110px IB', C.red, a); txt('n8', 'NOT 8', 760, 950, '700 110px IB', C.ice, seg(t, P.lit + 0.5, P.lit + 0.65)); }
+  } else {                                                           // ten ships in two rows: Nimitz lit first, then 9 more
+    for (let i = 0; i < 10; i++) { const r = i < 5 ? 0 : 1, c = i % 5, x0 = 110 + c * 350, y0 = 470 + r * 300, a = seg(t, P.row_at + i * P.step, P.row_at + i * P.step + 0.3);
+      if (a <= 0) continue; ship(x0, y0, 0.29, 1, i === 0 ? C.ice : C.cyan, 1, a); }
+    heads(t, 'NIMITZ AND HER NINE SISTERS', 'SCHEMATIC · 10 NIMITZ-CLASS CARRIERS · 2 REACTORS EACH');
+    txt('n', 'NIMITZ', 110, 520, '700 34px IB', C.ice, seg(t, P.row_at, P.row_at + 0.3));
+    const a = seg(t, P.more_at, P.more_at + 0.15); txt('m', '+9 MORE TO RETIRE', 1800, 950, '700 96px IB', C.red, a, 'right');
+  }
+};
+window.EV = [{ t: P.mode === 'row' ? P.more_at : P.mode === 'one' ? P.date_at : P.lit, type: 'hit' }];
+
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.render(0); window.READY = true;
+</script></body></html>

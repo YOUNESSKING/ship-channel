@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><title>The Cook-off</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 14 Jan 1969, SCHEMATIC side view: a parked F-4 Phantom with Zuni rockets under the wing, an MD-3A starting cart behind it; the cart's
+import { sheet, params, seg, eo, clamp } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
+const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+function txt(id, s, x, y, font, col, a = 1, align = 'left') { if (a <= 0 || !s) return 0; g.save(); g.globalAlpha = Math.min(1, a); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y);
+  const w = g.measureText(s).width, h = parseInt(font.match(/(\d+)px/)[1]); const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; g.restore(); push(id, s, x0, y - h, x0 + w, y + 8); return w; }
+function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
+  const P = close ? pts.concat([pts[0]]) : pts; g.save(); g.strokeStyle = col; g.lineWidth = lw; g.lineJoin = 'round'; g.lineCap = 'round'; g.shadowColor = col; g.shadowBlur = blur;
+  let tot = 0; const L = []; for (let i = 0; i < P.length - 1; i++) { const a = P[i], b = P[i + 1]; const d = Math.hypot(b[0] - a[0], b[1] - a[1]); L.push([a, b, d]); tot += d; }
+  let left = tot * k; g.beginPath(); g.moveTo(...L[0][0]);
+  for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
+  g.stroke(); g.restore(); }
+function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
+// exhaust heats the rocket until it cooks off (NHHC). Params: draw (aircraft draws on), cart, heat (exhaust starts), glow, title, kicker.
+const P = params({ dur: 3, draw: 0.0, cart: 0.3, heat: 99, glow: 99, start: 0, title: 'FLIGHT DECK, 14 JANUARY 1969', kicker: 'ANIMATION · SCHEMATIC · F-4 PHANTOM, ZUNI ROCKETS, MD-3A STARTING CART' });
+window.DUR = P.dur;
+const S = 17, X0 = 330, Y0 = 800;                                     // ft -> px; x from the tail, z up from the deck
+const q = ([x, z]) => [X0 + x * S, Y0 - z * S];
+const FUS = [[63, 6.8], [58, 7.6], [52, 8.6], [48, 10.4], [43, 10.6], [38, 9.7], [30, 9.3], [18, 8.9], [9, 9.3], [4, 16.6], [0.5, 16.3], [1.5, 9.2], [0, 7.6], [3, 6.4], [14, 5.7], [30, 5.2], [45, 5.4], [55, 5.9], [63, 6.8]].map(q);
+const STAB = [[7, 8.6], [-1.5, 6.2]].map(q), WING = [[20, 6.0], [41, 6.3]].map(q), CANOPY = [[52, 8.6], [43, 8.8], [38, 9.7]].map(q);
+const GEAR = [[[31, 5.2], [31, 1.2]], [[52, 5.8], [52, 1.0]]].map((l) => l.map(q)), WHEELS = [[31, 1.2], [52, 1.0]].map(q);
+const POD = [[26, 4.6], [33, 4.6], [34.4, 4.1], [33, 3.6], [26, 3.6], [26, 4.6]].map(q), PYLON = [[29, 5.3], [29, 4.6]].map(q);
+const CART = [[8, 0.8], [8, 4.4], [16, 4.4], [17.5, 3.0], [17.5, 0.8], [8, 0.8]].map(q), STACK = [[17.5, 2.2], [19.5, 2.2]].map(q), CW = [[10, 0.8], [15.5, 0.8]].map(q);
+window.render = (t) => {
+  TX = []; sheet(g, W, H); const T = t + P.start;
+  const z = 1 + 0.05 * seg(t, 0, P.dur); g.save(); g.translate(1100, 700); g.scale(z, z); g.translate(-1100, -700);
+  g.save(); g.strokeStyle = 'rgba(127,166,186,0.6)'; g.setLineDash([14, 10]); g.lineWidth = 2; g.beginPath(); g.moveTo(80, Y0); g.lineTo(1840, Y0); g.stroke(); g.restore();   // the deck
+  const k = eo(seg(T, P.draw, P.draw + 1.0));
+  poly(FUS, k); poly(STAB, k, C.cyan, 2); poly(WING, k, C.cyan, 2); poly(CANOPY, k, C.cyan, 1.8, 8);
+  GEAR.forEach((l) => poly(l, k, C.cyan, 2)); if (k > 0.8) WHEELS.forEach(([x, y]) => { g.save(); g.strokeStyle = C.cyan; g.lineWidth = 2; g.beginPath(); g.arc(x, y - 14, 14, 0, 7); g.stroke(); g.restore(); });
+  poly(PYLON, k, C.cyan, 2); poly(POD, k, C.ice, 2.4);
+  const kc = eo(seg(T, P.cart, P.cart + 0.8)); poly(CART, kc, C.ice, 2.4); poly(STACK, kc, C.ice, 2.4);
+  if (kc > 0.9) CW.forEach(([x, y]) => { g.save(); g.strokeStyle = C.ice; g.lineWidth = 2; g.beginPath(); g.arc(x, y - 12, 12, 0, 7); g.stroke(); g.restore(); });
+  // hot exhaust: waves from the cart's stack to the rocket pod
+  const ha = seg(T, P.heat, P.heat + 0.3);
+  if (ha > 0) { const [sx, sy] = q([19.5, 2.2]), [px, py] = q([26, 4.1]);
+    for (let i = 0; i < 6; i++) { const f = ((T * 1.6 + i / 6) % 1); const x = lerp(sx, px, f), y = lerp(sy, py, f) + Math.sin((f * 6 + T * 8)) * 8; g.save(); g.globalAlpha = ha * (1 - f * 0.4);
+      g.strokeStyle = C.red; g.lineWidth = 3; g.shadowColor = C.red; g.shadowBlur = 14; g.beginPath(); g.arc(x, y, 16 + 22 * f, -0.9, 0.9); g.stroke(); g.restore(); } }
+  const gl = seg(T, P.glow, P.glow + 0.6);
+  if (gl > 0) { const [cx, cy] = q([30, 4.1]); g.save(); const r = g.createRadialGradient(cx, cy, 4, cx, cy, 150); r.addColorStop(0, `rgba(217,87,43,${0.85 * gl})`); r.addColorStop(1, 'rgba(217,87,43,0)'); g.fillStyle = r; g.fillRect(cx - 160, cy - 160, 320, 320); g.restore(); poly(POD, 1, C.red, 3.2, 24 * gl); }
+  g.restore();
+  heads(t, P.title, P.kicker);
+  txt('ph', 'F-4 PHANTOM', 1300, 560, '700 46px IB', C.ice, k);
+  txt('zu', 'ZUNI ROCKETS', 760, 900, '700 46px IB', gl > 0 ? C.red : C.ice, k); txt('zu2', 'UNDER THE WING', 760, 945, '30px JM', C.steel, k);
+  txt('ca', 'STARTING CART', 120, 890, '700 46px IB', C.ice, kc);
+  txt('ex', 'HOT EXHAUST', 120, 950, '700 50px IB', C.red, ha);
+};
+window.EV = [{ t: P.heat - P.start, type: 'hiss' }, { t: P.glow - P.start, type: 'glow' }];
+
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.render(0); window.READY = true;
+</script></body></html>
