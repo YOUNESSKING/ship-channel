@@ -94,8 +94,8 @@
 | c05 | s05 | 277.72 | 3.21 | clip_plain | c05_s05.mp4 |
 | c05 | s06 | 280.93 | 5.54 | clip_plain | p_c05_s06.mp4 |
 | c05 | s07 | 286.47 | 4.65 | kinetic | c05_s07.mp4 |
-| c05 | s08 | 291.12 | 4.98 | three_scene |  |
-| c05 | s09 | 296.1 | 2.35 | three_scene |  |
+| c05 | s08 | 291.12 | 4.98 | clip_plain | p_c05_s08.mp4 |
+| c05 | s09 | 296.1 | 2.35 | clip_plain | p_c05_s09.mp4 |
 | c05 | s10 | 298.45 | 2.63 | number_clip | c05_s10.mp4 |
 | c05 | s11 | 301.08 | 4.8 | clip_plain | c05_s11.mp4 |
 | c05 | s12 | 305.88 | 2.51 | clip_plain | c05_s12.mp4 |
