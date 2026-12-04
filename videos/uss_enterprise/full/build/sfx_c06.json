@@ -37,13 +37,6 @@
    "note": "start slips to 2034"
   },
   {
-   "shot": "s32",
-   "at": 3.535,
-   "role": "explosion",
-   "note": "more than doubled",
-   "file": "charges_c__f6f10ea4.wav"
-  },
-  {
    "shot": "s34",
    "at": 1.521,
    "role": "hit",
