@@ -27,6 +27,10 @@ Built 2026-12-04 for the Enterprise video. Files sit in `src/` (git-ignored): `s
 | 13 | `dvids_vid_144463` 4:00-5:55 | 11 Mar 2012: last departure from Norfolk, aerial |
 | 14 | `dvids_img_10094094` | 13 Nov 2026: tugs bring the former Enterprise into Mobile Harbor (USACE) |
 | 15 | `nara_6034902_deck_log_jan1969_p30` | the deck log page: "0825 Explosion on flight deck aft ... 0826 Explosion ..." |
+| + | `cm_USS_Enterprise_CVN_65_burning_stern_view` | COLOUR still: the whole carrier with a fireball and black smoke column at the stern, 14 Jan 1969 (Commons, PD US Navy; 1280 px) - best single fire still |
+| + | `cm_USS_Enterprise_CVAN_65_fire_1969_explosions2` / `_explosions3` | b/w: a bomb fireball bursts over the deck, crew in silhouette |
+| + | `cm_428_GX_USN_1140826`, `_1140831`, `_1140832` | b/w: black smoke wall over burning aircraft (NARA 428-GX via Commons) |
+| + | `dvids_img_725242` | 2 Oct 2012: Enterprise silhouetted in a golden sunset with a helicopter (DVIDS 4288 px original) |
 
 ## Best items per story beat
 

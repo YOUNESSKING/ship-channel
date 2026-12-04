@@ -170,4 +170,6 @@ for g in sorted(GROUPS):
     o.append(f'### {g}. {GROUPS[g]} ({len(it)})\n'); o.append('| stem | date | px | shows | does NOT show | record | rights |\n|---|---|---|---|---|---|---|')
     for p in it: o.append(f"| `{p['stem']}` | {esc(p['date'])} | {p['w']}x{p['h']} | {esc(p['shows'])} | {esc(p['not_shows'])} | {p['url']} | {esc(p['rights'])} |")
     o.append('')
+tl = os.path.join(HERE, 'list_tail.md')
+if os.path.exists(tl): o.append(open(tl).read())
 open('FOOTAGE_LIST.md', 'w').write('\n'.join(o)); print(len(P), 'photos', len(F), 'films')
