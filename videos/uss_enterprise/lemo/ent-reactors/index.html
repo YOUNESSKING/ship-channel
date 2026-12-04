@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Eight Reactors</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Plan callout (scene library "ship-plan callout"): USS Enterprise schematic plan draws on, then her 8 reactor plants light one
+// by one with a counter; the red 8 lands on its word. Params (?p=json): dur, lit (first reactor time), step, big (time of "8"), title.
+import { plan, reactor, sheet, params, seg, eo, L } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const P = params({ dur: 5.0, lit: 1.4, step: 0.32, big: 3.9, title: 'USS ENTERPRISE (CVN-65)', kicker: 'SCHEMATIC · REACTOR POSITIONS APPROX.', word: 'REACTORS' });
+window.DUR = P.dur;
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+const S = 1500 / L, X0 = 210, Y0 = 560;
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  const zoom = 1 + 0.05 * seg(t, 0, P.dur); g.save(); g.translate(W / 2, H / 2); g.scale(zoom, zoom); g.translate(-W / 2, -H / 2);
+  plan(g, X0, Y0, S, { k: eo(seg(t, 0, 1.2)) });
+  let n = 0; for (let i = 0; i < 8; i++) { const a = seg(t, P.lit + i * P.step, P.lit + i * P.step + 0.25); if (a > 0) n = i + 1; reactor(g, X0, Y0, S, i, a); }
+  g.restore();
+  g.font = '700 44px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.title, 120, 130); push('t', P.title, 120, 92, 700, 136);
+  g.font = '30px JM'; g.fillStyle = '#7FA6BA'; g.fillText(P.kicker, 120, 178); push('k', P.kicker, 120, 150, 800, 184);
+  if (n > 0) { const a = seg(t, P.big, P.big + 0.12); g.font = '700 170px IB'; g.fillStyle = a > 0 ? '#D9572B' : '#CFE8F2';
+    const s = a > 0 ? 1 + 0.25 * (1 - eo(seg(t, P.big, P.big + 0.35))) : 1; g.save(); g.translate(1430, 960); g.scale(s, s); g.fillText(String(n), -50, 0); g.restore();
+    g.font = '700 64px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.word, 1515, 955); push('n', n + ' ' + P.word, 1380, 820, 1880, 970); }
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [{ t: P.big, type: 'hit' }];
+window.render(0); window.READY = true;
+</script></body></html>

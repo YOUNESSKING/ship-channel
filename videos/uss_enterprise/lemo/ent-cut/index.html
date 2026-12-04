@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Cut Apart</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// ANIMATION: how a nuclear carrier is taken apart (schematic). The plan draws in, red cut lines sweep across the hull, the hull
+// sections slide away and fade, and the 8 reactor compartments are left glowing, then lift out as packages (label on "reactor").
+// Params: dur, cut (cut lines start), apart (sections move), lift (packages lift), label, sub, kicker.
+import { plan, reactor, sheet, params, seg, eo, L, REACTORS } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const P = params({ dur: 5.5, cut: 0.6, apart: 1.8, lift: 3.2, label: 'REACTOR COMPARTMENTS', sub: '', kicker: 'ANIMATION · SCHEMATIC' });
+window.DUR = P.dur;
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+const S = 1500 / L, X0 = 210, Y0 = 520, CUTS = [160, 300, 760, 920];   // cut stations (ft from the stern)
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+// a vertical band of the hull drawn by clipping the plan
+function band(x0f, x1f, dx, dy, a) { g.save(); g.globalAlpha = a; g.translate(dx, dy); g.beginPath(); g.rect(X0 + x0f * S, 0, (x1f - x0f) * S, H); g.clip(); plan(g, X0, Y0, S, { k: 1 }); g.restore(); }
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  const ap = eo(seg(t, P.apart, P.apart + 1.0)), lf = eo(seg(t, P.lift, P.lift + 0.9));
+  if (t < P.apart) plan(g, X0, Y0, S, { k: eo(seg(t, 0, 0.6)) });
+  else {
+    const fade = 1 - 0.75 * ap;
+    band(-20, CUTS[0], -170 * ap, 0, fade); band(CUTS[0], CUTS[1], -90 * ap, 20 * ap, fade);
+    band(CUTS[2], CUTS[3], 90 * ap, 20 * ap, fade); band(CUTS[3], L + 20, 170 * ap, 0, fade);
+    band(CUTS[1], CUTS[2], 0, 0, 1 - 0.85 * ap);          // the middle (reactor) section empties around the compartments
+  }
+  // cut lines sweep down at each station
+  for (let i = 0; i < CUTS.length; i++) { const k = eo(seg(t, P.cut + i * 0.18, P.cut + i * 0.18 + 0.45)); if (k <= 0 || ap >= 1) continue;
+    const x = X0 + CUTS[i] * S; g.save(); g.globalAlpha = 1 - ap; g.strokeStyle = '#D9572B'; g.lineWidth = 4; g.setLineDash([18, 12]); g.shadowColor = '#D9572B'; g.shadowBlur = 12;
+    g.beginPath(); g.moveTo(x, Y0 - 170); g.lineTo(x, Y0 - 170 + 340 * k); g.stroke(); g.restore(); }
+  // the 8 reactor compartments: blocks around each pair, lifting out
+  for (let i = 0; i < 4; i++) { const [x] = REACTORS[i * 2]; const cx = X0 + x * S, cy = Y0 - 260 * lf * (0.6 + 0.4 * (i % 2)), a = seg(t, P.apart - 0.3, P.apart + 0.2);
+    if (a <= 0) continue; g.save(); g.globalAlpha = a; g.strokeStyle = '#D9572B'; g.lineWidth = 3; g.fillStyle = 'rgba(217,87,43,0.16)'; g.shadowColor = '#D9572B'; g.shadowBlur = 16;
+    g.fillRect(cx - 52, cy - 62, 104, 124); g.strokeRect(cx - 52, cy - 62, 104, 124); g.restore();
+    reactor(g, X0, cy - Y0 + Y0, S, i * 2, 1); reactor(g, X0, cy - Y0 + Y0, S, i * 2 + 1, 1); }
+  g.font = '30px JM'; g.fillStyle = '#7FA6BA'; g.fillText(P.kicker, 120, 120); push('k', P.kicker, 120, 92, 700, 126);
+  const la = seg(t, P.lift + 0.3, P.lift + 0.6);
+  if (la > 0) { g.globalAlpha = la; g.font = '700 84px IB'; g.fillStyle = '#D9572B'; g.textAlign = 'center'; g.fillText(P.label, W / 2, 930); push('l', P.label, 400, 850, 1520, 940);
+    if (P.sub) { g.font = '36px JM'; g.fillStyle = '#CFE8F2'; g.fillText(P.sub, W / 2, 990); push('s', P.sub, 500, 960, 1420, 996); } g.textAlign = 'left'; g.globalAlpha = 1; }
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = [{ t: P.cut, type: 'saw' }, { t: P.lift, type: 'lift' }];
+window.render(0); window.READY = true;
+</script></body></html>

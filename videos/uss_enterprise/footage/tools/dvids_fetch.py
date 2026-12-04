@@ -41,7 +41,16 @@ def one(url, outdir):
             lad = []
             for u in dict.fromkeys(mp):
                 m = re.search(r"-(\d+)x(\d+)-", u); lad.append((int(m.group(1)) if m else 0, int(m.group(2)) if m else 0, u[:-4]))
-        w, hh, u = lad[0]; f = os.path.join(outdir, pre + ".mp4")
+        f = os.path.join(outdir, pre + ".mp4")
+        if not lad:  # old items (2010-11): HLS only, sizes in the variant names, no progressive mp4 -> remux the best variant with ffmpeg
+            m3 = fetch(f"https://www.dvidshub.net/video/{iid}.m3u8")
+            v = re.findall(r"(https://\S+?-(\d+)x(\d+)-(\d+)k\.m3u8)", m3)
+            v = sorted(v, key=lambda x: (int(x[1]) * int(x[2]), int(x[3])), reverse=True)
+            u, w, hh = v[0][0], int(v[0][1]), int(v[0][2])
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", u, "-c", "copy", "-bsf:a", "aac_adtstoasc", f], check=True)
+            meta["file"] = f; meta["w"], meta["h"] = w, hh; meta["ladder"] = [f"{x[1]}x{x[2]}@{x[3]}k" for x in v]; meta["note"] = "HLS-only item, remuxed"
+            return meta
+        w, hh, u = lad[0]
         subprocess.run(["curl", "-sS", "-L", "-A", UA, "-o", f, u + ".mp4"], check=True)
         meta["file"] = f; meta["w"], meta["h"] = w, hh; meta["ladder"] = [f"{a}x{b}" for a, b, _ in lad]
     return meta

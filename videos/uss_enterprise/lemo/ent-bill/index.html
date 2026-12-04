@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><title>The Bill</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Cost comparison bars (horizontal, to scale): each bar grows on its word with a dollar counter at its tip; the hero bar is red;
+// an optional big line lands at the end. Faint ship plan behind. Params: dur, title, kicker, items [{label, sub, value, at, dur, hero, text}], max, big, big_at
+import { plan, sheet, params, seg, eo, L } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const P = params({ dur: 5, title: 'TO BUILD HER vs TO THROW HER AWAY', kicker: '', items: [{ label: 'BUILT, 1961', sub: '', value: 451, at: 0.5, text: '$451M' }, { label: 'DISPOSAL', value: 1300, at: 2.0, hero: true, text: '$1.3B' }], max: 0, big: '', big_at: 4 });
+window.DUR = P.dur;
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+const mx = P.max || Math.max(...P.items.map((i) => i.value)), XA = 160, BW = 1300, BH = 120;
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+window.render = (t) => {
+  TX = []; sheet(g, W, H); g.save(); g.globalAlpha = 0.12; plan(g, 380, 860, 1200 / L, { k: 1, glow: false, detail: false }); g.restore();
+  g.font = '700 58px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.title, XA, 150); push('t', P.title, XA, 98, 1800, 160);
+  if (P.kicker) { g.font = '30px JM'; g.fillStyle = '#7FA6BA'; g.fillText(P.kicker, XA, 200); push('k', P.kicker, XA, 172, 1600, 206); }
+  const n = P.items.length, gap = n > 2 ? 190 : 250, y0 = n > 2 ? 290 : 330;
+  P.items.forEach((it, i) => { const a = seg(t, it.at - 0.2, it.at); if (a <= 0) return; const y = y0 + i * gap, k = eo(seg(t, it.at, it.at + (it.dur || 0.9))), w = BW * it.value / mx * k;
+    g.globalAlpha = a; g.font = '700 40px IB'; g.fillStyle = it.hero ? '#D9572B' : '#CFE8F2'; g.fillText(it.label, XA, y); push('l' + i, it.label, XA, y - 36, XA + 700, y + 4);
+    if (it.sub) { g.font = '28px JM'; g.fillStyle = '#7FA6BA'; g.fillText(it.sub, XA + g.measureText(it.label).width + 260, y); }
+    const gr = g.createLinearGradient(XA, 0, XA + w, 0); if (it.hero) { gr.addColorStop(0, 'rgba(150,40,20,.95)'); gr.addColorStop(1, 'rgba(217,87,43,.95)'); } else { gr.addColorStop(0, 'rgba(70,110,140,.9)'); gr.addColorStop(1, 'rgba(159,220,240,.9)'); }
+    g.fillStyle = gr; g.fillRect(XA, y + 20, Math.max(2, w), BH);
+    g.font = '700 84px IB'; g.fillStyle = '#FFFFFF'; const lbl = k >= 1 ? it.text : '$' + Math.round(it.value * k).toLocaleString('en-US') + 'M'; g.fillText(lbl, XA + Math.max(2, w) + 28, y + 112); push('v' + i, it.text, XA + w + 28, y + 30, XA + w + 500, y + 118); g.globalAlpha = 1; });
+  const ba = seg(t, P.big_at, P.big_at + 0.2); if (P.big && ba > 0) { g.globalAlpha = ba; g.font = '700 96px IB'; g.fillStyle = '#D9572B'; g.textAlign = 'right'; g.fillText(P.big, 1820, 900); g.textAlign = 'left'; g.globalAlpha = 1; push('big', P.big, 1100, 815, 1820, 905); }
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = P.items.map((it) => ({ t: it.at + (it.dur || 0.9), type: it.hero ? 'hit' : 'tick' }));
+window.render(0); window.READY = true;
+</script></body></html>

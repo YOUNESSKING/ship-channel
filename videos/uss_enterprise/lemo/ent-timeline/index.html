@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Fourteen Years</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Timeline rail: years tick in on their words; a red bracket spans the wait and a big number lands. Over the navy sheet with
+// the faint plan of the ship in the background. Params: dur, y0, y1 (rail range), items [{year, label, at}], span {from, to, at, text}.
+import { plan, sheet, params, seg, eo, L } from './cvn65.js';
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const P = params({ dur: 5, y0: 2010, y1: 2032, items: [{ year: 2012, label: 'INACTIVATED', at: 0.3 }, { year: 2017, label: 'DECOMMISSIONED', at: 1.2 }, { year: 2026, label: 'TOWED TO MOBILE', at: 2.1 }, { year: 2030, label: 'GONE (PLANNED)', at: 3.0 }],
+  span: { from: 2012, to: 2030, at: 3.6, text: '≈18 YEARS' }, title: '' });
+window.DUR = P.dur;
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
+const XA = 160, XB = 1760, Y = 520, X = (y) => XA + (XB - XA) * (y - P.y0) / (P.y1 - P.y0);
+let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
+window.render = (t) => {
+  TX = []; sheet(g, W, H);
+  g.save(); g.globalAlpha = 0.18; plan(g, 300 - 40 * seg(t, 0, P.dur), 300, 1300 / L, { k: 1, glow: false, detail: false }); g.restore();
+  if (P.title) { g.font = '700 56px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.title, 160, 150); push('t', P.title, 160, 100, 1200, 160); }
+  const rk = eo(seg(t, 0, 0.5)); g.strokeStyle = '#9FDCF0'; g.lineWidth = 3; g.beginPath(); g.moveTo(XA, Y); g.lineTo(XA + (XB - XA) * rk, Y); g.stroke();
+  P.items.forEach((it, i) => { const a = seg(t, it.at, it.at + 0.25); if (a <= 0) return; const x = X(it.year), up = i % 2 === 0;
+    g.globalAlpha = a; g.fillStyle = it.red ? '#D9572B' : '#9FDCF0'; g.beginPath(); g.arc(x, Y, 12, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = '#9FDCF0'; g.lineWidth = 2; g.beginPath(); g.moveTo(x, Y); g.lineTo(x, up ? Y - 110 : Y + 110); g.stroke();
+    g.textAlign = 'center'; g.font = '700 72px IB'; g.fillStyle = '#CFE8F2'; const yy = up ? Y - 130 : Y + 190; g.fillText(String(it.year), x, yy);
+    g.font = '34px JM'; g.fillStyle = it.red ? '#D9572B' : '#9FDCF0'; g.fillText(it.label, x, up ? yy - 80 : yy + 48);
+    push('i' + i, it.year + ' ' + it.label, x - 190, up ? yy - 115 : yy - 60, x + 190, up ? yy : yy + 60); g.textAlign = 'left'; g.globalAlpha = 1; });
+  if (P.span) { const k = eo(seg(t, P.span.at, P.span.at + 0.6)); if (k > 0) { const a = X(P.span.from), b = X(P.span.from) + (X(P.span.to) - X(P.span.from)) * k, yb = Y + 290;
+    g.strokeStyle = '#D9572B'; g.lineWidth = 5; g.beginPath(); g.moveTo(a, yb - 26); g.lineTo(a, yb); g.lineTo(b, yb); g.lineTo(b, yb - 26); g.stroke();
+    if (k >= 1) { g.font = '700 110px IB'; g.fillStyle = '#D9572B'; g.textAlign = 'center'; g.fillText(P.span.text, (a + b) / 2, yb + 115); g.textAlign = 'left'; push('s', P.span.text, (a + b) / 2 - 260, yb + 25, (a + b) / 2 + 260, yb + 120); } } }
+};
+window.TEXTS = (t) => { window.render(t); return TX; };
+window.EV = P.items.map((it) => ({ t: it.at, type: 'tick' })).concat(P.span ? [{ t: P.span.at + 0.6, type: 'hit' }] : []);
+window.render(0); window.READY = true;
+</script></body></html>
