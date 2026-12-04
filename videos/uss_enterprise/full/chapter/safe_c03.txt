@@ -1,0 +1,7 @@
+safe_area.js adjusted:
+  size 25->25.4: SORTIES A DAY
+  size 25->25.4: AROUND THE WORLD
+  size 25->25.4: SEA ORBIT PARTNER
+  lift 19px: SEA ORBIT PARTNERUSS LONG BEAC
+  lift 20px: SEA ORBIT PARTNERUSS LONG BEAC
+PASS: no text breaks the size / safe-area / font rules (49.8 s checked every 0.5 s)

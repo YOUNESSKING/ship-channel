@@ -14,7 +14,7 @@ import sfx_mix_lib as L
 import build_chapter as bc
 FPS = 30
 SEGF = {j["file"]: dict(j, reel=j.get("src", "")) for j in json.load(open(os.path.join(HERE, "segs.json")))}   # Enterprise: segments by file
-KEYS = sorted(f[:-5] for f in os.listdir(os.path.join(FULL, "chapter")) if re.fullmatch(r"c\d\d\.json", f))
+KEYS = os.environ["KEYS"].split() if os.environ.get("KEYS") else sorted(f[:-5] for f in os.listdir(os.path.join(FULL, "chapter")) if re.fullmatch(r"c\d\d\.json", f))
 CHJ = {k: json.load(open(os.path.join(FULL, "chapter", f"{k}.json"))) for k in KEYS}
 TOTAL = round(CHJ[KEYS[-1]]["audio_offset"] + CHJ[KEYS[-1]]["duration"], 3)
 
