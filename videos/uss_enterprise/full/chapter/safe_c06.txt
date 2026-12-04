@@ -1,13 +1,6 @@
 safe_area.js adjusted:
   size 25->25.4: NAVY SPOKESMAN MIKE MAUS, 2012
-  size 25->25.4: SHIPBUILDERS DEFUELED ALL 8 RE
-  size 25->25.4: INACTIVATION, 2013–2017 (GAO)
   size 25->25.4: REACTOR COMPARTMENTS SHIPPED (
-  wrap: SHIPBUILDERS DEFUELED ALL 8 RE
-  wrap: INACTIVATION, 2013–2017 (GAO)
   wrap: REACTOR COMPARTMENTS SHIPPED (
-  lift 39px: SHIPBUILDERS DEFUELED ALL 8 RE
-  lift 10px: INACTIVATION, 2013–2017 (GAO)$
   lift 39px: REACTOR COMPARTMENTS SHIPPED (
-  lift 28px: INACTIVATION, 2013–2017 (GAO)$
-PASS: no text breaks the size / safe-area / font rules (132.3 s checked every 0.5 s)
+PASS: no text breaks the size / safe-area / font rules (103.8 s checked every 0.5 s)
