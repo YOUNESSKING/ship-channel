@@ -25,6 +25,25 @@ script catch the known mistakes before any person or critic watches. Target: 2-3
 | Kinetic text over dimmed film | a short label line ("RESERVE OFFICER") | `kinetic` block |
 Every scene renders frame-exactly with the Lemo renderer (`node core/render/video.mjs`), never live WebGL in the capture.
 
+## 2a. Choosing the animation style for a moment (owner 2026-12-04)
+1. **Scene library first.** If a row in section 2 fits the spoken words, use it and only change the content.
+2. **No row fits:** pick a Lemo-Opuscar style (`~/lemo-opuscar`, skill `lemo-opuscar`) by what the moment must prove:
+   | The words are about... | Style to use (recoloured to the locked palette) |
+   |---|---|
+   | inside the ship: a reactor, a magazine, a compartment, damage | Line-Art Cutaway / Exploded Teardown (the class plan, cut open) |
+   | size, cost, time, counts | Blueprint scale sheet or a number chart on the drafting grid |
+   | where it is / where it went today (tow, scrapyard, wreck site) | Satellite Briefing or the pre-rendered documentary map |
+   | finding or seeing something underwater | Radar / sonar sweep |
+   | a disputed claim, sources, records, a court or report | Visual Investigation board (named sources, camera moves card to card) |
+   | many ships or a fleet appearing | silhouettes on a dawn band (sbr-horizon), profiles drawn from real plans |
+3. **Always recolour** to STYLE_LOCK_V6: navy paper, cyan line, ice text, red only for the point, Oswald, no gold or yellow,
+   no glow-heavy sci-fi looks. A style that cannot be recoloured this way is not used.
+4. **Judge before building the whole scene:** render ONE still of 2 candidate styles for the same moment, put them side by
+   side, and pick with a critic subagent against this list: proves the words, readable on a phone, matches the SBR look
+   (`STYLE_LOCK_V6.md` reference video), would a naval-history viewer trust it. Log the choice in the video's BUILD notes.
+5. Animations are labelled ANIMATION (or SCHEMATIC for profiles), drawn from real plans or photos where they exist, and
+   rendered frame-exactly with `node core/render/video.mjs` (never live WebGL).
+
 ## 3. Automatic checks (run before any critic or owner review)
 `python3 tools/qa/check_video.py <video_dir>` (e.g. `videos/uss_samuel_b_roberts/test90`). It fails on:
 - a shot over 6 s, or under 1.2 s; warns on 4+ s holds of a still picture;
