@@ -28,9 +28,7 @@ CUES = [
  # c02
  ("Start with what she was", "Start", "whoosh", "map: Newport News", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
  ("She was commissioned in November", "November", "tick", "commissioning date typed", E("ov:typewriter")),
- ("And below her flight deck, eight reactors", "reactors", "tick", "pen on the plan callout", E("ov:pen")),
  ("Remember that number", "number", "hit", "the 8 to remember", {}),
- ("But she cost so much", "much", "pop", "$451M", {}),
  # c03
  ("Her air wing flew around a hundred", "hundred", "pop", "120 sorties a day", {}),
  ("E equals m c squared", "E", "tick", "shutter on the E=mc2 photograph", E("ov:shutter")),

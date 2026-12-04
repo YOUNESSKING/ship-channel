@@ -2,9 +2,9 @@
  "key": "c05",
  "title": "USS Enterprise · Fifty-One Years",
  "words": "../build/words.json",
- "audio_offset": 259.243,
+ "audio_offset": 261.766,
  "clips_dir": "../segments",
- "duration": 91.323,
+ "duration": 91.324,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -27,7 +27,7 @@
   },
   {
    "id": "s02",
-   "start": "t2.98",
+   "start": "t2.97",
    "sfx": false,
    "clip": {
     "file": "c05_s02.mp4",

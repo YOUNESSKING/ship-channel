@@ -4,7 +4,7 @@
   "scene": "ent-bill",
   "p": {
    "title": "HER 1961 PRICE vs THE BILL TO GET RID OF HER",
-   "kicker": "NOMINAL DOLLARS · NAVY FIGURES (USNI, JULY 2026)",
+   "kicker": "NOMINAL DOLLARS · USNI NEWS, JULY 2026",
    "items": [
     {
      "label": "BUILT, 1961",
@@ -38,7 +38,19 @@
   }
  },
  {
-  "file": "l_c01_s11.mp4",
+  "file": "l_c01_s09.mp4",
+  "scene": "ent-cut",
+  "p": {
+   "cut": 0.2,
+   "apart": 1.0,
+   "lift": 2.0,
+   "label": "THE ONLY METHOD: ONE PIECE",
+   "kicker": "ANIMATION · SCHEMATIC · THE NAVY'S METHOD",
+   "dur": 4.55
+  }
+ },
+ {
+  "file": "l_c01_s12.mp4",
   "scene": "ent-board",
   "p": {
    "head": "THE FIGHT WENT TO ",
@@ -46,11 +58,11 @@
    "bg": "bg.jpg",
    "cards": [
     {
-     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "tag": "CASE NO. · U.S. COURT OF FEDERAL CLAIMS",
      "at": 0.1,
      "kind": "number",
      "lines": [
-      "No. 25-1336",
+      "25-1336",
       "BID PROTEST",
       "2025–2026"
      ]
@@ -63,7 +75,7 @@
   }
  },
  {
-  "file": "l_c01_s19.mp4",
+  "file": "l_c01_s20.mp4",
   "scene": "ent-orbit",
   "p": {
    "view": [
@@ -91,21 +103,10 @@
  },
  {
   "file": "l_c02_s09.mp4",
-  "scene": "ent-scale",
-  "p": {
-   "stand": 0.1,
-   "esb": 3.637,
-   "dims": 5.277,
-   "ship_ft": "1,100+ FT",
-   "dur": 6.27
-  }
- },
- {
-  "file": "l_c02_s10.mp4",
   "scene": "ent-reactors",
   "p": {
-   "lit": 0.2,
-   "step": 0.12,
+   "lit": 0.05,
+   "step": 0.08,
    "big": 1.7,
    "kicker": "SCHEMATIC · 2 REACTORS PER SHAFT · 4 SHAFTS",
    "dur": 3.19
@@ -258,7 +259,7 @@
    "banner": "OPERATION SEA ORBIT · 1964",
    "sub": "ENTERPRISE · LONG BEACH · BAINBRIDGE · 65 DAYS",
    "end": "NO REFUELING",
-   "end_at": 3.06,
+   "end_at": 3.059,
    "dur": 5.27
   }
  },
@@ -293,7 +294,7 @@
      "red": true
     }
    ],
-   "dur": 5.88
+   "dur": 5.89
   }
  },
  {
@@ -543,14 +544,14 @@
     {
      "year": 2034,
      "label": "SLIPPED TO",
-     "at": 4.353,
+     "at": 4.352,
      "red": true
     }
    ],
    "span": {
     "from": 2019,
     "to": 2034,
-    "at": 4.353,
+    "at": 4.352,
     "text": "+15 YEARS"
    },
    "dur": 6.06
@@ -603,7 +604,7 @@
    ],
    "big": "MORE THAN DOUBLED",
    "big_at": 3.54,
-   "dur": 4.82
+   "dur": 4.83
   }
  },
  {
@@ -744,7 +745,7 @@
      ]
     }
    ],
-   "dur": 5.61
+   "dur": 5.62
   },
   "assets": {
    "bg.jpg": "footage/src/photos/dvids_img_10094094.jpg"
@@ -796,11 +797,11 @@
    "bg": "bg.jpg",
    "cards": [
     {
-     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "tag": "CASE NO. · U.S. COURT OF FEDERAL CLAIMS",
      "at": 0.1,
      "kind": "number",
      "lines": [
-      "No. 25-1336",
+      "25-1336",
       "BID PROTEST",
       "2025–2026"
      ]
@@ -938,7 +939,7 @@
    "big": 0.62,
    "title": "BECAUSE...",
    "kicker": "SCHEMATIC · 8 REACTORS, A METHOD BUILT FOR 1",
-   "dur": 4.44
+   "dur": 4.45
   }
  },
  {
@@ -951,7 +952,7 @@
    "lift": 0.9,
    "label": "CUT UP IN MOBILE",
    "kicker": "ANIMATION · SCHEMATIC",
-   "dur": 4.35
+   "dur": 4.34
   }
  },
  {
@@ -974,7 +975,7 @@
     }
    ],
    "span": null,
-   "dur": 4.15
+   "dur": 4.16
   }
  }
 ]

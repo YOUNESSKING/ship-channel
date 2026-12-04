@@ -37,16 +37,16 @@
   "move": "in",
   "grade": "none",
   "file": "c01_s07.mp4",
-  "dur": 4.93
+  "dur": 4.79
  },
  {
   "kind": "film",
-  "src": "nara_86437.mp4",
-  "ss": 21.0,
-  "label": "U.S. NAVY FILM · ENTERPRISE'S FLIGHT DECK, GULF OF TONKIN, 1968",
-  "grade": "ship",
+  "src": "dvids_vid_508338.mp4",
+  "ss": 2992.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · NEWPORT NEWS SHIPBUILDING, 2017",
+  "grade": "none",
   "file": "c01_s08.mp4",
-  "dur": 3.12
+  "dur": 3.68
  },
  {
   "kind": "photo",
@@ -54,7 +54,7 @@
   "label": "USS ENTERPRISE (NAVY PHOTO, DOE/EIS-0524 COVER FIGURE)",
   "move": "out",
   "grade": "ship",
-  "file": "c01_s09.mp4",
+  "file": "c01_s10.mp4",
   "dur": 4.01
  },
  {
@@ -63,7 +63,7 @@
   "label": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959",
   "move": "in",
   "grade": "ship",
-  "file": "c01_s10.mp4",
+  "file": "c01_s11.mp4",
   "dur": 1.97
  },
  {
@@ -76,8 +76,8 @@
    0.55
   ],
   "grade": "ship",
-  "file": "c01_s12.mp4",
-  "dur": 3.71
+  "file": "c01_s13.mp4",
+  "dur": 3.65
  },
  {
   "kind": "photo",
@@ -85,8 +85,8 @@
   "label": "A REACTOR COMPARTMENT PACKAGE ON ITS WAY TO HANFORD (DOE/EIS-0524)",
   "move": "out",
   "grade": "ship",
-  "file": "c01_s13.mp4",
-  "dur": 3.22
+  "file": "c01_s14.mp4",
+  "dur": 5.27
  },
  {
   "kind": "film",
@@ -94,7 +94,7 @@
   "ss": 110.5,
   "label": "U.S. NAVY VIDEO · ENTERPRISE FLIGHT OPERATIONS, APRIL 2012",
   "grade": "none",
-  "file": "c01_s15.mp4",
+  "file": "c01_s16.mp4",
   "dur": 5.45
  },
  {
@@ -103,16 +103,16 @@
   "ss": 182.0,
   "label": "U.S. NAVY VIDEO · STEEL FROM ENTERPRISE IS CUT INTO KEEPSAKES, 2019",
   "grade": "none",
-  "file": "c01_s16.mp4",
+  "file": "c01_s17.mp4",
   "dur": 2.15
  },
  {
   "kind": "film",
-  "src": "dvids_vid_144278.mp4",
-  "ss": 57.5,
-  "label": "U.S. NAVY VIDEO · USS ENTERPRISE, MARCH 2012",
+  "src": "dvids_vid_144229.mp4",
+  "ss": 34.0,
+  "label": "U.S. NAVY VIDEO · FINAL DEPLOYMENT, NORFOLK, MARCH 2012",
   "grade": "none",
-  "file": "c01_s17.mp4",
+  "file": "c01_s18.mp4",
   "dur": 2.15
  },
  {
@@ -121,16 +121,16 @@
   "ss": 451.0,
   "label": "U.S. NAVY FILM · USS ENTERPRISE, 1960s",
   "grade": "ship",
-  "file": "c01_s18.mp4",
+  "file": "c01_s19.mp4",
   "dur": 2.65
  },
  {
   "kind": "film",
-  "src": "dvids_vid_508338.mp4",
-  "ss": 2992.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · NEWPORT NEWS SHIPBUILDING, 2017",
+  "src": "dvids_vid_141429.mp4",
+  "ss": 245.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · ENTERPRISE IN THE SUEZ CANAL, 2012",
   "grade": "none",
-  "file": "c01_s20.mp4",
+  "file": "c01_s21.mp4",
   "dur": 1.8
  },
  {
@@ -190,7 +190,7 @@
  {
   "kind": "photo",
   "src": "nara_24740593.jpg",
-  "label": "ENTERPRISE ON BUILDER'S TRIALS, 3 NOV 1961",
+  "label": "ENTERPRISE ON BUILDER'S TRIALS, AUTUMN 1961",
   "move": "in",
   "grade": "ship",
   "file": "c02_s08.mp4",
@@ -202,7 +202,7 @@
   "ss": 262.0,
   "label": "U.S. NAVY FILM · ENGINEERING GAUGES ABOARD ENTERPRISE, 1960s",
   "grade": "ship",
-  "file": "c02_s11.mp4",
+  "file": "c02_s10.mp4",
   "dur": 3.42
  },
  {
@@ -211,7 +211,7 @@
   "ss": 361.0,
   "label": "U.S. NAVY FILM · ENGINEERING WATCH ABOARD ENTERPRISE, 1960s",
   "grade": "ship",
-  "file": "c02_s12.mp4",
+  "file": "c02_s11.mp4",
   "dur": 2.55
  },
  {
@@ -220,7 +220,7 @@
   "ss": 371.0,
   "label": "U.S. NAVY FILM · ENTERPRISE'S ISLAND, 1968",
   "grade": "ship",
-  "file": "c02_s13.mp4",
+  "file": "c02_s12.mp4",
   "dur": 2.41
  },
  {
@@ -229,7 +229,7 @@
   "ss": 201.0,
   "label": "U.S. NAVY FILM · ENTERPRISE'S ISLAND, GULF OF TONKIN, 1968",
   "grade": "ship",
-  "file": "c02_s14.mp4",
+  "file": "c02_s13.mp4",
   "dur": 1.95
  },
  {
@@ -238,25 +238,25 @@
   "ss": 471.0,
   "label": "U.S. NAVY FILM · ENTERPRISE WITH HER ORIGINAL 'BEEHIVE' ISLAND, 1960s",
   "grade": "ship",
-  "file": "c02_s15.mp4",
+  "file": "c02_s14.mp4",
   "dur": 3.99
  },
  {
   "kind": "photo",
   "src": "nara_24740595.jpg",
-  "label": "ENTERPRISE ON BUILDER'S TRIALS, NOV 1961",
+  "label": "ENTERPRISE ON BUILDER'S TRIALS, AUTUMN 1961",
   "move": "in",
   "grade": "ship",
-  "file": "c02_s16.mp4",
+  "file": "c02_s15.mp4",
   "dur": 5.35
  },
  {
   "kind": "film",
-  "src": "nara_85617.mp4",
-  "ss": 561.0,
-  "label": "U.S. NAVY FILM · ENTERPRISE AT SEA, 1967",
+  "src": "nara_86077.mp4",
+  "ss": 366.0,
+  "label": "U.S. NAVY FILM · USS ENTERPRISE, SEA OF JAPAN, JAN 1968",
   "grade": "ship",
-  "file": "c02_s17.mp4",
+  "file": "c02_s16.mp4",
   "dur": 2.9
  },
  {
@@ -265,16 +265,16 @@
   "ss": 22.3,
   "label": "U.S. NAVY FILM · ENTERPRISE LEAVES THE PIER, 1960s",
   "grade": "ship",
-  "file": "c02_s18.mp4",
+  "file": "c02_s17.mp4",
   "dur": 4.11
  },
  {
   "kind": "film",
   "src": "nara_86122.mp4",
-  "ss": 176.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER TAKES ON FUEL ALONGSIDE ENTERPRISE, 1960s",
+  "ss": 261.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · USS ENTERPRISE, FEB 1968",
   "grade": "ship",
-  "file": "c02_s19.mp4",
+  "file": "c02_s18.mp4",
   "dur": 3.37
  },
  {
@@ -283,8 +283,17 @@
   "ss": 1631.0,
   "label": "U.S. NAVY FILM · USS ENTERPRISE, 1969",
   "grade": "ship",
+  "file": "c02_s19.mp4",
+  "dur": 2.55
+ },
+ {
+  "kind": "film",
+  "src": "nara_85617.mp4",
+  "ss": 596.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · ENTERPRISE AT SEA, 1967",
+  "grade": "ship",
   "file": "c02_s20.mp4",
-  "dur": 4.68
+  "dur": 4.31
  },
  {
   "kind": "film",
@@ -511,7 +520,7 @@
   ],
   "grade": "ship",
   "file": "c04_s12.mp4",
-  "dur": 3.63
+  "dur": 3.62
  },
  {
   "kind": "film",
@@ -938,7 +947,7 @@
   "label": "U.S. NAVY FILM · ENGINEERING WATCH ABOARD ENTERPRISE, 1960s",
   "grade": "ship",
   "file": "c06_s08.mp4",
-  "dur": 4.02
+  "dur": 4.03
  },
  {
   "kind": "photo",
@@ -1423,7 +1432,7 @@
   "label": "U.S. NAVY VIDEO · ENTERPRISE FLIGHT OPERATIONS, APRIL 2012",
   "grade": "none",
   "file": "c08_s03.mp4",
-  "dur": 4.08
+  "dur": 4.07
  },
  {
   "kind": "film",
@@ -1459,7 +1468,7 @@
  {
   "kind": "photo",
   "src": "nara_24740599.jpg",
-  "label": "ENTERPRISE ON BUILDER'S TRIALS, NOV 1961",
+  "label": "ENTERPRISE ON BUILDER'S TRIALS, AUTUMN 1961",
   "move": "out",
   "grade": "ship",
   "file": "c08_s07.mp4",
@@ -1607,7 +1616,7 @@
   "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · A CARRIER STRIKE GROUP (ENTERPRISE), 2012",
   "grade": "none",
   "file": "c08_s30.mp4",
-  "dur": 5.78
+  "dur": 5.79
  },
  {
   "kind": "film",
@@ -1661,7 +1670,7 @@
   "move": "out",
   "grade": "none",
   "file": "c08_s36.mp4",
-  "dur": 3.82
+  "dur": 3.83
  },
  {
   "kind": "film",

@@ -2,9 +2,9 @@
  "key": "c02",
  "title": "USS Enterprise · The Atom Ship",
  "words": "../build/words.json",
- "audio_offset": 59.459,
+ "audio_offset": 66.07,
  "clips_dir": "../segments",
- "duration": 62.818,
+ "duration": 58.73,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -88,7 +88,7 @@
   },
   {
    "id": "s07",
-   "start": "t15.80",
+   "start": "t15.81",
    "sfx": false,
    "clip": {
     "file": "c02_s07.mp4",
@@ -128,10 +128,10 @@
   },
   {
    "id": "s10",
-   "start": "t28.75",
+   "start": "t25.67",
    "sfx": false,
    "clip": {
-    "file": "l_c02_s10.mp4",
+    "file": "c02_s10.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -140,7 +140,7 @@
   },
   {
    "id": "s11",
-   "start": "t31.59",
+   "start": "t28.74",
    "sfx": false,
    "clip": {
     "file": "c02_s11.mp4",
@@ -152,22 +152,10 @@
   },
   {
    "id": "s12",
-   "start": "t34.66",
+   "start": "t30.94",
    "sfx": false,
    "clip": {
     "file": "c02_s12.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s13",
-   "start": "t36.86",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s13.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -180,15 +168,15 @@
       "size": 96
      }
     ],
-    "dim": 0.45
+    "dim": 0.55
    }
   },
   {
-   "id": "s14",
-   "start": "t38.92",
+   "id": "s13",
+   "start": "t33.00",
    "sfx": false,
    "clip": {
-    "file": "c02_s14.mp4",
+    "file": "c02_s13.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -207,11 +195,11 @@
    }
   },
   {
-   "id": "s15",
-   "start": "t40.52",
+   "id": "s14",
+   "start": "t34.60",
    "sfx": false,
    "clip": {
-    "file": "c02_s15.mp4",
+    "file": "c02_s14.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -219,11 +207,11 @@
    "params": {}
   },
   {
-   "id": "s16",
-   "start": "t44.15",
+   "id": "s15",
+   "start": "t38.24",
    "sfx": false,
    "clip": {
-    "file": "c02_s16.mp4",
+    "file": "c02_s15.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -247,8 +235,20 @@
    }
   },
   {
+   "id": "s16",
+   "start": "t43.24",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
    "id": "s17",
-   "start": "t49.15",
+   "start": "t45.79",
    "sfx": false,
    "clip": {
     "file": "c02_s17.mp4",
@@ -260,26 +260,10 @@
   },
   {
    "id": "s18",
-   "start": "t51.70",
+   "start": "t49.55",
    "sfx": false,
    "clip": {
     "file": "c02_s18.mp4",
-    "push": null
-   },
-   "template": "number_clip",
-   "variant": "right",
-   "params": {
-    "kicker": "HER PRICE, 1961",
-    "number": "≈$451M",
-    "number_at": "@much"
-   }
-  },
-  {
-   "id": "s19",
-   "start": "t55.46",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s19.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -294,20 +278,47 @@
      }
     ],
     "dim": 0.5,
-    "kicker": "USS JOHN F. KENNEDY (CV-67), ORDERED 1963"
+    "kicker": "USS JOHN F. KENNEDY · MADE CONVENTIONAL, OCT 1963"
    }
   },
   {
-   "id": "s20",
-   "start": "t58.48",
+   "id": "s19",
+   "start": "t52.57",
    "sfx": false,
    "clip": {
-    "file": "c02_s20.mp4",
+    "file": "c02_s19.mp4",
     "push": null
    },
    "template": "clip_plain",
    "variant": "push",
    "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t54.77",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NEXT NUCLEAR CARRIER:",
+      "at": 0.1,
+      "size": 64
+     },
+     {
+      "text": "NIMITZ, 1975",
+      "at": "@seventy",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
   }
  ]
 }

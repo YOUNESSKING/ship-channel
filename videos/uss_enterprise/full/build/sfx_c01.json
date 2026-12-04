@@ -14,15 +14,15 @@
    "note": "$1.3B lands"
   },
   {
-   "shot": "s04",
-   "at": 4.141,
+   "shot": "s05",
+   "at": 0.441,
    "role": "impact",
    "note": "8 reactors light",
    "file": "charges_b__0ecb5c38.wav"
   },
   {
-   "shot": "s17",
-   "at": 5.232,
+   "shot": "s21",
+   "at": 0.363,
    "role": "hit",
    "note": "A LAWSUIT stamp",
    "file": "ov:stamp"

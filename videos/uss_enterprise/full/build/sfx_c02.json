@@ -10,29 +10,16 @@
   },
   {
    "shot": "s08",
-   "at": 1.871,
+   "at": 1.179,
    "role": "tick",
    "note": "commissioning date typed",
    "file": "ov:typewriter"
   },
   {
-   "shot": "s10",
-   "at": 2.531,
-   "role": "tick",
-   "note": "pen on the plan callout",
-   "file": "ov:pen"
-  },
-  {
-   "shot": "s14",
-   "at": 0.871,
+   "shot": "s13",
+   "at": 0.882,
    "role": "hit",
    "note": "the 8 to remember"
-  },
-  {
-   "shot": "s19",
-   "at": 0.477,
-   "role": "pop",
-   "note": "$451M"
   }
  ]
 }

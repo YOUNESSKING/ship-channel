@@ -10,7 +10,7 @@
   },
   {
    "shot": "s04",
-   "at": 2.427,
+   "at": 1.944,
    "role": "boom",
    "note": "the $1.3 billion total",
    "file": "ov:sub_thunder",
@@ -18,28 +18,28 @@
   },
   {
    "shot": "s08",
-   "at": 3.192,
+   "at": 2.72,
    "role": "tick",
    "note": "pen: 3x bar",
    "file": "ov:pen"
   },
   {
    "shot": "s12",
-   "at": 2.397,
+   "at": 1.924,
    "role": "riser",
    "note": "roughly a third",
    "file": "riser_b__dbd5c65b.wav"
   },
   {
    "shot": "s24",
-   "at": 0.893,
+   "at": 0.421,
    "role": "ship",
    "note": "grinder: cut up in Mobile",
    "file": "ov:grinder"
   },
   {
    "shot": "s26",
-   "at": 2.783,
+   "at": 2.31,
    "role": "tick",
    "note": "2030 planned finish",
    "file": "ov:page_turn"

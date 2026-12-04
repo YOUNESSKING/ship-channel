@@ -9,7 +9,7 @@ SHOTS = [
  ("Together, about one point three", K(F("dvids_vid_144289", 161.0, f"{NAVY_V} · ENTERPRISE FLIGHT OPERATIONS, MARCH 2012"), [{"text": "≈ $1.3 BILLION", "at": "@billion", "size": 110, "color": "#D9572B"}], kicker="THE NAVY'S FIGURES (USNI NEWS, JULY 2026)", dim=.55)),
  ("Add the years of storage", N(F("dvids_vid_144289", 241.0, f"{NAVY_V} · ENTERPRISE FLIGHT OPERATIONS, MARCH 2012"), "WITH $111M OF STORAGE", "≈$1.43B", "@four")),
  ("Remember her nineteen sixty-one price tag", P("nara_24740605", "ENTERPRISE'S BUILDER'S PLAQUE, NEWPORT NEWS, 1961", "in", [0.5, 0.5])),
- ("About four hundred and fifty", N(P("nara_24740599", "ENTERPRISE ON BUILDER'S TRIALS, NOV 1961", "out"), "BUILT, 1961", "≈$451M", "@fifty")),
+ ("About four hundred and fifty", N(P("nara_24740599", "ENTERPRISE ON BUILDER'S TRIALS, AUTUMN 1961", "out"), "BUILT, 1961", "≈$451M", "@fifty")),
  ("So yes, the bill", L("ent-bill", title="IN THE DOLLARS OF EACH DAY", kicker="NOMINAL DOLLARS",
      items=[{"label": "BUILT, 1961", "value": 451, "at": 0.15, "dur": 0.5, "text": "$451M"}, {"label": "GETTING RID OF HER", "value": 1431, "at": "@throw", "dur": 0.6, "hero": True, "text": "≈$1.43B"}],
      big="≈ 3×", big_at="@three")),

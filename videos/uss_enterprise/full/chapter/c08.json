@@ -2,9 +2,9 @@
  "key": "c08",
  "title": "USS Enterprise · The Bill",
  "words": "../build/words.json",
- "audio_offset": 648.81,
+ "audio_offset": 651.334,
  "clips_dir": "../segments",
- "duration": 194.708,
+ "duration": 194.707,
  "fade_out": 0.6,
  "res": 1080,
  "anim_theme": {
@@ -69,7 +69,7 @@
   },
   {
    "id": "s04",
-   "start": "t12.52",
+   "start": "t12.51",
    "sfx": false,
    "clip": {
     "file": "c08_s04.mp4",
@@ -201,7 +201,7 @@
   },
   {
    "id": "s12",
-   "start": "t43.83",
+   "start": "t43.82",
    "sfx": false,
    "clip": {
     "file": "l_c08_s12.mp4",
@@ -225,7 +225,7 @@
   },
   {
    "id": "s14",
-   "start": "t49.95",
+   "start": "t49.94",
    "sfx": false,
    "clip": {
     "file": "c08_s14.mp4",
@@ -297,7 +297,7 @@
   },
   {
    "id": "s18",
-   "start": "t64.70",
+   "start": "t64.69",
    "sfx": false,
    "clip": {
     "file": "l_c08_s18.mp4",
@@ -408,14 +408,126 @@
    "id": "s25",
    "start": "t93.11",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c08_s25.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "WASTE CONTROL SPECIALISTS<small>ANDREWS, TEXAS · NAMED BY THE NAVY, 2025</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MOBILE",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ANDREWS, TEXAS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_south",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -95.5,
+       "lat": 25.4,
+       "alt": 950,
+       "look": [
+        -96.0,
+        31.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.2,
+       "lon": -97.5,
+       "lat": 26.5,
+       "alt": 720,
+       "look": [
+        -98.5,
+        31.4
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0
+      },
+      {
+       "lon": -102.55,
+       "lat": 32.32,
+       "at": "@Andrews"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -88.04,
+         30.69
+        ],
+        [
+         -90.5,
+         30.5
+        ],
+        [
+         -94.0,
+         30.2
+        ],
+        [
+         -97.5,
+         30.6
+        ],
+        [
+         -100.5,
+         31.6
+        ],
+        [
+         -102.55,
+         32.32
+        ]
+       ],
+       "t0": 0.1,
+       "dur": 1.4,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s26",

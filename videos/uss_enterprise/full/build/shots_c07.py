@@ -47,7 +47,7 @@ SHOTS = [
      verdict="DISPUTED", verdict_at="@working", assets={"bg.jpg": "footage/src/photos/nara_6392351.jpg"})),
  ("In May two thousand and twenty-five", F("dvids_vid_141429", 148.0, f"{ILL}{NAVY_V} · ENTERPRISE IN THE SUEZ CANAL, 2012")),
  ("NorthStar won, for about", N(F("dvids_vid_141429", 218.0, f"{ILL}{NAVY_V} · ENTERPRISE IN THE SUEZ CANAL, 2012"), "FIRST AWARD · NORTHSTAR · MAY 2025", "$536.7M", "@thirty")),
- ("The fight went to court", L("ent-board", head="THE FIGHT WENT TO ", head_red="COURT", bg="bg.jpg", cards=[{"tag": "U.S. COURT OF FEDERAL CLAIMS", "at": 0.1, "kind": "number", "lines": ["No. 25-1336", "BID PROTEST", "2025–2026"]}], assets={"bg.jpg": "footage/src/photos/nara_24740493.jpg"})),
+ ("The fight went to court", L("ent-board", head="THE FIGHT WENT TO ", head_red="COURT", bg="bg.jpg", cards=[{"tag": "CASE NO. · U.S. COURT OF FEDERAL CLAIMS", "at": 0.1, "kind": "number", "lines": ["25-1336", "BID PROTEST", "2025–2026"]}], assets={"bg.jpg": "footage/src/photos/nara_24740493.jpg"})),
  ("A federal judge ruled", K(F("dvids_vid_508338", 2991.0, f"{ILL}{DECOM}", grade="none"), [{"text": "“ARBITRARY AND CAPRICIOUS”", "at": "@wrong", "size": 72, "color": "#D9572B"}, ], kicker="THE JUDGE, FEB 2026", dim=.6)),
  ("and ordered new final offers", K(F("dvids_vid_508338", 3362.0, f"{ILL}{DECOM}", grade="none"), [{"text": "NEW FINAL OFFERS", "at": "@offers", "size": 96}], dim=.6)),
  ("By then, the civilian nuclear regulator", K(F("nara_85867", 151.0, f"{ILL}{NAVY_F} · A SAILOR TYPES A REPORT ABOARD ENTERPRISE, 1960s"), [{"text": "THE NRC REVIEWS", "at": "@regulator", "size": 80}, {"text": "NORTHSTAR'S PLAN", "at": "@plan", "size": 80}], dim=.6)),

@@ -2,9 +2,9 @@
  "key": "c03",
  "title": "USS Enterprise · Proving It",
  "words": "../build/words.json",
- "audio_offset": 122.277,
+ "audio_offset": 124.8,
  "clips_dir": "../segments",
- "duration": 52.925,
+ "duration": 52.926,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -41,14 +41,99 @@
    "id": "s03",
    "start": "t7.86",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c03_s03.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "CUBAN MISSILE CRISIS<small>OCTOBER 1962</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "CUBA",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>GUANTANAMO BAY",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.5,
+       "lat": 17.4,
+       "alt": 520,
+       "look": [
+        -77.5,
+        21.5
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -75.6,
+       "lat": 18.3,
+       "alt": 300,
+       "look": [
+        -75.4,
+        20.2
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -79.5,
+       "lat": 22.0,
+       "at": 0.2
+      },
+      {
+       "lon": -75.15,
+       "lat": 19.95,
+       "at": "@Guantanamo"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -75.15,
+       "lat": 19.95,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Guantanamo"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s04",
@@ -68,7 +153,7 @@
   },
   {
    "id": "s05",
-   "start": "t15.71",
+   "start": "t15.72",
    "sfx": false,
    "clip": {
     "file": "c03_s05.mp4",
