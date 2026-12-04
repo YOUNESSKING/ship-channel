@@ -1,0 +1,111 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Style Previews</title>
+<style>
+@font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"SI";src:url("fonts/LiberationSerif-Italic.ttf") format("truetype");font-style:italic}
+html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Style previews (owner 2026-12-04): one still per moment in a different Lemo-Opuscar style, recoloured to STYLE_LOCK_V6
+// (navy, cyan, ice, steel, paper, one red accent, Oswald; quotes in a document serif; no gold or yellow). ?p={"id":"A"}.
+const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
+const C = { navy: '#0B1A2C', navy2: '#12304A', cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#0B1A2C' };
+const P = Object.assign({ id: 'A' }, JSON.parse(new URLSearchParams(location.search).get('p') || '{}'));
+window.DUR = 0.5;
+await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM'); await document.fonts.load('italic 40px SI');
+const img = (src) => new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src; });
+const IM = { barge: await img('barge.jpg'), trench: await img('trench.jpg'), yard: await img('yard.jpg'), mobile: await img('mobile.jpg') };
+function T(s, x, y, font, col, align = 'left') { g.save(); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y); g.restore(); }
+function cover(im, x, y, w, h, filter = 'none') { if (!im) return; const s = Math.max(w / im.width, h / im.height); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = filter;
+  g.drawImage(im, x + (w - im.width * s) / 2, y + (h - im.height * s) / 2, im.width * s, im.height * s); g.restore(); }
+function noise(a) { let sd = 3; for (let i = 0; i < 9000; i++) { sd = (sd * 16807) % 2147483647; const x = sd % W; sd = (sd * 16807) % 2147483647; const y = sd % H; g.fillStyle = `rgba(11,26,44,${a})`; g.fillRect(x, y, 2, 2); } }
+
+// A · data-physical: money as blocks on paper (1961 price ×11 = 2026 dollars; the bill beside it)
+function A() {
+  g.fillStyle = C.paper; g.fillRect(0, 0, W, H); noise(0.05);
+  T('THE TWIST', 120, 140, '700 64px IB', C.ink); T('EACH BLOCK ≈ $451M · 2026 DOLLARS (BLS CPI)', 120, 190, '30px JM', '#5a6a78');
+  const cube = (x, y, s, top, side, front) => { g.fillStyle = front; g.fillRect(x, y, s, s); g.fillStyle = top; g.beginPath(); g.moveTo(x, y); g.lineTo(x + s * 0.4, y - s * 0.28); g.lineTo(x + s * 1.4, y - s * 0.28); g.lineTo(x + s, y); g.fill();
+    g.fillStyle = side; g.beginPath(); g.moveTo(x + s, y); g.lineTo(x + s * 1.4, y - s * 0.28); g.lineTo(x + s * 1.4, y + s * 0.72); g.lineTo(x + s, y + s); g.fill(); g.strokeStyle = 'rgba(11,26,44,0.35)'; g.lineWidth = 1.5; g.strokeRect(x, y, s, s); };
+  const s = 60, base = 920;
+  cube(260, base - s, s, '#3d5a73', '#12304A', '#1f3d58'); T('1961 PRICE', 230, base + 60, '700 40px IB', C.ink); T('$451M', 230, base + 105, '30px JM', '#5a6a78');
+  for (let i = 0; i < 11; i++) cube(760, base - s * (i + 1), s, '#3d5a73', '#12304A', '#1f3d58');
+  T('×11', 660, base - 330, '700 90px IB', C.ink, 'right'); T('IN 2026 DOLLARS', 700, base + 60, '700 40px IB', C.ink); T('≈ $5.1B', 700, base + 105, '30px JM', '#5a6a78');
+  for (let i = 0; i < 3; i++) cube(1260, base - s * (i + 1), s, '#e98a68', '#a63f1d', C.red); g.fillStyle = C.red; g.globalAlpha = 0.85; g.fillRect(1260, base - s * 3.2 - 12, s * 0.2 * 1.0, 12); g.globalAlpha = 1;
+  T('THE BILL TO GET RID OF HER', 1190, base + 60, '700 40px IB', C.red); T('≈ $1.43B · ROUGHLY A THIRD', 1190, base + 105, '30px JM', '#5a6a78');
+}
+// B · archive light table: our real photos, ticked off with a red pen
+function B() {
+  const gr = g.createRadialGradient(960, 540, 100, 960, 540, 1100); gr.addColorStop(0, '#2a4a66'); gr.addColorStop(1, C.navy); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  T('WHY IT COST SO MUCH', 120, 130, '700 60px IB', C.ice); T('THE EVIDENCE, ONE MORE TIME', 120, 176, '30px JM', C.steel);
+  const cards = [[IM.barge, 'TOO BIG TO CUT OUT', 170, 260, -0.05], [IM.trench, 'TOO BIG FOR THE TRENCH', 760, 230, 0.04], [IM.yard, 'THE ONLY YARD WAS FULL', 1340, 270, -0.03], [IM.mobile, 'A NEW METHOD, IN MOBILE', 520, 620, 0.03], [null, 'TOO WIDE FOR THE CANAL', 1120, 640, -0.04]];
+  cards.forEach(([im, label, x, y, r], i) => { g.save(); g.translate(x + 230, y + 150); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 380); g.shadowBlur = 0;
+    if (im) cover(im, -230, -150, 460, 290, 'grayscale(1) contrast(1.1)'); else { g.fillStyle = '#d9dde0'; g.fillRect(-230, -150, 460, 290); T('PANAMA CANAL', 0, 10, '700 50px IB', '#5a6a78', 'center'); }
+    T(label, -225, 185, '700 34px IB', C.ink); if (i < 4) { g.strokeStyle = C.red; g.lineWidth = 9; g.lineCap = 'round'; g.beginPath(); g.moveTo(150, 150); g.lineTo(185, 190); g.lineTo(250, 110); g.stroke(); } g.restore(); });
+}
+// C · transit map: the two methods as two lines
+function Cm() {
+  g.fillStyle = C.navy; g.fillRect(0, 0, W, H); g.strokeStyle = 'rgba(159,220,240,0.06)'; for (let x = 0; x < W; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); }
+  T('TWO WAYS TO TAKE HER APART', 120, 130, '700 60px IB', C.ice); T('ANIMATION · ROUTES SCHEMATIC · NAVY RECORD OF DECISION, 2023', 120, 176, '30px JM', C.steel);
+  const line = (pts, col, w) => { g.save(); g.strokeStyle = col; g.lineWidth = w; g.lineJoin = 'round'; g.lineCap = 'round'; g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); g.restore(); };
+  const stop = (x, y, name, col, up = true) => { g.save(); g.fillStyle = C.navy; g.strokeStyle = col; g.lineWidth = 7; g.beginPath(); g.arc(x, y, 17, 0, 7); g.fill(); g.stroke(); g.restore(); T(name, x, up ? y - 34 : y + 56, '700 34px IB', C.ice, 'center'); };
+  const A1 = [[200, 420], [520, 420], [640, 300], [1100, 300], [1220, 420], [1700, 420]]; line(A1, C.steel, 18);
+  [[200, 420, 'NORFOLK'], [870, 300, 'AROUND SOUTH AMERICA'], [1300, 420, 'PUGET SOUND'], [1700, 420, 'HANFORD']].forEach(([x, y, n]) => stop(x, y, n, C.steel));
+  T("THE NAVY'S WAY", 200, 540, '700 44px IB', C.steel); g.fillStyle = C.steel; g.fillRect(1480, 480, 260, 70); T('15+ YEARS', 1610, 530, '700 46px IB', C.navy, 'center');
+  const B1 = [[200, 800], [900, 800], [1000, 700], [1700, 700]]; line(B1, C.red, 18);
+  [[200, 800, 'NEWPORT NEWS'], [640, 800, 'MOBILE: CUT IN PLACE'], [1250, 700, 'CONTAINERS'], [1700, 700, 'TEXAS']].forEach(([x, y, n]) => stop(x, y, n, C.red, false));
+  T('THE COMMERCIAL WAY', 200, 950, '700 44px IB', C.red); g.fillStyle = C.red; g.fillRect(1380, 800, 360, 70); T('~5 YEARS · ½ COST', 1560, 850, '700 46px IB', C.paper, 'center');
+}
+// 1 · visual investigation: dark documentary, halftone photo, the court's words in a document serif
+function V1() {
+  g.fillStyle = '#0a0f16'; g.fillRect(0, 0, W, H); cover(IM.mobile, 90, 150, 860, 640, 'grayscale(1) contrast(1.3) brightness(0.8)');
+  g.save(); g.globalAlpha = 0.35; for (let y = 150; y < 790; y += 7) for (let x = 90; x < 950; x += 7) { g.fillStyle = '#0a0f16'; g.beginPath(); g.arc(x, y, 1.6, 0, 7); g.fill(); } g.restore();
+  T('THE FIGHT FOR THE JOB', 1040, 220, '30px JM', C.red); T('U.S. COURT OF', 1040, 320, '700 70px IB', C.ice); T('FEDERAL CLAIMS', 1040, 400, '700 70px IB', C.ice);
+  g.fillStyle = C.red; g.fillRect(1040, 450, 8, 200); T('“arbitrary', 1080, 530, 'italic 80px SI', C.paper); T('and capricious”', 1080, 620, 'italic 80px SI', C.paper);
+  T('THE NAVY WAS WRONG TO REFUSE HER BUILDER MORE TIME', 1040, 720, '30px JM', C.steel); T('FEB 2026 · CASE NO. 25-1336', 1040, 770, '700 36px IB', C.ice);
+  T('ILLUSTRATIVE · THE FORMER ENTERPRISE ENTERS MOBILE, NOV 2026 (USACE)', 90, 840, '24px JM', C.steel);
+}
+// 2 · Swiss typographic bill on paper
+function S2() {
+  g.fillStyle = C.paper; g.fillRect(0, 0, W, H); g.fillStyle = C.red; g.fillRect(0, 300, W, 6);
+  T('The bill.', 120, 250, '700 150px IB', C.ink); T("THE NAVY'S OWN FIGURES · USNI NEWS, JULY 2026", 1800, 250, '30px JM', '#5a6a78', 'right');
+  T('$902M', 120, 520, '700 180px IB', C.ink); T('TO PULL THE FUEL AND CLOSE HER DOWN', 130, 580, '30px JM', '#5a6a78');
+  T('+ $418.5M', 900, 520, '700 180px IB', C.ink); T('TO TAKE HER APART', 910, 580, '30px JM', '#5a6a78');
+  g.fillStyle = C.ink; g.fillRect(120, 660, 1680, 4); T('≈ $1.3B', 120, 900, '700 260px IB', C.red); T('+$111M STORAGE ≈ $1.43B', 1800, 890, '700 50px IB', C.ink, 'right');
+}
+// 5 · thermal camera: the steel around one reactor, heat = activation (navy → cyan → ice → red, no yellow)
+function H5() {
+  g.fillStyle = '#050b14'; g.fillRect(0, 0, W, H); const ramp = (v) => { const s = [[11, 26, 44], [18, 48, 74], [159, 220, 240], [207, 232, 242], [217, 87, 43]]; const f = Math.min(3.999, v * 4), i = Math.floor(f), k = f - i; const a = s[i], b = s[i + 1]; return `rgb(${a.map((c, j) => Math.round(c + (b[j] - c) * k)).join(',')})`; };
+  for (let y = 0; y < H; y += 8) for (let x = 0; x < W; x += 8) { const d = Math.hypot((x - 960) / 1.2, y - 560) / 520; let v = Math.max(0, 1 - d) ** 1.4; if (Math.abs(x - 960) < 170 && Math.abs(y - 560) < 220) v = 0.25 + 0.1 * Math.sin(y / 14);
+    v += 0.04 * Math.sin(x * 0.07 + y * 0.05); g.fillStyle = ramp(Math.max(0, Math.min(1, v))); g.fillRect(x, y, 8, 8); }
+  g.strokeStyle = 'rgba(207,232,242,0.8)'; g.lineWidth = 3; g.beginPath(); g.roundRect(790, 340, 340, 440, 70); g.stroke(); T('CORE', 960, 575, '700 44px IB', C.ice, 'center');
+  g.strokeStyle = 'rgba(207,232,242,0.6)'; g.lineWidth = 2; [[60, 60], [1860, 60], [60, 1020], [1860, 1020]].forEach(([x, y]) => { g.beginPath(); g.moveTo(x, y + (y < 500 ? 50 : -50)); g.lineTo(x, y); g.lineTo(x + (x < 500 ? 50 : -50), y); g.stroke(); });
+  T('INSIDE ONE REACTOR COMPARTMENT', 120, 140, '700 44px IB', C.ice); T('ANIMATION · SCHEMATIC · COLOUR = RADIOACTIVITY OF THE STEEL', 120, 186, '30px JM', C.steel);
+  T('50 YEARS', 1800, 950, '700 110px IB', C.ice, 'right'); T('RADIOACTIVE STEEL', 120, 950, '700 84px IB', C.red);
+}
+// 6 · silhouettes on a dawn band: Enterprise (8) and a Nimitz-class carrier (2)
+function D6() {
+  const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#0B1A2C'); gr.addColorStop(0.55, '#12304A'); gr.addColorStop(0.72, '#7FA6BA'); gr.addColorStop(0.76, '#e8b9a6'); gr.addColorStop(0.8, '#12304A'); gr.addColorStop(1, '#0B1A2C'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  const ship = (x0, y0, s, isl, reactors) => { const q = ([x, z]) => [x0 + x * s, y0 - z * s]; const hull = [[16, 32], [5, 60], [0, 99], [1100, 99], [1088, 70], [1060, 38], [1030, 14], [990, 2], [910, 0], [90, 0], [58, 6], [38, 20]].map(q);
+    g.fillStyle = '#07111d'; g.beginPath(); hull.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.fill(); const [ix, iy] = q([isl, 99]); g.fillRect(ix, iy - 95 * s, 90 * s, 95 * s); g.fillRect(ix + 40 * s, iy - 150 * s, 6, 60 * s);
+    reactors.forEach(([x, z]) => { const [cx, cy] = q([x, z]); const r = g.createRadialGradient(cx, cy, 2, cx, cy, 22); r.addColorStop(0, 'rgba(217,87,43,1)'); r.addColorStop(1, 'rgba(217,87,43,0)'); g.fillStyle = r; g.fillRect(cx - 24, cy - 24, 48, 48); }); };
+  ship(180, 560, 1.15, 470, [[330, 20], [330, 42], [450, 20], [450, 42], [570, 20], [570, 42], [690, 20], [690, 42]]); T('USS ENTERPRISE · 1961', 180, 330, '700 44px IB', C.ice); T('8 REACTORS', 1740, 330, '700 64px IB', C.red, 'right');
+  ship(180, 900, 1.15, 400, [[430, 30], [640, 30]]); T('NIMITZ CLASS · 1975 ON', 180, 680, '700 44px IB', C.ice); T('2 REACTORS', 1740, 680, '700 64px IB', C.red, 'right');
+  T('8 THEN, 2 LATER', 120, 130, '700 44px IB', C.ice); T('SCHEMATIC SILHOUETTES · REACTOR POSITIONS APPROX.', 120, 176, '30px JM', C.steel);
+}
+// 10 · pen plotter: the trench cross-section drawn in ink on paper, the block in red pen
+function P10() {
+  g.fillStyle = C.paper; g.fillRect(0, 0, W, H); noise(0.04); const ink = (pts, col = C.ink, w = 3) => { g.save(); g.strokeStyle = col; g.lineWidth = w; g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); g.restore(); };
+  const GY = 620; ink([[60, GY], [400, GY], [520, GY + 230], [1400, GY + 230], [1520, GY], [1860, GY]]);
+  g.save(); g.strokeStyle = 'rgba(11,26,44,0.35)'; g.lineWidth = 1.4; for (let x = 60; x < 1900; x += 22) { g.beginPath(); g.moveTo(x, GY + 8); g.lineTo(x - 50, GY + 320); g.stroke(); } g.restore();
+  g.fillStyle = C.paper; g.beginPath(); g.moveTo(400, GY); g.lineTo(520, GY + 230); g.lineTo(1400, GY + 230); g.lineTo(1520, GY); g.fill(); ink([[400, GY], [520, GY + 230], [1400, GY + 230], [1520, GY]]);
+  [680, 960, 1240].forEach((x) => { g.save(); g.strokeStyle = C.ink; g.lineWidth = 2.4; g.beginPath(); g.ellipse(x - 70, GY + 164, 20, 62, 0, 0, 7); g.stroke(); g.strokeRect(x - 70, GY + 102, 140, 124); g.beginPath(); g.ellipse(x + 70, GY + 164, 20, 62, 0, 0, 7); g.stroke(); g.restore(); });
+  g.save(); g.strokeStyle = C.red; g.lineWidth = 4; g.setLineDash([2, 0]); g.strokeRect(210, GY - 200, 1500, 200); for (let x = 230; x < 1700; x += 26) { g.beginPath(); g.moveTo(x, GY - 196); g.lineTo(x + 16, GY - 4); g.globalAlpha = 0.35; g.stroke(); g.globalAlpha = 1; } g.restore();
+  T('8 REACTORS · ≈28,000 TONS', 960, GY - 224, '700 44px IB', C.red, 'center'); T('EIGHT: NO', 960, 960, '700 110px IB', C.red, 'center');
+  T('TRENCH 94, HANFORD', 120, 130, '700 44px IB', C.ink); T('SCHEMATIC · PEN DRAWING · NOT TO EXACT SCALE', 120, 176, '30px JM', '#5a6a78');
+  g.save(); g.fillStyle = C.red; g.translate(1680, 440); g.rotate(-0.5); g.fillRect(-14, -160, 28, 150); g.beginPath(); g.moveTo(-14, -10); g.lineTo(14, -10); g.lineTo(0, 30); g.fill(); g.restore();
+}
+const F = { A, B, C: Cm, '1': V1, '2': S2, '5': H5, '6': D6, '10': P10 };
+window.render = () => { (F[P.id] || A)(); };
+window.TEXTS = () => []; window.EV = [];
+window.render(0); window.READY = true;
+</script></body></html>
