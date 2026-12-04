@@ -1,78 +1,78 @@
 {
- "duration": 831.518,
+ "duration": 834.041,
  "fps": 30,
  "chapters": [
   {
    "key": "c01",
    "title": "Hook",
    "start": 0.0,
-   "voice_end": 830.518,
-   "words": 199,
-   "end": 59.459,
-   "duration": 59.459
+   "voice_end": 833.041,
+   "words": 217,
+   "end": 66.07,
+   "duration": 66.07
   },
   {
    "key": "c02",
    "title": "The Atom Ship",
-   "start": 59.459,
-   "voice_end": 121.827,
-   "words": 165,
-   "end": 122.277,
-   "duration": 62.818
+   "start": 66.07,
+   "voice_end": 124.35,
+   "words": 153,
+   "end": 124.8,
+   "duration": 58.73
   },
   {
    "key": "c03",
    "title": "Proving It",
-   "start": 122.277,
-   "voice_end": 174.752,
+   "start": 124.8,
+   "voice_end": 177.276,
    "words": 144,
-   "end": 175.202,
-   "duration": 52.925
+   "end": 177.726,
+   "duration": 52.926
   },
   {
    "key": "c04",
    "title": "The Fire",
-   "start": 175.202,
-   "voice_end": 258.793,
+   "start": 177.726,
+   "voice_end": 261.316,
    "words": 226,
-   "end": 259.243,
-   "duration": 84.041
+   "end": 261.766,
+   "duration": 84.04
   },
   {
    "key": "c05",
    "title": "Fifty-One Years",
-   "start": 259.243,
-   "voice_end": 350.116,
+   "start": 261.766,
+   "voice_end": 352.64,
    "words": 245,
-   "end": 350.566,
-   "duration": 91.323
+   "end": 353.09,
+   "duration": 91.324
   },
   {
    "key": "c06",
    "title": "The Trap",
-   "start": 350.566,
-   "voice_end": 483.044,
+   "start": 353.09,
+   "voice_end": 485.567,
    "words": 364,
-   "end": 483.494,
-   "duration": 132.928
+   "end": 486.017,
+   "duration": 132.927
   },
   {
    "key": "c07",
    "title": "Fourteen Years",
-   "start": 483.494,
-   "voice_end": 648.36,
+   "start": 486.017,
+   "voice_end": 650.884,
    "words": 433,
-   "end": 648.81,
-   "duration": 165.316
+   "end": 651.334,
+   "duration": 165.317
   },
   {
    "key": "c08",
    "title": "The Bill",
-   "start": 648.81,
-   "voice_end": 816.9,
+   "start": 651.334,
+   "voice_end": 819.424,
    "words": 474,
-   "end": 831.518,
-   "duration": 182.708
+   "end": 834.041,
+   "duration": 182.707
   }
  ]
 }
