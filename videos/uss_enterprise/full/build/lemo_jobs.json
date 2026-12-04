@@ -806,15 +806,15 @@
   "scene": "ent-orbit",
   "p": {
    "view": [
-    -135,
-    52,
-    -35,
-    -62
+    -180,
+    80,
+    30,
+    -60
    ],
    "pts": [],
    "count": null,
    "banner": "TWO WAYS TO TAKE HER APART",
-   "sub": "ROUTES SCHEMATIC · NAVY RECORD OF DECISION, 2023",
+   "sub": "",
    "end": "",
    "routes": [
     {
@@ -934,43 +934,25 @@
    ],
    "pins": [
     {
-     "lon": -76.3,
-     "lat": 36.9,
-     "text": "NEWPORT NEWS",
+     "lon": -122.6,
+     "lat": 47.6,
+     "text": "PUGET SOUND · HANFORD",
      "at": 0,
      "left": true
     },
     {
-     "lon": -122.6,
-     "lat": 47.6,
-     "text": "PUGET SOUND",
-     "at": 0
-    },
-    {
-     "lon": -119.5,
-     "lat": 46.6,
-     "text": "HANFORD",
-     "at": 0
-    },
-    {
      "lon": -88.0,
      "lat": 30.7,
-     "text": "MOBILE",
-     "at": 1.6,
+     "text": "MOBILE → TEXAS",
+     "at": 0,
      "red": true
-    },
-    {
-     "lon": -102.5,
-     "lat": 32.3,
-     "text": "TEXAS",
-     "at": 2.6
     }
    ],
    "tags": [
     {
-     "lon": -132,
-     "lat": 10,
-     "text": "THE NAVY'S WAY",
+     "lon": -170,
+     "lat": -5,
+     "text": "THE NAVY'S WAY · ROUTE SCHEMATIC",
      "at": 0.1
     }
    ],
@@ -982,15 +964,15 @@
   "scene": "ent-orbit",
   "p": {
    "view": [
-    -135,
-    52,
-    -35,
-    -62
+    -180,
+    80,
+    30,
+    -60
    ],
    "pts": [],
    "count": null,
    "banner": "TWO WAYS TO TAKE HER APART",
-   "sub": "ROUTES SCHEMATIC · NAVY RECORD OF DECISION, 2023",
+   "sub": "",
    "end": "",
    "routes": [
     {
@@ -1110,49 +1092,31 @@
    ],
    "pins": [
     {
-     "lon": -76.3,
-     "lat": 36.9,
-     "text": "NEWPORT NEWS",
+     "lon": -122.6,
+     "lat": 47.6,
+     "text": "PUGET SOUND · HANFORD",
      "at": 0,
      "left": true
     },
     {
-     "lon": -122.6,
-     "lat": 47.6,
-     "text": "PUGET SOUND",
-     "at": 0
-    },
-    {
-     "lon": -119.5,
-     "lat": 46.6,
-     "text": "HANFORD",
-     "at": 0
-    },
-    {
      "lon": -88.0,
      "lat": 30.7,
-     "text": "MOBILE",
+     "text": "MOBILE → TEXAS",
      "at": 0,
      "red": true
-    },
-    {
-     "lon": -102.5,
-     "lat": 32.3,
-     "text": "TEXAS",
-     "at": 0
     }
    ],
    "tags": [
     {
-     "lon": -132,
-     "lat": 10,
+     "lon": -170,
+     "lat": -5,
      "text": "THE NAVY'S WAY · 15+ YEARS",
      "at": 0
     },
     {
-     "lon": -112,
-     "lat": 22,
-     "text": "COMMERCIAL · ~5 YEARS · ½ COST",
+     "lon": -76,
+     "lat": 14,
+     "text": "COMMERCIAL · ~5 YRS · ½ COST",
      "at": 3.491,
      "red": true
     }
@@ -2495,7 +2459,7 @@
    "dur": 5.84
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_24740593.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_1011937.jpg"
   }
  },
  {
@@ -2508,7 +2472,7 @@
    "dur": 5.27
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_24740593.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_1011937.jpg"
   }
  },
  {
@@ -2523,7 +2487,7 @@
    "dur": 3.23
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_24740593.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_1011937.jpg"
   }
  },
  {

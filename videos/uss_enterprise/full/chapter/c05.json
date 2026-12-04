@@ -97,99 +97,14 @@
    "id": "s06",
    "start": "t19.16",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "THE FALL OF SAIGON<small>29 – 30 APRIL 1975</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "SAIGON",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>USS ENTERPRISE · ~90 MILES OFFSHORE",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "se_asia",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 107.6,
-       "lat": 7.2,
-       "alt": 420,
-       "look": [
-        107.2,
-        10.2
-       ],
-       "fov": 40
-      },
-      {
-       "t": 5.0,
-       "lon": 107.4,
-       "lat": 7.9,
-       "alt": 300,
-       "look": [
-        107.2,
-        10.1
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 106.7,
-       "lat": 10.8,
-       "at": "@Saigon"
-      },
-      {
-       "lon": 108.4,
-       "lat": 9.3,
-       "at": "@Enterprise"
-      }
-     ],
-     "rings": [
-      {
-       "lon": 108.4,
-       "lat": 9.3,
-       "color": 14243627,
-       "radius": 4,
-       "at": "@Enterprise"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c05_s06.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s07",
@@ -222,245 +137,27 @@
    "id": "s08",
    "start": "t29.35",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "OPERATION FREQUENT WIND<small>AIR COVER · ROUTES SCHEMATIC</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "SAIGON",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>USS ENTERPRISE · ~90 MILES OFFSHORE",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "se_asia",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 107.4,
-       "lat": 7.9,
-       "alt": 300,
-       "look": [
-        107.2,
-        10.1
-       ],
-       "fov": 36
-      },
-      {
-       "t": 5.0,
-       "lon": 107.6,
-       "lat": 8.4,
-       "alt": 250,
-       "look": [
-        107.4,
-        10.0
-       ],
-       "fov": 34
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 106.7,
-       "lat": 10.8,
-       "at": 0
-      },
-      {
-       "lon": 108.4,
-       "lat": 9.3,
-       "at": 0
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         108.4,
-         9.3
-        ],
-        [
-         107.6,
-         10.0
-        ],
-        [
-         106.75,
-         10.75
-        ]
-       ],
-       "t0": 0.6,
-       "dur": 2.2,
-       "color": 13625586,
-       "dash": 10,
-       "gap": 8,
-       "width": 3
-      }
-     ],
-     "rings": [
-      {
-       "lon": 108.4,
-       "lat": 9.3,
-       "color": 14243627,
-       "radius": 4,
-       "at": 0
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c05_s08.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s09",
    "start": "t34.33",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "OPERATION FREQUENT WIND<small>HELICOPTER LIFT · ROUTES SCHEMATIC</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "SAIGON",
-      "cls": "place"
-     },
-     {
-      "text": "OTHER U.S. SHIPS",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>USS ENTERPRISE",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "se_asia",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 107.6,
-       "lat": 8.4,
-       "alt": 250,
-       "look": [
-        107.4,
-        10.0
-       ],
-       "fov": 34
-      },
-      {
-       "t": 3.0,
-       "lon": 107.5,
-       "lat": 8.7,
-       "alt": 220,
-       "look": [
-        107.2,
-        10.2
-       ],
-       "fov": 33
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 106.7,
-       "lat": 10.8,
-       "at": 0
-      },
-      {
-       "lon": 107.45,
-       "lat": 10.05,
-       "at": 0.4
-      },
-      {
-       "lon": 108.4,
-       "lat": 9.3,
-       "at": 0
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         106.7,
-         10.8
-        ],
-        [
-         107.1,
-         10.4
-        ],
-        [
-         107.45,
-         10.05
-        ]
-       ],
-       "t0": 0.2,
-       "dur": 1.4,
-       "color": 14243627,
-       "dash": 12,
-       "gap": 8,
-       "width": 4
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c05_s09.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s10",

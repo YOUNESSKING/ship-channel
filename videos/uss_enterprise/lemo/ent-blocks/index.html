@@ -24,7 +24,7 @@ function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ic
 const P = params({ dur: 4, one_at: 0.2, grow_at: 99, tower_at: 99, bill_at: 99, third_at: 99, bg: 'bg.jpg', title: 'THE TWIST', kicker: 'ONE BLOCK = HER 1961 PRICE, $451M · BLS CPI', ph: '' });
 window.DUR = P.dur;
 const bgi = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = P.bg; });
-const INK = '#0B1A2C', GREY = '#5a6a78', S = 62, BASE = 900;
+const INK = '#0B1A2C', GREY = '#5a6a78', S = 50, BASE = 880;
 function cube(x, y, s, red, a = 1) { g.save(); g.globalAlpha = a; const [top, side, front] = red ? ['#e98a68', '#a63f1d', C.red] : ['#3d5a73', '#12304A', '#1f3d58'];
   g.fillStyle = front; g.fillRect(x, y, s, s); g.fillStyle = top; g.beginPath(); g.moveTo(x, y); g.lineTo(x + s * 0.4, y - s * 0.28); g.lineTo(x + s * 1.4, y - s * 0.28); g.lineTo(x + s, y); g.fill();
   g.fillStyle = side; g.beginPath(); g.moveTo(x + s, y); g.lineTo(x + s * 1.4, y - s * 0.28); g.lineTo(x + s * 1.4, y + s * 0.72); g.lineTo(x + s, y + s); g.fill(); g.strokeStyle = 'rgba(11,26,44,0.35)'; g.lineWidth = 1.5; g.strokeRect(x, y, s, s); g.restore(); }
@@ -39,14 +39,14 @@ window.render = (t) => {
   const a1 = seg(t, P.one_at, P.one_at + 0.3); if (a1 > 0) { cube(300, BASE - S * eo(a1), S, false, a1); txt('l1', '1961 PRICE', 270, BASE + 60, '700 44px IB', INK, a1); txt('v1', '$451M', 270, BASE + 104, '700 36px IB', GREY, a1); }
   // the same money in 2026 dollars: the stack grows to 11
   const gk = clamp((t - P.grow_at) / 1.2); const nb = Math.floor(gk * 11 + (gk > 0 ? 1 : 0));
-  for (let i = 0; i < Math.min(11, nb); i++) cube(820, BASE - S * (i + 1), S, false);
-  if (gk > 0) { txt('x', '×11', 760, BASE - S * Math.min(11, nb) + 60, '700 110px IB', INK, 1, 'right'); txt('l2', 'THE SAME PRICE IN 2026 DOLLARS', 700, BASE + 60, '700 44px IB', INK); }
-  const ta = seg(t, P.tower_at, P.tower_at + 0.2); txt('v2', '≈ $5.1 BILLION', 700, BASE + 104, '700 36px IB', C.red, ta);
+  for (let i = 0; i < Math.min(11, nb); i++) cube(840, BASE - S * (i + 1), S, false);
+  if (gk > 0) { txt('x', '×11', 790, BASE - S * 6, '700 110px IB', INK, 1, 'right'); txt('l2', 'IN 2026 DOLLARS', 760, BASE + 60, '700 44px IB', INK); }
+  const ta = seg(t, P.tower_at, P.tower_at + 0.2); txt('v2', '≈ $5.1 BILLION', 760, BASE + 104, '700 36px IB', C.red, ta);
   // the bill: about 3.2 blocks, in red
   const bk = clamp((t - P.bill_at) / 0.8); if (bk > 0) { const nbl = 3.17 * bk; for (let i = 0; i < Math.floor(nbl); i++) cube(1380, BASE - S * (i + 1), S, true);
     const fr = nbl - Math.floor(nbl); if (fr > 0.02) { g.save(); g.beginPath(); g.rect(1370, BASE - S * Math.floor(nbl) - S * fr, S * 1.6, S * fr); g.clip(); cube(1380, BASE - S * (Math.floor(nbl) + 1), S, true); g.restore(); }
-    txt('l3', 'GETTING RID OF HER', 1290, BASE + 60, '700 44px IB', C.red); txt('v3', '≈ $1.43B', 1290, BASE + 104, '700 36px IB', GREY); }
-  const ra = seg(t, P.third_at, P.third_at + 0.2); txt('r', 'ROUGHLY A THIRD', 1290, BASE - S * 3.6 - 30, '700 64px IB', C.red, ra);
+    txt('l3', 'TO GET RID OF HER', 1300, BASE + 60, '700 44px IB', C.red); txt('v3', '≈ $1.43B', 1300, BASE + 104, '700 36px IB', GREY); }
+  const ra = seg(t, P.third_at, P.third_at + 0.2); txt('r', 'ROUGHLY A THIRD', 1300, BASE - S * 3.6 - 40, '700 64px IB', C.red, ra);
   if (P.ph) txt('ph', P.ph, 90, H - 30, '22px JM', C.ice);
 };
 window.EV = [{ t: P.bill_at, type: 'thump' }, { t: P.third_at, type: 'hit' }];

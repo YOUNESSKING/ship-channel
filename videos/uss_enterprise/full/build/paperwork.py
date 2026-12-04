@@ -34,6 +34,14 @@ for src, js in sorted(used.items()):
     if js[0]["kind"] != "photo": continue
     m = BYFILE.get(src, {}); ts = ", ".join(mmss(T.get(j["file"], 0)) for j in js)
     C.append(f"| {src} | {(m.get('title') or '')[:90]} | {m.get('url', '')} | {(m.get('rights') or '')[:140]} | {ts} |")
+LJ = json.load(open(os.path.join(HERE, "lemo_jobs.json"))); AN = {}
+for j in LJ:
+    for v in (j.get("assets") or {}).values():
+        b = os.path.basename(v)
+        if b in BYFILE: AN.setdefault(b, []).append(j["file"][2:-4])
+C += ["", "## Photographs used inside animations (dimmed backgrounds, evidence cards)", "", "| file | title | source | rights | shots |", "|---|---|---|---|---|"]
+for b, shots in sorted(AN.items()):
+    m = BYFILE[b]; C.append(f"| {b} | {(m.get('title') or '')[:90]} | {m.get('url', '')} | {(m.get('rights') or '')[:140]} | {', '.join(sorted(set(shots)))} |")
 C += ["", "## Maps and drawings", "",
       "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (us_east_gulf, us_south, caribbean, hawaii, pacific_nw, se_asia).",
       "- 2D world maps (Sea Orbit, 9/11, Panama): NASA Blue Marble (public domain, NASA GIBS).",

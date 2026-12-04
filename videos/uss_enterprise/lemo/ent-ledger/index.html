@@ -39,8 +39,8 @@ window.render = (t) => {
   g.fillStyle = C.red; g.fillRect(160, 268, 1600, 6);
   const [r0, r1] = P.rows; cell('r0', r0, 160, 470, false, INK, t); if (r1) { if (t >= r1.at) txt('plus', '+', 840, 470, '700 150px IB', INK, clamp((t - r1.at) / 0.18)); cell('r1', r1, 930, 470, false, INK, t); }
   if (P.total && t >= P.total.at) { const a = clamp((t - P.total.at) / 0.2); g.save(); g.globalAlpha = a; g.fillStyle = INK; g.fillRect(160, 590, 1600 * eo(a), 4); g.restore(); cell('tot', P.total, 160, 820, true, C.red, t); }
-  if (P.extra) cell('ex', P.extra, 1180, 760, false, GREY, t);
-  if (P.grand && t >= P.grand.at) { const a = clamp((t - P.grand.at) / 0.2); txt('gl', P.grand.label, 1186, 840, '30px JM', GREY, a); txt('gv', P.grand.value, 1760, 900, '700 110px IB', C.red, a, 'right'); }
+  if (P.extra && t >= P.extra.at) { const a = clamp((t - P.extra.at) / 0.18); txt('exv', P.extra.value, 1760, 700, '700 90px IB', GREY, a, 'right'); txt('exl', P.extra.label, 1760, 745, '28px JM', GREY, a, 'right'); }
+  if (P.grand && t >= P.grand.at) { const a = clamp((t - P.grand.at) / 0.2); txt('gv', P.grand.value, 1760, 880, '700 120px IB', C.red, a, 'right'); txt('gl', P.grand.label, 1760, 925, '28px JM', GREY, a, 'right'); }
 };
 window.EV = [P.rows, [P.total, P.extra, P.grand]].flat().filter(Boolean).map((r) => ({ t: r.at, type: 'tick' }));
 
