@@ -43,7 +43,11 @@ def music():
         r = np.linspace(1, 0, XF, dtype=np.float32)[:, None]; x = np.concatenate([x[:-XF], x[-XF:] * r + y[:XF] * (1 - r), y[XF:]])
     while len(x) < TOTAL * SR + SR: x = np.concatenate([x, parts[-1]])
     n = int(round(TOTAL * SR)); bed = np.zeros((n, 2), np.float32); bed[:min(n, len(x))] = x[:n]
-    t = np.arange(n) / SR; bed *= np.clip((TOTAL - t) / 3.0, 0, 1)[:, None].astype(np.float32)
+    t = np.arange(n) / SR
+    # SBR music_bed N1: end screen (after the last word) +8 dB over 1.5 s so the ending does not sound dead; final 3 s fade kept
+    vend = json.load(open(os.path.join(HERE, "words.json")))[-1]["end"] + 0.9
+    bed *= (10 ** (8.0 * np.clip((t - vend) / 1.5, 0, 1) / 20))[:, None].astype(np.float32)
+    bed *= np.clip((TOTAL - t) / 3.0, 0, 1)[:, None].astype(np.float32)
     # owner 2026-12-03 (option 2): planned music silences on the two biggest lines; out 0.4 s before the beat, back after HOLD s over 1.2 s
     pl = json.load(open(os.path.join(HERE, "sfx_placed.json")))["cues"]
     for key in json.load(open(os.path.join(HERE, "music_plan.json")))["silences"]:
