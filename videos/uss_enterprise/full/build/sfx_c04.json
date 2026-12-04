@@ -2,34 +2,34 @@
  "chapter": "c04",
  "cues": [
   {
-   "shot": "s08",
-   "at": 0.301,
+   "shot": "s07",
+   "at": 0.342,
    "role": "explosion",
    "note": "real explosion on the 1969 fire film"
   },
   {
    "shot": "s10",
-   "at": 2.16,
+   "at": 0.491,
    "role": "explosion",
    "note": "bombs going off (PLAT film)",
    "file": "charges_a__955e7371.wav"
   },
   {
-   "shot": "s19",
-   "at": 0.123,
+   "shot": "s18",
+   "at": 1.134,
    "role": "tick",
    "note": "deck log page typed",
    "file": "ov:typewriter"
   },
   {
    "shot": "s26",
-   "at": 2.038,
+   "at": 0.369,
    "role": "pop",
    "note": "96% trained"
   },
   {
-   "shot": "s29",
-   "at": 1.035,
+   "shot": "s28",
+   "at": 1.996,
    "role": "tick",
    "note": "51 days"
   }

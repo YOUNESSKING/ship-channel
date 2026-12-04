@@ -22,7 +22,7 @@ SHOTS = [
  ("pulling the nuclear fuel", P("dvids_img_1011932", "ENTERPRISE IS PREPARED FOR THE MOVE TO NEWPORT NEWS, 20 JUN 2013", "in", grade="none")),
  ("The whole shutdown cost", N(P("dvids_img_1011933", "ENTERPRISE LEAVES NORFOLK FOR NEWPORT NEWS, 20 JUN 2013", "in", grade="none"), "INACTIVATION, 2013-2017 (GAO)", "$863M", "@eight")),
  ("The fuel was gone", F("ia_gov_dod_dimoc_25027", 461.0, f"{NAVY_F} · HOW A NAVAL REACTOR WORKS (ANIMATION), 1967")),
- ("But for fifty years", K(F("ia_gov_dod_dimoc_25027", 1656.0, f"{ILL}{NAVY_F} · A NUCLEAR PLANT CONTROL ROOM, 1967"), [{"text": "50 YEARS OF NEUTRONS", "at": "@neutrons", "size": 84}], dim=.6)),
+ ("But for fifty years", K(P("dvids_img_593980", f"{ILL}MACHINIST'S MATES ABOARD ENTERPRISE, MAY 2012", "in", grade="none"), [{"text": "50 YEARS OF NEUTRONS", "at": "@neutrons", "size": 84}], dim=.6)),
  ("That steel became radioactive", K(P("dvids_img_409687", f"{ILL}A SAILOR SECURES A PIPE VALVE ABOARD ENTERPRISE, 2010", "in", grade="none"), [{"text": "THE STEEL ITSELF", "at": "@steel", "size": 84}, {"text": "BECAME RADIOACTIVE", "at": "@radioactive", "size": 84, "color": "#D9572B"}], dim=.6)),
  ("It cannot simply go", P("dvids_img_725287", f"{ILL}SAILORS IN CATAPULT STEAM ON ENTERPRISE, OCT 2012", "in", grade="none")),
  ("For every other nuclear ship", mapshot("pacific_nw",
@@ -51,5 +51,5 @@ SHOTS = [
      items=[{"label": "2011 ESTIMATE", "value": 750, "at": 0.0, "dur": 0.05, "text": "$500–750M", "nocount": True}, {"label": "2013 ESTIMATE", "value": 1850, "at": "@estimate", "dur": 0.7, "hero": True, "text": "$1.25–1.85B", "nocount": True}],
      big="MORE THAN DOUBLED", big_at="@billion")),
  ("Think about that", K(F("nara_85867", 621.0, f"{NAVY_F} · ENGINEERING GAUGES ABOARD ENTERPRISE, 1960s"), [{"text": "ONE REACTOR: YES", "at": "@reactor", "size": 96}], dim=.6)),
- ("It did not know how", K(F("nara_87571", 76.0, f"{NAVY_F} · USS ENTERPRISE, 1970"), [{"text": "EIGHT: NO", "at": "@eight", "size": 120, "color": "#D9572B"}], dim=.5)),
+ ("It did not know how", K(F("nara_86437", 531.0, f"{NAVY_F} · ENTERPRISE'S ISLAND, 1968"), [{"text": "EIGHT: NO", "at": "@eight", "size": 120, "color": "#D9572B"}], dim=.5)),
 ]

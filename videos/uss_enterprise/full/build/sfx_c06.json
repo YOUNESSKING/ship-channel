@@ -3,7 +3,7 @@
  "cues": [
   {
    "shot": "s02",
-   "at": 4.197,
+   "at": 2.528,
    "role": "boom",
    "note": "DYING",
    "file": "ov:sub_thunder",
@@ -11,41 +11,41 @@
   },
   {
    "shot": "s06",
-   "at": 4.156,
+   "at": 2.487,
    "role": "tick",
    "note": "the spokesman's words typed",
    "file": "ov:typewriter"
   },
   {
-   "shot": "s19",
-   "at": 0.118,
+   "shot": "s18",
+   "at": 4.029,
    "role": "ship",
    "note": "grinder: the compartment is cut out",
    "file": "ov:grinder"
   },
   {
    "shot": "s24",
-   "at": 2.139,
+   "at": 0.47,
    "role": "impact",
    "note": "the 28,000-ton block",
    "file": "charges_b__0ecb5c38.wav"
   },
   {
    "shot": "s28",
-   "at": 4.352,
+   "at": 2.683,
    "role": "hit",
    "note": "start slips to 2034"
   },
   {
    "shot": "s32",
-   "at": 3.536,
+   "at": 1.867,
    "role": "boom",
    "note": "more than doubled",
    "file": "boom_b__240e5b47.wav"
   },
   {
-   "shot": "s34",
-   "at": 1.522,
+   "shot": "s33",
+   "at": 3.953,
    "role": "hit",
    "note": "EIGHT: NO stamp",
    "file": "ov:stamp"

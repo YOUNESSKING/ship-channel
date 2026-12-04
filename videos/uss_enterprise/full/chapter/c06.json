@@ -2,7 +2,7 @@
  "key": "c06",
  "title": "USS Enterprise · The Trap",
  "words": "../build/words.json",
- "audio_offset": 352.235,
+ "audio_offset": 350.566,
  "clips_dir": "../segments",
  "duration": 132.928,
  "fade_out": 0.0,
@@ -149,7 +149,7 @@
   },
   {
    "id": "s08",
-   "start": "t26.46",
+   "start": "t26.47",
    "sfx": false,
    "clip": {
     "file": "c06_s08.mp4",
@@ -250,7 +250,7 @@
   },
   {
    "id": "s15",
-   "start": "t50.20",
+   "start": "t50.21",
    "sfx": false,
    "clip": {
     "file": "c06_s15.mp4",
@@ -347,7 +347,7 @@
   },
   {
    "id": "s21",
-   "start": "t74.48",
+   "start": "t74.49",
    "sfx": false,
    "clip": {
     "file": "c06_s21.mp4",

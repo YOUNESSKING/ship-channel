@@ -13,8 +13,11 @@ ENC = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "16", "-preset", "veryf
 FOC = json.load(open(os.path.join(HERE, "focus.json"))) if os.path.exists(os.path.join(HERE, "focus.json")) else {}
 
 def one(j):
-    out = os.path.join(OUT, j["file"])
-    if os.path.exists(out) or os.path.exists(out[:-4] + ".part.mp4"): return None
+    out = os.path.join(OUT, j["file"]); st = out + ".job"; key = json.dumps(j, sort_keys=True)
+    if os.path.exists(out) and (not os.path.exists(st) or open(st).read() == key): 
+        if not os.path.exists(st): open(st, "w").write(key)   # first run with stamps: adopt the existing cut
+        return None
+    if os.path.exists(out[:-4] + ".part.mp4"): return None
     tmp = out[:-4] + ".part.mp4"
     if j["kind"] == "film":
         src = j["src"] if os.path.isabs(j["src"]) else os.path.join(FT, "film", j["src"])
@@ -29,7 +32,7 @@ def one(j):
               "grade": j.get("grade", "ship"), "depth": bool(j.get("depth", False))}
         if j.get("label"): sh["label"] = j["label"]
         A.photo_shot(sh, j["dur"], tmp, 1920, 1080, ENC)
-    os.replace(tmp, out); return j["file"]
+    os.replace(tmp, out); open(st, "w").write(key); return j["file"]
 
 if __name__ == "__main__":
     jobs = json.load(open(os.path.join(HERE, "segs.json")))

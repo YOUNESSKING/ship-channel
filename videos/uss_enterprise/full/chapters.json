@@ -1,78 +1,78 @@
 {
- "duration": 831.211,
+ "duration": 831.518,
  "fps": 30,
  "chapters": [
   {
    "key": "c01",
    "title": "Hook",
    "start": 0.0,
-   "voice_end": 830.211,
-   "words": 198,
-   "end": 58.767,
-   "duration": 58.767
+   "voice_end": 830.518,
+   "words": 199,
+   "end": 59.459,
+   "duration": 59.459
   },
   {
    "key": "c02",
    "title": "The Atom Ship",
-   "start": 58.767,
-   "voice_end": 123.496,
-   "words": 171,
-   "end": 123.946,
-   "duration": 65.179
+   "start": 59.459,
+   "voice_end": 121.827,
+   "words": 165,
+   "end": 122.277,
+   "duration": 62.818
   },
   {
    "key": "c03",
    "title": "Proving It",
-   "start": 123.946,
-   "voice_end": 176.421,
+   "start": 122.277,
+   "voice_end": 174.752,
    "words": 144,
-   "end": 176.871,
+   "end": 175.202,
    "duration": 52.925
   },
   {
    "key": "c04",
    "title": "The Fire",
-   "start": 176.871,
-   "voice_end": 260.462,
+   "start": 175.202,
+   "voice_end": 258.793,
    "words": 226,
-   "end": 260.912,
+   "end": 259.243,
    "duration": 84.041
   },
   {
    "key": "c05",
    "title": "Fifty-One Years",
-   "start": 260.912,
-   "voice_end": 351.785,
+   "start": 259.243,
+   "voice_end": 350.116,
    "words": 245,
-   "end": 352.235,
+   "end": 350.566,
    "duration": 91.323
   },
   {
    "key": "c06",
    "title": "The Trap",
-   "start": 352.235,
-   "voice_end": 484.713,
+   "start": 350.566,
+   "voice_end": 483.044,
    "words": 364,
-   "end": 485.163,
+   "end": 483.494,
    "duration": 132.928
   },
   {
    "key": "c07",
    "title": "Fourteen Years",
-   "start": 485.163,
-   "voice_end": 648.448,
-   "words": 432,
-   "end": 648.898,
-   "duration": 163.735
+   "start": 483.494,
+   "voice_end": 648.36,
+   "words": 433,
+   "end": 648.81,
+   "duration": 165.316
   },
   {
    "key": "c08",
    "title": "The Bill",
-   "start": 648.898,
-   "voice_end": 817.327,
+   "start": 648.81,
+   "voice_end": 816.9,
    "words": 474,
-   "end": 831.211,
-   "duration": 182.313
+   "end": 831.518,
+   "duration": 182.708
   }
  ]
 }

@@ -3,33 +3,33 @@
  "cues": [
   {
    "shot": "s04",
-   "at": 1.961,
+   "at": 0.292,
    "role": "tick",
    "note": "165 sorties"
   },
   {
-   "shot": "s08",
-   "at": 0.243,
+   "shot": "s07",
+   "at": 3.224,
    "role": "jet",
    "note": "A-4 launch on film"
   },
   {
    "shot": "s07",
-   "at": 3.807,
+   "at": 2.138,
    "role": "hit",
    "note": "NO. stamp",
    "file": "ov:stamp"
   },
   {
-   "shot": "s14",
-   "at": 1.1,
+   "shot": "s13",
+   "at": 1.851,
    "role": "jet",
    "note": "night launch on film",
    "file": "jet_b__da6a1527.wav"
   },
   {
    "shot": "s16",
-   "at": 2.439,
+   "at": 0.77,
    "role": "tick",
    "note": "25 deployments"
   }

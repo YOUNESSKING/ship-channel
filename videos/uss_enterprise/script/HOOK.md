@@ -6,11 +6,11 @@ Full script: `NARRATION_v1.txt` (2,2xx words, 8 chapters). Facts: `../research/F
 **Working title:** Why It Cost $1.3 Billion to Throw Away the USS Enterprise
 
 ## Hook (0:00 to ~0:50)
-> Right now, on the Mobile River in Alabama, the most famous aircraft carrier ever built is being taken apart. And getting rid
+> Right now, on the Mobile River in Alabama, the world's first nuclear-powered aircraft carrier is being taken apart. And getting rid
 > of her will cost the Navy about one point three billion dollars.
 >
-> That is three times the price on her nineteen sixty-one invoice. She has eight nuclear reactors. Every American carrier
-> built after her has two. She sat at a pier in Virginia for almost fourteen years, because nobody knew how to scrap her. The
+> That is three times her nineteen sixty-one price tag. She has eight nuclear reactors. Every nuclear carrier
+> built since has two. Fourteen years after her last cruise, she was still tied to a pier, because the Navy's only method did not fit her. The
 > Navy's own plan would have taken fifteen years or more. Her own builder missed out on the job, and the fight went to court. And the
 > radioactive steel from her heart will not be buried where the Navy buries every other reactor. It is going to Texas.
 >
@@ -37,3 +37,6 @@ Full script: `NARRATION_v1.txt` (2,2xx words, 8 chapters). Facts: `../research/F
 - "$1.3 billion" = $902M inactivation + $418.5M dismantling (USNI line items); with $111M storage it is ~$1.43B: both said in c08.
 - "Three times the price on her 1961 invoice" is nominal; c08 says plainly that in today's money (~$5B, BLS CPI-U) the disposal is less than a third.
 - "Her own builder missed out": HII ShipCycle missed the April 2025 deadline (it blamed the bidding site; the court record says the Navy found no outage), a protest won new final offers (judge: refusing HII more time was "arbitrary and capricious"), NorthStar won again.
+
+## Changes after critic round 1 (2026-12-04)
+'most famous carrier ever built' -> 'world's first nuclear-powered carrier' (CV-6 comments); 'invoice' -> 'price tag' (no invoice exists, F5-F6); 'every American carrier since has two' -> 'every nuclear carrier since has two' (JFK/America are conventional); 'nobody knew how to scrap her' -> 'the Navy's only method did not fit her' (2013-17 was active defuelling).

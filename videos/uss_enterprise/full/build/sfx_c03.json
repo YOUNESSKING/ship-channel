@@ -3,20 +3,20 @@
  "cues": [
   {
    "shot": "s04",
-   "at": 1.693,
+   "at": 0.024,
    "role": "pop",
    "note": "120 sorties a day"
   },
   {
-   "shot": "s08",
-   "at": 0.12,
+   "shot": "s07",
+   "at": 1.441,
    "role": "tick",
    "note": "shutter on the E=mc2 photograph",
    "file": "ov:shutter"
   },
   {
    "shot": "s13",
-   "at": 3.064,
+   "at": 1.395,
    "role": "boom",
    "note": "NO REFUELING",
    "file": "boom_b__240e5b47.wav"

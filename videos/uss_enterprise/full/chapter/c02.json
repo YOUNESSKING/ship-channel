@@ -2,9 +2,9 @@
  "key": "c02",
  "title": "USS Enterprise · The Atom Ship",
  "words": "../build/words.json",
- "audio_offset": 58.767,
+ "audio_offset": 59.459,
  "clips_dir": "../segments",
- "duration": 65.179,
+ "duration": 62.818,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -164,34 +164,31 @@
   },
   {
    "id": "s13",
-   "start": "t37.02",
+   "start": "t36.86",
    "sfx": false,
    "clip": {
     "file": "c02_s13.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "8 THEN · 2 LATER",
+      "at": "@two",
+      "size": 96
+     }
+    ],
+    "dim": 0.45
+   }
   },
   {
    "id": "s14",
-   "start": "t39.62",
+   "start": "t38.92",
    "sfx": false,
    "clip": {
     "file": "c02_s14.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s15",
-   "start": "t42.63",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s15.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -200,21 +197,21 @@
     "lines": [
      {
       "text": "8",
-      "at": "@number",
+      "at": "@Remember",
       "size": 220,
       "color": "#D9572B"
      }
     ],
-    "dim": 0.5,
+    "dim": 0.4,
     "kicker": "REMEMBER THAT NUMBER"
    }
   },
   {
-   "id": "s16",
-   "start": "t44.23",
+   "id": "s15",
+   "start": "t40.52",
    "sfx": false,
    "clip": {
-    "file": "c02_s16.mp4",
+    "file": "c02_s15.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -222,8 +219,36 @@
    "params": {}
   },
   {
+   "id": "s16",
+   "start": "t44.15",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“SHE LITERALLY OUT-RAN",
+      "at": "@outran",
+      "size": 72
+     },
+     {
+      "text": "HER DESTROYER ESCORT”",
+      "at": "@destroyer",
+      "size": 72,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NAVY SHIP HISTORY (DANFS) · TRIALS, 1961"
+   }
+  },
+  {
    "id": "s17",
-   "start": "t47.86",
+   "start": "t49.15",
    "sfx": false,
    "clip": {
     "file": "c02_s17.mp4",
@@ -235,34 +260,10 @@
   },
   {
    "id": "s18",
-   "start": "t50.46",
+   "start": "t51.70",
    "sfx": false,
    "clip": {
     "file": "c02_s18.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s19",
-   "start": "t52.86",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s19.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s20",
-   "start": "t55.41",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s20.mp4",
     "push": null
    },
    "template": "number_clip",
@@ -274,11 +275,11 @@
    }
   },
   {
-   "id": "s21",
-   "start": "t57.87",
+   "id": "s19",
+   "start": "t55.46",
    "sfx": false,
    "clip": {
-    "file": "c02_s21.mp4",
+    "file": "c02_s19.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -286,22 +287,22 @@
    "params": {
     "lines": [
      {
-      "text": "OIL-FIRED AGAIN",
+      "text": "BACK TO OIL",
       "at": "@oil",
-      "size": 92,
+      "size": 100,
       "color": "#D9572B"
      }
     ],
-    "dim": 0.55,
-    "kicker": "THE NEXT CARRIER · USS JOHN F. KENNEDY"
+    "dim": 0.5,
+    "kicker": "USS JOHN F. KENNEDY (CV-67), ORDERED 1963"
    }
   },
   {
-   "id": "s22",
-   "start": "t60.84",
+   "id": "s20",
+   "start": "t58.48",
    "sfx": false,
    "clip": {
-    "file": "c02_s22.mp4",
+    "file": "c02_s20.mp4",
     "push": null
    },
    "template": "clip_plain",

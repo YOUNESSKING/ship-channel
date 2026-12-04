@@ -22,7 +22,7 @@ CUES = [
  # c01 hook
  ("Right now, on the Mobile River in Alabama", "Right", "whoosh", "first map: flight down to Mobile", {"at_shot": 0.25}),
  ("And getting rid of her", "billion", "hit", "$1.3B lands", {}),
- ("That is three times", "invoice", "hit", "3x the 1961 invoice", E("boom_b__240e5b47.wav")),
+ 
  ("She has eight nuclear reactors", "eight", "impact", "8 reactors light", E("charges_b__0ecb5c38.wav")),
  ("The answer is in eight reactors", "lawsuit", "hit", "A LAWSUIT stamp", E("ov:stamp")),
  # c02
@@ -66,7 +66,7 @@ CUES = [
  ("The lawsuit had cut the bill", "hundred", "impact", "-$118M", E("charges_b__0ecb5c38.wav")),
  ("Eleven days later, they brought her up", "Eleven", "whoosh", "tow map", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
  # c08 the answer
- ("So here is the bill, in the Navy's own figures", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
+ ("So here is the bill", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
  ("Together, about one point three billion", "billion", "boom", "the $1.3 billion total", E("ov:sub_thunder") | {"lowpass": 140}),
  ("So yes, the bill to throw her away", "three", "tick", "pen: 3x bar", E("ov:pen")),
  ("Her funeral costs roughly a third", "third", "riser", "roughly a third", E("riser_b__dbd5c65b.wav")),

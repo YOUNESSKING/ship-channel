@@ -2,7 +2,7 @@
  "key": "c03",
  "title": "USS Enterprise · Proving It",
  "words": "../build/words.json",
- "audio_offset": 123.946,
+ "audio_offset": 122.277,
  "clips_dir": "../segments",
  "duration": 52.925,
  "fade_out": 0.0,
@@ -68,7 +68,7 @@
   },
   {
    "id": "s05",
-   "start": "t15.72",
+   "start": "t15.71",
    "sfx": false,
    "clip": {
     "file": "c03_s05.mp4",
@@ -104,22 +104,10 @@
   },
   {
    "id": "s08",
-   "start": "t26.00",
-   "sfx": false,
-   "clip": {
-    "file": "c03_s08.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s09",
    "start": "t28.18",
    "sfx": false,
    "clip": {
-    "file": "c03_s09.mp4",
+    "file": "c03_s08.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -141,8 +129,20 @@
    }
   },
   {
-   "id": "s10",
+   "id": "s09",
    "start": "t32.19",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t35.29",
    "sfx": false,
    "clip": {
     "file": "c03_s10.mp4",
@@ -154,22 +154,10 @@
   },
   {
    "id": "s11",
-   "start": "t35.29",
-   "sfx": false,
-   "clip": {
-    "file": "c03_s11.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s12",
    "start": "t39.32",
    "sfx": false,
    "clip": {
-    "file": "c03_s12.mp4",
+    "file": "c03_s11.mp4",
     "push": null
    },
    "template": "number_clip",
@@ -182,11 +170,23 @@
    }
   },
   {
-   "id": "s13",
+   "id": "s12",
    "start": "t41.02",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s13.mp4",
+    "file": "l_c03_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t45.95",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s13.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -195,22 +195,10 @@
   },
   {
    "id": "s14",
-   "start": "t45.94",
-   "sfx": false,
-   "clip": {
-    "file": "c03_s14.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s15",
    "start": "t48.32",
    "sfx": false,
    "clip": {
-    "file": "c03_s15.mp4",
+    "file": "c03_s14.mp4",
     "push": null
    },
    "template": "lower_third",

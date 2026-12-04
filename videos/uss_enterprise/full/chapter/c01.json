@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 58.767,
+ "duration": 59.459,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -28,7 +28,7 @@
   },
   {
    "id": "s02",
-   "start": "t3.07",
+   "start": "t3.15",
    "sfx": false,
    "clip": {
     "file": "c01_s02.mp4",
@@ -56,7 +56,7 @@
   },
   {
    "id": "s04",
-   "start": "t12.94",
+   "start": "t12.95",
    "sfx": false,
    "clip": {
     "file": "l_c01_s04.mp4",
@@ -68,7 +68,7 @@
   },
   {
    "id": "s05",
-   "start": "t17.26",
+   "start": "t16.64",
    "sfx": false,
    "clip": {
     "file": "l_c01_s05.mp4",
@@ -80,7 +80,7 @@
   },
   {
    "id": "s06",
-   "start": "t19.59",
+   "start": "t18.97",
    "sfx": false,
    "clip": {
     "file": "c01_s06.mp4",
@@ -91,7 +91,7 @@
    "params": {
     "lines": [
      {
-      "text": "EVERY CARRIER SINCE:",
+      "text": "EVERY NUCLEAR CARRIER SINCE:",
       "at": 0.2,
       "size": 60
      },
@@ -107,7 +107,7 @@
   },
   {
    "id": "s07",
-   "start": "t22.65",
+   "start": "t21.65",
    "sfx": false,
    "clip": {
     "file": "c01_s07.mp4",
@@ -116,18 +116,30 @@
    "template": "number_clip",
    "variant": "right",
    "params": {
-    "kicker": "WAITING AT A PIER",
+    "kicker": "STILL AT A PIER",
     "number": "≈14",
-    "number_at": "@fourteen",
+    "number_at": "@Fourteen",
     "unit": "years"
    }
   },
   {
    "id": "s08",
-   "start": "t28.31",
+   "start": "t26.23",
    "sfx": false,
    "clip": {
     "file": "c01_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t29.00",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s09.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -146,11 +158,11 @@
    }
   },
   {
-   "id": "s09",
-   "start": "t31.97",
+   "id": "s10",
+   "start": "t32.66",
    "sfx": false,
    "clip": {
-    "file": "c01_s09.mp4",
+    "file": "c01_s10.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -158,33 +170,11 @@
    "params": {}
   },
   {
-   "id": "s10",
-   "start": "t33.59",
-   "sfx": false,
-   "clip": {
-    "file": "c01_s10.mp4",
-    "push": null
-   },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "THE FIGHT WENT TO COURT",
-      "at": "@court",
-      "size": 80
-     }
-    ],
-    "dim": 0.6,
-    "kicker": "U.S. COURT OF FEDERAL CLAIMS · 2025-2026"
-   }
-  },
-  {
    "id": "s11",
-   "start": "t36.00",
+   "start": "t34.28",
    "sfx": false,
    "clip": {
-    "file": "c01_s11.mp4",
+    "file": "l_c01_s11.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -193,7 +183,7 @@
   },
   {
    "id": "s12",
-   "start": "t39.36",
+   "start": "t36.69",
    "sfx": false,
    "clip": {
     "file": "c01_s12.mp4",
@@ -205,23 +195,136 @@
   },
   {
    "id": "s13",
-   "start": "t42.23",
+   "start": "t40.05",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
    "clip": {
-    "file": "p_c01_s13.mp4",
+    "file": "c01_s13.mp4",
     "push": null
    },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s14",
-   "start": "t44.43",
+   "start": "t42.93",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ANDREWS, TEXAS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_south",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -94.5,
+       "lat": 25.6,
+       "alt": 900,
+       "look": [
+        -95.5,
+        31.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.0,
+       "lon": -96.0,
+       "lat": 26.4,
+       "alt": 760,
+       "look": [
+        -96.5,
+        31.3
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0
+      },
+      {
+       "lon": -102.55,
+       "lat": 32.32,
+       "at": "@Texas"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -88.04,
+         30.69
+        ],
+        [
+         -90.5,
+         30.5
+        ],
+        [
+         -94.0,
+         30.2
+        ],
+        [
+         -97.5,
+         30.6
+        ],
+        [
+         -100.5,
+         31.6
+        ],
+        [
+         -102.55,
+         32.32
+        ]
+       ],
+       "t0": 0.1,
+       "dur": 1.1,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t45.13",
    "sfx": false,
    "clip": {
-    "file": "c01_s14.mp4",
+    "file": "c01_s15.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -243,20 +346,8 @@
    }
   },
   {
-   "id": "s15",
-   "start": "t49.53",
-   "sfx": false,
-   "clip": {
-    "file": "c01_s15.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
    "id": "s16",
-   "start": "t51.34",
+   "start": "t50.22",
    "sfx": false,
    "clip": {
     "file": "c01_s16.mp4",
@@ -268,10 +359,22 @@
   },
   {
    "id": "s17",
-   "start": "t53.14",
+   "start": "t52.03",
    "sfx": false,
    "clip": {
     "file": "c01_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t53.83",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s18.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -281,17 +384,40 @@
      {
       "text": "8 REACTORS",
       "at": "@eight",
-      "size": 84
-     },
-     {
-      "text": "A CANAL",
-      "at": "@canal",
-      "size": 84
-     },
+      "size": 110
+     }
+    ],
+    "dim": 0.35
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t56.13",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t58.01",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
      {
       "text": "A LAWSUIT",
       "at": "@lawsuit",
-      "size": 84,
+      "size": 120,
       "color": "#D9572B"
      }
     ],

@@ -9,27 +9,20 @@
   },
   {
    "shot": "s03",
-   "at": 3.798,
+   "at": 3.802,
    "role": "hit",
    "note": "$1.3B lands"
   },
   {
    "shot": "s04",
-   "at": 3.222,
-   "role": "hit",
-   "note": "3x the 1961 invoice",
-   "file": "boom_b__240e5b47.wav"
-  },
-  {
-   "shot": "s05",
-   "at": 0.436,
+   "at": 4.141,
    "role": "impact",
    "note": "8 reactors light",
    "file": "charges_b__0ecb5c38.wav"
   },
   {
    "shot": "s17",
-   "at": 4.539,
+   "at": 5.232,
    "role": "hit",
    "note": "A LAWSUIT stamp",
    "file": "ov:stamp"

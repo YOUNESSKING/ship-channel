@@ -16,15 +16,15 @@
     {
      "label": "GETTING RID OF HER",
      "value": 1320,
-     "at": 0.38,
+     "at": 0.4,
      "dur": 0.6,
      "hero": true,
      "text": "≈$1.3B"
     }
    ],
    "big": "≈ 3×",
-   "big_at": 3.22,
-   "dur": 4.66
+   "big_at": 2.96,
+   "dur": 4.04
   }
  },
  {
@@ -38,12 +38,64 @@
   }
  },
  {
+  "file": "l_c01_s11.mp4",
+  "scene": "ent-board",
+  "p": {
+   "head": "THE FIGHT WENT TO ",
+   "head_red": "COURT",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "at": 0.1,
+     "kind": "number",
+     "lines": [
+      "No. 25-1336",
+      "BID PROTEST",
+      "2025–2026"
+     ]
+    }
+   ],
+   "dur": 2.76
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740487.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s19.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "view": [
+    -100,
+    30,
+    -60,
+    -5
+   ],
+   "pts": [],
+   "count": null,
+   "banner": "A CANAL",
+   "sub": "THE PANAMA CANAL",
+   "end": "",
+   "pins": [
+    {
+     "lon": -79.6,
+     "lat": 9.1,
+     "text": "PANAMA CANAL",
+     "at": 0.15,
+     "red": true
+    }
+   ],
+   "dur": 2.23
+  }
+ },
+ {
   "file": "l_c02_s09.mp4",
   "scene": "ent-scale",
   "p": {
    "stand": 0.1,
-   "esb": 3.638,
-   "dims": 5.278,
+   "esb": 3.637,
+   "dims": 5.277,
    "ship_ft": "1,100+ FT",
    "dur": 6.27
   }
@@ -60,7 +112,7 @@
   }
  },
  {
-  "file": "l_c03_s13.mp4",
+  "file": "l_c03_s12.mp4",
   "scene": "ent-orbit",
   "p": {
    "t0": 0.1,
@@ -736,6 +788,31 @@
   }
  },
  {
+  "file": "l_c07_s27.mp4",
+  "scene": "ent-board",
+  "p": {
+   "head": "THE FIGHT WENT TO ",
+   "head_red": "COURT",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "U.S. COURT OF FEDERAL CLAIMS",
+     "at": 0.1,
+     "kind": "number",
+     "lines": [
+      "No. 25-1336",
+      "BID PROTEST",
+      "2025–2026"
+     ]
+    }
+   ],
+   "dur": 2.15
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740493.jpg"
+  }
+ },
+ {
   "file": "l_c07_s33.mp4",
   "scene": "ent-bill",
   "p": {
@@ -861,7 +938,7 @@
    "big": 0.62,
    "title": "BECAUSE...",
    "kicker": "SCHEMATIC · 8 REACTORS, A METHOD BUILT FOR 1",
-   "dur": 4.45
+   "dur": 4.44
   }
  },
  {

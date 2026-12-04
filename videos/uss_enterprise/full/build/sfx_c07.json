@@ -3,42 +3,42 @@
  "cues": [
   {
    "shot": "s04",
-   "at": 2.492,
+   "at": 0.823,
    "role": "tick",
    "note": "pen on the audit figure",
    "file": "ov:pen"
   },
   {
    "shot": "s05",
-   "at": 1.703,
+   "at": 0.034,
    "role": "tick",
    "note": "shutter: card 1",
    "file": "ov:shutter"
   },
   {
    "shot": "s06",
-   "at": 1.763,
+   "at": 0.094,
    "role": "tick",
    "note": "shutter: card 2",
    "file": "ov:shutter"
   },
   {
-   "shot": "s15",
-   "at": 0.445,
+   "shot": "s14",
+   "at": 1.816,
    "role": "ship",
    "note": "grinder: the plants cut into containers",
    "file": "ov:grinder"
   },
   {
-   "shot": "s21",
-   "at": 0.122,
+   "shot": "s20",
+   "at": 2.903,
    "role": "tick",
    "note": "page turn: the Chamber's letter",
    "file": "ov:page_turn"
   },
   {
    "shot": "s24",
-   "at": 4.235,
+   "at": 2.566,
    "role": "boom",
    "note": "DISPUTED",
    "file": "ov:sub_thunder",
@@ -46,20 +46,20 @@
   },
   {
    "shot": "s28",
-   "at": 2.904,
+   "at": 1.235,
    "role": "tick",
    "note": "page turn: the ruling",
    "file": "ov:page_turn"
   },
   {
    "shot": "s34",
-   "at": 1.909,
+   "at": 0.882,
    "role": "impact",
    "note": "-$118M",
    "file": "charges_b__0ecb5c38.wav"
   },
   {
-   "shot": "s37",
+   "shot": "s36",
    "at": 0.25,
    "role": "whoosh",
    "note": "tow map",
