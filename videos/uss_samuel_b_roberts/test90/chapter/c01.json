@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 106.194,
+ "duration": 106.198,
  "fade_out": 0.5,
  "res": 1080,
  "anim_theme": {
@@ -154,7 +154,7 @@
   },
   {
    "id": "s10",
-   "start": "t34.84",
+   "start": "t34.59",
    "sfx": false,
    "template": "kinetic",
    "variant": "lines",
@@ -176,7 +176,7 @@
   },
   {
    "id": "s11",
-   "start": "t38.22",
+   "start": "t37.97",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -188,7 +188,7 @@
   },
   {
    "id": "s12",
-   "start": "t42.20",
+   "start": "t41.94",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -200,7 +200,7 @@
   },
   {
    "id": "s13",
-   "start": "t44.20",
+   "start": "t44.02",
    "sfx": false,
    "template": "kinetic",
    "variant": "lines",
@@ -213,8 +213,8 @@
     "kicker": "KURITA’S FLEET · 22 OCT 1944",
     "lines": [
      {
-      "text": "JAPANESE RECORDS",
-      "at": "@Japanese",
+      "text": "THE ENEMY’S OWN LOSSES",
+      "at": "@enemy's",
       "size": 80
      }
     ]
@@ -222,7 +222,7 @@
   },
   {
    "id": "s14",
-   "start": "t45.78",
+   "start": "t45.82",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -271,7 +271,7 @@
   },
   {
    "id": "s18",
-   "start": "t57.91",
+   "start": "t57.92",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -283,7 +283,7 @@
   },
   {
    "id": "s19",
-   "start": "t61.59",
+   "start": "t61.60",
    "sfx": false,
    "template": "number_clip",
    "variant": "right",
@@ -300,7 +300,7 @@
   },
   {
    "id": "s20",
-   "start": "t65.28",
+   "start": "t65.29",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -337,7 +337,7 @@
   },
   {
    "id": "s23",
-   "start": "t73.41",
+   "start": "t73.42",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -349,7 +349,7 @@
   },
   {
    "id": "s24",
-   "start": "t76.18",
+   "start": "t76.19",
    "sfx": false,
    "template": "kinetic",
    "variant": "lines",
@@ -461,7 +461,7 @@
   },
   {
    "id": "s29",
-   "start": "t89.98",
+   "start": "t89.99",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -532,7 +532,7 @@
   },
   {
    "id": "s34",
-   "start": "t104.16",
+   "start": "t104.17",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",

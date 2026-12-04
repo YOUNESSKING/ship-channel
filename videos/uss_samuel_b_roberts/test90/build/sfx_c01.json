@@ -77,7 +77,7 @@
   },
   {
    "shot": "s09",
-   "at": 4.6,
+   "at": 4.5,
    "role": "tick",
    "note": "strike-through: pen",
    "file": "ov:pen",
@@ -86,7 +86,7 @@
   },
   {
    "shot": "s09",
-   "at": 4.75,
+   "at": 4.65,
    "role": "hit",
    "note": "DISPUTED: rubber stamp",
    "file": "ov:stamp",
@@ -112,9 +112,9 @@
   },
   {
    "shot": "s13",
-   "at": "@Japanese",
+   "at": "@enemy's",
    "role": "tick",
-   "note": "JAPANESE RECORDS: typewriter",
+   "note": "THE ENEMY'S OWN LOSSES: typewriter",
    "file": "ov:typewriter",
    "len": 1.0,
    "pan": 0.32000000000000006

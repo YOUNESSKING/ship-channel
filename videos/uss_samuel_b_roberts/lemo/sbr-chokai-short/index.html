@@ -13,7 +13,7 @@ import { clamp, lerp, seg, eo } from '/core/lib.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 window.DUR = 5.78;
 const COL = { text: '#ECEAE4', sec: '#8B9097', red: '#FF4A2E', paper: '#E4E0D4', ink: '#1D1D1B', hair: '#2E3238' };
-const T = { A: 0.15, hl: 1.95, B: 2.55, circ: 2.62, C: 3.55, strike: 4.6, verdict: 4.75 };
+const T = { A: 0.15, hl: 1.95, B: 2.55, circ: 2.62, C: 3.55, strike: 4.5, verdict: 4.65 };
 const load = (src) => new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = src; });
 const IMG = { bg: await load('assets/chokai_fire.jpg'), chokai: await load('assets/chokai.jpg') };
 await document.fonts.load('700 70px IB'); await document.fonts.load('20px JM'); await document.fonts.load('italic 40px SI');
@@ -32,7 +32,7 @@ window.render = (t) => {
   g.font = '700 74px IB'; g.fillStyle = COL.text; g.fillText('Did her torpedo hit ', 70, 150); const w1 = g.measureText('Did her torpedo hit ').width; g.fillStyle = COL.red; g.fillText('Chokai?', 70 + w1, 150);
   push('h', 'Did her torpedo hit Chokai?', 70, 90, 70 + w1 + 300, 160);
   // r24 (critics: cards too small on a phone): the camera moves in on each card as it is read, then pulls back for DISPUTED
-  const KEYS = [[0, 360, 450, 1.55], [2.3, 360, 450, 1.55], [2.6, 970, 450, 1.55], [3.4, 970, 450, 1.55], [3.7, 1570, 440, 1.55], [4.45, 1570, 440, 1.55], [4.75, 960, 560, 1.0]];
+  const KEYS = [[0, 360, 450, 1.55], [2.3, 360, 450, 1.55], [2.6, 970, 450, 1.55], [3.4, 970, 450, 1.55], [3.7, 1570, 440, 1.55], [4.35, 1570, 440, 1.55], [4.65, 960, 560, 1.0]];
   let cam = KEYS[KEYS.length - 1];
   for (let i = 0; i < KEYS.length - 1; i++) { const [t0, x0, y0, z0] = KEYS[i], [t1, x1, y1, z1] = KEYS[i + 1]; if (t >= t0 && t < t1) { const k = eo(seg(t, t0, t1)); cam = [t, lerp(x0, x1, k), lerp(y0, y1, k), lerp(z0, z1, k)]; break; } }
   g.save(); g.translate(960, 560); g.scale(cam[3], cam[3]); g.translate(-cam[1], -cam[2]);

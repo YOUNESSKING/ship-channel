@@ -59,7 +59,7 @@ SHOTS = [
  ('So what did', dict(template='kinetic', variant='lines', clip={'file': 'n_roberts_boston.mp4', 'push': None}, params={'dim': .3, 'top': 70, 'lines': [{'text': 'WHAT DID SHE REALLY DO?', 'at': '@what', 'size': 76}]})),   # critics r17: text in the sky, not over the hull
   ('And why did', clip('n_copeland.mp4')),                             # the captain's face on the captain question (portrait: still)
  ('answers are', clip('n_doc1.mp4')),                                  # his own report (real)
- ('in Japanese records', dict(template='kinetic', variant='lines', clip={'file': 'n_fleet.mp4', 'push': None}, params={'dim': .55, 'kicker': 'KURITA’S FLEET · 22 OCT 1944', 'lines': [{'text': 'JAPANESE RECORDS', 'at': '@Japanese', 'size': 80}]})),
+ ("in the enemy's", dict(template='kinetic', variant='lines', clip={'file': 'n_fleet.mp4', 'push': None}, params={'dim': .55, 'kicker': 'KURITA’S FLEET · 22 OCT 1944', 'lines': [{'text': 'THE ENEMY’S OWN LOSSES', 'at': "@enemy's", 'size': 80}]})),   # r25 fact fix: 'Japanese records' is not in the fact sheet
  ('and four miles', clip('l_sonar2.mp4')),                    # r21: 2D sonar sweep reveals the broken line-art hull, lemo/sbr-sonar2
  ('Dawn, off', dict(template='three_scene', variant='scene', tag='MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROX.',
         params={'scene': 'map_flight', 'pins': [{'text': 'OFF SAMAR<small>DAWN · 25 OCTOBER 1944</small>', 'cls': 'banner'}, {'text': 'SAMAR', 'cls': 'place'}, {'text': 'PHILIPPINE SEA', 'cls': 'place'},
