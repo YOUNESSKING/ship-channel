@@ -211,3 +211,12 @@ Opened = page or PDF read in full or in large part. SNIP = seen only as a search
 - WIKI-FIRE: https://en.wikipedia.org/wiki/USS_Enterprise_fire (opened)
 - WIKI-SEAORBIT: https://en.wikipedia.org/wiki/Operation_Sea_Orbit (opened)
 - WIKI-80: https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-80) (SNIP)
+
+---
+## Checker gate (2026-12-04)
+Three independent checkers re-verified the sheet: `FACTCHECK_A_costs_disposal.md` (F1-F10, F33-F46), `FACTCHECK_B_ship_history.md`
+(F11-F32), `FACTCHECK_C_tow_future.md` (F47-F62). Their corrections were applied to `script/NARRATION_v1.txt` before voicing:
+fire toll "by the Navy's count" (DANFS 27 / H-Gram 28), Cuban crisis = cover for Guantanamo (TF 135, not the blockade line),
+"first nuclear-powered carrier in combat", Panama = the whole hull too wide (not the reactor block), bid site: HII blamed it, the
+Navy found no outage; court = new final offers after the Navy wrongly refused HII more time; the bill credited to the Navy's own
+figures; real-terms ratio "roughly a third"; $863M = the whole inactivation; Texas = the site the Navy named in 2025.

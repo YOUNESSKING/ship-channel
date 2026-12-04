@@ -1,0 +1,12 @@
+out/
+stills/
+*.mp4
+events.json
+assets/
+*.log
+prerender/assets
+prerender/lib
+prerender/three_specs
+prerender/out_*
+prerender/.out_*
+ent-*/world.jpg
