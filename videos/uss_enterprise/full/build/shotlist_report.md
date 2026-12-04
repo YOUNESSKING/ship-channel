@@ -18,7 +18,7 @@
 | c01 | s12 | 38.91 | 2.41 | clip_plain | l_c01_s12.mp4 |
 | c01 | s13 | 41.32 | 3.3 | clip_plain | c01_s13.mp4 |
 | c01 | s14 | 44.62 | 4.92 | clip_plain | c01_s14.mp4 |
-| c01 | s15 | 49.54 | 2.2 | three_scene |  |
+| c01 | s15 | 49.54 | 2.2 | clip_plain | p_c01_s15.mp4 |
 | c01 | s16 | 51.74 | 5.09 | kinetic | c01_s16.mp4 |
 | c01 | s17 | 56.83 | 1.81 | clip_plain | c01_s17.mp4 |
 | c01 | s18 | 58.64 | 1.8 | clip_plain | c01_s18.mp4 |
@@ -47,7 +47,7 @@
 | c02 | s20 | 120.84 | 3.96 | kinetic | c02_s20.mp4 |
 | c03 | s01 | 124.8 | 3.34 | clip_plain | c03_s01.mp4 |
 | c03 | s02 | 128.14 | 4.52 | clip_plain | c03_s02.mp4 |
-| c03 | s03 | 132.66 | 3.66 | three_scene |  |
+| c03 | s03 | 132.66 | 3.66 | clip_plain | p_c03_s03.mp4 |
 | c03 | s04 | 136.32 | 4.2 | number_clip | c03_s04.mp4 |
 | c03 | s05 | 140.52 | 3.23 | clip_plain | c03_s05.mp4 |
 | c03 | s06 | 143.75 | 4.06 | clip_plain | c03_s06.mp4 |
