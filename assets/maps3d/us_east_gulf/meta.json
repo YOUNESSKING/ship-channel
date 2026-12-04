@@ -1,0 +1,27 @@
+{
+ "bounds": [
+  -98.5,
+  23.0,
+  -70.0,
+  40.5
+ ],
+ "sat": [
+  6485,
+  3982
+ ],
+ "height": [
+  3242,
+  1991
+ ],
+ "hmin": -5853.0,
+ "hmax": 3037.0,
+ "offset": 11000,
+ "grid": [
+  1621,
+  995
+ ],
+ "credits": [
+  "Blue Marble Next Generation w/ topography & bathymetry: NASA Earth Observatory (public domain), via NASA GIBS",
+  "Elevation & bathymetry: AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data"
+ ]
+}
