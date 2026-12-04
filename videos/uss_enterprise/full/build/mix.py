@@ -12,7 +12,10 @@ frames = lambda p: int(subprocess.check_output(["ffprobe", "-v", "error", "-coun
 py = lambda *a: subprocess.run([sys.executable, *a], check=True)
 
 def join():
-    out = os.path.join(T3, "chapter", "joined_silent.mp4"); lst = []
+    out = os.path.join(T3, "chapter", "joined_silent_" + "_".join(KEYS) + ".mp4"); lst = []
+    rs = [os.path.join(T3, "chapter", f"render_{k}.mp4") for k in KEYS]
+    if os.path.exists(out) and all(os.path.getmtime(out) > os.path.getmtime(r) for r in rs) and frames(out) == round(TOTAL * FPS):
+        print("joined (cached)", out); return out
     for k in KEYS:
         r = os.path.join(T3, "chapter", f"render_{k}.mp4"); a = CH[k]["audio_offset"]; b = a + CH[k]["duration"]
         need = round(b * FPS) - round(a * FPS); have = frames(r)
@@ -54,7 +57,7 @@ def music():
 
 if __name__ == "__main__":
     os.makedirs(WK, exist_ok=True)
-    video = join(); py(os.path.join(HERE, "sfx_test.py")); music()
+    video = join(); py(os.path.join(HERE, "sfx.py")); music()
     py(os.path.join(SND, "mix_clip.py"), "--video", video, "--voice", f"{A}/voice_archive.wav", "--chunks", f"{HERE}/chunks.json",
        "--sfx", f"{A}/sfx.wav", "--beds", f"{A}/beds.wav", "--punch", f"{A}/punch.wav", "--music", f"{A}/music_bed.wav", "--out", OUT, "--work", WK,
        "--music-trim", "-0.5", "--music-ratio", "3")   # owner 2026-12-03: one music bed heard under the whole film, ducked gently

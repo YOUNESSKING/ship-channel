@@ -1,0 +1,549 @@
+{
+ "cues": [
+  {
+   "event": 0.267,
+   "shot": "c01:s01",
+   "at": 0.2667,
+   "role": "whoosh",
+   "file": "whoosh_a__689b1489.wav",
+   "src": 0.15,
+   "start": 0.027,
+   "end": 1.767,
+   "end_allowed": 1.767,
+   "ring_max": 1.5,
+   "audible_end": 1.697,
+   "event_shot": "c01:s01",
+   "cut": 3.07,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -15.1,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "onset",
+   "punch": false,
+   "measured": 0.267,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "first map: flight down to Mobile"
+  },
+  {
+   "event": 11.34,
+   "shot": "c01:s03",
+   "at": 3.8,
+   "role": "hit",
+   "file": "boom_a__2f0a40ab.wav",
+   "src": 0.0,
+   "start": 11.225,
+   "end": 12.625,
+   "end_allowed": 12.84,
+   "ring_max": 1.5,
+   "audible_end": 12.539,
+   "event_shot": "c01:s03",
+   "cut": 12.94,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -10.7,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 11.34,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "$1.3B lands"
+  },
+  {
+   "event": 16.173,
+   "shot": "c01:s04",
+   "at": 3.2333,
+   "role": "hit",
+   "file": "boom_b__240e5b47.wav",
+   "src": 0.0,
+   "start": 16.068,
+   "end": 17.26,
+   "end_allowed": 17.26,
+   "ring_max": 1.5,
+   "audible_end": 17.229,
+   "event_shot": "c01:s04",
+   "cut": 17.26,
+   "at_cut": true,
+   "transition": false,
+   "level_db": -10.8,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 16.173,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "3x the 1961 invoice"
+  },
+  {
+   "event": 17.693,
+   "shot": "c01:s05",
+   "at": 0.4333,
+   "role": "impact",
+   "file": "charges_b__0ecb5c38.wav",
+   "src": 17.45,
+   "start": 17.548,
+   "end": 19.148,
+   "end_allowed": 19.193,
+   "ring_max": 1.5,
+   "audible_end": 19.065,
+   "event_shot": "c01:s05",
+   "cut": 19.59,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -10.7,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": true,
+   "measured": 17.693,
+   "offset_frames": 0.0,
+   "pan": -0.12,
+   "note": "8 reactors light"
+  },
+  {
+   "event": 57.673,
+   "shot": "c01:s17",
+   "at": 4.5333,
+   "role": "hit",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/stamp.wav",
+   "src": 0.0,
+   "start": 57.578,
+   "end": 58.16,
+   "end_allowed": 58.767,
+   "ring_max": 1.5,
+   "audible_end": 57.995,
+   "event_shot": "c01:s17",
+   "cut": 58.767,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -11.5,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 57.673,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "A LAWSUIT stamp"
+  },
+  {
+   "event": 59.034,
+   "shot": "c02:s01",
+   "at": 0.2667,
+   "role": "whoosh",
+   "file": "whoosh_b__8d9712d2.wav",
+   "src": 0.2,
+   "start": 58.894,
+   "end": 60.534,
+   "end_allowed": 60.534,
+   "ring_max": 1.5,
+   "audible_end": 60.457,
+   "event_shot": "c02:s01",
+   "cut": 62.627,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -14.7,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "onset",
+   "punch": false,
+   "measured": 59.034,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "map: Newport News"
+  },
+  {
+   "event": 77.444,
+   "shot": "c02:s08",
+   "at": 1.1667,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/typewriter.wav",
+   "src": 0.0,
+   "start": 76.277,
+   "end": 78.129,
+   "end_allowed": 78.944,
+   "ring_max": 1.5,
+   "audible_end": 78.061,
+   "event_shot": "c02:s08",
+   "cut": 81.597,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -24.0,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 77.442,
+   "offset_frames": -0.05,
+   "pan": 0.0,
+   "note": "commissioning date typed"
+  },
+  {
+   "event": 89.35,
+   "shot": "c02:s10",
+   "at": 1.8333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
+   "src": 0.0,
+   "start": 87.517,
+   "end": 89.375,
+   "end_allowed": 90.357,
+   "ring_max": 1.5,
+   "audible_end": 89.374,
+   "event_shot": "c02:s10",
+   "cut": 90.357,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -22.8,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 89.312,
+   "offset_frames": -1.15,
+   "pan": 0.0,
+   "note": "pen on the plan callout"
+  },
+  {
+   "event": 102.264,
+   "shot": "c02:s15",
+   "at": 0.8667,
+   "role": "hit",
+   "file": "boom_a__2f0a40ab.wav",
+   "src": 0.0,
+   "start": 102.149,
+   "end": 102.997,
+   "end_allowed": 102.997,
+   "ring_max": 1.5,
+   "audible_end": 102.9,
+   "event_shot": "c02:s15",
+   "cut": 102.997,
+   "at_cut": true,
+   "transition": false,
+   "level_db": -10.8,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 102.264,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "the 8 to remember"
+  },
+  {
+   "event": 115.11,
+   "shot": "c02:s20",
+   "at": 0.9333,
+   "role": "pop",
+   "file": "pop_b__844f57e0.wav",
+   "src": 0.0,
+   "start": 115.085,
+   "end": 115.335,
+   "end_allowed": 116.61,
+   "ring_max": 1.5,
+   "audible_end": 115.277,
+   "event_shot": "c02:s20",
+   "cut": 116.637,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.3,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 115.11,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "$451M"
+  }
+ ],
+ "beds": [
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 53.14,
+   "end": 58.767,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c01:s17",
+   "end_shot": "c01:s17",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 62.627,
+   "end": 65.507,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s02",
+   "end_shot": "c02:s02",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 69.057,
+   "end": 76.277,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s05",
+   "end_shot": "c02:s07",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 90.357,
+   "end": 106.627,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s11",
+   "end_shot": "c02:s16",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 114.177,
+   "end": 123.946,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s20",
+   "end_shot": "c02:s22",
+   "note": "projector loop under archive film"
+  }
+ ],
+ "shots": [
+  [
+   "c01:s01",
+   0.0,
+   3.07
+  ],
+  [
+   "c01:s02",
+   3.07,
+   7.54
+  ],
+  [
+   "c01:s03",
+   7.54,
+   12.94
+  ],
+  [
+   "c01:s04",
+   12.94,
+   17.26
+  ],
+  [
+   "c01:s05",
+   17.26,
+   19.59
+  ],
+  [
+   "c01:s06",
+   19.59,
+   22.65
+  ],
+  [
+   "c01:s07",
+   22.65,
+   28.31
+  ],
+  [
+   "c01:s08",
+   28.31,
+   31.97
+  ],
+  [
+   "c01:s09",
+   31.97,
+   33.59
+  ],
+  [
+   "c01:s10",
+   33.59,
+   36.0
+  ],
+  [
+   "c01:s11",
+   36.0,
+   39.36
+  ],
+  [
+   "c01:s12",
+   39.36,
+   42.23
+  ],
+  [
+   "c01:s13",
+   42.23,
+   44.43
+  ],
+  [
+   "c01:s14",
+   44.43,
+   49.53
+  ],
+  [
+   "c01:s15",
+   49.53,
+   51.34
+  ],
+  [
+   "c01:s16",
+   51.34,
+   53.14
+  ],
+  [
+   "c01:s17",
+   53.14,
+   58.767
+  ],
+  [
+   "c02:s01",
+   58.767,
+   62.627
+  ],
+  [
+   "c02:s02",
+   62.627,
+   65.507
+  ],
+  [
+   "c02:s03",
+   65.507,
+   67.407
+  ],
+  [
+   "c02:s04",
+   67.407,
+   69.057
+  ],
+  [
+   "c02:s05",
+   69.057,
+   72.757
+  ],
+  [
+   "c02:s06",
+   72.757,
+   74.567
+  ],
+  [
+   "c02:s07",
+   74.567,
+   76.277
+  ],
+  [
+   "c02:s08",
+   76.277,
+   81.597
+  ],
+  [
+   "c02:s09",
+   81.597,
+   87.517
+  ],
+  [
+   "c02:s10",
+   87.517,
+   90.357
+  ],
+  [
+   "c02:s11",
+   90.357,
+   93.427
+  ],
+  [
+   "c02:s12",
+   93.427,
+   95.787
+  ],
+  [
+   "c02:s13",
+   95.787,
+   98.387
+  ],
+  [
+   "c02:s14",
+   98.387,
+   101.397
+  ],
+  [
+   "c02:s15",
+   101.397,
+   102.997
+  ],
+  [
+   "c02:s16",
+   102.997,
+   106.627
+  ],
+  [
+   "c02:s17",
+   106.627,
+   109.227
+  ],
+  [
+   "c02:s18",
+   109.227,
+   111.627
+  ],
+  [
+   "c02:s19",
+   111.627,
+   114.177
+  ],
+  [
+   "c02:s20",
+   114.177,
+   116.637
+  ],
+  [
+   "c02:s21",
+   116.637,
+   119.607
+  ],
+  [
+   "c02:s22",
+   119.607,
+   123.946
+  ]
+ ],
+ "total": 123.946
+}

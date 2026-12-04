@@ -1,0 +1,14 @@
+safe_area.js adjusted:
+  size 25->25.4: HER CAPTAIN
+  size 25->25.4: BY THE NAVY’S COUNT
+  size 25->25.4: HURT
+  size 25->25.4: AIRCRAFT DESTROYED
+  size 25->25.4: USS FORRESTAL, 1967
+  size 25->25.4: OF HER CREW TRAINED TO FIGHT F
+  size 25->25.4: BACK TO SEA
+  wrap: OF HER CREW TRAINED TO FIGHT F
+  lift 19px: HER CAPTAINCAPT. KENT LEE
+  lift 10px: OF HER CREW TRAINED TO FIGHT F
+  lift 20px: HER CAPTAINCAPT. KENT LEE
+  lift 28px: OF HER CREW TRAINED TO FIGHT F
+PASS: no text breaks the size / safe-area / font rules (82.9 s checked every 0.5 s)

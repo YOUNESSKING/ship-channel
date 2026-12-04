@@ -22,7 +22,7 @@ CUES = [
  # c01 hook
  ("Right now, on the Mobile River in Alabama", "Right", "whoosh", "first map: flight down to Mobile", {"at_shot": 0.25}),
  ("And getting rid of her", "billion", "hit", "$1.3B lands", {}),
- ("That is three times", "invoice", "boom", "3x the 1961 invoice", E("boom_b__240e5b47.wav")),
+ ("That is three times", "invoice", "hit", "3x the 1961 invoice", E("boom_b__240e5b47.wav")),
  ("She has eight nuclear reactors", "eight", "impact", "8 reactors light", E("charges_b__0ecb5c38.wav")),
  ("The answer is in eight reactors", "lawsuit", "hit", "A LAWSUIT stamp", E("ov:stamp")),
  # c02
