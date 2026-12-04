@@ -41,108 +41,14 @@
    "id": "s03",
    "start": "t4.98",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "OFF HAWAII<small>14 JANUARY 1969</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>USS ENTERPRISE",
-      "cls": ""
-     },
-     {
-      "text": "PEARL HARBOR",
-      "cls": "place"
-     },
-     {
-      "text": "OAHU",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "hawaii",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -158.8,
-       "lat": 18.4,
-       "alt": 260,
-       "look": [
-        -158.2,
-        21.0
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.5,
-       "lon": -158.5,
-       "lat": 19.2,
-       "alt": 150,
-       "look": [
-        -158.3,
-        20.9
-       ],
-       "fov": 34
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -158.55,
-       "lat": 20.55,
-       "at": "@Hawaii"
-      },
-      {
-       "lon": -157.95,
-       "lat": 21.36,
-       "at": 0.4
-      },
-      {
-       "lon": -157.9,
-       "lat": 21.65,
-       "at": 0.3
-      }
-     ],
-     "rings": [
-      {
-       "lon": -158.55,
-       "lat": 20.55,
-       "color": 14243627,
-       "radius": 4,
-       "at": "@Hawaii"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c04_s03.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s04",
