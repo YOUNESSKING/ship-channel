@@ -26,7 +26,10 @@ def grp_by(t, d):
     T = (t or '').lower(); y = year(d)
     if re.search(r'cvn.?80|first cut of steel|rudder|over the years|artist depiction', T): return 'I'
     if re.search(r'mobile|dismantl|tow|marrs|2026', T) and (y or 0) >= 2013: return 'G' if (y or 0) >= 2026 or 'mobile' in T else 'F'
-    if re.search(r'trench|reactor compartment|barge|eis', T): return 'H'
+    if re.search(r'trench|reactor compartment|barge|eis|dismantlement option', T): return 'H'
+    if re.search(r'nuclear task force one|sea orbit', T): return 'B'
+    if re.search(r'inactivation', T): return 'F'
+    if re.search(r'arkansas|truxtun', T): return 'D'
     if re.search(r'1969 fire|burning|fire 1969|aircraft burning|rogers .*alongside', T) or (y == 1969 and 'fire' in T): return 'C'
     if re.search(r'galley|dining|barber|chapel|store|laundry|lounge|head aboard|berthing|weight|scullery|bakery|arcade|game room|office aboard|pay from|data processing', T): return 'J'
     if y is None: return 'D'
