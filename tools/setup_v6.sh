@@ -30,9 +30,9 @@ E=/home/user/leonxlnx
 [ -e /usr/local/bin/earshot ] || ln -s "$E/venv/bin/earshot" /usr/local/bin/earshot 2>/dev/null || true
 command -v earshot >/dev/null && ok earshot || echo "  !! earshot not on PATH"
 
-step "skills (vendored in .claude/skills: earshot, real-sound, lemo-opuscar, hyperframes, hyperframes-cli)"
+step "skills (vendored in .claude/skills: earshot, real-sound, lemo-opuscar, hyperframes, hyperframes-cli, hyperframes-registry, media-use, video-thumbnail, watch)"
 mkdir -p ~/.claude/skills
-for s in earshot real-sound lemo-opuscar hyperframes hyperframes-cli; do [ -d ".claude/skills/$s" ] && [ ! -e ~/.claude/skills/$s ] && cp -r ".claude/skills/$s" ~/.claude/skills/; done
+for s in earshot real-sound lemo-opuscar hyperframes hyperframes-cli hyperframes-registry media-use video-thumbnail watch; do [ -d ".claude/skills/$s" ] && [ ! -e ~/.claude/skills/$s ] && cp -r ".claude/skills/$s" ~/.claude/skills/; done
 ok "skills copied to ~/.claude/skills"
 
 step "HyperFrames CLI (chapter renders)"
