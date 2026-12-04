@@ -17,7 +17,7 @@
 | c01 | s11 | 34.28 | 2.41 | clip_plain | l_c01_s11.mp4 |
 | c01 | s12 | 36.69 | 3.36 | clip_plain | c01_s12.mp4 |
 | c01 | s13 | 40.05 | 2.88 | clip_plain | c01_s13.mp4 |
-| c01 | s14 | 42.93 | 2.2 | three_scene |  |
+| c01 | s14 | 42.93 | 2.2 | clip_plain | p_c01_s14.mp4 |
 | c01 | s15 | 45.13 | 5.09 | kinetic | c01_s15.mp4 |
 | c01 | s16 | 50.22 | 1.81 | clip_plain | c01_s16.mp4 |
 | c01 | s17 | 52.03 | 1.8 | clip_plain | c01_s17.mp4 |
@@ -181,13 +181,13 @@
 | c07 | s34 | 605.92 | 4.18 | kinetic | c07_s34.mp4 |
 | c07 | s35 | 610.1 | 3.71 | clip_plain | c07_s35.mp4 |
 | c07 | s36 | 613.81 | 3.43 | clip_plain | c07_s36.mp4 |
-| c07 | s37 | 617.24 | 3.41 | three_scene |  |
+| c07 | s37 | 617.24 | 3.41 | clip_plain | p_c07_s37.mp4 |
 | c07 | s38 | 620.65 | 1.99 | kinetic | c07_s38.mp4 |
 | c07 | s39 | 622.64 | 3.49 | clip_plain | c07_s39.mp4 |
 | c07 | s40 | 626.13 | 3.4 | lower_third | c07_s40.mp4 |
 | c07 | s41 | 629.53 | 5.45 | kinetic | c07_s41.mp4 |
 | c07 | s42 | 634.98 | 5.78 | clip_plain | c07_s42.mp4 |
-| c07 | s43 | 640.76 | 4.51 | three_scene |  |
+| c07 | s43 | 640.76 | 4.51 | clip_plain | p_c07_s43.mp4 |
 | c07 | s44 | 645.27 | 3.54 | clip_plain | c07_s44.mp4 |
 | c08 | s01 | 648.81 | 4.16 | kinetic | c08_s01.mp4 |
 | c08 | s02 | 652.97 | 4.63 | number_clip | c08_s02.mp4 |
@@ -213,7 +213,7 @@
 | c08 | s22 | 729.61 | 3.85 | clip_plain | c08_s22.mp4 |
 | c08 | s23 | 733.46 | 4.46 | kinetic | c08_s23.mp4 |
 | c08 | s24 | 737.92 | 4.0 | clip_plain | l_c08_s24.mp4 |
-| c08 | s25 | 741.92 | 4.59 | three_scene |  |
+| c08 | s25 | 741.92 | 4.59 | clip_plain | p_c08_s25.mp4 |
 | c08 | s26 | 746.51 | 3.81 | clip_plain | l_c08_s26.mp4 |
 | c08 | s27 | 750.32 | 2.56 | clip_plain | c08_s27.mp4 |
 | c08 | s28 | 752.88 | 5.64 | kinetic | c08_s28.mp4 |
@@ -232,7 +232,7 @@
 | c08 | s41 | 805.49 | 5.28 | kinetic | c08_s41.mp4 |
 | c08 | s42 | 810.77 | 4.61 | kinetic | c08_s42.mp4 |
 | c08 | s43 | 815.38 | 2.3 | clip_plain | c08_s43.mp4 |
-| c08 | s44 | 817.68 | 4.7 | three_scene |  |
+| c08 | s44 | 817.68 | 4.7 | clip_plain | p_c08_s44.mp4 |
 | c08 | s45 | 822.38 | 1.69 | clip_plain | c08_s45.mp4 |
 | c08 | s46 | 824.07 | 3.75 | kinetic | c08_s46.mp4 |
 | c08 | s47 | 827.82 | 2.3 | clip_plain | c08_s47.mp4 |

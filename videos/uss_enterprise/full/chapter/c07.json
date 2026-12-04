@@ -606,158 +606,14 @@
    "id": "s37",
    "start": "t133.75",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "THE LAST TOW<small>2 – 13 NOVEMBER 2026</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "NEWPORT NEWS",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>MOBILE",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "us_east_gulf",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -82.2,
-       "lat": 19.8,
-       "alt": 1350,
-       "look": [
-        -82.0,
-        30.5
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.6,
-       "lon": -86.4,
-       "lat": 25.2,
-       "alt": 560,
-       "look": [
-        -87.8,
-        30.4
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -76.43,
-       "lat": 36.98,
-       "at": 0.1
-      },
-      {
-       "lon": -88.04,
-       "lat": 30.69,
-       "at": "@Mobile"
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         -76.43,
-         36.98
-        ],
-        [
-         -76.0,
-         36.95
-        ],
-        [
-         -75.4,
-         36.2
-        ],
-        [
-         -75.2,
-         35.1
-        ],
-        [
-         -76.6,
-         33.8
-        ],
-        [
-         -79.2,
-         31.0
-        ],
-        [
-         -79.9,
-         27.0
-        ],
-        [
-         -79.9,
-         25.3
-        ],
-        [
-         -81.0,
-         24.2
-        ],
-        [
-         -82.6,
-         24.3
-        ],
-        [
-         -84.8,
-         26.3
-        ],
-        [
-         -86.6,
-         28.8
-        ],
-        [
-         -88.05,
-         30.15
-        ],
-        [
-         -88.04,
-         30.69
-        ]
-       ],
-       "t0": 0.1,
-       "dur": 3.2,
-       "color": 14243627,
-       "dash": 14,
-       "gap": 9,
-       "width": 5
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c07_s37.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s38",
@@ -854,118 +710,14 @@
    "id": "s43",
    "start": "t157.27",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "SS UNITED STATES<small>TOWED OUT 9 NOV · SUNK AS A REEF 11 NOV 2026</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "MOBILE",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>REEF SITE OFF DESTIN",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "us_east_gulf",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -87.6,
-       "lat": 28.3,
-       "alt": 230,
-       "look": [
-        -87.5,
-        30.3
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.5,
-       "lon": -87.4,
-       "lat": 29.0,
-       "alt": 160,
-       "look": [
-        -87.4,
-        30.35
-       ],
-       "fov": 35
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -88.04,
-       "lat": 30.69,
-       "at": 0.1
-      },
-      {
-       "lon": -86.85,
-       "lat": 30.05,
-       "at": "@sunk"
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         -88.04,
-         30.69
-        ],
-        [
-         -88.05,
-         30.2
-        ],
-        [
-         -87.6,
-         30.05
-        ],
-        [
-         -86.85,
-         30.05
-        ]
-       ],
-       "t0": 0.3,
-       "dur": 2.0,
-       "color": 13625586,
-       "dash": 3,
-       "gap": 2,
-       "width": 1.2
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c07_s43.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s44",
