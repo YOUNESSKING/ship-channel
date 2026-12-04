@@ -1,6 +1,5 @@
 safe_area.js adjusted:
   size 25->25.4: TO GET RID OF HER
-  size 25->25.4: WAITING AT A PIER
+  size 25->25.4: STILL AT A PIER
   size 25->25.4: NAVY RECORD OF DECISION, 2023 
-  size 25->25.4: U.S. COURT OF FEDERAL CLAIMS ·
-PASS: no text breaks the size / safe-area / font rules (58.1 s checked every 0.5 s)
+PASS: no text breaks the size / safe-area / font rules (58.8 s checked every 0.5 s)
