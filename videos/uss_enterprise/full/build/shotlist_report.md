@@ -4,7 +4,7 @@
 
 | ch | shot | start | dur | template | clip |
 |---|---|---|---|---|---|
-| c01 | s01 | 0.0 | 3.07 | three_scene |  |
+| c01 | s01 | 0.0 | 3.07 | clip_plain | p_c01_s01.mp4 |
 | c01 | s02 | 3.07 | 4.47 | clip_plain | c01_s02.mp4 |
 | c01 | s03 | 7.54 | 5.4 | number_clip | c01_s03.mp4 |
 | c01 | s04 | 12.94 | 4.32 | clip_plain | l_c01_s04.mp4 |
@@ -16,7 +16,7 @@
 | c01 | s10 | 33.59 | 2.41 | kinetic | c01_s10.mp4 |
 | c01 | s11 | 36.0 | 3.36 | clip_plain | c01_s11.mp4 |
 | c01 | s12 | 39.36 | 2.87 | clip_plain | c01_s12.mp4 |
-| c01 | s13 | 42.23 | 2.2 | three_scene |  |
+| c01 | s13 | 42.23 | 2.2 | clip_plain | p_c01_s13.mp4 |
 | c01 | s14 | 44.43 | 5.1 | kinetic | c01_s14.mp4 |
 | c01 | s15 | 49.53 | 1.81 | clip_plain | c01_s15.mp4 |
 | c01 | s16 | 51.34 | 1.8 | clip_plain | c01_s16.mp4 |
