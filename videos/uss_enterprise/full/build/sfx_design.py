@@ -69,6 +69,7 @@ CUES = [
  ("Her funeral costs roughly a third", "third", "riser", "roughly a third", E("riser_b__dbd5c65b.wav")),
  ("It is cut into pieces in Mobile", "cut", "ship", "grinder: cut up in Mobile", E("ov:grinder")),
  ("The work is planned to finish around", "thirty", "tick", "2030 planned finish", E("ov:page_turn")),
+ (None, None, "boom", "final button: last end-screen shot", E("boom_b__240e5b47.wav") | {"abs": 842.13}),
 ]
 
 if __name__ == "__main__":
@@ -78,11 +79,11 @@ if __name__ == "__main__":
         c = json.load(open(p)); chs[c["key"]] = c
     out = {k: [] for k in chs}
     for phrase, word, role, note, ex in CUES:
-        t = t_of(phrase, word)
+        t = t_of(phrase, word) if phrase else ex["abs"]
         ck = max(k for k, c in chs.items() if c["audio_offset"] <= t + 1e-6); c = chs[ck]
         local = t - c["audio_offset"]; sh = [s for s in c["shots"] if float(s["start"][1:]) <= local + 1e-6][-1]
         st = float(sh["start"][1:]); ex = dict(ex); ex.pop("role_note", None)
-        at = ex.pop("at_shot", None); t += ex.pop("shift", 0.0); local = t - c["audio_offset"]; sh = [s for s in c["shots"] if float(s["start"][1:]) <= local + 1e-6][-1]; st = float(sh["start"][1:])
+        at = ex.pop("at_shot", None); t += ex.pop("shift", 0.0); t = ex.pop("abs", t); local = t - c["audio_offset"]; sh = [s for s in c["shots"] if float(s["start"][1:]) <= local + 1e-6][-1]; st = float(sh["start"][1:])
         cue = dict(shot=sh["id"], at=round(at if at is not None else local - st, 3), role=role, note=note, **ex)
         out[ck].append(cue)
     for ck, cues in out.items():
