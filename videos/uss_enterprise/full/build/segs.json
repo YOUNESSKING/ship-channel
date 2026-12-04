@@ -33,9 +33,9 @@
  {
   "kind": "photo",
   "src": "dvids_img_1011936.jpg",
-  "label": "TUGS MOVE THE RETIRED ENTERPRISE TO NEWPORT NEWS, 20 JUN 2013",
+  "label": "THE RETIRED ENTERPRISE LEAVES NORFOLK FOR NEWPORT NEWS, 20 JUN 2013",
   "move": "in",
-  "grade": "ship",
+  "grade": "none",
   "file": "c01_s07.mp4",
   "dur": 6.0
  },
@@ -99,9 +99,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_673790.mp4",
-  "ss": 126.0,
-  "label": "U.S. NAVY VIDEO · STEEL FROM ENTERPRISE IS MACHINED, 2019",
+  "src": "dvids_vid_144463.mp4",
+  "ss": 145.0,
+  "label": "U.S. NAVY VIDEO · UNDER ENTERPRISE'S FLIGHT DECK, NORFOLK, MARCH 2012",
   "grade": "none",
   "file": "c01_s15.mp4",
   "dur": 2.15
@@ -117,9 +117,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_87571.mp4",
-  "ss": 39.0,
-  "label": "U.S. NAVY FILM · USS ENTERPRISE, 1970",
+  "src": "nara_86122.mp4",
+  "ss": 451.0,
+  "label": "U.S. NAVY FILM · USS ENTERPRISE, 1960s",
   "grade": "ship",
   "file": "c01_s17.mp4",
   "dur": 5.98
@@ -1345,7 +1345,7 @@
  {
   "kind": "photo",
   "src": "dvids_img_1011936.jpg",
-  "label": "ILLUSTRATIVE · TUGS MOVE ENTERPRISE, 20 JUN 2013",
+  "label": "ILLUSTRATIVE · ENTERPRISE LEAVES NORFOLK UNDER TOW, 20 JUN 2013",
   "move": "out",
   "grade": "none",
   "file": "c07_s36.mp4",

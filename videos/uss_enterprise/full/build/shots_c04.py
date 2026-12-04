@@ -12,7 +12,7 @@ SHOTS = [
  ("On the fourteenth of January", mapshot("hawaii",
      [{"t": 0, "lon": -158.8, "lat": 18.4, "alt": 260, "look": [-158.2, 21.0], "fov": 38}, {"t": 4.5, "lon": -158.5, "lat": 19.2, "alt": 150, "look": [-158.3, 20.9], "fov": 34}],
      [banner("OFF HAWAII", "14 JANUARY 1969"), pin("USS ENTERPRISE", True), pin("PEARL HARBOR"), pin("OAHU")],
-     [{"fixed": [36, 40], "at": 0}, {"lon": -158.55, "lat": 20.55, "at": "@Hawaii"}, {"lon": -157.95, "lat": 21.36, "at": 0.4}, {"lon": -157.9, "lat": 21.65, "at": 0.3}],
+     [{"fixed": [36, 78], "at": 0}, {"lon": -158.55, "lat": 20.55, "at": "@Hawaii"}, {"lon": -157.95, "lat": 21.36, "at": 0.4}, {"lon": -157.9, "lat": 21.65, "at": 0.3}],
      rings=[{"lon": -158.55, "lat": 20.55, "color": 0xD9572B, "radius": 4, "at": "@Hawaii"}])),
  ("Her deck was packed", F("nara_86077", 61.0, f"{ILL}{NAVY_F} · LOADING BOMBS ABOARD ENTERPRISE, JAN 1968")),
  ("Behind one parked Phantom", [F("nara_85148", 551.0, f"{ILL}{NAVY_F} · F-4 PHANTOMS FROM ENTERPRISE, 1966"), F("nara_86077", 246.0, f"{ILL}{NAVY_F} · A TRACTOR AND AN A-4 ON ENTERPRISE'S DECK, 1968")]),

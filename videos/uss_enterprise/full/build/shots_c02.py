@@ -5,7 +5,7 @@ SHOTS = [
  ("Start with what she was", mapshot("us_east_gulf",
      [{"t": 0, "lon": -75.6, "lat": 35.6, "alt": 260, "look": [-76.4, 36.9], "fov": 38}, {"t": 4.0, "lon": -76.1, "lat": 36.4, "alt": 90, "look": [-76.43, 36.97], "fov": 34}],
      [banner("NEWPORT NEWS, VIRGINIA", "1958"), pin("NEWPORT NEWS SHIPBUILDING", True), pin("CHESAPEAKE BAY")],
-     [{"fixed": [36, 40], "at": 0}, {"lon": NN[0], "lat": NN[1], "at": "@Newport"}, {"lon": -76.1, "lat": 37.5, "at": 0.3}])),
+     [{"fixed": [36, 78], "at": 0}, {"lon": NN[0], "lat": NN[1], "at": "@Newport"}, {"lon": -76.1, "lat": 37.5, "at": 0.3}])),
  ("at Newport News Shipbuilding", F("nara_83225", 11.0, f"{NAVY_F} · NEWPORT NEWS SHIPBUILDING, SEP 1960")),
  ("workers laid the keel", [P("nara_24740493", "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959", "in"),
                             P("nara_24740495", "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959", "out")]),

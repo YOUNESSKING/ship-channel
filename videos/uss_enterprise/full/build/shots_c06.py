@@ -28,7 +28,7 @@ SHOTS = [
  ("For every other nuclear ship", mapshot("pacific_nw",
      [{"t": 0, "lon": -122.4, "lat": 44.9, "alt": 330, "look": [-121.9, 46.9], "fov": 40}, {"t": 5.0, "lon": -121.2, "lat": 45.0, "alt": 260, "look": [-120.8, 46.5], "fov": 37}],
      [banner("THE NAVY'S METHOD", "PUGET SOUND → COLUMBIA RIVER → HANFORD"), pin("PUGET SOUND NAVAL SHIPYARD", True), pin("HANFORD"), pin("COLUMBIA RIVER")],
-     [{"fixed": [36, 40], "at": 0}, {"lon": -122.63, "lat": 47.56, "at": "@shipyard"}, {"lon": -119.5, "lat": 46.6, "at": "@Hanford"}, {"lon": -121.6, "lat": 45.55, "at": "@Columbia"}],
+     [{"fixed": [36, 78], "at": 0}, {"lon": -122.63, "lat": 47.56, "at": "@shipyard"}, {"lon": -119.5, "lat": 46.6, "at": "@Hanford"}, {"lon": -121.6, "lat": 45.55, "at": "@Columbia"}],
      dashed=[{"pts": HANFORD, "t0": "@shipyard", "dur": 3.6, "color": 0xD9572B, "dash": 3.2, "gap": 2.0, "width": 1.4}])),
  ("cuts out the reactor compartment", L("ent-cut", cut=0.15, apart=0.9, lift=1.8, label="ONE COMPARTMENT, ONE PIECE", kicker="ANIMATION · SCHEMATIC · THE STANDARD METHOD")),
  ("It is sealed", P("eis0524_fig_2_11_barge_cruiser_rc", "A CRUISER REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)", "in")),
