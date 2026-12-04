@@ -112,7 +112,7 @@ Only public domain (US federal works: U.S. Navy, DoD/DIMOC, NARA, DVIDS, USACE, 
 - Epidemic Sound (owner's subscription licence): files `assets/sfx/epidemic/*` (IDs in `assets/sfx/EPIDEMIC_SFX.md`).
 - Openverse / Freesound (CC0 / CC BY), see `assets/sfx/OPENVERSE_SFX.md`. CC BY credits for the description: shutter.wav (InspectorJ, CC BY 4.0), grinder.wav (brunoboselli, CC BY 4.0).
 
-Recordings used (count): boom_a__2f0a40ab.wav x2, pen.wav x1, pop_b__844f57e0.wav x1, typewriter.wav x1, whoosh_a__689b1489.wav x1, whoosh_b__8d9712d2.wav x1
+Recordings used (count): boom_a__2f0a40ab.wav x3, boom_b__240e5b47.wav x1, charges_a__955e7371.wav x3, charges_b__0ecb5c38.wav x3, charges_c__f6f10ea4.wav x1, grinder.wav x3, jet_a__9fc48bf0.wav x1, jet_b__da6a1527.wav x1, page_turn.wav x3, pen.wav x2, pop_a__9da883ac.wav x3, pop_b__844f57e0.wav x2, riser_a__fd98cb0b.wav x1, riser_b__dbd5c65b.wav x1, shutter.wav x3, stamp.wav x3, sub_thunder.wav x1, typewriter.wav x3, whoosh_a__689b1489.wav x1, whoosh_b__8d9712d2.wav x2
 
 ## Voice
 
