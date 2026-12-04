@@ -5,8 +5,8 @@
   "label": "THE FORMER USS ENTERPRISE IS TOWED INTO MOBILE HARBOR, 13 NOV 2026 (USACE)",
   "move": "in",
   "focus": [
-   0.5,
-   0.5
+   0.62,
+   0.74
   ],
   "grade": "none",
   "file": "c01_s02.mp4",
@@ -1357,8 +1357,8 @@
   "label": "TUGS BRING THE FORMER ENTERPRISE INTO MOBILE HARBOR, 13 NOV 2026 (USACE)",
   "move": "out",
   "focus": [
-   0.5,
-   0.5
+   0.62,
+   0.74
   ],
   "grade": "none",
   "file": "c07_s38.mp4",

@@ -1,0 +1,38 @@
+{
+ "chapter": "c02",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.25,
+   "role": "whoosh",
+   "note": "map: Newport News",
+   "file": "whoosh_b__8d9712d2.wav"
+  },
+  {
+   "shot": "s08",
+   "at": 1.178,
+   "role": "tick",
+   "note": "commissioning date typed",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s10",
+   "at": 1.839,
+   "role": "tick",
+   "note": "pen on the plan callout",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s15",
+   "at": 0.878,
+   "role": "hit",
+   "note": "the 8 to remember"
+  },
+  {
+   "shot": "s20",
+   "at": 0.944,
+   "role": "pop",
+   "note": "$451M"
+  }
+ ]
+}

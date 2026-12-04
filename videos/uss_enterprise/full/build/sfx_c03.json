@@ -1,0 +1,25 @@
+{
+ "chapter": "c03",
+ "cues": [
+  {
+   "shot": "s04",
+   "at": 1.693,
+   "role": "pop",
+   "note": "120 sorties a day"
+  },
+  {
+   "shot": "s08",
+   "at": 0.12,
+   "role": "tick",
+   "note": "shutter on the E=mc2 photograph",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s13",
+   "at": 3.064,
+   "role": "boom",
+   "note": "NO REFUELING",
+   "file": "boom_b__240e5b47.wav"
+  }
+ ]
+}

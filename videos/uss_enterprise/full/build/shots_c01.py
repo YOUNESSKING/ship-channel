@@ -8,7 +8,7 @@ SHOTS = [
      [banner("MOBILE, ALABAMA", "NOVEMBER 2026"), pin("MOBILE RIVER", True), pin("GULF OF MEXICO")],
      [{"fixed": [36, 40], "at": 0}, {"lon": -88.04, "lat": 30.69, "at": "@Mobile"}, {"lon": -88.3, "lat": 29.0, "at": 0.2}],
      rings=[{"lon": -88.04, "lat": 30.69, "color": 0xD9572B, "radius": 6, "at": "@Mobile"}])),
- ("the most famous aircraft carrier", P("dvids_img_10094094", "THE FORMER USS ENTERPRISE IS TOWED INTO MOBILE HARBOR, 13 NOV 2026 (USACE)", "in", [0.5, 0.5], grade="none")),
+ ("the most famous aircraft carrier", P("dvids_img_10094094", "THE FORMER USS ENTERPRISE IS TOWED INTO MOBILE HARBOR, 13 NOV 2026 (USACE)", "in", [0.62, 0.74], grade="none")),
  ("And getting rid of her", N(F("dvids_vid_144278", 3.2, f"{NAVY_V} · USS ENTERPRISE, MARCH 2012"), "TO GET RID OF HER", "$1.3B", "@billion")),
  ("That is three times", L("ent-bill", title="HER 1961 PRICE vs THE BILL TO GET RID OF HER", kicker="NOMINAL DOLLARS · NAVY FIGURES (USNI, JULY 2026)",
      items=[{"label": "BUILT, 1961", "value": 451, "at": 0.15, "dur": 0.5, "text": "$451M"}, {"label": "GETTING RID OF HER", "value": 1320, "at": "@three", "dur": 0.6, "hero": True, "text": "≈$1.3B"}],

@@ -1,0 +1,38 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.25,
+   "role": "whoosh",
+   "note": "first map: flight down to Mobile"
+  },
+  {
+   "shot": "s03",
+   "at": 3.798,
+   "role": "hit",
+   "note": "$1.3B lands"
+  },
+  {
+   "shot": "s04",
+   "at": 3.222,
+   "role": "boom",
+   "note": "3x the 1961 invoice",
+   "file": "boom_b__240e5b47.wav"
+  },
+  {
+   "shot": "s05",
+   "at": 0.436,
+   "role": "impact",
+   "note": "8 reactors light",
+   "file": "charges_b__0ecb5c38.wav"
+  },
+  {
+   "shot": "s17",
+   "at": 4.539,
+   "role": "hit",
+   "note": "A LAWSUIT stamp",
+   "file": "ov:stamp"
+  }
+ ]
+}

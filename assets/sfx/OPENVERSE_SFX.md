@@ -17,6 +17,7 @@ Media lives in `assets/sfx/openverse/` (git-ignored). Only CC0 / CC BY / CC BY-S
 | gun_mid.wav | https://freesound.org/people/qubodup/sounds/161341 | qubodup | CC0 1.0 | Howitzer Artillery Gun Shot Sound Effect 03 |
 | gun_small.wav | https://freesound.org/people/qubodup/sounds/161342 | qubodup | CC0 1.0 | Howitzer Artillery Gun Shot Sound Effect 02 |
 | gun_distant.wav | https://freesound.org/people/craigsmith/sounds/486029 | craigsmith | CC0 1.0 | R12-35-105mm Howitzer in Battle.wav |
+| grinder.wav | https://freesound.org/people/brunoboselli/sounds/506501 | brunoboselli | BY 4.0 | Grinder (trim 15-20 s; picked by earshot rank, z +6.1, of 4 CC0/CC BY grinder candidates; USS Enterprise dismantling scenes) |
 
 CC BY files (sonar: marb7e, shutter: InspectorJ) must be credited in the video description / CREDITS.md.
 

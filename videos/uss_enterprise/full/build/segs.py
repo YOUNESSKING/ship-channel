@@ -5,16 +5,16 @@ chain, test90/build/segs.py). Jobs come from build/segs.json (written by make_ch
 Parallel: python3 segs.py [N_WORKERS]"""
 import json, os, sys
 from concurrent.futures import ProcessPoolExecutor
-HERE = os.path.dirname(os.path.abspath(__file__)); V = os.path.dirname(HERE); ROOT = os.path.abspath(os.path.join(V, "../.."))
+HERE = os.path.dirname(os.path.abspath(__file__)); FULL = os.path.dirname(HERE); V = os.path.dirname(FULL); ROOT = os.path.abspath(os.path.join(V, "../.."))
 sys.path.insert(0, os.path.join(ROOT, "tools/maps")); os.environ.setdefault("ARCHIVE_GRADE", "ship")
 import archive_shots as A
-FT = os.path.join(V, "footage", "src"); OUT = os.path.join(V, "segments"); os.makedirs(OUT, exist_ok=True)
+FT = os.path.join(V, "footage", "src"); OUT = os.path.join(FULL, "segments"); os.makedirs(OUT, exist_ok=True)
 ENC = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "16", "-preset", "veryfast", "-r", "30"]
 FOC = json.load(open(os.path.join(HERE, "focus.json"))) if os.path.exists(os.path.join(HERE, "focus.json")) else {}
 
 def one(j):
     out = os.path.join(OUT, j["file"])
-    if os.path.exists(out): return None
+    if os.path.exists(out) or os.path.exists(out[:-4] + ".part.mp4"): return None
     tmp = out[:-4] + ".part.mp4"
     if j["kind"] == "film":
         src = j["src"] if os.path.isabs(j["src"]) else os.path.join(FT, "film", j["src"])
@@ -34,6 +34,7 @@ def one(j):
 if __name__ == "__main__":
     jobs = json.load(open(os.path.join(HERE, "segs.json")))
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+    if "rev" in sys.argv: jobs = jobs[::-1]   # a second pass from the other end (outputs go through .part files, so two passes never clash on a finished file)
     with ProcessPoolExecutor(n) as ex:
         for f in ex.map(one, jobs):
             if f: print(f, "ok", flush=True)

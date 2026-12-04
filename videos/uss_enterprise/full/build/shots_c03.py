@@ -11,7 +11,7 @@ SHOTS = [
  ("she was sent south of Cuba", mapshot("caribbean",
      [{"t": 0, "lon": -76.5, "lat": 17.4, "alt": 520, "look": [-77.5, 21.5], "fov": 38}, {"t": 4.5, "lon": -75.6, "lat": 18.3, "alt": 300, "look": [-75.4, 20.2], "fov": 34}],
      [banner("CUBAN MISSILE CRISIS", "OCTOBER 1962"), pin("CUBA"), pin("GUANTANAMO BAY", True)],
-     [{"fixed": [36, 40], "at": 0}, {"lon": -79.5, "lat": 22.0, "at": "@Cuban"}, {"lon": -75.15, "lat": 19.95, "at": "@Guantanamo"}],
+     [{"fixed": [36, 40], "at": 0}, {"lon": -79.5, "lat": 22.0, "at": 0.2}, {"lon": -75.15, "lat": 19.95, "at": "@Guantanamo"}],
      rings=[{"lon": -75.15, "lat": 19.95, "color": 0xD9572B, "radius": 5, "at": "@Guantanamo"}])),
  ("Her air wing flew", N(F("nara_83452", 71.0, f"{NAVY_F} · ENTERPRISE'S AIR WING, APRIL 1962"), "SORTIES A DAY", "≈120", "@hundred")),
  ("So the Enterprise set out", F("ia_gov_dod_dimoc_25082", 65.0, f"{NAVY_F} · USS ENTERPRISE AT SEA, 1960s")),

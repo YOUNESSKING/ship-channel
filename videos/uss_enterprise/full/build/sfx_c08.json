@@ -1,0 +1,48 @@
+{
+ "chapter": "c08",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.0,
+   "role": "riser",
+   "note": "into the answer",
+   "lead": true
+  },
+  {
+   "shot": "s04",
+   "at": 1.945,
+   "role": "boom",
+   "note": "the $1.3 billion total",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  },
+  {
+   "shot": "s08",
+   "at": 2.715,
+   "role": "tick",
+   "note": "pen: 3x bar",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s12",
+   "at": 1.919,
+   "role": "riser",
+   "note": "roughly a third",
+   "file": "riser_b__dbd5c65b.wav"
+  },
+  {
+   "shot": "s24",
+   "at": 0.416,
+   "role": "ship",
+   "note": "grinder: cut up in Mobile",
+   "file": "ov:grinder"
+  },
+  {
+   "shot": "s26",
+   "at": 2.306,
+   "role": "tick",
+   "note": "2030 planned finish",
+   "file": "ov:page_turn"
+  }
+ ]
+}
