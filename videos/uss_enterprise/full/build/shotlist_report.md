@@ -214,7 +214,7 @@
 | c08 | s22 | 732.13 | 3.85 | clip_plain | c08_s22.mp4 |
 | c08 | s23 | 735.98 | 4.46 | kinetic | c08_s23.mp4 |
 | c08 | s24 | 740.44 | 4.0 | clip_plain | l_c08_s24.mp4 |
-| c08 | s25 | 744.44 | 4.59 | three_scene |  |
+| c08 | s25 | 744.44 | 4.59 | clip_plain | p_c08_s25.mp4 |
 | c08 | s26 | 749.03 | 3.81 | clip_plain | l_c08_s26.mp4 |
 | c08 | s27 | 752.84 | 2.56 | clip_plain | c08_s27.mp4 |
 | c08 | s28 | 755.4 | 5.64 | kinetic | c08_s28.mp4 |
