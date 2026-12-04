@@ -3,3 +3,5 @@ Rebuild: python3 tools/maps/sat3d_fetch.py assets/maps3d/philippine_sea 118.5 7.
 Credits: NASA Blue Marble Next Generation w/ topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data.
 USS Enterprise (us_east_gulf, Newport News -> Mobile tow): python3 tools/maps/sat3d_fetch.py assets/maps3d/us_east_gulf -98.5 23.0 -70.0 40.5 --hz 7
 USS Enterprise (pacific_nw, Puget Sound / Hanford): python3 tools/maps/sat3d_fetch.py assets/maps3d/pacific_nw -125.5 44.5 -117.5 49.0 --hz 7
+Hawaii (USS Enterprise 1969 fire): python3 tools/maps/sat3d_fetch.py assets/maps3d/hawaii -161.5 18.0 -154.0 23.0 --hz 7
+US south (USS Enterprise, Mobile -> Andrews TX): python3 tools/maps/sat3d_fetch.py assets/maps3d/us_south -106.0 25.0 -85.0 37.0 --hz 7

@@ -15,32 +15,34 @@ window.DUR = P.dur;
 const img = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.src = 'world.jpg'; });
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 // view: the whole world, -180..180 x 72N..-66S, fitted to 1920 wide, slow push toward the centre
-const LON0 = -180, LON1 = 180, LAT0 = 72, LAT1 = -66, MW = 1920, MH = MW * (LAT0 - LAT1) / (LON1 - LON0), MY = (H - MH) / 2 + 40;
+const VW = P.view || [-180, 72, 180, -66];   // [lon0, lat0(top), lon1, lat1(bottom)] crop of the world shown
+const LON0 = VW[0], LAT0 = VW[1], LON1 = VW[2], LAT1 = VW[3], MW = 1920, MH = MW * (LAT0 - LAT1) / (LON1 - LON0), MY = (H - MH) / 2 + (P.view ? 0 : 40);
 const xy = ([lo, la]) => [(lo - LON0) / (LON1 - LON0) * MW, MY + (LAT0 - la) / (LAT0 - LAT1) * MH];
 // the route wraps the date line: unwrap longitudes so it runs eastward continuously, then draw two copies (x and x - MW)
 const U = []; let off = 0; P.pts.forEach((p, i) => { if (i && p[0] + off < U[i - 1][0] - 180) off += 360; U.push([p[0] + off, p[1]]); });
-const XY = U.map(xy); const L = []; let tot = 0; for (let i = 0; i < XY.length - 1; i++) { const d = Math.hypot(XY[i + 1][0] - XY[i][0], XY[i + 1][1] - XY[i][1]); L.push(d); tot += d; }
+const XY = U.map(xy); const L = []; let tot = 0.0001; for (let i = 0; i < XY.length - 1; i++) { const d = Math.hypot(XY[i + 1][0] - XY[i][0], XY[i + 1][1] - XY[i][1]); L.push(d); tot += d; }
 let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
 window.render = (t) => {
   TX = []; const z = 1 + 0.04 * seg(t, 0, P.dur);
   g.fillStyle = '#050D18'; g.fillRect(0, 0, W, H);
   g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
-  const sy0 = (90 - LAT0) / 180 * img.height, sh = (LAT0 - LAT1) / 180 * img.height;
-  g.filter = 'saturate(0.7) brightness(0.8)'; g.drawImage(img, 0, sy0, img.width, sh, 0, MY, MW, MH); g.filter = 'none';
+  const sy0 = (90 - LAT0) / 180 * img.height, sh = (LAT0 - LAT1) / 180 * img.height, sx0 = (LON0 + 180) / 360 * img.width, sw = (LON1 - LON0) / 360 * img.width;
+  g.filter = P.view ? 'saturate(0.85) brightness(1.25) contrast(1.05)' : 'saturate(0.7) brightness(0.8)'; g.drawImage(img, sx0, sy0, sw, sh, 0, MY, MW, MH); g.filter = 'none';
   g.fillStyle = 'rgba(11,26,44,0.25)'; g.fillRect(0, MY, MW, MH);
   const k = eo(seg(t, P.t0, P.t1)); let left = tot * k;
-  for (const dx of [0, -MW]) { g.save(); g.strokeStyle = '#D9572B'; g.lineWidth = 6; g.setLineDash([20, 12]); g.lineCap = 'round'; g.shadowColor = '#000'; g.shadowBlur = 8;
+  for (const dx of (P.view ? [0] : [0, -MW])) { if (P.pts.length < 2) break; g.save(); g.strokeStyle = '#D9572B'; g.lineWidth = 6; g.setLineDash([20, 12]); g.lineCap = 'round'; g.shadowColor = '#000'; g.shadowBlur = 8;
     g.beginPath(); g.moveTo(XY[0][0] + dx, XY[0][1]); let l = left; let tip = XY[0];
     for (let i = 0; i < L.length && l > 0; i++) { const f = Math.min(1, l / L[i]); tip = [XY[i][0] + (XY[i + 1][0] - XY[i][0]) * f, XY[i][1] + (XY[i + 1][1] - XY[i][1]) * f]; g.lineTo(tip[0] + dx, tip[1]); l -= L[i]; }
     g.stroke(); g.setLineDash([]); if (k > 0) { g.fillStyle = '#D9572B'; g.beginPath(); g.arc(tip[0] + dx, tip[1], 12, 0, Math.PI * 2); g.fill(); } g.restore(); }
-  for (const p of P.pins || []) { const a = seg(t, p.at, p.at + 0.3); if (a <= 0) continue; const [x, y] = xy(p.lonlat || [p.lon, p.lat]); g.globalAlpha = a; g.fillStyle = '#CFE8F2'; g.beginPath(); g.arc(x, y, 8, 0, Math.PI * 2); g.fill();
-    g.font = '700 34px IB'; g.fillText(p.text, x + 16, y + 12); push('p' + p.text, p.text, x + 16, y - 20, x + 300, y + 16); g.globalAlpha = 1; }
+  for (const p of P.pins || []) { const a = seg(t, p.at, p.at + 0.3); if (a <= 0) continue; const [x, y] = xy(p.lonlat || [p.lon, p.lat]); g.globalAlpha = a; const red = p.red; g.fillStyle = red ? '#D9572B' : '#CFE8F2'; g.beginPath(); g.arc(x, y, red ? 13 : 9, 0, Math.PI * 2); g.fill();
+    if (red) { const r = 13 + 40 * ((t - p.at) % 1.4) / 1.4; g.strokeStyle = 'rgba(217,87,43,' + (1 - ((t - p.at) % 1.4) / 1.4).toFixed(2) + ')'; g.lineWidth = 3; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.stroke(); }
+    g.font = '700 40px IB'; g.fillStyle = '#FFFFFF'; g.shadowColor = '#000'; g.shadowBlur = 10; const tx = p.left ? x - 22 - g.measureText(p.text).width : x + 22; g.fillText(p.text, tx, y + 14); g.shadowBlur = 0; push('p' + p.text, p.text, tx, y - 22, tx + 400, y + 18); g.globalAlpha = 1; }
   g.restore();
   // banner (documentary map grammar): dark plate top-left
   g.fillStyle = 'rgba(5,13,24,0.82)'; g.fillRect(60, 50, 980, P.sub ? 150 : 100); g.fillStyle = '#D9572B'; g.fillRect(60, 50, 10, P.sub ? 150 : 100);
   g.font = '700 54px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.banner, 96, 118); push('b', P.banner, 96, 70, 1000, 124);
   if (P.sub) { g.font = '30px JM'; g.fillStyle = '#9FDCF0'; g.fillText(P.sub, 96, 172); push('s', P.sub, 96, 145, 1000, 178); }
-  if (P.count) { const v = Math.round(P.count.to * k); g.textAlign = 'right'; g.font = '700 110px IB'; g.fillStyle = '#FFFFFF'; g.fillText(v.toLocaleString('en-US'), 1850, 860);
+  if (P.count && P.count.to) { const v = Math.round(P.count.to * k); g.textAlign = 'right'; g.font = '700 110px IB'; g.fillStyle = '#FFFFFF'; g.fillText(v.toLocaleString('en-US'), 1850, 860);
     g.font = '36px JM'; g.fillStyle = '#CFE8F2'; g.fillText(P.count.unit, 1850, 910); g.textAlign = 'left'; push('c', v + ' ' + P.count.unit, 1350, 760, 1850, 915); }
   const ea = seg(t, P.end_at, P.end_at + 0.2); if (ea > 0 && P.end) { g.globalAlpha = ea; g.font = '700 84px IB'; g.fillStyle = '#D9572B'; g.textAlign = 'center'; g.fillText(P.end, W / 2, 620); g.textAlign = 'left'; g.globalAlpha = 1; push('e', P.end, 600, 540, 1320, 630); }
 };
