@@ -17,14 +17,99 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c01_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE, ALABAMA<small>NOVEMBER 2026</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>MOBILE RIVER",
+      "cls": ""
+     },
+     {
+      "text": "GULF OF MEXICO",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -87.2,
+       "lat": 26.8,
+       "alt": 520,
+       "look": [
+        -88.0,
+        30.4
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.2,
+       "lon": -88.0,
+       "lat": 29.6,
+       "alt": 110,
+       "look": [
+        -88.04,
+        30.62
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": "@Mobile"
+      },
+      {
+       "lon": -88.3,
+       "lat": 29.0,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@Mobile"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",
@@ -215,14 +300,115 @@
    "id": "s15",
    "start": "t49.54",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c01_s15.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MOBILE",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ANDREWS, TEXAS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_south",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -94.5,
+       "lat": 25.6,
+       "alt": 900,
+       "look": [
+        -95.5,
+        31.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.0,
+       "lon": -96.0,
+       "lat": 26.4,
+       "alt": 760,
+       "look": [
+        -96.5,
+        31.3
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "lon": -88.04,
+       "lat": 30.69,
+       "at": 0
+      },
+      {
+       "lon": -102.55,
+       "lat": 32.32,
+       "at": "@Texas"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -88.04,
+         30.69
+        ],
+        [
+         -90.5,
+         30.5
+        ],
+        [
+         -94.0,
+         30.2
+        ],
+        [
+         -97.5,
+         30.6
+        ],
+        [
+         -100.5,
+         31.6
+        ],
+        [
+         -102.55,
+         32.32
+        ]
+       ],
+       "t0": 0.1,
+       "dur": 1.1,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s16",

@@ -309,35 +309,6 @@
   }
  },
  {
-  "file": "l_c04_s05.mp4",
-  "scene": "ent-fire",
-  "p": {
-   "draw": 0.0,
-   "cart": 2.78,
-   "dur": 3.49
-  }
- },
- {
-  "file": "l_c04_s06.mp4",
-  "scene": "ent-fire",
-  "p": {
-   "draw": -5,
-   "cart": -5,
-   "heat": 0.28,
-   "glow": 1.64,
-   "dur": 3.34
-  }
- },
- {
-  "file": "l_c04_s13.mp4",
-  "scene": "ent-wind",
-  "p": {
-   "turn0": 1.82,
-   "turn1": 4.76,
-   "dur": 5.83
-  }
- },
- {
   "file": "l_c05_s13.mp4",
   "scene": "ent-orbit",
   "p": {
@@ -2016,36 +1987,6 @@
    ],
    "span": null,
    "dur": 4.16
-  }
- },
- {
-  "file": "l_c08_s28.mp4",
-  "scene": "ent-fleet",
-  "p": {
-   "mode": "one",
-   "date_at": 3.34,
-   "lit": 0.8,
-   "dur": 5.99
-  }
- },
- {
-  "file": "l_c08_s29.mp4",
-  "scene": "ent-fleet",
-  "p": {
-   "mode": "two",
-   "lit": 0.42,
-   "dur": 2.56
-  }
- },
- {
-  "file": "l_c08_s30.mp4",
-  "scene": "ent-fleet",
-  "p": {
-   "mode": "row",
-   "row_at": 0.1,
-   "step": 0.18,
-   "more_at": 0.24,
-   "dur": 5.79
   }
  }
 ]

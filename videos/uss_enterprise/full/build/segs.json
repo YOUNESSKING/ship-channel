@@ -403,6 +403,24 @@
   "dur": 4.43
  },
  {
+  "kind": "film",
+  "src": "nara_85148.mp4",
+  "ss": 551.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · F-4 PHANTOMS FROM ENTERPRISE, 1966",
+  "grade": "ship",
+  "file": "c04_s05.mp4",
+  "dur": 3.53
+ },
+ {
+  "kind": "film",
+  "src": "nara_86077.mp4",
+  "ss": 246.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TRACTOR AND AN A-4 ON ENTERPRISE'S DECK, 1968",
+  "grade": "ship",
+  "file": "c04_s06.mp4",
+  "dur": 3.3
+ },
+ {
   "kind": "photo",
   "src": "cm_USS_Enterprise_CVAN_65_fire_1969_explosions3.jpg",
   "label": "AN EXPLOSION ON ENTERPRISE'S FLIGHT DECK, 14 JAN 1969 (U.S. NAVY)",
@@ -467,6 +485,15 @@
   "grade": "ship",
   "file": "c04_s12.mp4",
   "dur": 3.62
+ },
+ {
+  "kind": "film",
+  "src": "nara_86865.mp4",
+  "ss": 50.5,
+  "label": "U.S. NAVY FILM · THE FIRE ON USS ENTERPRISE, 14 JAN 1969",
+  "grade": "ship",
+  "file": "c04_s13.mp4",
+  "dur": 5.83
  },
  {
   "kind": "film",
@@ -1315,6 +1342,33 @@
   "grade": "ship",
   "file": "c08_s27.mp4",
   "dur": 2.91
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_144258.mp4",
+  "ss": 133.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · A CARRIER STRIKE GROUP (ENTERPRISE), 2012",
+  "grade": "none",
+  "file": "c08_s28.mp4",
+  "dur": 5.99
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_144258.mp4",
+  "ss": 61.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · A CARRIER STRIKE GROUP (ENTERPRISE), 2012",
+  "grade": "none",
+  "file": "c08_s29.mp4",
+  "dur": 2.56
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_144258.mp4",
+  "ss": 118.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · A CARRIER STRIKE GROUP (ENTERPRISE), 2012",
+  "grade": "none",
+  "file": "c08_s30.mp4",
+  "dur": 5.79
  },
  {
   "kind": "film",
