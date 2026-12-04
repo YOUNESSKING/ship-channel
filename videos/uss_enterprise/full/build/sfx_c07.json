@@ -39,10 +39,9 @@
   {
    "shot": "s24",
    "at": 4.235,
-   "role": "boom",
+   "role": "impact",
    "note": "DISPUTED",
-   "file": "ov:sub_thunder",
-   "lowpass": 140
+   "file": "ov:sub_thunder"
   },
   {
    "shot": "s28",

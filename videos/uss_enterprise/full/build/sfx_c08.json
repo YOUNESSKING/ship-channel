@@ -11,10 +11,9 @@
   {
    "shot": "s04",
    "at": 1.944,
-   "role": "boom",
+   "role": "impact",
    "note": "the $1.3 billion total",
-   "file": "ov:sub_thunder",
-   "lowpass": 140
+   "file": "ov:sub_thunder"
   },
   {
    "shot": "s08",
