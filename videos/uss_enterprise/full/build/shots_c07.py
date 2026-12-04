@@ -5,14 +5,17 @@ from shots_common import *
 DECOM = f"{NAVY_V} · DECOMMISSIONING IN HER HANGAR BAY, NEWPORT NEWS, 3 FEB 2017"
 SSUS_REEF = [-86.85, 30.05]
 
-CASE = [{"date": "THE BIDDER", "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD", "lines": ["NORTHSTAR"], "small": "TAKES APART NUCLEAR POWER STATIONS"},
-        {"date": "NOV 2024", "tag": "MOBILE AREA CHAMBER OF COMMERCE", "lines": ["AGAINST"], "red": True},
-        {"date": "APR 2025", "tag": "HER BUILDER (HII)", "lines": ["BID DEADLINE", "MISSED"]},
-        {"date": "30 MAY 2025", "tag": "NAVY CONTRACT", "lines": ["NORTHSTAR", "$536.7M"]},
-        {"date": "FEB 2026", "tag": "U.S. COURT OF FEDERAL CLAIMS", "lines": ["“ARBITRARY", "AND CAPRICIOUS”"], "red": True},
-        {"date": "13 FEB 2026", "tag": "NUCLEAR REGULATORY COMMISSION", "lines": ["LOOKS AT", "NORTHSTAR'S PLAN"]},
-        {"date": "15 JUL 2026", "tag": "NAVY CONTRACT, AGAIN", "lines": ["NORTHSTAR", "$418.5M"]}]
-def CS(focus, frm=None, **kw): return L("ent-case", cards=CASE, focus=focus, **({"from": frm} if frm is not None else {}), **kw)
+CASE = [{"date": "THE BIDDER", "tag": "NORTHSTAR, WITH A MOBILE SHIPYARD", "lines": ["NORTHSTAR"], "small": "TAKES APART NUCLEAR POWER STATIONS", "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"},
+        {"date": "NOV 2024", "tag": "MOBILE AREA CHAMBER OF COMMERCE", "lines": ["AGAINST"], "red": True, "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"},
+        {"date": "APR 2025", "tag": "HER BUILDER (HII)", "lines": ["BID DEADLINE", "MISSED"], "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"},
+        {"date": "30 MAY 2025", "tag": "NAVY CONTRACT", "lines": ["NORTHSTAR", "$536.7M"], "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"},
+        {"date": "FEB 2026", "tag": "U.S. COURT OF FEDERAL CLAIMS", "lines": ["“arbitrary", "and capricious”"], "quote": True, "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"},
+        {"date": "13 FEB 2026", "tag": "NUCLEAR REGULATORY COMMISSION", "lines": ["LOOKS AT", "NORTHSTAR'S PLAN"], "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"},
+        {"date": "15 JUL 2026", "tag": "NAVY CONTRACT, AGAIN", "lines": ["NORTHSTAR", "$418.5M"], "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"}]
+CASE_IMG = {"img0.jpg": "footage/src/photos/dvids_img_10094094.jpg", "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg", "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+            "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg", "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg", "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+            "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"}
+def CS(focus, frm=None, **kw): return L("ent-case", assets=CASE_IMG, cards=CASE, focus=focus, **({"from": frm} if frm is not None else {}), **kw)
 
 SHOTS = [
  ("So for years, the Enterprise just sat", P("dvids_img_1011935", "SAILORS WATCH THE RETIRED ENTERPRISE MOVE TO NEWPORT NEWS, 20 JUN 2013", "in", grade="none")),
@@ -29,9 +32,9 @@ SHOTS = [
  ("A full environmental", K(P("eis0524_fig_ES1_enterprise", "USS ENTERPRISE (NAVY PHOTO, DOE/EIS-0524)", "in"), [{"text": "ENVIRONMENTAL IMPACT STATEMENT", "at": "@environmental", "size": 64}], kicker="DOE/EIS-0524 · 2019–2023", dim=.55)),
  ("In two thousand and twenty-three", K(F("dvids_vid_144463", 289.0, f"{ILL}{NAVY_V} · ENTERPRISE HEADS TO SEA, 2012"), [{"text": "THE DECISION", "at": "@decided", "size": 100}], kicker="NAVY RECORD OF DECISION · SEPTEMBER 2023", dim=.5)),
  ("It would try something", F("dvids_vid_144289", 6.0, f"{NAVY_V} · ENTERPRISE'S CROWDED FLIGHT DECK, MARCH 2012")),
- ("A private company would take", K(F("nara_87572", 21.0, f"{ILL}{NAVY_F} · ENTERPRISE'S FLIGHT DECK CREW, 1970"), [{"text": "A PRIVATE COMPANY", "at": "@private", "size": 84}, {"text": "REACTORS AND ALL", "at": "@reactors", "size": 84, "color": "#D9572B"}], dim=.55)),
- ("the way you shut down", P("dvids_img_593981", f"{ILL}AIRCREW MECHANICS ABOARD ENTERPRISE, MAY 2012", "in", grade="none")),
- ("about five years instead", L("ent-bill", title="NAVY RECORD OF DECISION, 2023", kicker="ESTIMATED TIME TO DISPOSE OF HER",
+ ("A private company would take", L("ent-orbit", view=[-135, 52, -35, -62], pts=[], count=None, banner="TWO WAYS TO TAKE HER APART", sub="ROUTES SCHEMATIC · NAVY RECORD OF DECISION, 2023", end="", routes=[{"pts": [[-76.3, 36.9], [-70, 25], [-45, -5], [-40, -25], [-55, -45], [-67, -57], [-78, -45], [-82, -20], [-88, 0], [-110, 15], [-125, 35], [-124.6, 47.5], [-122.6, 47.6], [-124.0, 46.25], [-121.0, 45.65], [-119.5, 46.6]], "color": "#7FA6BA", "t0": -2, "t1": -1}, {"pts": [[-76.4, 37.0], [-75.4, 35.0], [-79.6, 30.5], [-80.0, 25.6], [-82.0, 24.3], [-86.0, 28.5], [-88.0, 30.4], [-94.0, 30.6], [-102.5, 32.3]], "color": "#D9572B", "t0": 0.4, "t1": 3.0}], pins=[{"lon": -76.3, "lat": 36.9, "text": "NEWPORT NEWS", "at": 0, "left": True}, {"lon": -122.6, "lat": 47.6, "text": "PUGET SOUND", "at": 0}, {"lon": -119.5, "lat": 46.6, "text": "HANFORD", "at": 0}, {"lon": -88.0, "lat": 30.7, "text": "MOBILE", "at": 1.6, "red": True}, {"lon": -102.5, "lat": 32.3, "text": "TEXAS", "at": 2.6}], tags=[{"lon": -132, "lat": 10, "text": "THE NAVY'S WAY", "at": 0.1}])),
+ ("the way you shut down", L("ent-orbit", view=[-135, 52, -35, -62], pts=[], count=None, banner="TWO WAYS TO TAKE HER APART", sub="ROUTES SCHEMATIC · NAVY RECORD OF DECISION, 2023", end="", routes=[{"pts": [[-76.3, 36.9], [-70, 25], [-45, -5], [-40, -25], [-55, -45], [-67, -57], [-78, -45], [-82, -20], [-88, 0], [-110, 15], [-125, 35], [-124.6, 47.5], [-122.6, 47.6], [-124.0, 46.25], [-121.0, 45.65], [-119.5, 46.6]], "color": "#7FA6BA", "t0": -2, "t1": -1}, {"pts": [[-76.4, 37.0], [-75.4, 35.0], [-79.6, 30.5], [-80.0, 25.6], [-82.0, 24.3], [-86.0, 28.5], [-88.0, 30.4], [-94.0, 30.6], [-102.5, 32.3]], "color": "#D9572B", "t0": -2, "t1": -1}], pins=[{"lon": -76.3, "lat": 36.9, "text": "NEWPORT NEWS", "at": 0, "left": True}, {"lon": -122.6, "lat": 47.6, "text": "PUGET SOUND", "at": 0}, {"lon": -119.5, "lat": 46.6, "text": "HANFORD", "at": 0}, {"lon": -88.0, "lat": 30.7, "text": "MOBILE", "at": 0, "red": True}, {"lon": -102.5, "lat": 32.3, "text": "TEXAS", "at": 0}], tags=[{"lon": -132, "lat": 10, "text": "THE NAVY'S WAY · 15+ YEARS", "at": 0}, {"lon": -112, "lat": 22, "text": "COMMERCIAL · ~5 YEARS · ½ COST", "at": "@Navy", "red": True}])),
+ ("about five years instead", L("ent-bill", assets={"bg.jpg": "footage/src/photos/eis0524_fig_ES1_enterprise.jpg"}, title="NAVY RECORD OF DECISION, 2023", kicker="ESTIMATED TIME TO DISPOSE OF HER",
      items=[{"label": "COMMERCIAL DISMANTLING", "value": 5, "at": "@five", "dur": 0.5, "text": "≈5 YEARS", "hero": True, "nocount": True}, {"label": "OTHER OPTIONS", "value": 15, "at": "@fifteen", "dur": 0.6, "text": "15+ YEARS", "nocount": True}],
      big="≈ HALF THE COST", big_at="@half")),
  ("Nobody had ever done this", K(F("nara_86122", 576.0, f"{NAVY_F} · USS ENTERPRISE, 1960s"), [{"text": "NEVER DONE BEFORE", "at": "@ever", "size": 96, "color": "#D9572B"}], kicker="A NUCLEAR WARSHIP, TAKEN APART BY A PRIVATE COMPANY", dim=.5)),
@@ -62,7 +65,7 @@ SHOTS = [
  ("By then, the civilian nuclear regulator", CS(5, 4)),
  ("and recommended that the Navy", CS(5, stamp="RECOMMENDS HANDOVER", stamp_at="@recommended")),
  ("NorthStar won again", CS(6, 5, stamp="AWARDED AGAIN", stamp_at="@again")),
- ("This time the price", L("ent-bill", title="THE CONTRACT TO TAKE HER APART", kicker="NORTHSTAR · NAVY CONTRACT AWARDS",
+ ("This time the price", L("ent-bill", assets={"bg.jpg": "footage/src/photos/dvids_img_10094094.jpg"}, title="THE CONTRACT TO TAKE HER APART", kicker="NORTHSTAR · NAVY CONTRACT AWARDS",
      items=[{"label": "MAY 2025", "value": 536.7, "at": 0.2, "dur": 0.5, "text": "$536.7M"}, {"label": "JULY 2026", "value": 418.5, "at": "@four", "dur": 0.6, "hero": True, "text": "$418.5M"}],
      big="", big_at=99)),
  ("The lawsuit had cut", CS(6, stamp="−$118M", stamp_at="@hundred")),

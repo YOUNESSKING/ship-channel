@@ -25,6 +25,9 @@
    "big": "≈ 3×",
    "big_at": 2.96,
    "dur": 4.04
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740593.jpg"
   }
  },
  {
@@ -42,6 +45,7 @@
   "scene": "ent-side",
   "p": {
    "mode": "compare",
+   "look": "dawn",
    "hl": "nimitz",
    "lit": -1,
    "step": 0,
@@ -148,6 +152,7 @@
   "scene": "ent-side",
   "p": {
    "mode": "compare",
+   "look": "dawn",
    "lit": 0.05,
    "step": 0.05,
    "big": 0.3,
@@ -622,6 +627,14 @@
   "file": "l_c06_s28.mp4",
   "scene": "ent-timeline",
   "p": {
+   "ph": "ILLUSTRATIVE · ENTERPRISE ALONGSIDE AT A NAVAL SHIPYARD, 1968",
+   "circle": {
+    "cx": 980,
+    "cy": 470,
+    "rx": 560,
+    "ry": 190,
+    "at": 0.3
+   },
    "y0": 2015,
    "y1": 2037,
    "title": "PUGET SOUND START DATE (GAO, 2018)",
@@ -645,6 +658,9 @@
     "text": "+15 YEARS"
    },
    "dur": 6.06
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740461.jpg"
   }
  },
  {
@@ -665,6 +681,9 @@
    ],
    "max": 1850,
    "dur": 6.18
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740461.jpg"
   }
  },
  {
@@ -695,6 +714,9 @@
    "big": "MORE THAN DOUBLED",
    "big_at": 3.54,
    "dur": 4.83
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740461.jpg"
   }
  },
  {
@@ -780,6 +802,365 @@
   }
  },
  {
+  "file": "l_c07_s10.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "view": [
+    -135,
+    52,
+    -35,
+    -62
+   ],
+   "pts": [],
+   "count": null,
+   "banner": "TWO WAYS TO TAKE HER APART",
+   "sub": "ROUTES SCHEMATIC · NAVY RECORD OF DECISION, 2023",
+   "end": "",
+   "routes": [
+    {
+     "pts": [
+      [
+       -76.3,
+       36.9
+      ],
+      [
+       -70,
+       25
+      ],
+      [
+       -45,
+       -5
+      ],
+      [
+       -40,
+       -25
+      ],
+      [
+       -55,
+       -45
+      ],
+      [
+       -67,
+       -57
+      ],
+      [
+       -78,
+       -45
+      ],
+      [
+       -82,
+       -20
+      ],
+      [
+       -88,
+       0
+      ],
+      [
+       -110,
+       15
+      ],
+      [
+       -125,
+       35
+      ],
+      [
+       -124.6,
+       47.5
+      ],
+      [
+       -122.6,
+       47.6
+      ],
+      [
+       -124.0,
+       46.25
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -119.5,
+       46.6
+      ]
+     ],
+     "color": "#7FA6BA",
+     "t0": -2,
+     "t1": -1
+    },
+    {
+     "pts": [
+      [
+       -76.4,
+       37.0
+      ],
+      [
+       -75.4,
+       35.0
+      ],
+      [
+       -79.6,
+       30.5
+      ],
+      [
+       -80.0,
+       25.6
+      ],
+      [
+       -82.0,
+       24.3
+      ],
+      [
+       -86.0,
+       28.5
+      ],
+      [
+       -88.0,
+       30.4
+      ],
+      [
+       -94.0,
+       30.6
+      ],
+      [
+       -102.5,
+       32.3
+      ]
+     ],
+     "color": "#D9572B",
+     "t0": 0.4,
+     "t1": 3.0
+    }
+   ],
+   "pins": [
+    {
+     "lon": -76.3,
+     "lat": 36.9,
+     "text": "NEWPORT NEWS",
+     "at": 0,
+     "left": true
+    },
+    {
+     "lon": -122.6,
+     "lat": 47.6,
+     "text": "PUGET SOUND",
+     "at": 0
+    },
+    {
+     "lon": -119.5,
+     "lat": 46.6,
+     "text": "HANFORD",
+     "at": 0
+    },
+    {
+     "lon": -88.0,
+     "lat": 30.7,
+     "text": "MOBILE",
+     "at": 1.6,
+     "red": true
+    },
+    {
+     "lon": -102.5,
+     "lat": 32.3,
+     "text": "TEXAS",
+     "at": 2.6
+    }
+   ],
+   "tags": [
+    {
+     "lon": -132,
+     "lat": 10,
+     "text": "THE NAVY'S WAY",
+     "at": 0.1
+    }
+   ],
+   "dur": 4.99
+  }
+ },
+ {
+  "file": "l_c07_s11.mp4",
+  "scene": "ent-orbit",
+  "p": {
+   "view": [
+    -135,
+    52,
+    -35,
+    -62
+   ],
+   "pts": [],
+   "count": null,
+   "banner": "TWO WAYS TO TAKE HER APART",
+   "sub": "ROUTES SCHEMATIC · NAVY RECORD OF DECISION, 2023",
+   "end": "",
+   "routes": [
+    {
+     "pts": [
+      [
+       -76.3,
+       36.9
+      ],
+      [
+       -70,
+       25
+      ],
+      [
+       -45,
+       -5
+      ],
+      [
+       -40,
+       -25
+      ],
+      [
+       -55,
+       -45
+      ],
+      [
+       -67,
+       -57
+      ],
+      [
+       -78,
+       -45
+      ],
+      [
+       -82,
+       -20
+      ],
+      [
+       -88,
+       0
+      ],
+      [
+       -110,
+       15
+      ],
+      [
+       -125,
+       35
+      ],
+      [
+       -124.6,
+       47.5
+      ],
+      [
+       -122.6,
+       47.6
+      ],
+      [
+       -124.0,
+       46.25
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -119.5,
+       46.6
+      ]
+     ],
+     "color": "#7FA6BA",
+     "t0": -2,
+     "t1": -1
+    },
+    {
+     "pts": [
+      [
+       -76.4,
+       37.0
+      ],
+      [
+       -75.4,
+       35.0
+      ],
+      [
+       -79.6,
+       30.5
+      ],
+      [
+       -80.0,
+       25.6
+      ],
+      [
+       -82.0,
+       24.3
+      ],
+      [
+       -86.0,
+       28.5
+      ],
+      [
+       -88.0,
+       30.4
+      ],
+      [
+       -94.0,
+       30.6
+      ],
+      [
+       -102.5,
+       32.3
+      ]
+     ],
+     "color": "#D9572B",
+     "t0": -2,
+     "t1": -1
+    }
+   ],
+   "pins": [
+    {
+     "lon": -76.3,
+     "lat": 36.9,
+     "text": "NEWPORT NEWS",
+     "at": 0,
+     "left": true
+    },
+    {
+     "lon": -122.6,
+     "lat": 47.6,
+     "text": "PUGET SOUND",
+     "at": 0
+    },
+    {
+     "lon": -119.5,
+     "lat": 46.6,
+     "text": "HANFORD",
+     "at": 0
+    },
+    {
+     "lon": -88.0,
+     "lat": 30.7,
+     "text": "MOBILE",
+     "at": 0,
+     "red": true
+    },
+    {
+     "lon": -102.5,
+     "lat": 32.3,
+     "text": "TEXAS",
+     "at": 0
+    }
+   ],
+   "tags": [
+    {
+     "lon": -132,
+     "lat": 10,
+     "text": "THE NAVY'S WAY · 15+ YEARS",
+     "at": 0
+    },
+    {
+     "lon": -112,
+     "lat": 22,
+     "text": "COMMERCIAL · ~5 YEARS · ½ COST",
+     "at": 3.491,
+     "red": true
+    }
+   ],
+   "dur": 4.8
+  }
+ },
+ {
   "file": "l_c07_s12.mp4",
   "scene": "ent-bill",
   "p": {
@@ -807,6 +1188,9 @@
    "big": "≈ HALF THE COST",
    "big_at": 3.5,
    "dur": 5.33
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/eis0524_fig_ES1_enterprise.jpg"
   }
  },
  {
@@ -846,7 +1230,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -854,7 +1239,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -862,7 +1248,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -870,16 +1257,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -887,7 +1276,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -895,11 +1285,21 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 0,
    "dur": 2.97
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -913,7 +1313,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -921,7 +1322,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -929,7 +1331,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -937,16 +1340,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -954,7 +1359,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -962,13 +1368,23 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 0,
    "stamp": "PUTS IN A BID",
    "stamp_at": 3.64,
    "dur": 4.53
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -982,7 +1398,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -990,7 +1407,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -998,7 +1416,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1006,16 +1425,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1023,7 +1444,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1031,12 +1453,22 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 1,
    "from": 0,
    "dur": 4.8
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1076,7 +1508,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1084,7 +1517,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1092,7 +1526,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1100,16 +1535,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1117,7 +1554,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1125,12 +1563,22 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 2,
    "from": 1,
    "dur": 3.93
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1181,7 +1629,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1189,7 +1638,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1197,7 +1647,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1205,16 +1656,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1222,7 +1675,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1230,12 +1684,22 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 3,
    "from": 2,
    "dur": 2.7
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1249,7 +1713,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1257,7 +1722,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1265,7 +1731,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1273,16 +1740,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1290,7 +1759,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1298,13 +1768,23 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 3,
    "stamp": "FIRST AWARD",
    "stamp_at": 0.827,
    "dur": 5.71
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1343,7 +1823,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1351,7 +1832,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1359,7 +1841,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1367,16 +1850,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1384,7 +1869,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1392,12 +1878,22 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 4,
    "from": 3,
    "dur": 5.19
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1411,7 +1907,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1419,7 +1916,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1427,7 +1925,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1435,16 +1934,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1452,7 +1953,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1460,13 +1962,23 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 4,
    "stamp": "NEW FINAL OFFERS",
    "stamp_at": 0.98,
    "dur": 2.96
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1480,7 +1992,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1488,7 +2001,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1496,7 +2010,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1504,16 +2019,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1521,7 +2038,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1529,12 +2047,22 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 5,
    "from": 4,
    "dur": 4.57
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1548,7 +2076,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1556,7 +2085,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1564,7 +2094,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1572,16 +2103,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1589,7 +2122,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1597,13 +2131,23 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 5,
    "stamp": "RECOMMENDS HANDOVER",
    "stamp_at": 0.78,
    "dur": 3.98
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1617,7 +2161,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1625,7 +2170,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1633,7 +2179,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1641,16 +2188,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1658,7 +2207,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1666,7 +2216,8 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 6,
@@ -1674,6 +2225,15 @@
    "stamp": "AWARDED AGAIN",
    "stamp_at": 0.94,
    "dur": 4.5
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1702,6 +2262,9 @@
    "big": "",
    "big_at": 99,
    "dur": 5.03
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_10094094.jpg"
   }
  },
  {
@@ -1715,7 +2278,8 @@
      "lines": [
       "NORTHSTAR"
      ],
-     "small": "TAKES APART NUCLEAR POWER STATIONS"
+     "small": "TAKES APART NUCLEAR POWER STATIONS",
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "NOV 2024",
@@ -1723,7 +2287,8 @@
      "lines": [
       "AGAINST"
      ],
-     "red": true
+     "red": true,
+     "ph": "ILLUSTRATIVE · MOBILE HARBOR, NOV 2026 (USACE)"
     },
     {
      "date": "APR 2025",
@@ -1731,7 +2296,8 @@
      "lines": [
       "BID DEADLINE",
       "MISSED"
-     ]
+     ],
+     "ph": "ENTERPRISE UNDER CONSTRUCTION, NEWPORT NEWS SHIPBUILDING, c. 1959"
     },
     {
      "date": "30 MAY 2025",
@@ -1739,16 +2305,18 @@
      "lines": [
       "NORTHSTAR",
       "$536.7M"
-     ]
+     ],
+     "ph": "ILLUSTRATIVE · THE FORMER ENTERPRISE ARRIVES IN MOBILE, NOV 2026 (USACE)"
     },
     {
      "date": "FEB 2026",
      "tag": "U.S. COURT OF FEDERAL CLAIMS",
      "lines": [
-      "“ARBITRARY",
-      "AND CAPRICIOUS”"
+      "“arbitrary",
+      "and capricious”"
      ],
-     "red": true
+     "quote": true,
+     "ph": "ILLUSTRATIVE · DECOMMISSIONING, NEWPORT NEWS, 3 FEB 2017"
     },
     {
      "date": "13 FEB 2026",
@@ -1756,7 +2324,8 @@
      "lines": [
       "LOOKS AT",
       "NORTHSTAR'S PLAN"
-     ]
+     ],
+     "ph": "A REACTOR COMPARTMENT ON ITS BARGE (DOE/EIS-0524)"
     },
     {
      "date": "15 JUL 2026",
@@ -1764,13 +2333,23 @@
      "lines": [
       "NORTHSTAR",
       "$418.5M"
-     ]
+     ],
+     "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018"
     }
    ],
    "focus": 6,
    "stamp": "−$118M",
    "stamp_at": 1.905,
    "dur": 4.53
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img2.jpg": "footage/src/photos/nara_24740487.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_10094094.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_3143544.jpg",
+   "img5.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img6.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1785,6 +2364,9 @@
     }
    ],
    "dur": 4.98
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_1011937.jpg"
   }
  },
  {
@@ -1804,6 +2386,9 @@
     }
    ],
    "dur": 4.07
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_1011937.jpg"
   }
  },
  {
@@ -1828,6 +2413,9 @@
     "at": 1.94
    },
    "dur": 3.48
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_1011937.jpg"
   }
  },
  {
@@ -1862,6 +2450,9 @@
     "at": 3.34
    },
    "dur": 4.6
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_1011937.jpg"
   }
  },
  {
@@ -1890,40 +2481,63 @@
    "big": "≈ 3×",
    "big_at": 2.72,
    "dur": 5.76
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740599.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s10.mp4",
+  "scene": "ent-blocks",
+  "p": {
+   "one_at": 0.2,
+   "grow_at": 3.1,
+   "dur": 5.84
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740593.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s11.mp4",
+  "scene": "ent-blocks",
+  "p": {
+   "one_at": -1,
+   "grow_at": -5,
+   "tower_at": 2.76,
+   "dur": 5.27
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740593.jpg"
   }
  },
  {
   "file": "l_c08_s12.mp4",
-  "scene": "ent-bill",
+  "scene": "ent-blocks",
   "p": {
-   "title": "IN TODAY'S MONEY",
-   "kicker": "BLS CPI-U · OCT 2026 DOLLARS · DISPOSAL NOT ADJUSTED",
-   "items": [
-    {
-     "label": "BUILT",
-     "value": 5090,
-     "at": 0.1,
-     "dur": 0.5,
-     "text": "≈$5.1B"
-    },
-    {
-     "label": "GETTING RID OF HER",
-     "value": 1431,
-     "at": 0.24,
-     "dur": 0.6,
-     "hero": true,
-     "text": "≈$1.43B"
-    }
-   ],
-   "big": "ROUGHLY ⅓",
-   "big_at": 1.92,
+   "one_at": -1,
+   "grow_at": -5,
+   "tower_at": -1,
+   "bill_at": 0.2,
+   "third_at": 1.92,
    "dur": 3.23
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_24740593.jpg"
   }
  },
  {
   "file": "l_c08_s16.mp4",
   "scene": "ent-timeline",
   "p": {
+   "ph": "THE RETIRED ENTERPRISE AT NEWPORT NEWS SHIPBUILDING, 15 JUL 2018",
+   "circle": {
+    "cx": 640,
+    "cy": 430,
+    "rx": 520,
+    "ry": 200,
+    "at": 0.3
+   },
    "y0": 2010,
    "y1": 2032,
    "items": [
@@ -1951,6 +2565,9 @@
     "text": "14 YEARS"
    },
    "dur": 5.96
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Enterprise_CVN_65_at_Newport_News_Shipbuildi.jpg"
   }
  },
  {
@@ -1967,9 +2584,98 @@
   }
  },
  {
+  "file": "l_c08_s19.mp4",
+  "scene": "ent-light",
+  "p": {
+   "tk0": 0.52,
+   "tk1": 2.46,
+   "tk2": 4.32,
+   "tk3": 99,
+   "tk4": 99,
+   "dur": 5.43
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img1.jpg": "lemo/ent-orbit/world.jpg",
+   "img2.jpg": "footage/src/photos/eis0524_fig_2_10_trench94_oct2021.jpg",
+   "img3.jpg": "footage/src/photos/nara_24740461.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_10094094.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s20.mp4",
+  "scene": "ent-light",
+  "p": {
+   "tk0": -1,
+   "tk1": -1,
+   "tk2": -1,
+   "tk3": 2.34,
+   "tk4": 99,
+   "focus": 3,
+   "dur": 3.34
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img1.jpg": "lemo/ent-orbit/world.jpg",
+   "img2.jpg": "footage/src/photos/eis0524_fig_2_10_trench94_oct2021.jpg",
+   "img3.jpg": "footage/src/photos/nara_24740461.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_10094094.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s21.mp4",
+  "scene": "ent-light",
+  "p": {
+   "tk0": -1,
+   "tk1": -1,
+   "tk2": -1,
+   "tk3": -1,
+   "tk4": 3.2,
+   "focus": 4,
+   "dur": 5.19
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img1.jpg": "lemo/ent-orbit/world.jpg",
+   "img2.jpg": "footage/src/photos/eis0524_fig_2_10_trench94_oct2021.jpg",
+   "img3.jpg": "footage/src/photos/nara_24740461.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_10094094.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s22.mp4",
+  "scene": "ent-light",
+  "p": {
+   "tk0": -1,
+   "tk1": -1,
+   "tk2": -1,
+   "tk3": -1,
+   "tk4": -1,
+   "focus": 4,
+   "title": "AND SOMEONE HAD TO TRY IT FIRST",
+   "kicker": "THE EVIDENCE, ONE MORE TIME",
+   "dur": 3.3
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/eis0524_fig_2_11_barge_cruiser_rc.jpg",
+   "img1.jpg": "lemo/ent-orbit/world.jpg",
+   "img2.jpg": "footage/src/photos/eis0524_fig_2_10_trench94_oct2021.jpg",
+   "img3.jpg": "footage/src/photos/nara_24740461.jpg",
+   "img4.jpg": "footage/src/photos/dvids_img_10094094.jpg"
+  }
+ },
+ {
   "file": "l_c08_s26.mp4",
   "scene": "ent-timeline",
   "p": {
+   "ph": "TUGS BRING THE FORMER ENTERPRISE INTO MOBILE HARBOR, 13 NOV 2026 (USACE)",
+   "circle": {
+    "cx": 1000,
+    "cy": 440,
+    "rx": 540,
+    "ry": 190,
+    "at": 0.3
+   },
    "y0": 2024,
    "y1": 2032,
    "items": [
@@ -1987,6 +2693,9 @@
    ],
    "span": null,
    "dur": 4.16
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_10094094.jpg"
   }
  }
 ]

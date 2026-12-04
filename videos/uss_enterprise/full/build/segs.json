@@ -1067,24 +1067,6 @@
  },
  {
   "kind": "film",
-  "src": "nara_87572.mp4",
-  "ss": 21.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · ENTERPRISE'S FLIGHT DECK CREW, 1970",
-  "grade": "ship",
-  "file": "c07_s10.mp4",
-  "dur": 4.99
- },
- {
-  "kind": "photo",
-  "src": "dvids_img_593981.jpg",
-  "label": "ILLUSTRATIVE · AIRCREW MECHANICS ABOARD ENTERPRISE, MAY 2012",
-  "move": "in",
-  "grade": "none",
-  "file": "c07_s11.mp4",
-  "dur": 4.8
- },
- {
-  "kind": "film",
   "src": "nara_86122.mp4",
   "ss": 576.0,
   "label": "U.S. NAVY FILM · USS ENTERPRISE, 1960s",
@@ -1228,24 +1210,6 @@
  },
  {
   "kind": "film",
-  "src": "nara_87572.mp4",
-  "ss": 161.0,
-  "label": "U.S. NAVY FILM · SUNSET ON ENTERPRISE'S FLIGHT DECK, 1970",
-  "grade": "ship",
-  "file": "c08_s10.mp4",
-  "dur": 5.84
- },
- {
-  "kind": "film",
-  "src": "nara_87572.mp4",
-  "ss": 351.0,
-  "label": "U.S. NAVY FILM · A SAILOR ON ENTERPRISE, 1970",
-  "grade": "ship",
-  "file": "c08_s11.mp4",
-  "dur": 5.27
- },
- {
-  "kind": "film",
   "src": "dvids_vid_144278.mp4",
   "ss": 58.0,
   "label": "U.S. NAVY VIDEO · USS ENTERPRISE, MARCH 2012",
@@ -1279,42 +1243,6 @@
   "grade": "ship",
   "file": "c08_s17.mp4",
   "dur": 2.33
- },
- {
-  "kind": "film",
-  "src": "nara_86122.mp4",
-  "ss": 505.0,
-  "label": "U.S. NAVY FILM · USS ENTERPRISE, 1960s",
-  "grade": "ship",
-  "file": "c08_s19.mp4",
-  "dur": 5.43
- },
- {
-  "kind": "photo",
-  "src": "nara_24740465.jpg",
-  "label": "ENTERPRISE ALONGSIDE AT A NAVAL SHIPYARD, 24 SEP 1968",
-  "move": "in",
-  "grade": "ship",
-  "file": "c08_s20.mp4",
-  "dur": 3.34
- },
- {
-  "kind": "film",
-  "src": "nara_86122.mp4",
-  "ss": 541.0,
-  "label": "U.S. NAVY FILM · ENTERPRISE'S ISLAND AND AIR WING, 1960s",
-  "grade": "ship",
-  "file": "c08_s21.mp4",
-  "dur": 4.29
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_144229.mp4",
-  "ss": 85.0,
-  "label": "U.S. NAVY VIDEO · ENTERPRISE LEAVES NORFOLK FOR THE LAST TIME, MARCH 2012",
-  "grade": "none",
-  "file": "c08_s22.mp4",
-  "dur": 4.2
  },
  {
   "kind": "photo",

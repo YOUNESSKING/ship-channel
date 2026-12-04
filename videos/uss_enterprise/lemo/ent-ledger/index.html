@@ -20,25 +20,27 @@ function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
   for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
   g.stroke(); g.restore(); }
 function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
-const P = params({ dur: 4, title: 'THE BILL', kicker: "THE NAVY'S OWN FIGURES (USNI NEWS, JULY 2026)", rows: [], total: null, extra: null, grand: null });
+const P = params({ dur: 4, bg: 'bg.jpg', title: 'THE BILL', kicker: "THE NAVY'S OWN FIGURES (USNI NEWS, JULY 2026)", rows: [], total: null, extra: null, grand: null });
 window.DUR = P.dur;
 // rows: [{label, value, at}] ; total/extra/grand: {label, value, at}. at <= 0 = already on the page when the shot opens.
-const X0 = 330, X1 = 1590, Y0 = 330, RH = 128;
-function row(id, r, y, big, col, t) { if (!r || t < r.at) return; const a = clamp((t - r.at) / 0.18), dx = 30 * (1 - eo(a));
-  txt(id + 'l', r.label, X0 + dx, y, big ? '700 50px IB' : '36px JM', big ? C.ice : C.ice, a);
-  // leader dots
-  g.save(); g.globalAlpha = a * 0.5; g.fillStyle = C.steel; g.font = '36px JM'; const lw = g.measureText(r.label).width; for (let x = X0 + lw + 30; x < X1 - 330; x += 22) g.fillRect(x, y - 8, 4, 4); g.restore();
-  const k = clamp((t - r.at) / 0.5); txt(id + 'v', r.value, X1, y, big ? '700 96px IB' : '700 72px IB', col, a, 'right'); }
+// Swiss typographic look on paper (critics 2026-12-04): big numbers on a grid, one red rule, the total huge in red; the sheet lies over a
+// dimmed, slowly pushed photo (owner rule: no plain cards).
+const bgi = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = P.bg; });
+const INK = '#0B1A2C', GREY = '#5a6a78';
+function cell(id, r, x, y, big, col, t) { if (!r || t < r.at) return; const a = clamp((t - r.at) / 0.18), dy = 24 * (1 - eo(a));
+  txt(id + 'v', r.value, x, y + dy, big ? '700 230px IB' : '700 150px IB', col, a); txt(id + 'l', r.label, x + 6, y + (big ? 56 : 52) + dy, '30px JM', GREY, a); }
 window.render = (t) => {
-  TX = []; sheet(g, W, H); heads(t, P.title, P.kicker);
-  // paper edge of the ledger
-  g.save(); g.strokeStyle = 'rgba(159,220,240,0.35)'; g.lineWidth = 2; g.strokeRect(X0 - 60, Y0 - 110, X1 - X0 + 120, 640); g.restore();
-  P.rows.forEach((r, i) => row('r' + i, r, Y0 + i * RH, false, C.ice, t));
-  let y = Y0 + P.rows.length * RH;
-  if (P.total && t >= P.total.at) { const a = clamp((t - P.total.at) / 0.2); g.save(); g.globalAlpha = a; g.strokeStyle = C.ice; g.lineWidth = 3; g.beginPath(); g.moveTo(X0, y - 70); g.lineTo(X0 + (X1 - X0) * eo(a), y - 70); g.stroke(); g.restore();
-    row('tot', P.total, y + 20, true, C.red, t); y += RH + 40; }
-  if (P.extra) { row('ex', P.extra, y - 10, false, C.steel, t); y += RH - 20; }
-  if (P.grand) row('gr', P.grand, y, true, C.red, t);
+  TX = [];
+  if (bgi) { const z = 1.06 + 0.06 * seg(t, 0, P.dur), s = Math.max(W / bgi.width, H / bgi.height) * z; g.filter = 'grayscale(1) brightness(0.55)'; g.drawImage(bgi, (W - bgi.width * s) / 2, (H - bgi.height * s) / 2, bgi.width * s, bgi.height * s); g.filter = 'none'; }
+  else { g.fillStyle = INK; g.fillRect(0, 0, W, H); }
+  g.fillStyle = 'rgba(11,26,44,0.35)'; g.fillRect(0, 0, W, H);
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 40; g.fillStyle = C.paper; g.fillRect(90, 70, W - 180, H - 140); g.restore();
+  txt('t', 'The bill.', 160, 230, '700 130px IB', INK); txt('k', P.kicker, 1760, 225, '28px JM', GREY, 1, 'right');
+  g.fillStyle = C.red; g.fillRect(160, 268, 1600, 6);
+  const [r0, r1] = P.rows; cell('r0', r0, 160, 470, false, INK, t); if (r1) { if (t >= r1.at) txt('plus', '+', 840, 470, '700 150px IB', INK, clamp((t - r1.at) / 0.18)); cell('r1', r1, 930, 470, false, INK, t); }
+  if (P.total && t >= P.total.at) { const a = clamp((t - P.total.at) / 0.2); g.save(); g.globalAlpha = a; g.fillStyle = INK; g.fillRect(160, 590, 1600 * eo(a), 4); g.restore(); cell('tot', P.total, 160, 820, true, C.red, t); }
+  if (P.extra) cell('ex', P.extra, 1180, 760, false, GREY, t);
+  if (P.grand && t >= P.grand.at) { const a = clamp((t - P.grand.at) / 0.2); txt('gl', P.grand.label, 1186, 840, '30px JM', GREY, a); txt('gv', P.grand.value, 1760, 900, '700 110px IB', C.red, a, 'right'); }
 };
 window.EV = [P.rows, [P.total, P.extra, P.grand]].flat().filter(Boolean).map((r) => ({ t: r.at, type: 'tick' }));
 

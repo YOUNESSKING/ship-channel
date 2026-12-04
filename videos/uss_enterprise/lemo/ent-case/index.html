@@ -2,6 +2,7 @@
 <style>
 @font-face{font-family:"IB";src:url("fonts/oswald-latin-700-normal.woff2") format("woff2");font-weight:700}
 @font-face{font-family:"JM";src:url("fonts/oswald-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"SI";src:url("fonts/LiberationSerif-Italic.ttf") format("truetype");font-style:italic}
 html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 </style></head><body><canvas id="c" width="1920" height="1080"></canvas>
 <script type="module">
@@ -23,29 +24,32 @@ function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ic
 const P = params({ dur: 4, focus: 0, from: -1, slide: 0.6, at: 0.15, stamp: '', stamp_at: 99, title: 'THE FIGHT FOR THE JOB', kicker: 'SOURCES: NAVY, COURT OF FEDERAL CLAIMS, NRC, MOBILE CHAMBER', cards: [] });
 window.DUR = P.dur;
 // cards: [{date, tag, lines[], red}] ; every shot passes the whole list; cards up to `focus` are shown, `focus` appears at `at`.
-const SP = 760, CW = 600, CH = 400, LY = 760;
+// visual-investigation look (critics 2026-12-04): dark page, the card's own real photo (halftone, slow push) on the left, the source and
+// its words on the right (quotes in a document serif), a dated strip along the bottom; stamps land on their words.
+await document.fonts.load('italic 60px SI');
+const IMG = await Promise.all(P.cards.map((c, i) => new Promise((r) => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = 'img' + i + '.jpg'; })));
+function photo(im, a, t) { if (!im || a <= 0) return; const x = 90, y = 170, w = 860, h = 620, z = 1.03 + 0.05 * clamp(t / P.dur), s = Math.max(w / im.width, h / im.height) * z;
+  g.save(); g.globalAlpha = a; g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = 'grayscale(1) contrast(1.25) brightness(0.85)'; g.drawImage(im, x + (w - im.width * s) / 2, y + (h - im.height * s) / 2, im.width * s, im.height * s); g.filter = 'none';
+  g.globalAlpha = a * 0.35; g.fillStyle = '#0a0f16'; for (let yy = y; yy < y + h; yy += 7) for (let xx = x + ((yy / 7) % 2 ? 3 : 0); xx < x + w; xx += 7) { g.beginPath(); g.arc(xx, yy, 1.6, 0, 7); g.fill(); } g.restore(); }
 window.render = (t) => {
-  TX = []; sheet(g, W, H);
-  const from = P.from < 0 ? P.focus : P.from, k = eo(seg(t, 0, P.slide)), cx = lerp(from, P.focus, k) * SP;
-  g.save(); g.translate(960 - cx, 0);
-  // the time line
-  g.save(); g.strokeStyle = 'rgba(159,220,240,0.45)'; g.lineWidth = 3; g.beginPath(); g.moveTo(-1200, LY); g.lineTo(SP * (P.cards.length) + 1200, LY); g.stroke(); g.restore();
-  P.cards.forEach((c, i) => { if (i > P.focus) return; const a = i < P.focus ? 0.45 : clamp((t - P.at) / 0.2); if (a <= 0) return; const x = i * SP - CW / 2, y = LY - 60 - CH;
-    g.save(); g.globalAlpha = a; g.fillStyle = i === P.focus ? C.red : C.steel; g.beginPath(); g.arc(i * SP, LY, 14, 0, Math.PI * 2); g.fill();
-    g.strokeStyle = g.fillStyle; g.lineWidth = 2; g.beginPath(); g.moveTo(i * SP, LY - 14); g.lineTo(i * SP, y + CH); g.stroke();
-    g.fillStyle = C.paper; g.fillRect(x, y, CW, CH); g.restore();
-    const da = i === P.focus ? a : 0.45, tx = x + 36;
-    txt('d' + i, c.date, i * SP, LY + 70, '700 46px IB', i === P.focus ? C.ice : C.steel, da, 'center');
-    g.save(); g.globalAlpha = da; g.fillStyle = C.red; g.fillRect(tx, y + 34, 8, 26); g.restore();
-    txt('g' + i, c.tag, tx + 20, y + 58, '28px JM', '#3a3a36', da);
-    c.lines.forEach((l, j) => txt('l' + i + j, l, tx, y + 140 + j * 76, '700 62px IB', (c.red && j === 0) ? C.red : C.ink, da));
-    if (c.small) txt('s' + i, c.small, tx, y + CH - 28, '26px JM', '#5a5a55', da); });
-  if (P.stamp && t >= P.stamp_at) { const a = clamp((t - P.stamp_at) / 0.12), s = 1 + 0.35 * (1 - eo(seg(t, P.stamp_at, P.stamp_at + 0.3)));
-    g.save(); g.globalAlpha = a; g.translate(P.focus * SP + 170, LY - 150); g.rotate(-0.12); g.scale(s, s); g.strokeStyle = C.red; g.lineWidth = 6; g.font = '700 72px IB';
-    const w = g.measureText(P.stamp).width; g.strokeRect(-w / 2 - 24, -66, w + 48, 92); g.fillStyle = C.red; g.textAlign = 'center'; g.fillText(P.stamp, 0, 0); g.restore();
-    push('st', P.stamp, 960 + 170 - 260, LY - 230, 960 + 170 + 260, LY - 120); }
-  g.restore();
-  heads(t, P.title, P.kicker);
+  TX = []; g.fillStyle = '#0a0f16'; g.fillRect(0, 0, W, H);
+  const from = P.from < 0 ? P.focus : P.from, k = eo(seg(t, 0, P.slide)), c = P.cards[P.focus], a = from === P.focus ? clamp((t - P.at) / 0.2 + (P.at <= 0 ? 1 : 0)) : k;
+  if (from !== P.focus) photo(IMG[from], 1 - k, t); photo(IMG[P.focus], from === P.focus ? 1 : k, t);
+  if (c.ph) txt('ph', c.ph, 90, 830, '22px JM', C.steel, 1);
+  const X = 1040, dy = 30 * (1 - a);
+  txt('tag', c.tag, X, 250 + dy, '30px JM', C.red, a); txt('date', c.date, X, 340 + dy, '700 72px IB', C.ice, a);
+  g.save(); g.globalAlpha = a; g.fillStyle = C.red; g.fillRect(X, 390 + dy, 8, 60 + 90 * c.lines.length); g.restore();
+  c.lines.forEach((l, j) => { const q = c.quote; txt('l' + j, l, X + 40, 470 + j * 92 + dy, q ? 'italic 76px SI' : '700 80px IB', q ? C.paper : ((c.red && j === 0) ? C.red : C.ice), a); });
+  if (c.small) txt('sm', c.small, X + 40, 470 + c.lines.length * 92 + 10 + dy, '30px JM', C.steel, a);
+  // the dated strip
+  const n = P.cards.length, x0 = 160, x1 = 1760, ys = 920; g.save(); g.strokeStyle = 'rgba(127,166,186,0.5)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x0, ys); g.lineTo(x1, ys); g.stroke(); g.restore();
+  P.cards.forEach((cc, i) => { if (i > P.focus) return; const x = x0 + (x1 - x0) * i / (n - 1), on = i === P.focus; g.save(); g.fillStyle = on ? C.red : C.steel; g.beginPath(); g.arc(x, ys, on ? 12 : 8, 0, 7); g.fill(); g.restore();
+    txt('sd' + i, cc.date, x, ys + 44, on ? '700 28px IB' : '24px JM', on ? C.ice : C.steel, 1, 'center'); });
+  if (P.stamp && t >= P.stamp_at) { const sa = clamp((t - P.stamp_at) / 0.12), sc = 1 + 0.35 * (1 - eo(seg(t, P.stamp_at, P.stamp_at + 0.3)));
+    g.save(); g.globalAlpha = sa; g.translate(1440, 760); g.rotate(-0.1); g.scale(sc, sc); g.strokeStyle = C.red; g.lineWidth = 6; g.font = '700 66px IB';
+    const w = g.measureText(P.stamp).width; g.strokeRect(-w / 2 - 24, -62, w + 48, 88); g.fillStyle = C.red; g.textAlign = 'center'; g.fillText(P.stamp, 0, 0); g.restore();
+    push('st', P.stamp, 1440 - w / 2 - 24, 698, 1440 + w / 2 + 24, 786); }
+  txt('t', P.title, 90, 110, '700 40px IB', C.ice); txt('k', P.kicker, 90, 150, '26px JM', C.steel);
 };
 window.EV = [{ t: P.at, type: 'card' }].concat(P.stamp ? [{ t: P.stamp_at, type: 'stamp' }] : []);
 
