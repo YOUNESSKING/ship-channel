@@ -1,6 +1,6 @@
 # Fleet's End style lock v6 (owner-approved 2026-12-04)
 
-The look and sound of the USS Samuel B. Roberts 90 s test, round 25 (`videos/uss_samuel_b_roberts/test90/`, delivery
+The look and sound of the USS Samuel B. Roberts 90 s test, round 25 (`videos/uss_samuel_b_roberts/test90/`, https://gofile.io/d/4nLuNa16, delivery
 links in its `CRITIC_LOG.md`), are THE channel style. Every new video copies them. Changing any line below needs the owner.
 
 ## Picture
