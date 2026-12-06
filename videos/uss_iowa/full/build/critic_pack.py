@@ -18,7 +18,7 @@ for s in range(0, len(fs), per):
 W = json.load(open(os.path.join(HERE, "words.json"))); segs = {j["file"]: j for j in json.load(open(os.path.join(HERE, "segs.json")))}
 lemo = {j["file"]: j for j in json.load(open(os.path.join(HERE, "lemo_jobs.json")))}
 L = [f"# Material for review: {T0:.0f}-{T1:.0f} s of a YouTube documentary (draft)", "",
-     "Channel: Fleet's End, faceless naval-history documentaries (14-24 min), AI narration, public-domain archive imagery only. Video: USS Iowa (BB-61), working title \"Why It Cost $1.3 Billion to Throw Away the USS Enterprise\" (14 min).",
+     "Channel: Fleet's End, faceless naval-history documentaries (14-24 min), AI narration, public-domain archive imagery only. Video: USS Iowa (BB-61), working title \"Why the Navy Never Fixed the USS Iowa's Turret Two\" (14 min). Sensitive topic: 47 sailors died; cause officially undetermined; the Navy's blame on Clayton Hartwig was withdrawn in 1991.",
      "House style (owner-locked, do not critique the style itself, only how well it is executed): Oswald type, navy/cyan line art with one red accent, documentary 3D maps pre-rendered, labels on every film/photo (ILLUSTRATIVE when not this ship/event), neutral B&W grade on archive film. Sound rules (owner): NO sound effect on every cut (that is short-form style), effects only on moments that earn one; no drone or waves bed; projector bed under archive film only; one quiet music bed under the whole film with 2-3 planned silences.",
      "", "## Narration (start s, sentence)", ""]
 line = ""; t0 = None
