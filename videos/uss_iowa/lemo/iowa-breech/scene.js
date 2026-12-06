@@ -18,7 +18,7 @@ window.render = (t) => {
   // labels: powder bags, rammer
   const la = eo(seg(t, 0.3, 0.7)); g.globalAlpha = la;
   T(g, `${P.bags} POWDER BAGS`, X0 + (rear + P.bags * bl / 2) * S, YC - 15 * S, '500 32px JM', th.text, 'center', TX);
-  T(g, 'RAMMER', X0 + (rear - 30) * S, YC - 70, '500 30px JM', th.sub, 'center', TX);
+  T(g, 'RAMMER', Math.max(170, X0 + (rear - 30) * S), YC - 70, '500 30px JM', th.sub, 'center', TX);
   T(g, P.open_label, X0 - 10 * S, YC + 30 * S + 2 * 10.5 * S + 44, '500 30px JM', th.sub, 'center', TX); g.globalAlpha = 1;
   if (P.mode === 'overram' && o > 0) { // red ruler: where the last bag should have stopped vs where it went
     const xs = X0 + (SB - P.bags * BL) * S, xe = X0 + rear * S, y = YC - 170; g.save(); g.strokeStyle = C.red; g.fillStyle = C.red; g.lineWidth = 4;

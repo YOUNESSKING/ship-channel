@@ -6,7 +6,7 @@ const P = params({ dur: 5, theme: 'paper', ftpx: 70, items: [{ kind: 'man', labe
   title: 'ONE 16-INCH SHELL', kicker: 'ANIMATION · SCHEMATIC · TO SCALE', big: '', big_at: 9 });
 window.DUR = P.dur; const th = theme(P.theme);
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
-const GY = 820; let TX = [];
+const GY = 740; let TX = [];
 // shapes in feet, origin bottom-left, width w
 const SH = {
   man: { w: 1.6, draw: (p) => { const f = P.ftpx; g.beginPath(); g.arc(p + 0.8 * f, GY - 5.55 * f, 0.42 * f, 0, 7); g.moveTo(p + 0.8 * f, GY - 5.1 * f); g.lineTo(p + 0.8 * f, GY - 2.8 * f); g.moveTo(p + 0.2 * f, GY - 4.4 * f); g.lineTo(p + 0.8 * f, GY - 4.8 * f); g.lineTo(p + 1.4 * f, GY - 4.4 * f); g.moveTo(p + 0.35 * f, GY); g.lineTo(p + 0.8 * f, GY - 2.8 * f); g.lineTo(p + 1.25 * f, GY); } },
@@ -22,7 +22,7 @@ window.render = (t) => {
   // ruler (feet) along the ground
   for (let x = 0; x * P.ftpx < W - 240; x++) { g.beginPath(); g.moveTo(120 + x * P.ftpx, GY); g.lineTo(120 + x * P.ftpx, GY + (x % 5 ? 10 : 22)); g.stroke(); }
   T(g, `GRID: ONE TICK = 1 FT`, 120, GY + 66, '500 28px JM', th.sub, 'left', TX);
-  const gap = Math.max(2.4 * P.ftpx, 230); let x = 240; const tot = (P.items || []).reduce((s, it) => s + SH[it.kind].w * P.ftpx + gap, -gap); x = (W - tot) / 2;
+  const gap = P.gap ?? Math.max(2.4 * P.ftpx, 230); let x = 240; const tot = (P.items || []).reduce((s, it) => s + SH[it.kind].w * P.ftpx + gap, -gap); x = (W - tot) / 2;
   for (const it of P.items || []) { const sh = SH[it.kind], a = eo(seg(t, it.at, it.at + 0.45)); const w = sh.w * P.ftpx;
     if (a > 0) { g.save(); g.globalAlpha = a; g.translate(0, (1 - a) * 30); g.strokeStyle = it.red ? C.red : th.line; g.lineWidth = 3.2; g.lineJoin = 'round'; g.lineCap = 'round';
       if (th.glow) { g.shadowColor = g.strokeStyle; g.shadowBlur = 12; } g.fillStyle = it.red ? 'rgba(217,87,43,0.16)' : th.fillDim; sh.draw(x); g.fill(); g.stroke(); if (it.trim) { g.fillStyle = C.red; g.globalAlpha = 0.9 * a; g.fillRect(x + w - 0.32 * P.ftpx, GY - 1.35 * P.ftpx, 0.22 * P.ftpx, 1.35 * P.ftpx); } if (it.wood) { g.fillStyle = th.soft; for (let q = 0; q < 26; q++) { const qx = x + 0.4 * P.ftpx + (q * 37 % 100) / 100 * 1.6 * P.ftpx, qy = GY - 0.25 * P.ftpx - (q * 53 % 100) / 100 * 0.85 * P.ftpx; g.beginPath(); g.arc(qx, qy, 4, 0, 7); g.fill(); } } g.restore();

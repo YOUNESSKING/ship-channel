@@ -19,7 +19,7 @@ SHOTS = [
      {"kind": "bag", "label": "REAL BAG", "sub": "POWDER", "at": "@real", "red": True}], title="WHAT WAS IN THE TEST BAGS", kicker="ANIMATION · SCHEMATIC · PER THE NAVY'S HISTORY COMMAND (NHHC)")),
  ("They used bags of wooden pellets", F("nara_79616", 60.0, f"{ILL}{NAVY_F} · REAL POWDER BAGS RAMMED, USS MISSOURI, 1950")),
  ("And the old powder", P("nara_6404897", "16-INCH POWDER CANISTERS FOR IOWA, 1984 (U.S. NAVY)", "in", [0.45, 0.55])),
- ("The auditors found no sign", L("iowa-board", head="THE OLD POWDER ", head_red="", bg="bg.jpg", cards=[{"tag": "GAO/NSIAD-91-4, JAN 1991", "at": "@unstable", "kind": "quote",
+ ("The auditors found no sign", L("iowa-board", head="THE OLD POWDER ", head_red="", bg="bg.jpg", cards=[{"tag": "GAO/NSIAD-91-4, JAN 1991", "at": 0.3, "kind": "quote",
      "lines": ["“no indications of", "any chemical", "stability problems”"], "small": "GAO ON THE IOWA'S POWDER"}], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_6464455")})),
  ("The danger was in what happened", F("nara_79613", 12.0, f"{ILL}{NAVY_F} · 16-INCH TURRETS FIRE, USS MISSOURI, 1950")),
  ("Sandia looked closely at the real bags", L("iowa-scale", theme="paper", ftpx=230, items=[{"kind": "bag", "label": "ONE BAG", "sub": "", "at": 0.1}, {"kind": "bag", "label": "THE REAL BAG", "sub": "", "at": 0.5}],

@@ -34,7 +34,7 @@ SHOTS = [
      {"kind": "car", "label": "A SMALL CAR", "sub": "≈ 2,700 LB", "at": "@car"}], title="ONE 16-INCH SHELL", kicker="ANIMATION · SCHEMATIC · TO SCALE")),
  ("thrown more than twenty miles", F("nara_79613", 24.0, f"{ILL}{NAVY_F} · 16-INCH TURRETS FIRE, USS MISSOURI, 1950")),
  ("Behind each shell, the crew loads", P("nara_6464462", "A SHELL HOISTED TO THE TRAY OF TURRET TWO'S CENTRE GUN, 1986 (U.S. NAVY)", "in", [0.5, 0.5])),
- ("six silk bags", L("iowa-scale", theme="paper", ftpx=60, items=[{"kind": "bag", "label": f"BAG {i + 1}", "sub": "≈ 94 LB" if i == 0 else "", "at": f"@six+{0.12 * i:.2f}"} for i in range(6)],
+ ("six silk bags", L("iowa-scale", theme="paper", ftpx=60, gap=70, items=[{"kind": "bag", "label": f"BAG {i + 1}", "sub": "≈ 94 LB" if i == 0 else "", "at": f"@six+{0.12 * i:.2f}"} for i in range(6)],
      title="SIX BAGS, ABOUT 94 POUNDS EACH", kicker="ANIMATION · SCHEMATIC · GAO/NSIAD-91-4")),
  ("Remember those bags", K(F("ia_gov_dod_dimoc_800824", 142.0, f"{ILL}{NAVY_F} · POWDER BAGS SLIDE ONTO THE TRAY, IOWA-CLASS BATTLESHIP, 1952"), [{"text": "REMEMBER", "at": 0.1, "size": 90}, {"text": "THOSE BAGS", "at": 0.5, "size": 120, "color": "#D9572B"}], dim=.45)),
  ("And a turret is not just the box", P("nara_6350819", "LOOKING FORWARD OVER IOWA'S NO. 1 AND NO. 2 TURRETS, 1982 (U.S. NAVY)", "in", [0.5, 0.55])),

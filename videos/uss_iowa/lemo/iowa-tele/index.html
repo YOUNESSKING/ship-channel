@@ -15,7 +15,7 @@ const P = params({ dur: 5, y0: 2010, y1: 2032, items: [{ year: 2012, label: 'INA
 window.DUR = P.dur;
 const bgi = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = P.bg; });
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
-const XA = 200, XB = 1720, Y = 760, X = (y) => XA + (XB - XA) * (y - P.y0) / (P.y1 - P.y0);
+const XA = 200, XB = 1720, Y = 700, X = (y) => XA + (XB - XA) * (y - P.y0) / (P.y1 - P.y0);
 let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
 // telestrator over a real photo (critics 2026-12-04): red pen marks over the ship, dates written along a pen line
 function pen(pts, k, w = 7) { if (k <= 0) return; g.save(); g.strokeStyle = '#D9572B'; g.lineWidth = w; g.lineCap = 'round'; g.lineJoin = 'round'; g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 6;
@@ -35,7 +35,7 @@ window.render = (t) => {
   P.items.forEach((it, i) => { const a = seg(t, it.at, it.at + 0.25); if (a <= 0) return; const x = X(it.year);
     g.globalAlpha = a; pen([[x - 16, Y - 16], [x + 16, Y + 16]], 1, 6); pen([[x + 16, Y - 16], [x - 16, Y + 16]], 1, 6);
     label(it.text || String(it.year), x, Y - 46, '700 84px IB', '#FFFFFF'); label(it.label, x, Y + 70, '700 38px IB', it.red ? '#D9572B' : '#CFE8F2');
-    push('i' + i, it.year + ' ' + it.label, x - 200, Y - 120, x + 200, Y + 80); g.globalAlpha = 1; });
+    { g.font = '700 84px IB'; const w1 = g.measureText(it.text || String(it.year)).width; g.font = '700 38px IB'; const w2 = g.measureText(it.label).width; const w = Math.max(w1, w2) / 2; push('i' + i, (it.text || it.year) + ' ' + it.label, x - w, Y - 120, x + w, Y + 80); } g.globalAlpha = 1; });
   if (P.span) { const k = eo(seg(t, P.span.at, P.span.at + 0.6)); if (k > 0) { const a = X(P.span.from), b = X(P.span.from) + (X(P.span.to) - X(P.span.from)) * k, yb = Y + 110;
     pen([[a, yb - 20], [a + 10, yb], [b - 10, yb + 4], [b, yb - 18]], 1, 6);
     if (k >= 1) { label(P.span.text, (a + b) / 2, yb + 100, '700 104px IB', '#D9572B'); push('s', P.span.text, (a + b) / 2 - 260, yb + 10, (a + b) / 2 + 260, yb + 105); } } }
