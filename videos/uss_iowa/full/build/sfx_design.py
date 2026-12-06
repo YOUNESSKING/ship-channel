@@ -37,11 +37,11 @@ CUES = [
  ("Right now, in Los Angeles", "Right", "whoosh", "first map: down to Los Angeles", {"at_shot": 0.25}),
  ("The cans it came in carried a warning", "warning", "tick", "the warning card typed", E("ov:typewriter")),
  ("The shell in the gun weighed", "hundred", "hit", "2,700 LB lands", {}),
- ("and on the eighteenth try", "blew", "boom", "drop 18: they blew up", E("boom_b__240e5b47.wav")),
+ ("and on the eighteenth try", "blew", "hit", "drop 18: tally mark 18 lands", {}),
  ("the official cause is still one word", "undetermined", "hit", "UNDETERMINED stamp", E("ov:stamp")),
  ("Congress ordered the Navy to keep", "Congress", "tick", "pen: Congress keeps her", E("ov:pen")),
  # c02
- ("an American destroyer fired a torpedo", "torpedo", "impact", "torpedo launch (compressed air)", E("ov:airblast") | {"gain": -3}),
+ ("an American destroyer fired a torpedo", "torpedo", "whoosh", "torpedo launch (compressed air)", E("ov:airblast") | {"gain": -3}),
  # c03 (the explosion and the dead: no sound)
  ("the Iowa was some two hundred", "Iowa", "whoosh", "map: northeast of Puerto Rico", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
  ("in a fleet exercise", "fleet", "boom", "turret fires (film)", G("c03_s03.mp4", "ov:gun_mid", "16-inch turret fires on film", at=0.07)),
@@ -50,7 +50,7 @@ CUES = [
  ("The government's auditors later called it", "improperly", "tick", "page turn: GAO", E("ov:page_turn")),
  # c04
  ("about fourteen feet a second", "fourteen", "pop", "14 FT/S", {}),
- ("it had gone in about two feet", "two", "impact", "ABOUT 2 FT TOO FAR", E("charges_b__0ecb5c38.wav")),
+ ("it had gone in about two feet", "two", "hit", "ABOUT 2 FT TOO FAR", E("charges_b__0ecb5c38.wav")),
  ("Within weeks, the Washington Post", "Post", "tick", "page turn: the headline", E("ov:page_turn")),
  # c05
  ("A wrongful, intentional act", "wrongful", "tick", "typewriter: the Navy's finding", E("ov:typewriter")),
@@ -73,12 +73,11 @@ CUES = [
  ("Then, in the defence law for 1999", "name", "hit", "CONGRESS: KEEP HER", {}),
  ("The Navy kept twenty-six spare", "twenty", "pop", "26 barrels", {}),
  ("and about fifteen thousand rounds", "fifteen", "pop", "15,000 rounds", {}),
- ("In 2012, tugs towed her", "tugs", "horn", "tug horn: the last tow", {}),
  ("So why was Turret Two never fixed", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
  ("Because by the time", "retiring", "tick", "tick 1", {}),
  ("Because when she was needed again", "cost", "tick", "tick 2", {}),
  ("And because, underneath even that", "certain", "tick", "tick 3", {}),
- ("is still one word: undetermined", "undetermined", "boom", "last word: UNDETERMINED", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("is still one word: undetermined", "undetermined", "boom", "last word: UNDETERMINED", E("ov:sub_thunder") | {"lowpass": 140, "after": 780.0}),
 ]
 
 if __name__ == "__main__":
@@ -88,7 +87,7 @@ if __name__ == "__main__":
         c = json.load(open(p)); chs[c["key"]] = c
     out = {k: [] for k in chs}
     for phrase, word, role, note, ex in CUES:
-        t = t_of(phrase, word) if phrase else ex["abs"]
+        ex = dict(ex); t = t_of(phrase, word, ex.pop("after", 0.0)) if phrase else ex["abs"]
         if "abs_seg" in ex:   # a gun on film: land on the measured muzzle flash of that segment
             ex = dict(ex); seg = ex.pop("abs_seg"); ck_, sid_ = seg[:3], seg[4:7]; c_ = chs[ck_]; sh_ = next(s for s in c_["shots"] if s["id"] == sid_)
             out[ck_].append(dict(shot=sid_, at=ex.get("at_fix") if ex.get("at_fix") is not None else flash(seg), role=role, note=ex.pop("note"), file=ex["file"], pan=ex.get("pan", 0.0))); continue

@@ -23,9 +23,8 @@
   {
    "shot": "s12",
    "at": 1.978,
-   "role": "boom",
-   "note": "drop 18: they blew up",
-   "file": "boom_b__240e5b47.wav"
+   "role": "hit",
+   "note": "drop 18: tally mark 18 lands"
   },
   {
    "shot": "s13",
@@ -40,14 +39,6 @@
    "role": "tick",
    "note": "pen: Congress keeps her",
    "file": "ov:pen"
-  },
-  {
-   "shot": "s13",
-   "at": 4.896,
-   "role": "boom",
-   "note": "last word: UNDETERMINED",
-   "file": "ov:sub_thunder",
-   "lowpass": 140
   }
  ]
 }

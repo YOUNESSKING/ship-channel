@@ -27,12 +27,6 @@
    "note": "15,000 rounds"
   },
   {
-   "shot": "s24",
-   "at": 1.916,
-   "role": "horn",
-   "note": "tug horn: the last tow"
-  },
-  {
    "shot": "s33",
    "at": 0.0,
    "role": "riser",
@@ -56,6 +50,14 @@
    "at": 3.722,
    "role": "tick",
    "note": "tick 3"
+  },
+  {
+   "shot": "s51",
+   "at": 0.119,
+   "role": "boom",
+   "note": "last word: UNDETERMINED",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
   }
  ]
 }
