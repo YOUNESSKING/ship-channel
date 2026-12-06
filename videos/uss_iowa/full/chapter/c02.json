@@ -1,0 +1,520 @@
+{
+ "key": "c02",
+ "title": "USS Iowa · Another Age",
+ "words": "../build/words.json",
+ "audio_offset": 72.941,
+ "clips_dir": "../segments",
+ "duration": 120.284,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.29",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.08",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.20",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t12.76",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t16.82",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A TORPEDO",
+      "at": "@torpedo",
+      "size": 110
+     },
+     {
+      "text": "FROM HER OWN SIDE",
+      "at": "@mistake",
+      "size": 80,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "USS WILLIAM D. PORTER, 14 NOV 1943 (DANFS)"
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t20.97",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t23.80",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t27.17",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t28.50",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t31.83",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t34.72",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t38.90",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s13.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "TO BRING ALL FOUR BACK (GAO)",
+    "number": "$1.7B",
+    "number_at": "@billion"
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t42.44",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t45.93",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t50.98",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t55.52",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s17.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "EACH BARREL",
+    "number": "66 FT",
+    "number_at": "@sixty"
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t57.82",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t61.14",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t64.34",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t68.01",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t70.35",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t74.20",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t76.34",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s24.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“DESTROYED, NEVER EXISTED,",
+      "at": "@destroyed",
+      "size": 80
+     },
+     {
+      "text": "OR WERE MISSING”",
+      "at": "@missing",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "GAO ON THE TRAINING RECORDS, 1991"
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t80.56",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t82.86",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t87.32",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t89.51",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t92.95",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t96.68",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s30.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REMEMBER",
+      "at": 0.1,
+      "size": 90
+     },
+     {
+      "text": "THOSE BAGS",
+      "at": 0.5,
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.45
+   }
+  },
+  {
+   "id": "s31",
+   "start": "t98.80",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t101.99",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t105.89",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s33.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s34",
+   "start": "t107.78",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t110.12",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s35.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s36",
+   "start": "t112.58",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s36.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s37",
+   "start": "t116.61",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s37.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "IN TURRET TWO, 19 APRIL 1989",
+    "number": "≈ 60",
+    "number_at": "@sixty"
+   }
+  }
+ ]
+}

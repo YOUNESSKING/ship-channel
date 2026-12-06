@@ -1,0 +1,1771 @@
+[
+ {
+  "file": "l_c01_s04.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "items": [],
+   "span": null,
+   "circle": {
+    "cx": 1000,
+    "cy": 700,
+    "rx": 260,
+    "ry": 190,
+    "at": 0.94
+   },
+   "title": "TURRET TWO: NEVER REPAIRED",
+   "ph": "USS IOWA MUSEUM, SAN PEDRO, MARCH 2023 · PHOTO CC BY-SA (COMMONS)",
+   "dur": 3.41
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Iowa_forward_turrets_Mar_2023.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s06.mp4",
+  "scene": "iowa-count",
+  "p": {
+   "n": 47,
+   "at": 0.2,
+   "rate": 40,
+   "big": "47",
+   "big_at": 0.8,
+   "sub": "KILLED, 19 APRIL 1989",
+   "kicker": "ANIMATION · ONE MARK PER MAN",
+   "dur": 3.91
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_IowaHalfMast.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s08.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE WARNING ON THE CANS ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "SENATE ARMED SERVICES HEARING, 1989",
+     "at": 1.74,
+     "kind": "quote",
+     "lines": [
+      "“Do not use these powder",
+      "bags with 2,700 pound",
+      "projectile.”"
+     ],
+     "small": "READ INTO THE SENATE RECORD"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 6.18
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6464463.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s12.mp4",
+  "scene": "iowa-tally",
+  "p": {
+   "start": 0.05,
+   "step": 0.09,
+   "last_at": 0.62,
+   "title": "THE DROP TEST, DAHLGREN, VIRGINIA",
+   "kicker": "ANIMATION · NAVY TESTS FOR THE SANDIA REVIEW, MAY 1990",
+   "dur": 3.02
+  }
+ },
+ {
+  "file": "l_c01_s13.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE OFFICIAL CAUSE: ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "NAVY, SEP 1989",
+     "at": 0.15,
+     "kind": "quote",
+     "lines": [
+      "“a wrongful",
+      "intentional act”"
+     ]
+    },
+    {
+     "tag": "ADM. KELSO, OCT 1991",
+     "at": 1.76,
+     "kind": "quote",
+     "lines": [
+      "“neither ... can be",
+      "proven or dismissed”"
+     ]
+    }
+   ],
+   "verdict": "UNDETERMINED",
+   "verdict_at": 4.9,
+   "dur": 6.32
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_DN_SC_92_03081_25206343183.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s14.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "y0": 1988,
+   "y1": 2008,
+   "items": [
+    {
+     "year": 1990,
+     "label": "RETIRED",
+     "at": 0.1
+    },
+    {
+     "year": 1999,
+     "label": "CONGRESS: KEEP HER",
+     "at": 2.52,
+     "red": true
+    }
+   ],
+   "span": {
+    "from": 1999,
+    "to": 2006,
+    "at": 3.6,
+    "text": "READY, NOT REPAIRED"
+   },
+   "title": "THE BROKEN SHIP CONGRESS KEPT",
+   "ph": "SOURCES: GAO/NSIAD-99-62 · FY1999 DEFENSE LAW",
+   "dur": 5.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Flickr_Official_U_S_Navy_Imagery_The_former_USS.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s19.mp4",
+  "scene": "iowa-scale",
+  "p": {
+   "theme": "paper",
+   "ftpx": 95,
+   "items": [
+    {
+     "kind": "bag",
+     "label": "FIVE BAGS",
+     "sub": "OLD POWDER",
+     "at": 0.98,
+     "red": true
+    }
+   ],
+   "title": "THE ANSWER IS IN...",
+   "kicker": "ANIMATION · SCHEMATIC",
+   "dur": 3.37
+  }
+ },
+ {
+  "file": "l_c02_s03.mp4",
+  "scene": "iowa-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "1943",
+     "text": "COMMISSIONED",
+     "at": 0.1
+    }
+   ],
+   "kicker": "SCHEMATIC · USS IOWA (BB-61)",
+   "dur": 2.47
+  }
+ },
+ {
+  "file": "l_c02_s10.mp4",
+  "scene": "iowa-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "1958",
+     "text": "LAID UP IN RESERVE",
+     "at": 0.1
+    }
+   ],
+   "drift": 60,
+   "kicker": "SCHEMATIC · USS IOWA (BB-61)",
+   "dur": 3.68
+  }
+ },
+ {
+  "file": "l_c02_s16.mp4",
+  "scene": "iowa-plan",
+  "p": {
+   "hl": 0,
+   "callouts": [
+    {
+     "text": "TURRET ONE",
+     "n": 1,
+     "at": 3.554,
+     "up": 120,
+     "red": false
+    },
+    {
+     "text": "TURRET TWO",
+     "n": 2,
+     "at": 3.804,
+     "up": 250,
+     "red": false
+    },
+    {
+     "text": "TURRET THREE",
+     "n": 3,
+     "at": 4.054,
+     "up": 150,
+     "red": false
+    }
+   ],
+   "title": "NINE GUNS, THREE TURRETS",
+   "kicker": "SCHEMATIC · SIDE VIEW · USS IOWA (BB-61)",
+   "dur": 4.88
+  }
+ },
+ {
+  "file": "l_c02_s22.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "WHAT THE AUDITORS FOUND ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "GAO/NSIAD-91-4, JAN 1991",
+     "at": 1.02,
+     "kind": "quote",
+     "lines": [
+      "no approved battleship",
+      "gun weapon system",
+      "training plan"
+     ],
+     "small": "PARAPHRASED"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.2
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6466903.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s26.mp4",
+  "scene": "iowa-scale",
+  "p": {
+   "theme": "line",
+   "ftpx": 70,
+   "items": [
+    {
+     "kind": "man",
+     "label": "A SAILOR",
+     "sub": "≈ 6 FT",
+     "at": 0.1
+    },
+    {
+     "kind": "shell",
+     "label": "ONE SHELL",
+     "sub": "2,700 LB",
+     "at": 1.215,
+     "red": true
+    },
+    {
+     "kind": "car",
+     "label": "A SMALL CAR",
+     "sub": "≈ 2,700 LB",
+     "at": 3.82
+    }
+   ],
+   "title": "ONE 16-INCH SHELL",
+   "kicker": "ANIMATION · SCHEMATIC · TO SCALE",
+   "dur": 4.81
+  }
+ },
+ {
+  "file": "l_c02_s29.mp4",
+  "scene": "iowa-scale",
+  "p": {
+   "theme": "paper",
+   "ftpx": 60,
+   "items": [
+    {
+     "kind": "bag",
+     "label": "BAG 1",
+     "sub": "≈ 94 LB",
+     "at": 0.12
+    },
+    {
+     "kind": "bag",
+     "label": "BAG 2",
+     "sub": "",
+     "at": 0.24
+    },
+    {
+     "kind": "bag",
+     "label": "BAG 3",
+     "sub": "",
+     "at": 0.36
+    },
+    {
+     "kind": "bag",
+     "label": "BAG 4",
+     "sub": "",
+     "at": 0.48
+    },
+    {
+     "kind": "bag",
+     "label": "BAG 5",
+     "sub": "",
+     "at": 0.6
+    },
+    {
+     "kind": "bag",
+     "label": "BAG 6",
+     "sub": "",
+     "at": 0.72
+    }
+   ],
+   "title": "SIX BAGS, ABOUT 94 POUNDS EACH",
+   "kicker": "ANIMATION · SCHEMATIC · GAO/NSIAD-91-4",
+   "dur": 4.09
+  }
+ },
+ {
+  "file": "l_c02_s32.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "paper",
+   "seq": [],
+   "hoist_at": -1,
+   "title": "A 16-INCH TURRET, SIX LEVELS",
+   "kicker": "ANIMATION · SCHEMATIC · AFTER THE NAVY'S 1987 TURRET DIAGRAM",
+   "dur": 4.25
+  }
+ },
+ {
+  "file": "l_c02_s33.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "paper",
+   "seq": [
+    {
+     "id": "house",
+     "at": 0.1
+    }
+   ],
+   "hoist_at": -1,
+   "lit_steel": true,
+   "title": "GUN ROOM TO MAGAZINES",
+   "kicker": "ANIMATION · SCHEMATIC · LEVELS APPROX.",
+   "dur": 2.24
+  }
+ },
+ {
+  "file": "l_c02_s35.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "paper",
+   "seq": [
+    {
+     "id": "mag",
+     "at": 1.38
+    }
+   ],
+   "hoist_at": -1,
+   "lit_steel": true,
+   "title": "AT THE BOTTOM: THE POWDER",
+   "kicker": "ANIMATION · SCHEMATIC · LEVELS APPROX.",
+   "dur": 2.81
+  }
+ },
+ {
+  "file": "l_c02_s36.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "paper",
+   "seq": [],
+   "hoist_at": -1,
+   "counts": [
+    {
+     "id": "upper",
+     "text": "≈ 90",
+     "sub": "WARTIME CREW",
+     "at": 3.0
+    }
+   ],
+   "zoom": 1.12,
+   "zoom_at": 0,
+   "fx": 0.6,
+   "fy": 0.5,
+   "title": "WHO WAS INSIDE",
+   "kicker": "ANIMATION · SCHEMATIC · NAVY TESTIMONY, 1989",
+   "dur": 4.38
+  }
+ },
+ {
+  "file": "l_c03_s05.mp4",
+  "scene": "iowa-plan",
+  "p": {
+   "hl": 1,
+   "hl_at": 0.5,
+   "callouts": [
+    {
+     "text": "TURRET ONE FIRES FIRST",
+     "n": 1,
+     "at": 0.5,
+     "up": 150
+    }
+   ],
+   "title": "19 APRIL 1989, MORNING",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 2.44
+  }
+ },
+ {
+  "file": "l_c03_s06.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "items": [],
+   "span": null,
+   "circle": {
+    "cx": 960,
+    "cy": 300,
+    "rx": 380,
+    "ry": 170,
+    "at": 0.9
+   },
+   "title": "TURRET ONE: LEFT GUN MISFIRES",
+   "ph": "FROM IOWA'S BRIDGE, 19 APR 1989 (LT THOMAS JARRELL, U.S. NAVY)",
+   "dur": 3.82
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6451357.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s07.mp4",
+  "scene": "iowa-plan",
+  "p": {
+   "hl": 2,
+   "hl_at": 1.58,
+   "callouts": [
+    {
+     "text": "TURRET ONE: MISFIRE",
+     "n": 1,
+     "at": 0.05,
+     "up": 110,
+     "red": false
+    },
+    {
+     "text": "TURRET TWO: LOAD",
+     "n": 2,
+     "at": 1.58,
+     "up": 270
+    }
+   ],
+   "zoom": 1.6,
+   "zoom_at": 1.58,
+   "title": "19 APRIL 1989, MORNING",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 3.01
+  }
+ },
+ {
+  "file": "l_c03_s13.mp4",
+  "scene": "iowa-breech",
+  "p": {
+   "theme": "line",
+   "mode": "normal",
+   "ram_at": 0.2,
+   "ram_dur": 1.6,
+   "label": "FIVE BAGS, NOT SIX",
+   "label_at": 2.12,
+   "title": "THE CENTRE GUN, TURRET TWO",
+   "dur": 3.29
+  }
+ },
+ {
+  "file": "l_c03_s18.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "ON THE CANS ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "SENATE ARMED SERVICES HEARING, 1989",
+     "at": 0.15,
+     "kind": "quote",
+     "lines": [
+      "“Do not use these powder",
+      "bags with 2,700 pound",
+      "projectile.”"
+     ],
+     "small": "THE SHELL IN THE GUN: 2,700 LB"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.27
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6404897.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s25.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "line",
+   "lit_steel": true,
+   "seq": [
+    {
+     "id": "house",
+     "at": 0.1
+    },
+    {
+     "id": "pan",
+     "at": 2.26
+    },
+    {
+     "id": "upper",
+     "at": 2.56
+    },
+    {
+     "id": "lower",
+     "at": 2.86
+    },
+    {
+     "id": "annular",
+     "at": 3.16
+    }
+   ],
+   "hoist_at": -1,
+   "title": "TURRET TWO, 19 APRIL 1989",
+   "kicker": "ANIMATION · SCHEMATIC · LEVELS APPROX.",
+   "dur": 4.41
+  }
+ },
+ {
+  "file": "l_c03_s26.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "line",
+   "lit_steel": true,
+   "seq": [
+    {
+     "id": "house",
+     "at": 0
+    },
+    {
+     "id": "pan",
+     "at": 0
+    },
+    {
+     "id": "upper",
+     "at": 0
+    },
+    {
+     "id": "lower",
+     "at": 0
+    },
+    {
+     "id": "annular",
+     "at": 0
+    }
+   ],
+   "hoist_at": -1,
+   "counts": [
+    {
+     "id": "upper",
+     "text": "47",
+     "sub": "KILLED ON FIVE LEVELS",
+     "at": 1.24,
+     "red": true
+    }
+   ],
+   "title": "TURRET TWO, 19 APRIL 1989",
+   "kicker": "ANIMATION · SCHEMATIC · LEVELS APPROX.",
+   "dur": 4.64
+  }
+ },
+ {
+  "file": "l_c03_s28.mp4",
+  "scene": "iowa-count",
+  "p": {
+   "n": 47,
+   "at": 0.05,
+   "rate": 60,
+   "big": "47",
+   "big_at": 0.3,
+   "sub": "AGED 19 TO 39",
+   "kicker": "ANIMATION · ONE MARK PER MAN",
+   "dur": 2.72
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6440573.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s30.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "line",
+   "lit_steel": true,
+   "seq": [
+    {
+     "id": "mag",
+     "at": 0.1
+    }
+   ],
+   "hoist_at": -1,
+   "counts": [
+    {
+     "id": "mag",
+     "text": "≈ 12",
+     "sub": "SURVIVED, AT THE BOTTOM",
+     "at": 0.52
+    }
+   ],
+   "zoom": 1.35,
+   "zoom_at": 0,
+   "fx": 0.55,
+   "fy": 0.78,
+   "title": "",
+   "kicker": "ANIMATION · SCHEMATIC · LEVELS APPROX.",
+   "dur": 5.78
+  }
+ },
+ {
+  "file": "l_c04_s07.mp4",
+  "scene": "iowa-section",
+  "p": {
+   "theme": "line",
+   "seq": [],
+   "hoist_at": 0.4,
+   "hoist_dur": 2.2,
+   "title": "HOW THE GUN IS LOADED",
+   "kicker": "ANIMATION · SCHEMATIC · THE POWDER HOIST",
+   "dur": 3.72
+  }
+ },
+ {
+  "file": "l_c04_s09.mp4",
+  "scene": "iowa-bars",
+  "p": {
+   "bg": "bg.jpg",
+   "title": "RAMMER SPEED",
+   "kicker": "GAO/NSIAD-91-4",
+   "items": [
+    {
+     "label": "SHELL",
+     "value": 14,
+     "at": 0.38,
+     "text": "≈ 14 FT/S"
+    },
+    {
+     "label": "POWDER BAGS",
+     "value": 1.5,
+     "at": 99,
+     "hero": true,
+     "text": "1 TO 2 FT/S"
+    }
+   ],
+   "dur": 4.2
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6464465.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s10.mp4",
+  "scene": "iowa-bars",
+  "p": {
+   "bg": "bg.jpg",
+   "title": "RAMMER SPEED",
+   "kicker": "GAO/NSIAD-91-4",
+   "items": [
+    {
+     "label": "SHELL",
+     "value": 14,
+     "at": 0,
+     "text": "≈ 14 FT/S"
+    },
+    {
+     "label": "POWDER BAGS",
+     "value": 1.5,
+     "at": 1.2,
+     "hero": true,
+     "text": "1 TO 2 FT/S"
+    }
+   ],
+   "dur": 4.23
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6464465.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s12.mp4",
+  "scene": "iowa-breech",
+  "p": {
+   "theme": "line",
+   "mode": "normal",
+   "ram_at": 0.2,
+   "ram_dur": 0.6,
+   "label": "NOTHING STOPPED A FAST RAM",
+   "label_at": 1.36,
+   "title": "THE CHAIN RAMMER",
+   "dur": 5.5
+  }
+ },
+ {
+  "file": "l_c04_s14.mp4",
+  "scene": "iowa-breech",
+  "p": {
+   "theme": "line",
+   "mode": "overram",
+   "ram_at": 0.1,
+   "ram_dur": 0.9,
+   "over_dur": 0.8,
+   "ruler_text": "ABOUT 2 FT TOO FAR",
+   "title": "THE CENTRE GUN, TURRET TWO",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 21 IN (NAVY) TO 24 IN (SANDIA)",
+   "dur": 3.49
+  }
+ },
+ {
+  "file": "l_c04_s16.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "MAY 1989 ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "THE WASHINGTON POST, 3 MAY 1989 (HEADLINE)",
+     "at": 1.6,
+     "kind": "quote",
+     "lines": [
+      "“Experts find",
+      "Iowa's turret",
+      "can be fixed”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.6
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6444443.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s04.mp4",
+  "scene": "iowa-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "SEP 1989",
+     "text": "THE NAVY'S ANSWER",
+     "at": 0.42
+    }
+   ],
+   "drift": 50,
+   "kicker": "SCHEMATIC · USS IOWA (BB-61)",
+   "dur": 4.71
+  }
+ },
+ {
+  "file": "l_c05_s05.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE NAVY'S FIRST ANSWER ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "NAVY INVESTIGATION (MILLIGAN), SEP 1989",
+     "at": 0.1,
+     "kind": "quote",
+     "lines": [
+      "“a wrongful",
+      "intentional act”"
+     ],
+     "small": "AS QUOTED BY ADM. KELSO, 1991"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 2.51
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6451679.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s06.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE NAVY'S FIRST ANSWER ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "THE NAVY'S CLAIM, LATER WITHDRAWN",
+     "at": 1.42,
+     "kind": "quote",
+     "lines": [
+      "“most probably”",
+      "GMG2 Clayton",
+      "Hartwig"
+     ],
+     "small": "AP, OCT 1991"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.73
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6451679.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s09.mp4",
+  "scene": "iowa-breech",
+  "p": {
+   "theme": "line",
+   "mode": "normal",
+   "ram_at": -5,
+   "ram_dur": 0.1,
+   "device_at": 1.8,
+   "device_text": "THE NAVY'S THEORY: A DEVICE HERE",
+   "title": "WHAT THE NAVY CLAIMED",
+   "kicker": "ANIMATION · SCHEMATIC · NO SUCH DEVICE WAS EVER FOUND (GAO, 1991)",
+   "dur": 4.27
+  }
+ },
+ {
+  "file": "l_c05_s11.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "A PSYCHOLOGICAL ANALYSIS ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "GAO/NSIAD-91-4, JAN 1991",
+     "at": 0.12,
+     "kind": "quote",
+     "lines": [
+      "the Navy “relied on a",
+      "psychological analysis",
+      "the FBI prepared”"
+     ],
+     "small": "GAO ON THE NAVY'S REPORT"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.32
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6440576.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s13.mp4",
+  "scene": "iowa-count",
+  "p": {
+   "n": 47,
+   "at": 0.0,
+   "rate": 200,
+   "big": "47",
+   "big_at": 0.1,
+   "sub": "FAMILIES",
+   "hl": -1,
+   "kicker": "ANIMATION · ONE MARK PER MAN",
+   "dur": 4.7
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6440589.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s14.mp4",
+  "scene": "iowa-count",
+  "p": {
+   "n": 47,
+   "at": 0.0,
+   "rate": 500,
+   "big": "47",
+   "big_at": 0.0,
+   "sub": "FAMILIES",
+   "hl": 21,
+   "hl_at": 1.8,
+   "hl_text": "ONE OF THEM WAS BLAMED",
+   "kicker": "ANIMATION · ONE MARK PER MAN",
+   "dur": 4.74
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6440589.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s22.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "CONGRESS ON THE NAVY'S CASE ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "HOUSE ARMED SERVICES COMMITTEE, MARCH 1990",
+     "at": 0.28,
+     "kind": "quote",
+     "lines": [
+      "“U.S.S. Iowa Tragedy:",
+      "An Investigative",
+      "Failure”"
+     ],
+     "small": "REPORT TITLE"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.37
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6451683.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s05.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "items": [],
+   "span": null,
+   "circle": {
+    "cx": 960,
+    "cy": 330,
+    "rx": 420,
+    "ry": 150,
+    "at": 3.94
+   },
+   "title": "THROUGH THE TURRET ITSELF",
+   "ph": "NAVY DIAGRAM: 16-INCH/50 THREE-GUN TURRET (1987 NAVY PAPER, DTIC)",
+   "dur": 5.85
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/doc_dtic1987_turret_p9.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s08.mp4",
+  "scene": "iowa-scale",
+  "p": {
+   "theme": "paper",
+   "ftpx": 150,
+   "items": [
+    {
+     "kind": "bag",
+     "label": "NAVY TEST BAG",
+     "sub": "WOODEN PELLETS",
+     "at": 0.15,
+     "wood": true
+    },
+    {
+     "kind": "bag",
+     "label": "REAL BAG",
+     "sub": "POWDER",
+     "at": 4.34,
+     "red": true
+    }
+   ],
+   "title": "WHAT WAS IN THE TEST BAGS",
+   "kicker": "ANIMATION · SCHEMATIC · PER THE NAVY'S HISTORY COMMAND (NHHC)",
+   "dur": 6.19
+  }
+ },
+ {
+  "file": "l_c06_s11.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE OLD POWDER ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "GAO/NSIAD-91-4, JAN 1991",
+     "at": 3.12,
+     "kind": "quote",
+     "lines": [
+      "“no indications of",
+      "any chemical",
+      "stability problems”"
+     ],
+     "small": "GAO ON THE IOWA'S POWDER"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.51
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6464455.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s13.mp4",
+  "scene": "iowa-scale",
+  "p": {
+   "theme": "paper",
+   "ftpx": 230,
+   "items": [
+    {
+     "kind": "bag",
+     "label": "ONE BAG",
+     "sub": "",
+     "at": 0.1
+    },
+    {
+     "kind": "bag",
+     "label": "THE REAL BAG",
+     "sub": "",
+     "at": 0.5
+    }
+   ],
+   "title": "THE REAL BAGS",
+   "kicker": "ANIMATION · SCHEMATIC · SANDIA / GAO, 1991",
+   "dur": 3.16
+  }
+ },
+ {
+  "file": "l_c06_s14.mp4",
+  "scene": "iowa-scale",
+  "p": {
+   "theme": "paper",
+   "ftpx": 230,
+   "items": [
+    {
+     "kind": "bag",
+     "label": "EXTRA PELLETS AT ONE END",
+     "sub": "ADDED WHEN REPACKED",
+     "at": 2.32,
+     "trim": true,
+     "red": true
+    }
+   ],
+   "title": "THE TRIM LAYER",
+   "kicker": "ANIMATION · SCHEMATIC · SANDIA / GAO, 1991",
+   "dur": 4.27
+  }
+ },
+ {
+  "file": "l_c06_s16.mp4",
+  "scene": "iowa-breech",
+  "p": {
+   "theme": "line",
+   "mode": "overram",
+   "ram_at": 0.05,
+   "ram_dur": 0.5,
+   "over_dur": 1.0,
+   "ruler_text": "CRUSHED AGAINST THE SHELL?",
+   "title": "THE QUESTION",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 5.9
+  }
+ },
+ {
+  "file": "l_c06_s18.mp4",
+  "scene": "iowa-rig",
+  "p": {
+   "theme": "line",
+   "from": 1,
+   "drops_at": [
+    "@dropped",
+    "@again",
+    "@again+0.9"
+   ],
+   "ignite": false,
+   "title": "THE DROP TEST",
+   "kicker": "ANIMATION · SCHEMATIC · DAHLGREN, VIRGINIA, MAY 1990",
+   "dur": 4.7
+  }
+ },
+ {
+  "file": "l_c06_s20.mp4",
+  "scene": "iowa-tally",
+  "p": {
+   "theme": "paper",
+   "start": 0.05,
+   "step": 0.1,
+   "last_at": 99,
+   "title": "THE DROP TEST, DAHLGREN, VIRGINIA",
+   "kicker": "ANIMATION · NAVY TEST FOR THE SANDIA REVIEW, MAY 1990",
+   "dur": 2.57
+  }
+ },
+ {
+  "file": "l_c06_s21.mp4",
+  "scene": "iowa-rig",
+  "p": {
+   "theme": "line",
+   "from": 18,
+   "drops_at": [
+    "@exploded"
+   ],
+   "ignite": true,
+   "title": "DROP 18",
+   "kicker": "ANIMATION · SCHEMATIC · 24 MAY 1990",
+   "dur": 5.63
+  }
+ },
+ {
+  "file": "l_c06_s23.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "y0": 1989.4,
+   "y1": 1992.0,
+   "items": [
+    {
+     "year": 1989.7,
+     "text": "SEP 1989",
+     "label": "NAVY: ON PURPOSE",
+     "at": 0.1
+    },
+    {
+     "year": 1990.4,
+     "text": "MAY 1990",
+     "label": "TEST: IGNITES",
+     "at": 3.02,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "TWO ANSWERS",
+   "ph": "SOURCES: NAVY, SENATE RECORD, GAO",
+   "dur": 5.62
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6444432.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s03.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "WHAT SANDIA SAID ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "SANDIA FINAL REPORT (GAO/NSIAD-91-4S), AUG 1991",
+     "at": 0.6,
+     "kind": "quote",
+     "lines": [
+      "“Impact initiation could",
+      "have been involved since a",
+      "significant overram occurred.”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 2.84
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/doc_sandia_gao1991_p1.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s04.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "WHAT SANDIA SAID ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "SANDIA FINAL REPORT, AUG 1991",
+     "at": 2.86,
+     "kind": "quote",
+     "lines": [
+      "“it may be difficult",
+      "to ever fully resolve",
+      "the many unknowns”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.27
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/doc_sandia_gao1991_p1.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s07.mp4",
+  "scene": "iowa-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "1990",
+     "text": "THE BATTLESHIPS GO",
+     "at": 0.1
+    }
+   ],
+   "drift": 80,
+   "kicker": "SCHEMATIC · USS IOWA (BB-61)",
+   "dur": 2.17
+  }
+ },
+ {
+  "file": "l_c07_s09.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "26 OCTOBER 1990 ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "NAVY SHIP HISTORY (DANFS)",
+     "at": 2.0,
+     "kind": "quote",
+     "lines": [
+      "“Turret Two remained",
+      "unrepaired when she",
+      "decommissioned”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.95
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6466947.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s10.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "y0": 1989.35,
+   "y1": 1992.1,
+   "items": [
+    {
+     "year": 1989.7,
+     "text": "SEP 1989",
+     "label": "NAVY: ON PURPOSE",
+     "at": 0.05
+    },
+    {
+     "year": 1990.4,
+     "text": "MAY 1990",
+     "label": "TEST: IGNITES",
+     "at": 0.2
+    },
+    {
+     "year": 1991.8,
+     "text": "OCT 1991",
+     "label": "THE FINAL WORD",
+     "at": 1.131,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "THREE ANSWERS IN TWO YEARS",
+   "ph": "SOURCES: NAVY, SENATE RECORD, GAO",
+   "dur": 4.45
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6444433.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s12.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE NAVY'S FINAL WORD ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "ADM. FRANK KELSO, 17 OCT 1991",
+     "at": 0.1,
+     "kind": "quote",
+     "lines": [
+      "“Neither an intentional act",
+      "nor an accidental cause",
+      "can be proven or dismissed.”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.54
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6451687.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s15.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE NAVY'S FINAL WORD ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "ADM. FRANK KELSO, 17 OCT 1991",
+     "at": 1.72,
+     "kind": "quote",
+     "lines": [
+      "“There is no clear and",
+      "convincing proof of the",
+      "cause of the Iowa explosion”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.56
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6451687.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s19.mp4",
+  "scene": "iowa-plan",
+  "p": {
+   "hl": 2,
+   "hl_at": 0.1,
+   "callouts": [
+    {
+     "text": "NOT SABOTAGE",
+     "x": 620,
+     "y": 45,
+     "at": 2.596,
+     "up": 330,
+     "red": false
+    },
+    {
+     "text": "NOT AN ACCIDENT",
+     "x": 560,
+     "y": 45,
+     "at": 4.287,
+     "up": 230,
+     "red": false
+    }
+   ],
+   "zoom": 1.25,
+   "zoom_at": 0,
+   "title": "TURRET TWO",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 5.6
+  }
+ },
+ {
+  "file": "l_c08_s05.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "CONGRESS STEPS IN ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "FY1996 DEFENSE LAW",
+     "at": 1.82,
+     "kind": "number",
+     "lines": [
+      "2",
+      "battleships kept ready",
+      "for gunfire support"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_404794572.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s07.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "WHY NOT THE IOWA ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "GAO/NSIAD-99-62, APRIL 1999",
+     "at": 0.26,
+     "kind": "quote",
+     "lines": [
+      "“one of its 16-inch gun",
+      "turrets rendered",
+      "inoperable”"
+     ],
+     "small": "REPAIR COST ESTIMATES WERE GREATER"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.69
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6444448.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s10.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "y0": 1988,
+   "y1": 2008,
+   "items": [
+    {
+     "year": 1990,
+     "label": "RETIRED",
+     "at": 0.1
+    },
+    {
+     "year": 1995,
+     "label": "STRUCK",
+     "at": 0.3
+    },
+    {
+     "year": 1999,
+     "label": "CONGRESS: KEEP HER",
+     "at": 1.72,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "WRITTEN INTO THE LAW",
+   "ph": "FY1999 DEFENSE LAW: “U.S.S. IOWA (BB-61)”",
+   "dur": 3.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6455011.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s12.mp4",
+  "scene": "iowa-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "1999",
+     "text": "READY FOR WAR, TURRET TWO STILL OUT",
+     "at": 0.1,
+     "red": true
+    }
+   ],
+   "drift": 70,
+   "kicker": "SCHEMATIC · USS IOWA · GAO, 1999",
+   "dur": 4.53
+  }
+ },
+ {
+  "file": "l_c08_s16.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "THE CRANE ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "FY1999 DEFENSE LAW, SEC. 1015",
+     "at": 3.14,
+     "kind": "quote",
+     "lines": [
+      "“the hammerhead crane",
+      "essential for lifting",
+      "battleship turrets”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.89
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6396151.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s22.mp4",
+  "scene": "iowa-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "2006",
+     "text": "STRUCK FOR GOOD",
+     "at": 2.015
+    }
+   ],
+   "drift": 60,
+   "kicker": "SCHEMATIC · USS IOWA (BB-61)",
+   "dur": 6.24
+  }
+ },
+ {
+  "file": "l_c08_s23.mp4",
+  "scene": "iowa-bars",
+  "p": {
+   "bg": "bg.jpg",
+   "title": "THE IOWA'S LIFE, TO 1999",
+   "kicker": "GAO/NSIAD-99-62",
+   "items": [
+    {
+     "label": "AT SEA (IN COMMISSION)",
+     "value": 18.9,
+     "at": 0.1,
+     "text": "18 YRS 11 MOS"
+    },
+    {
+     "label": "IN RESERVE",
+     "value": 36.75,
+     "at": 1.22,
+     "hero": true,
+     "text": "36 YRS 9 MOS"
+    }
+   ],
+   "dur": 4.02
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6420277.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s27.mp4",
+  "scene": "iowa-board",
+  "p": {
+   "head": "IN A NATIONAL EMERGENCY ",
+   "head_red": "",
+   "bg": "bg.jpg",
+   "cards": [
+    {
+     "tag": "FY2006 DEFENSE LAW, SEC. 1014(d)",
+     "at": 3.46,
+     "kind": "quote",
+     "lines": [
+      "“title to the vessel",
+      "shall revert immediately",
+      "to the United States”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.01
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_200515_N_VI515_1069_49909393123.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s34.mp4",
+  "scene": "iowa-light",
+  "p": {
+   "ticks": [
+    "@retiring",
+    99,
+    99,
+    99,
+    99
+   ],
+   "focus": 0,
+   "title": "WHY TURRET TWO WAS NEVER FIXED",
+   "kicker": "1 · THE NAVY WAS ALREADY RETIRING HER",
+   "cards": [
+    {
+     "label": "RETIRED IN 1990",
+     "cap": "NORFOLK, OCT 1990 (NAVY)"
+    },
+    {
+     "label": "REPAIR COST MORE",
+     "cap": "GAO, 1999"
+    },
+    {
+     "label": "NO CAUSE FOUND",
+     "cap": "ADM. KELSO, 1991 (NAVY)"
+    },
+    {
+     "label": "KEPT, NOT FIXED",
+     "cap": "OFF SEAL BEACH, 2012 (NAVY)"
+    },
+    {
+     "label": "NOW A MEMORIAL",
+     "cap": "SAN PEDRO, 2023 (CC BY-SA)"
+    }
+   ],
+   "dur": 5.62
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/nara_6466932.jpg",
+   "img1.jpg": "footage/src/photos/nara_6444448.jpg",
+   "img2.jpg": "footage/src/photos/cm_DN_SC_92_03081_25206343183.jpg",
+   "img3.jpg": "footage/src/photos/cm_Flickr_Official_U_S_Navy_Imagery_The_former_USS.jpg",
+   "img4.jpg": "footage/src/photos/cm_USS_Iowa_forward_turrets_Mar_2023.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s35.mp4",
+  "scene": "iowa-light",
+  "p": {
+   "ticks": [
+    0,
+    "@cost",
+    99,
+    99,
+    99
+   ],
+   "focus": 1,
+   "title": "WHY TURRET TWO WAS NEVER FIXED",
+   "kicker": "2 · THE REPAIR COST MORE",
+   "cards": [
+    {
+     "label": "RETIRED IN 1990",
+     "cap": "NORFOLK, OCT 1990 (NAVY)"
+    },
+    {
+     "label": "REPAIR COST MORE",
+     "cap": "GAO, 1999"
+    },
+    {
+     "label": "NO CAUSE FOUND",
+     "cap": "ADM. KELSO, 1991 (NAVY)"
+    },
+    {
+     "label": "KEPT, NOT FIXED",
+     "cap": "OFF SEAL BEACH, 2012 (NAVY)"
+    },
+    {
+     "label": "NOW A MEMORIAL",
+     "cap": "SAN PEDRO, 2023 (CC BY-SA)"
+    }
+   ],
+   "dur": 5.01
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/nara_6466932.jpg",
+   "img1.jpg": "footage/src/photos/nara_6444448.jpg",
+   "img2.jpg": "footage/src/photos/cm_DN_SC_92_03081_25206343183.jpg",
+   "img3.jpg": "footage/src/photos/cm_Flickr_Official_U_S_Navy_Imagery_The_former_USS.jpg",
+   "img4.jpg": "footage/src/photos/cm_USS_Iowa_forward_turrets_Mar_2023.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s36.mp4",
+  "scene": "iowa-light",
+  "p": {
+   "ticks": [
+    0,
+    0,
+    "@certain",
+    99,
+    99
+   ],
+   "focus": 2,
+   "title": "WHY TURRET TWO WAS NEVER FIXED",
+   "kicker": "3 · NOBODY COULD SAY WHAT BROKE",
+   "cards": [
+    {
+     "label": "RETIRED IN 1990",
+     "cap": "NORFOLK, OCT 1990 (NAVY)"
+    },
+    {
+     "label": "REPAIR COST MORE",
+     "cap": "GAO, 1999"
+    },
+    {
+     "label": "NO CAUSE FOUND",
+     "cap": "ADM. KELSO, 1991 (NAVY)"
+    },
+    {
+     "label": "KEPT, NOT FIXED",
+     "cap": "OFF SEAL BEACH, 2012 (NAVY)"
+    },
+    {
+     "label": "NOW A MEMORIAL",
+     "cap": "SAN PEDRO, 2023 (CC BY-SA)"
+    }
+   ],
+   "dur": 5.37
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/nara_6466932.jpg",
+   "img1.jpg": "footage/src/photos/nara_6444448.jpg",
+   "img2.jpg": "footage/src/photos/cm_DN_SC_92_03081_25206343183.jpg",
+   "img3.jpg": "footage/src/photos/cm_Flickr_Official_U_S_Navy_Imagery_The_former_USS.jpg",
+   "img4.jpg": "footage/src/photos/cm_USS_Iowa_forward_turrets_Mar_2023.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s41.mp4",
+  "scene": "iowa-plan",
+  "p": {
+   "theme": "paper",
+   "hl": 2,
+   "hl_at": 1.46,
+   "callouts": [
+    {
+     "text": "THE TOUR: TURRET ONE",
+     "n": 1,
+     "at": 2.3,
+     "up": 120,
+     "red": false
+    },
+    {
+     "text": "THE MEMORIAL: TURRET TWO",
+     "n": 2,
+     "at": 1.46,
+     "up": 270
+    }
+   ],
+   "title": "USS IOWA MUSEUM, SAN PEDRO",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 3.17
+  }
+ },
+ {
+  "file": "l_c08_s49.mp4",
+  "scene": "iowa-tele",
+  "p": {
+   "items": [],
+   "span": null,
+   "circle": {
+    "cx": 1000,
+    "cy": 700,
+    "rx": 260,
+    "ry": 190,
+    "at": 1.24
+   },
+   "title": "TURRET TWO",
+   "ph": "USS IOWA MUSEUM, SAN PEDRO, MARCH 2023 · PHOTO CC BY-SA (COMMONS)",
+   "dur": 3.37
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Iowa_forward_turrets_Mar_2023.jpg"
+  }
+ }
+]

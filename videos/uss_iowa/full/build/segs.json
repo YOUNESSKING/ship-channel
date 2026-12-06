@@ -1,0 +1,1588 @@
+[
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 12.0,
+  "label": "U.S. ARMY VIDEO · THE MUSEUM SHIP USS IOWA, SAN PEDRO, 2014",
+  "grade": "none",
+  "file": "c01_s02.mp4",
+  "dur": 2.88
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 149.0,
+  "label": "U.S. ARMY VIDEO · USS IOWA'S FORWARD 16-INCH TURRETS, SAN PEDRO, 2014",
+  "grade": "none",
+  "file": "c01_s03.mp4",
+  "dur": 3.45
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444430.jpg",
+  "label": "THE IOWA COMES HOME TO NORFOLK, TURRET TWO DAMAGED, 23 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c01_s05.mp4",
+  "dur": 3.81
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464464.jpg",
+  "label": "POWDER BAGS ON THE TRAY OF TURRET TWO'S CENTRE GUN, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c01_s07.mp4",
+  "dur": 4.22
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464458.jpg",
+  "label": "A 2,700-POUND DUMMY PROJECTILE ON IOWA, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c01_s09.mp4",
+  "dur": 3.82
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451674.jpg",
+  "label": "REAR ADM. RICHARD MILLIGAN RELEASES THE NAVY'S REPORT, PENTAGON, SEP 1989",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "grade": "ship",
+  "file": "c01_s10.mp4",
+  "dur": 4.02
+ },
+ {
+  "kind": "film",
+  "src": "nara_79616.mp4",
+  "ss": 52.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · POWDER BAGS RAMMED INTO A 16-INCH GUN, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c01_s11.mp4",
+  "dur": 4.69
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444431.jpg",
+  "label": "A HELICOPTER OVER THE DAMAGED TURRET TWO, 23 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c01_s15.mp4",
+  "dur": 2.17
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 164.0,
+  "label": "U.S. ARMY VIDEO · USS IOWA'S 16-INCH BARRELS, SAN PEDRO, 2014",
+  "grade": "none",
+  "file": "c01_s16.mp4",
+  "dur": 4.32
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 40.0,
+  "label": "WHITE HOUSE VIDEO · MEMORIAL SERVICE FOR THE 47, NORFOLK, 24 APR 1989",
+  "grade": "ship",
+  "file": "c01_s17.mp4",
+  "dur": 4.29
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_804615.mpeg",
+  "ss": 5.0,
+  "label": "U.S. NAVY VIDEO · USS IOWA'S BRIDGE, 1988",
+  "grade": "ship",
+  "file": "c01_s18.mp4",
+  "dur": 1.61
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6455011.jpg",
+  "label": "USS IOWA UNDERWAY, NOVEMBER 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c01_s21.mp4",
+  "dur": 3.7
+ },
+ {
+  "kind": "film",
+  "src": "nara_77499.mp4",
+  "ss": 88.0,
+  "label": "U.S. NAVY FILM · USS IOWA ON HER SHAKEDOWN CRUISE, 1943",
+  "grade": "ship",
+  "file": "c02_s01.mp4",
+  "dur": 3.64
+ },
+ {
+  "kind": "film",
+  "src": "nara_77499.mp4",
+  "ss": 115.0,
+  "label": "U.S. NAVY FILM · IOWA'S FORWARD TURRETS TRAIN, 1943",
+  "grade": "ship",
+  "file": "c02_s02.mp4",
+  "dur": 4.14
+ },
+ {
+  "kind": "film",
+  "src": "nara_77705.mp4",
+  "ss": 30.0,
+  "label": "U.S. NAVY FILM · COMMISSIONING OF USS IOWA, NEW YORK, 22 FEB 1943",
+  "grade": "ship",
+  "file": "c02_s04.mp4",
+  "dur": 3.91
+ },
+ {
+  "kind": "film",
+  "src": "nara_77708.mp4",
+  "ss": 22.0,
+  "label": "U.S. NAVY FILM · USS IOWA AT SEA, 1944",
+  "grade": "ship",
+  "file": "c02_s05.mp4",
+  "dur": 4.41
+ },
+ {
+  "kind": "film",
+  "src": "nara_77499.mp4",
+  "ss": 376.0,
+  "label": "U.S. NAVY FILM · USS IOWA AT SEA, 1943",
+  "grade": "ship",
+  "file": "c02_s06.mp4",
+  "dur": 4.5
+ },
+ {
+  "kind": "film",
+  "src": "nara_77708.mp4",
+  "ss": 380.0,
+  "label": "U.S. NAVY FILM · USS IOWA'S FORWARD TURRETS TRAINED, 1944",
+  "grade": "ship",
+  "file": "c02_s07.mp4",
+  "dur": 3.18
+ },
+ {
+  "kind": "film",
+  "src": "nara_79377.mp4",
+  "ss": 12.0,
+  "label": "U.S. NAVY FILM · FILMED ABOARD USS IOWA, TOKYO BAY, 1 SEP 1945",
+  "grade": "ship",
+  "file": "c02_s08.mp4",
+  "dur": 3.73
+ },
+ {
+  "kind": "photo",
+  "src": "cm_16_guns_of_USS_IOWA_BB_61_bombarding_enemy_insta.jpg",
+  "label": "IOWA'S GUNS FIRE ON NORTH KOREA, 1952 (U.S. NAVY, NARA 80-G-446189)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s09.mp4",
+  "dur": 1.67
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6353372.jpg",
+  "label": "IOWA IS TOWED OUT OF RESERVE STORAGE, 1982 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s11.mp4",
+  "dur": 3.24
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 250.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE FOUR IOWA-CLASS BATTLESHIPS TOGETHER, 1954",
+  "grade": "ship",
+  "file": "c02_s12.mp4",
+  "dur": 4.53
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_25338.mpeg",
+  "ss": 1492.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A BATTLESHIP RECOMMISSIONED (USS NEW JERSEY), 1968",
+  "grade": "ship",
+  "file": "c02_s13.mp4",
+  "dur": 3.89
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6405349.jpg",
+  "label": "IOWA LAUNCHES A HARPOON MISSILE, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s14.mp4",
+  "dur": 3.84
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6417189.jpg",
+  "label": "VICE PRESIDENT BUSH ARRIVES FOR IOWA'S RECOMMISSIONING, 28 APR 1984 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "grade": "ship",
+  "file": "c02_s15.mp4",
+  "dur": 5.41
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6382080.jpg",
+  "label": "A 2,700-POUND ROUND LEAVES A FORWARD 16-INCH GUN, IOWA, 1984 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s17.mp4",
+  "dur": 2.66
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 72.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · 16-INCH BARRELS OF AN IOWA-CLASS BATTLESHIP, 1952",
+  "grade": "ship",
+  "file": "c02_s18.mp4",
+  "dur": 3.67
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_804615.mpeg",
+  "ss": 216.0,
+  "label": "U.S. NAVY VIDEO · AN IOWA-CLASS TURRET AND CREW, 1988",
+  "grade": "ship",
+  "file": "c02_s19.mp4",
+  "dur": 3.55
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 70.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH TURRET CREWMAN, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c02_s20.mp4",
+  "dur": 4.01
+ },
+ {
+  "kind": "film",
+  "src": "nara_79616.mp4",
+  "ss": 250.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A MAIN BATTERY PLOTTING ROOM, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c02_s21.mp4",
+  "dur": 2.69
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 153.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FIRE-CONTROL OFFICERS, IOWA-CLASS BATTLESHIP, 1952",
+  "grade": "ship",
+  "file": "c02_s23.mp4",
+  "dur": 2.49
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 205.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TURRET PHONE TALKER, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c02_s24.mp4",
+  "dur": 4.57
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6404906.jpg",
+  "label": "IOWA FIRES A FULL BROADSIDE, 1 JUL 1984 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s25.mp4",
+  "dur": 2.65
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 24.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · 16-INCH TURRETS FIRE, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c02_s27.mp4",
+  "dur": 2.54
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464462.jpg",
+  "label": "A SHELL HOISTED TO THE TRAY OF TURRET TWO'S CENTRE GUN, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s28.mp4",
+  "dur": 3.79
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 142.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · POWDER BAGS SLIDE ONTO THE TRAY, IOWA-CLASS BATTLESHIP, 1952",
+  "grade": "ship",
+  "file": "c02_s30.mp4",
+  "dur": 2.47
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6350819.jpg",
+  "label": "LOOKING FORWARD OVER IOWA'S NO. 1 AND NO. 2 TURRETS, 1982 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c02_s31.mp4",
+  "dur": 3.54
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 100.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH SHELL DECK, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c02_s34.mp4",
+  "dur": 2.69
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6466903.jpg",
+  "label": "A CHIEF TALKS TO HIS DIVISION INSIDE A 16-INCH TURRET, IOWA, 1990 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c02_s37.mp4",
+  "dur": 4.02
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6452206.jpg",
+  "label": "USS IOWA UNDERWAY, OCTOBER 1987 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s01.mp4",
+  "dur": 4.54
+ },
+ {
+  "kind": "film",
+  "src": "nara_78300.mp4",
+  "ss": 11.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH TURRET FIRES (USS NEW JERSEY), 1953",
+  "grade": "ship",
+  "file": "c03_s03.mp4",
+  "dur": 2.04
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_804615.mpeg",
+  "ss": 227.0,
+  "label": "U.S. NAVY VIDEO · 16-INCH BARRELS AT SEA, 1988",
+  "grade": "ship",
+  "file": "c03_s04.mp4",
+  "dur": 4.28
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464465.jpg",
+  "label": "THE BREECH OF TURRET TWO'S CENTRE GUN, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c03_s08.mp4",
+  "dur": 6.11
+ },
+ {
+  "kind": "film",
+  "src": "nara_79616.mp4",
+  "ss": 410.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · TURRET PHONE TALKERS, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c03_s09.mp4",
+  "dur": 3.53
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464460.jpg",
+  "label": "A 2,700-POUND DUMMY PROJECTILE RIDES THE HOIST, IOWA, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s10.mp4",
+  "dur": 4.35
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 98.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · STANDING 16-INCH SHELLS IN A SHELL DECK, 1952",
+  "grade": "ship",
+  "file": "c03_s11.mp4",
+  "dur": 2.33
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 131.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · POWDER BAGS PASSED INTO A 16-INCH GUN ROOM, 1952",
+  "grade": "ship",
+  "file": "c03_s12.mp4",
+  "dur": 3.71
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6404897.jpg",
+  "label": "16-INCH POWDER CANISTERS READY FOR TRANSFER TO IOWA, 1984 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s14.mp4",
+  "dur": 3.24
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6406456.jpg",
+  "label": "A 16-INCH ROUND LOWERED INTO A MAGAZINE, IOWA, 1984 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s15.mp4",
+  "dur": 2.97
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 120.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · STANDING 16-INCH SHELLS, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c03_s16.mp4",
+  "dur": 5.14
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464463.jpg",
+  "label": "THE CREW PLACES POWDER BAGS ON THE TRAY OF TURRET TWO'S CENTRE GUN, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s17.mp4",
+  "dur": 2.67
+ },
+ {
+  "kind": "film",
+  "src": "nara_78300.mp4",
+  "ss": 57.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH TURRET FIRES (USS NEW JERSEY), 1953",
+  "grade": "ship",
+  "file": "c03_s19.mp4",
+  "dur": 5.61
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 77.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AN IOWA-CLASS BATTLESHIP FIRES A BROADSIDE, 1952",
+  "grade": "ship",
+  "file": "c03_s20.mp4",
+  "dur": 3.13
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6429588.jpg",
+  "label": "IOWA FIRES TURRETS ONE AND TWO, 1987 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s21.mp4",
+  "dur": 5.94
+ },
+ {
+  "kind": "film",
+  "src": "nara_79616.mp4",
+  "ss": 8.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH GUN'S RAMMER AND BREECH, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c03_s22.mp4",
+  "dur": 5.71
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451359.jpg",
+  "label": "TURRET TWO, SEEN FROM IOWA'S BRIDGE, 19 APR 1989 (LT THOMAS JARRELL, U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c03_s23.mp4",
+  "dur": 4.73
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451361.jpg",
+  "label": "TURRET TWO, 19 APRIL 1989, MOMENTS AFTER THE EXPLOSION (LT THOMAS JARRELL, U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c03_s24.mp4",
+  "dur": 2.18
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451360.jpg",
+  "label": "SMOKE SPREADS FROM TURRET TWO, 19 APR 1989 (LT THOMAS JARRELL, U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s27.mp4",
+  "dur": 5.21
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6440581.jpg",
+  "label": "NAVY PALLBEARERS, DOVER AIR FORCE BASE, 20 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s29.mp4",
+  "dur": 4.27
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451362.jpg",
+  "label": "A HOSE TEAM ON TURRET TWO, 19 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s31.mp4",
+  "dur": 3.67
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451363.jpg",
+  "label": "HOSES OVER TURRET TWO, 19 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s32.mp4",
+  "dur": 2.22
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6440583.jpg",
+  "label": "NAVY PALLBEARERS AT DOVER AIR FORCE BASE, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s34.mp4",
+  "dur": 2.72
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 940.0,
+  "label": "WHITE HOUSE VIDEO · MEMORIAL SERVICE FOR THE 47, NAVAL STATION NORFOLK, 24 APR 1989",
+  "grade": "ship",
+  "file": "c04_s01.mp4",
+  "dur": 3.94
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6393943.jpg",
+  "label": "IOWA'S CREW AT THE RAIL, RECOMMISSIONING, 28 APR 1984 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c04_s03.mp4",
+  "dur": 5.47
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 472.0,
+  "label": "WHITE HOUSE VIDEO · PRESIDENT GEORGE H. W. BUSH, NORFOLK, 24 APR 1989",
+  "grade": "ship",
+  "file": "c04_s04.mp4",
+  "dur": 3.12
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 579.22,
+  "label": "WHITE HOUSE VIDEO · PRESIDENT BUSH: “WE WILL FIND OUT WHY”, 24 APR 1989",
+  "grade": "ship",
+  "file": "c04_s05.mp4",
+  "dur": 3.79
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 1250.0,
+  "label": "WHITE HOUSE VIDEO · IOWA'S CREW AT THE MEMORIAL SERVICE, 24 APR 1989",
+  "grade": "ship",
+  "file": "c04_s06.mp4",
+  "dur": 2.8
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 116.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH SHELL RAMMED INTO THE BREECH, IOWA-CLASS BATTLESHIP, 1952",
+  "grade": "ship",
+  "file": "c04_s08.mp4",
+  "dur": 4.65
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 128.3,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE CHAIN RAMMER IN A 16-INCH BREECH, 1952",
+  "grade": "ship",
+  "file": "c04_s11.mp4",
+  "dur": 3.68
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451705.jpg",
+  "label": "CAPT. LARRY SEAQUIST BRIEFS THE PRESS WITH A TURRET DIAGRAM, PENTAGON, 20 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c04_s13.mp4",
+  "dur": 3.69
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_800824.mpeg",
+  "ss": 142.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · POWDER BAGS RAMMED, IOWA-CLASS BATTLESHIP, 1952",
+  "grade": "ship",
+  "file": "c04_s15.mp4",
+  "dur": 2.83
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444447.jpg",
+  "label": "TURRET TWO LOOMS OVER THE PIER, NORFOLK, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c04_s17.mp4",
+  "dur": 3.5
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6456622.jpg",
+  "label": "IOWA'S CREW AND 16-INCH GUNS, HOMECOMING, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s01.mp4",
+  "dur": 2.95
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451674.jpg",
+  "label": "REAR ADM. RICHARD MILLIGAN AT THE PENTAGON, SEP 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "grade": "ship",
+  "file": "c05_s02.mp4",
+  "dur": 4.21
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451680.jpg",
+  "label": "MILLIGAN POINTS TO TWO POWDER BAGS, PENTAGON, SEP 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c05_s03.mp4",
+  "dur": 2.91
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 1070.0,
+  "label": "WHITE HOUSE VIDEO · MEMORIAL SERVICE, NORFOLK, 24 APR 1989",
+  "grade": "ship",
+  "file": "c05_s07.mp4",
+  "dur": 4.59
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_804615.mpeg",
+  "ss": 217.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · AN IOWA-CLASS TURRET'S THREE 16-INCH BARRELS, 1988",
+  "grade": "ship",
+  "file": "c05_s08.mp4",
+  "dur": 2.95
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451679.jpg",
+  "label": "MILLIGAN POINTS TO A PHOTOGRAPH, PENTAGON, SEP 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c05_s10.mp4",
+  "dur": 5.3
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 48.0,
+  "label": "WHITE HOUSE VIDEO · IOWA'S SAILORS AT THE MEMORIAL SERVICE, 24 APR 1989",
+  "grade": "ship",
+  "file": "c05_s12.mp4",
+  "dur": 4.04
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6442462.jpg",
+  "label": "PRESIDENT BUSH WITH A FAMILY MEMBER, NORFOLK, 24 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c05_s15.mp4",
+  "dur": 2.75
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444440.jpg",
+  "label": "IOWA'S SAILORS WITH BLACK ARMBANDS, 23 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s16.mp4",
+  "dur": 2.84
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6456625.jpg",
+  "label": "IOWA'S FLAG AT HALF-MAST, NORFOLK, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s17.mp4",
+  "dur": 5.63
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6420277.jpg",
+  "label": "USS IOWA UNDERWAY, 1987 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s18.mp4",
+  "dur": 2.52
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451687.jpg",
+  "label": "THE NAMES OF THE 47 ON A PLAQUE, DEDICATED 19 APR 1990 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s20.mp4",
+  "dur": 2.47
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451706.jpg",
+  "label": "THE NAVY BRIEFS THE PRESS WITH A TURRET DIAGRAM, PENTAGON, 20 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c05_s21.mp4",
+  "dur": 2.84
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6451683.jpg",
+  "label": "IOWA'S CREW AND FAMILIES AT THE FIRST ANNIVERSARY, 19 APR 1990 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c06_s01.mp4",
+  "dur": 5.68
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 90.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · IOWA-CLASS BATTLESHIPS IN COLUMN, 1954",
+  "grade": "ship",
+  "file": "c06_s02.mp4",
+  "dur": 1.9
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 50.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AN IOWA-CLASS BATTLESHIP AT SEA, 1954",
+  "grade": "ship",
+  "file": "c06_s04.mp4",
+  "dur": 4.16
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6466900.jpg",
+  "label": "CLEANING EQUIPMENT IN A 16-INCH MAGAZINE, IOWA, NOV 1990 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c06_s06.mp4",
+  "dur": 2.6
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 57.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · LOOKING INTO A 16-INCH GUN BORE, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c06_s07.mp4",
+  "dur": 5.38
+ },
+ {
+  "kind": "film",
+  "src": "nara_79616.mp4",
+  "ss": 60.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · REAL POWDER BAGS RAMMED, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c06_s09.mp4",
+  "dur": 4.98
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6404897.jpg",
+  "label": "16-INCH POWDER CANISTERS FOR IOWA, 1984 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c06_s10.mp4",
+  "dur": 4.29
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 12.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · 16-INCH TURRETS FIRE, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c06_s12.mp4",
+  "dur": 3.74
+ },
+ {
+  "kind": "film",
+  "src": "nara_79616.mp4",
+  "ss": 132.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH SHELL DECK, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c06_s15.mp4",
+  "dur": 2.74
+ },
+ {
+  "kind": "film",
+  "src": "nara_79616.mp4",
+  "ss": 8.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH RAMMER AND BREECH, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c06_s19.mp4",
+  "dur": 2.11
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464469.jpg",
+  "label": "IOWA FIRES TURRET TWO'S CENTRE GUN, DEC 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c06_s22.mp4",
+  "dur": 2.64
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6417158.jpg",
+  "label": "IOWA FIRES ALL THREE TURRETS, MARCH 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c06_s24.mp4",
+  "dur": 4.72
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 60.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AN IOWA-CLASS BATTLESHIP AT SPEED, 1954",
+  "grade": "ship",
+  "file": "c07_s01.mp4",
+  "dur": 4.16
+ },
+ {
+  "kind": "film",
+  "src": "nara_79613.mp4",
+  "ss": 177.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · 16-INCH BARRELS AGAINST THE SKY, USS MISSOURI, 1950",
+  "grade": "ship",
+  "file": "c07_s02.mp4",
+  "dur": 3.54
+ },
+ {
+  "kind": "film",
+  "src": "nara_77708.mp4",
+  "ss": 380.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · 16-INCH TURRETS TRAINED, 1944",
+  "grade": "ship",
+  "file": "c07_s05.mp4",
+  "dur": 6.0
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6456574.jpg",
+  "label": "TUGS MOVE IOWA TOWARD NORFOLK FOR DECOMMISSIONING, APRIL 1990 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s06.mp4",
+  "dur": 4.91
+ },
+ {
+  "kind": "photo",
+  "src": "cm_DN_SC_92_03081_25206343183.jpg",
+  "label": "ADM. FRANK KELSO AT THE PENTAGON, OCTOBER 1991 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c07_s11.mp4",
+  "dur": 6.11
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 140.0,
+  "label": "WHITE HOUSE VIDEO · OFFICERS SALUTE AT THE MEMORIAL SERVICE, 24 APR 1989",
+  "grade": "ship",
+  "file": "c07_s13.mp4",
+  "dur": 2.63
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444375.jpg",
+  "label": "IOWA AT ANCHOR AT SUNSET, NORFOLK, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s14.mp4",
+  "dur": 5.29
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6442464.jpg",
+  "label": "THE PRESIDENT AND MRS BUSH IN A MOMENT OF SILENCE, NORFOLK, 24 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c07_s16.mp4",
+  "dur": 2.97
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 740.0,
+  "label": "WHITE HOUSE VIDEO · FAMILIES AT THE MEMORIAL SERVICE, 24 APR 1989",
+  "grade": "ship",
+  "file": "c07_s17.mp4",
+  "dur": 4.37
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 1090.0,
+  "label": "WHITE HOUSE VIDEO · FAMILIES AT THE MEMORIAL SERVICE, 24 APR 1989",
+  "grade": "ship",
+  "file": "c07_s18.mp4",
+  "dur": 4.61
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444443.jpg",
+  "label": "TURRET TWO LOOMS OVER THE PIER, NORFOLK, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c07_s20.mp4",
+  "dur": 4.88
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Iowa_16_inch_turrets.jpg",
+  "label": "IOWA'S 16-INCH TURRETS TODAY, SAN PEDRO (COMMONS, CC BY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "none",
+  "file": "c07_s21.mp4",
+  "dur": 2.33
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 579.22,
+  "label": "WHITE HOUSE VIDEO · PRESIDENT BUSH, NORFOLK, 24 APR 1989",
+  "grade": "ship",
+  "file": "c07_s22.mp4",
+  "dur": 5.77
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_25338.mpeg",
+  "ss": 1058.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A BATTLESHIP TOWED INTO RESERVE STORAGE (USS NEW JERSEY), 1960s",
+  "grade": "ship",
+  "file": "c08_s01.mp4",
+  "dur": 2.27
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Iowa_and_USS_Wisconsin_mothballed.jpg",
+  "label": "IOWA (AND WISCONSIN) IN RESERVE STORAGE, PHILADELPHIA (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s02.mp4",
+  "dur": 4.82
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 222.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · IOWA-CLASS BATTLESHIPS, 1954",
+  "grade": "ship",
+  "file": "c08_s03.mp4",
+  "dur": 6.04
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 245.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE FOUR IOWA-CLASS BATTLESHIPS IN COLUMN, 1954",
+  "grade": "ship",
+  "file": "c08_s04.mp4",
+  "dur": 2.22
+ },
+ {
+  "kind": "film",
+  "src": "ia_gov_dod_dimoc_25338.mpeg",
+  "ss": 1586.0,
+  "label": "U.S. NAVY FILM · USS NEW JERSEY (BB-62), 1968",
+  "grade": "ship",
+  "file": "c08_s06.mp4",
+  "dur": 3.45
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444431.jpg",
+  "label": "A HELICOPTER OVER THE DAMAGED TURRET TWO, 23 APR 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c08_s08.mp4",
+  "dur": 3.53
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444450.jpg",
+  "label": "RELATIVES BENEATH TURRET TWO'S GUNS, NORFOLK, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c08_s09.mp4",
+  "dur": 3.07
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6392218.jpg",
+  "label": "USS IOWA UNDERWAY, FEBRUARY 1985 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s11.mp4",
+  "dur": 3.53
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 12.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AN IOWA-CLASS BATTLESHIP, 1954",
+  "grade": "ship",
+  "file": "c08_s13.mp4",
+  "dur": 5.13
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_ima_7682569.jpg",
+  "label": "A SPARE 16-INCH GUN TUBE AT NORFOLK NAVAL SHIPYARD, 2023 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s14.mp4",
+  "dur": 4.07
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6464455.jpg",
+  "label": "16-INCH PROJECTILES IN AN IOWA HANDLING ROOM, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s15.mp4",
+  "dur": 4.67
+ },
+ {
+  "kind": "photo",
+  "src": "nara_178141272.jpg",
+  "label": "INSTALLING THE GUNS ON USS IOWA, 1942 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s17.mp4",
+  "dur": 2.64
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444447.jpg",
+  "label": "TURRET TWO OVER THE PIER, NORFOLK, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c08_s18.mp4",
+  "dur": 3.99
+ },
+ {
+  "kind": "film",
+  "src": "nara_77708.mp4",
+  "ss": 362.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE FACE OF A 16-INCH TURRET, 1944",
+  "grade": "ship",
+  "file": "c08_s19.mp4",
+  "dur": 3.2
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Flickr_Official_U_S_Navy_Imagery_The_former_USS.jpg",
+  "label": "THE FORMER USS IOWA OFF SEAL BEACH, CALIFORNIA, 1 JUN 2012 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.55
+  ],
+  "grade": "none",
+  "file": "c08_s25.mp4",
+  "dur": 2.71
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Battleship_USS_Iowa_at_the_Port_of_Los_Angeles.jpg",
+  "label": "THE MUSEUM SHIP IOWA AT THE PORT OF LOS ANGELES (COMMONS, CC BY-SA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "none",
+  "file": "c08_s26.mp4",
+  "dur": 4.23
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 51.0,
+  "label": "U.S. ARMY VIDEO · USS IOWA'S BELL, SAN PEDRO, 2014",
+  "grade": "none",
+  "file": "c08_s28.mp4",
+  "dur": 2.21
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6406808.jpg",
+  "label": "USS IOWA AT ANCHOR AT SUNSET, 1986 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s29.mp4",
+  "dur": 4.25
+ },
+ {
+  "kind": "film",
+  "src": "nara_81398.mp4",
+  "ss": 100.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · IOWA-CLASS BATTLESHIPS IN COLUMN, 1954",
+  "grade": "ship",
+  "file": "c08_s30.mp4",
+  "dur": 2.6
+ },
+ {
+  "kind": "film",
+  "src": "nara_79377.mp4",
+  "ss": 212.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AN IOWA-CLASS BATTLESHIP UNDERWAY, 1945",
+  "grade": "ship",
+  "file": "c08_s31.mp4",
+  "dur": 3.58
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 14.0,
+  "label": "U.S. ARMY VIDEO · THE FLAG ON IOWA'S STERN, LOS ANGELES HARBOR, 2014",
+  "grade": "none",
+  "file": "c08_s32.mp4",
+  "dur": 4.18
+ },
+ {
+  "kind": "film",
+  "src": "nara_79377.mp4",
+  "ss": 197.0,
+  "label": "U.S. NAVY FILM · OVER IOWA'S BOW AND FORWARD TURRETS, 1945",
+  "grade": "ship",
+  "file": "c08_s33.mp4",
+  "dur": 2.94
+ },
+ {
+  "kind": "photo",
+  "src": "cm_DN_SC_92_03081_25206343183.jpg",
+  "label": "ADM. FRANK KELSO, OCTOBER 1991 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c08_s37.mp4",
+  "dur": 2.82
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_ima_4320771.jpg",
+  "label": "A FORMER IOWA CREWMAN SPEAKS AT THE TURRET TWO REMEMBRANCE, LOS ANGELES, 19 APR 2018 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "none",
+  "file": "c08_s38.mp4",
+  "dur": 5.36
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342947.mp4",
+  "ss": 53.0,
+  "label": "U.S. ARMY VIDEO · DOWN IOWA'S DECK TO THE FORWARD TURRETS, 2014",
+  "grade": "none",
+  "file": "c08_s39.mp4",
+  "dur": 5.2
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 56.0,
+  "label": "U.S. ARMY VIDEO · IOWA'S FORWARD TURRETS FROM THE BRIDGE, 2014",
+  "grade": "none",
+  "file": "c08_s40.mp4",
+  "dur": 4.18
+ },
+ {
+  "kind": "photo",
+  "src": "cm_200515_N_LW757_1064_49909913281.jpg",
+  "label": "USS IOWA AT THE PORT OF LOS ANGELES, MAY 2020 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "none",
+  "file": "c08_s42.mp4",
+  "dur": 4.27
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_756935.mp4",
+  "ss": 302.0,
+  "label": "U.S. NAVY VIDEO · THE TURRET TWO MEMORIAL PLAQUE, NAVAL STATION NORFOLK, 2020",
+  "grade": "none",
+  "file": "c08_s43.mp4",
+  "dur": 3.47
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_756935.mp4",
+  "ss": 3.0,
+  "label": "U.S. NAVY VIDEO · THE TURRET TWO MARKER, NAVAL STATION NORFOLK, 2020",
+  "grade": "none",
+  "file": "c08_s44.mp4",
+  "dur": 4.73
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6444449.jpg",
+  "label": "IOWA AT SUNSET, NORFOLK, FOUR DAYS AFTER THE EXPLOSION, APRIL 1989 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s45.mp4",
+  "dur": 5.82
+ },
+ {
+  "kind": "film",
+  "src": "nara_636171244.mp4",
+  "ss": 1088.0,
+  "label": "WHITE HOUSE VIDEO · THE PRESIDENT WITH THE FAMILIES, 24 APR 1989",
+  "grade": "ship",
+  "file": "c08_s46.mp4",
+  "dur": 2.97
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 165.0,
+  "label": "U.S. ARMY VIDEO · IOWA'S 16-INCH BARRELS AGAINST THE SUN, 2014",
+  "grade": "none",
+  "file": "c08_s47.mp4",
+  "dur": 2.45
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 150.0,
+  "label": "U.S. ARMY VIDEO · OVER IOWA'S FORWARD TURRETS, SAN PEDRO, 2014",
+  "grade": "none",
+  "file": "c08_s50.mp4",
+  "dur": 3.89
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342947.mp4",
+  "ss": 21.0,
+  "label": "U.S. ARMY VIDEO · USS IOWA, SAN PEDRO, 2014",
+  "grade": "none",
+  "file": "c08_s51.mp4",
+  "dur": 5.02
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342950.mp4",
+  "ss": 141.0,
+  "label": "U.S. ARMY VIDEO · USS IOWA'S SUPERSTRUCTURE, SAN PEDRO, 2014",
+  "grade": "none",
+  "file": "c08_s52.mp4",
+  "dur": 5.02
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_342947.mp4",
+  "ss": 236.0,
+  "label": "U.S. ARMY VIDEO · IOWA'S BARRELS AT DUSK, 2014",
+  "grade": "none",
+  "file": "c08_s53.mp4",
+  "dur": 5.02
+ }
+]

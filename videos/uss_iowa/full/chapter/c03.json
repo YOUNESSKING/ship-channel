@@ -1,0 +1,651 @@
+{
+ "key": "c03",
+ "title": "USS Iowa · The Morning",
+ "words": "../build/words.json",
+ "audio_offset": 193.225,
+ "clips_dir": "../segments",
+ "duration": 125.606,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t4.19",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NORTHEAST OF PUERTO RICO<small>19 APRIL 1989</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS IOWA, ~260 NM NE OF PUERTO RICO",
+      "cls": ""
+     },
+     {
+      "text": "PUERTO RICO",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "puerto_rico",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -66.8,
+       "lat": 15.6,
+       "alt": 1300,
+       "look": [
+        -65.0,
+        19.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.5,
+       "lon": -64.9,
+       "lat": 17.4,
+       "alt": 900,
+       "look": [
+        -63.4,
+        20.9
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -62.84,
+       "lat": 21.54,
+       "at": "@northeast"
+      },
+      {
+       "lon": -66.45,
+       "lat": 18.22,
+       "at": 0.3
+      }
+     ],
+     "dashed": [
+      [
+       [
+        -66.45,
+        18.22
+       ],
+       [
+        -62.84,
+        21.54
+       ]
+      ]
+     ],
+     "rings": [
+      {
+       "lon": -62.84,
+       "lat": 21.54,
+       "color": 14243627,
+       "radius": 30,
+       "at": "@northeast"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t9.47",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t11.16",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.09",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t17.18",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t20.65",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t23.31",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t29.07",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t32.24",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t36.24",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t38.22",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t41.58",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t44.53",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t47.42",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REPACKED IN THE 1980s",
+      "at": "@repacked",
+      "size": 90
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NAVY INVESTIGATION, 1989"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t50.04",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "COVERED BARGES",
+      "at": "@barges",
+      "size": 100
+     },
+     {
+      "text": "SUMMER 1988",
+      "at": "@barges+0.4",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NAVY INVESTIGATION, 1989"
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t54.83",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t57.15",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t62.07",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t67.33",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t70.11",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s21.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“IMPROPERLY APPROVED",
+      "at": "@improperly",
+      "size": 84
+     },
+     {
+      "text": "GUNPOWDER EXPERIMENTATION”",
+      "at": "@experimentation",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "GAO/NSIAD-91-4, 1991"
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t75.70",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t81.07",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t85.45",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t87.28",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t91.34",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t95.63",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t100.49",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t102.86",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t106.78",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t112.21",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t115.53",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t117.40",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "DOVER AIR FORCE BASE, DELAWARE<small>20 APRIL 1989</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>DOVER",
+      "cls": ""
+     },
+     {
+      "text": "NORFOLK",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -75.9,
+       "lat": 37.9,
+       "alt": 520,
+       "look": [
+        -75.5,
+        39.1
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.0,
+       "lon": -75.7,
+       "lat": 38.2,
+       "alt": 430,
+       "look": [
+        -75.47,
+        39.13
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -75.466,
+       "lat": 39.13,
+       "at": "@Dover"
+      },
+      {
+       "lon": -76.3,
+       "lat": 36.95,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -75.466,
+       "lat": 39.13,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Dover"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s34",
+   "start": "t123.24",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

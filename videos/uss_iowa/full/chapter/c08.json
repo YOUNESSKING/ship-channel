@@ -1,0 +1,1124 @@
+{
+ "key": "c08",
+ "title": "USS Iowa · The Turret Nobody Fixed",
+ "words": "../build/words.json",
+ "audio_offset": 643.188,
+ "clips_dir": "../segments",
+ "duration": 201.113,
+ "fade_out": 0.6,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t1.92",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t6.39",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t12.08",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s04.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "CONGRESS STEPS IN",
+      "at": 0.1,
+      "size": 110
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t13.95",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t19.59",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t22.69",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t26.03",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t29.21",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“REPAIR COST ESTIMATES",
+      "at": "@repairing",
+      "size": 80
+     },
+     {
+      "text": "... WERE GREATER”",
+      "at": "@more",
+      "size": 92,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "GAO/NSIAD-99-62, 1999"
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t31.92",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t35.56",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t38.74",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t42.92",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t47.70",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s14.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SPARE BARRELS IN STORAGE",
+    "number": "26",
+    "number_at": "@twenty"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t51.42",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s15.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "16-INCH ROUNDS IN STORAGE",
+    "number": "≈ 15,000",
+    "number_at": "@fifteen"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t55.74",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t60.28",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t62.57",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“REPAIR OF THE",
+      "at": "@fixing",
+      "size": 84
+     },
+     {
+      "text": "DAMAGED TURRET”",
+      "at": "@damaged",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "GAO/NSIAD-99-62: POSSIBLE FUTURE WORK"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t66.21",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t69.06",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SAN FRANCISCO<small>FY1999 LAW: HOMEPORT</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>SAN FRANCISCO",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -120.6,
+       "lat": 35.6,
+       "alt": 760,
+       "look": [
+        -122.3,
+        37.7
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -121.2,
+       "lat": 36.4,
+       "alt": 600,
+       "look": [
+        -122.4,
+        37.78
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.42,
+       "lat": 37.77,
+       "at": "@Francisco"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t72.83",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SUISUN BAY RESERVE FLEET<small>2001-2011</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>SUISUN BAY",
+      "cls": ""
+     },
+     {
+      "text": "SAN FRANCISCO",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -121.1,
+       "lat": 36.2,
+       "alt": 620,
+       "look": [
+        -122.1,
+        37.9
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -121.6,
+       "lat": 36.9,
+       "alt": 430,
+       "look": [
+        -122.1,
+        37.95
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.06,
+       "lat": 38.07,
+       "at": "@Suisun"
+      },
+      {
+       "lon": -122.42,
+       "lat": 37.77,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -122.06,
+       "lat": 38.07,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Suisun"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t78.40",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t84.29",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t87.96",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE LAST TOW<small>MAY-JUNE 2012</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>SAN PEDRO",
+      "cls": ""
+     },
+     {
+      "text": "GOLDEN GATE",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.9,
+       "lat": 36.6,
+       "alt": 900,
+       "look": [
+        -121.0,
+        35.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": -120.2,
+       "lat": 33.0,
+       "alt": 760,
+       "look": [
+        -119.0,
+        34.6
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -118.277,
+       "lat": 33.738,
+       "at": "@Angeles"
+      },
+      {
+       "lon": -122.478,
+       "lat": 37.819,
+       "at": "@Golden"
+      }
+     ],
+     "dashed": [
+      [
+       [
+        -122.36,
+        37.92
+       ],
+       [
+        -122.478,
+        37.819
+       ],
+       [
+        -122.75,
+        37.7
+       ],
+       [
+        -122.3,
+        36.8
+       ],
+       [
+        -121.4,
+        35.6
+       ],
+       [
+        -120.5,
+        34.4
+       ],
+       [
+        -119.2,
+        33.9
+       ],
+       [
+        -118.277,
+        33.738
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t91.82",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t94.17",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t98.05",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t102.71",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t104.57",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s29.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A NEW BATTLESHIP CLASS",
+      "at": 0.3,
+      "size": 90
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "ANNOUNCED DECEMBER 2025 (U.S. NAVY)"
+   }
+  },
+  {
+   "id": "s30",
+   "start": "t108.47",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t110.72",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s31.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NONE BEFORE THE 2030s",
+      "at": 0.15,
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s32",
+   "start": "t113.95",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t117.78",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s33.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s34",
+   "start": "t120.37",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t125.64",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s35.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s36",
+   "start": "t130.30",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s36.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s37",
+   "start": "t135.33",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s37.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE CAUSE:",
+      "at": 0.1,
+      "size": 84
+     },
+     {
+      "text": "NEVER FOUND",
+      "at": "@found",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s38",
+   "start": "t137.80",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s38.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s39",
+   "start": "t142.81",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s39.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s40",
+   "start": "t147.66",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s40.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "VISITORS IN 2023 (MUSEUM)",
+    "number": "135,714",
+    "number_at": "@hundred"
+   }
+  },
+  {
+   "id": "s41",
+   "start": "t151.48",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s41.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s42",
+   "start": "t154.30",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s42.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s43",
+   "start": "t158.22",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s43.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s44",
+   "start": "t161.34",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s44.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s45",
+   "start": "t165.72",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s45.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "IF NOBODY CAN PROVE IT...",
+      "at": "@nobody",
+      "size": 90
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s46",
+   "start": "t171.19",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s46.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SHOULD ANYONE",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "HAVE BEEN BLAMED?",
+      "at": "@blamed",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s47",
+   "start": "t173.81",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s47.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s48",
+   "start": "t175.91",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "LOS ANGELES<small>TODAY</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS IOWA, SAN PEDRO",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -119.4,
+       "lat": 32.3,
+       "alt": 700,
+       "look": [
+        -118.3,
+        33.75
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -118.9,
+       "lat": 32.8,
+       "alt": 430,
+       "look": [
+        -118.28,
+        33.74
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -118.277,
+       "lat": 33.738,
+       "at": "@Angeles"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -118.277,
+       "lat": 33.738,
+       "color": 14243627,
+       "radius": 8,
+       "at": "@Angeles"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s49",
+   "start": "t180.53",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s49.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s50",
+   "start": "t183.55",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s50.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "CAUSE:",
+      "at": "@cause",
+      "size": 84
+     },
+     {
+      "text": "UNDETERMINED",
+      "at": "@still",
+      "size": 130,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s51",
+   "start": "t187.09",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s51.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s52",
+   "start": "t191.76",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s52.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s53",
+   "start": "t196.44",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s53.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

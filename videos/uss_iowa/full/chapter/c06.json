@@ -1,0 +1,533 @@
+{
+ "key": "c06",
+ "title": "USS Iowa · The Drop Test",
+ "words": "../build/words.json",
+ "audio_offset": 458.084,
+ "clips_dir": "../segments",
+ "duration": 93.534,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t5.33",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s02.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NOT A NAVY LAB",
+      "at": 0.1,
+      "size": 110
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t6.88",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SANDIA NATIONAL LABORATORIES<small>ALBUQUERQUE, NEW MEXICO</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>SANDIA, ALBUQUERQUE",
+      "cls": ""
+     },
+     {
+      "text": "NEW MEXICO",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "new_mexico",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -106.0,
+       "lat": 32.2,
+       "alt": 720,
+       "look": [
+        -106.5,
+        35.0
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -106.3,
+       "lat": 33.3,
+       "alt": 520,
+       "look": [
+        -106.54,
+        35.05
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -106.54,
+       "lat": 35.05,
+       "at": "@Sandia"
+      },
+      {
+       "lon": -106.0,
+       "lat": 33.4,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -106.54,
+       "lat": 35.05,
+       "color": 14243627,
+       "radius": 8,
+       "at": "@Sandia"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t10.16",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s04.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SANDIA NATIONAL LABORATORIES",
+      "at": 0.1,
+      "size": 76
+     },
+     {
+      "text": "ENGINEERS PARTS OF U.S. NUCLEAR WEAPONS",
+      "at": "@nuclear",
+      "size": 58,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t13.96",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t19.47",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t21.72",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t26.75",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t32.59",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t37.22",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t41.16",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t45.32",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t48.70",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t51.52",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t55.44",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t57.82",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t63.37",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "DAHLGREN, VIRGINIA<small>NAVAL PROVING GROUND, MAY 1990</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>DAHLGREN",
+      "cls": ""
+     },
+     {
+      "text": "POTOMAC RIVER",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -77.6,
+       "lat": 37.1,
+       "alt": 560,
+       "look": [
+        -77.0,
+        38.3
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -77.3,
+       "lat": 37.6,
+       "alt": 420,
+       "look": [
+        -77.03,
+        38.33
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -77.03,
+       "lat": 38.33,
+       "at": "@Dahlgren"
+      },
+      {
+       "lon": -76.9,
+       "lat": 38.0,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -77.03,
+       "lat": 38.33,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@Dahlgren"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t68.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t72.35",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t74.10",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t76.32",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t81.60",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s22.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "24 MAY 1990",
+      "at": 0.05,
+      "size": 110
+     },
+     {
+      "text": "THE BAGS IGNITE",
+      "at": "@test",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NAVY TEST, DAHLGREN"
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t83.89",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t89.16",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s24.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ALL 16-INCH FIRING",
+      "at": "@stopped",
+      "size": 90
+     },
+     {
+      "text": "STOPPED",
+      "at": "@stopped+0.4",
+      "size": 130,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NAVY, MAY 1990"
+   }
+  }
+ ]
+}

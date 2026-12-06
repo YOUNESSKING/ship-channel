@@ -1,0 +1,407 @@
+{
+ "key": "c05",
+ "title": "USS Iowa · The Blame",
+ "words": "../build/words.json",
+ "audio_offset": 381.601,
+ "clips_dir": "../segments",
+ "duration": 76.483,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.60",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t6.46",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.02",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t13.38",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t15.54",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t19.92",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s07.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "GM2 CLAYTON HARTWIG, 24",
+      "at": "@Hartwig",
+      "size": 88
+     },
+     {
+      "text": "GUN CAPTAIN, CENTRE GUN",
+      "at": "@captain",
+      "size": 64,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "KILLED IN TURRET TWO"
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t24.16",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t26.76",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t30.68",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t35.63",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t39.60",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t43.29",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t47.64",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t52.03",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t54.43",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t56.92",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t62.20",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHAT IF IT WAS",
+      "at": "@what",
+      "size": 96
+     },
+     {
+      "text": "AN ACCIDENT?",
+      "at": "@accident",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t64.37",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "WASHINGTON, D.C.<small>MARCH 1990</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>U.S. CONGRESS",
+      "cls": ""
+     },
+     {
+      "text": "NORFOLK",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -77.3,
+       "lat": 37.6,
+       "alt": 560,
+       "look": [
+        -77.0,
+        38.9
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -77.1,
+       "lat": 38.2,
+       "alt": 420,
+       "look": [
+        -77.01,
+        38.89
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -77.01,
+       "lat": 38.89,
+       "at": "@House"
+      },
+      {
+       "lon": -76.3,
+       "lat": 36.95,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -77.01,
+       "lat": 38.89,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@House"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t68.85",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A REPORT FROM CONGRESS",
+      "at": 0.1,
+      "size": 90
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t70.97",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t73.46",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

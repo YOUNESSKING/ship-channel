@@ -1,0 +1,451 @@
+{
+ "key": "c01",
+ "title": "USS Iowa · Hook",
+ "words": "../build/words.json",
+ "audio_offset": 0.0,
+ "clips_dir": "../segments",
+ "duration": 72.941,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "LOS ANGELES<small>TODAY</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS IOWA MUSEUM, SAN PEDRO",
+      "cls": ""
+     },
+     {
+      "text": "PACIFIC OCEAN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -119.6,
+       "lat": 31.9,
+       "alt": 760,
+       "look": [
+        -118.4,
+        33.8
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.5,
+       "lon": -118.9,
+       "lat": 32.7,
+       "alt": 420,
+       "look": [
+        -118.28,
+        33.74
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -118.277,
+       "lat": 33.738,
+       "at": "@Angeles"
+      },
+      {
+       "lon": -119.4,
+       "lat": 32.6,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -118.277,
+       "lat": 33.738,
+       "color": 14243627,
+       "radius": 8,
+       "at": "@Angeles"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t2.41",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t4.94",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t8.04",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t11.09",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t14.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t18.12",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t21.99",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t27.82",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s09.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THE SHELL IN THE GUN",
+    "number": "2,700 LB",
+    "number_at": "@hundred"
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t31.29",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t34.96",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t39.30",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t41.97",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t47.94",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t53.58",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t55.41",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHY WAS IT",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "NEVER FIXED?",
+      "at": "@nobody",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t59.38",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t63.31",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t64.57",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t67.59",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "DAHLGREN, VIRGINIA<small>NAVAL PROVING GROUND</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>DAHLGREN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -77.6,
+       "lat": 37.3,
+       "alt": 560,
+       "look": [
+        -77.0,
+        38.3
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.0,
+       "lon": -77.4,
+       "lat": 37.6,
+       "alt": 460,
+       "look": [
+        -77.03,
+        38.33
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -77.03,
+       "lat": 38.33,
+       "at": "@Virginia"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -77.03,
+       "lat": 38.33,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@Virginia"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t69.59",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "key": "c04",
+ "title": "USS Iowa · The Promise",
+ "words": "../build/words.json",
+ "audio_offset": 318.831,
+ "clips_dir": "../segments",
+ "duration": 62.77,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.59",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NAVAL STATION NORFOLK<small>24 APRIL 1989</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>NORFOLK",
+      "cls": ""
+     },
+     {
+      "text": "CHESAPEAKE BAY",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.0,
+       "lat": 35.6,
+       "alt": 520,
+       "look": [
+        -76.3,
+        36.9
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -76.2,
+       "lat": 36.1,
+       "alt": 400,
+       "look": [
+        -76.3,
+        36.95
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.3,
+       "lat": 36.95,
+       "at": "@Norfolk"
+      },
+      {
+       "lon": -76.1,
+       "lat": 37.6,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -76.3,
+       "lat": 36.95,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@Norfolk"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t7.75",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t12.87",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.64",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t19.08",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“WE WILL FIND OUT WHY”",
+      "at": 0.1,
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE PRESIDENT'S PROMISE, 24 APRIL 1989"
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t21.53",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t24.90",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t29.20",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t33.05",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t36.93",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t40.26",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t45.41",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t48.75",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t51.89",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "≈ 2 FT",
+      "at": 0.1,
+      "size": 180,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "HOW FAR THE RAMMER WENT TOO FAR"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t54.37",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t59.62",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}
