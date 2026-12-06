@@ -13,7 +13,7 @@ window.render = (t) => {
     g.strokeStyle = last ? C.red : th.line; g.lineWidth = last ? 5 : 2.5; if (th.glow) { g.shadowColor = g.strokeStyle; g.shadowBlur = last ? 22 : 8; }
     if (last) { g.fillStyle = 'rgba(217,87,43,0.22)'; g.fillRect(x, y, BW, BH); } g.strokeRect(x, y, BW, BH); g.shadowBlur = 0;
     T(g, String(i + 1), x + BW / 2, y + 92, '700 64px IB', last ? C.red : th.text, 'center', TX);
-    if (!last) { g.strokeStyle = th.soft; g.lineWidth = 3; g.beginPath(); g.moveTo(x + 18, y + BH - 18); g.lineTo(x + BW - 18, y + 18); g.stroke(); }
+    if (!last) { g.strokeStyle = th.soft; g.lineWidth = 3; g.beginPath(); g.moveTo(x + BW - 44, y + BH - 22); g.lineTo(x + BW - 18, y + BH - 48); g.stroke(); }
     g.restore(); }
   const la = eo(seg(t, P.last_at + 0.25, P.last_at + 0.6)); if (la > 0) { g.globalAlpha = la; T(g, P.last_text, W / 2, 800, '700 76px IB', C.red, 'center', TX); T(g, P.sub, W / 2, 856, '500 34px JM', th.sub, 'center', TX); g.globalAlpha = 1; }
   T(g, 'NO FIRE', X0, Y0 - 24, '500 30px JM', th.sub, 'left', TX);

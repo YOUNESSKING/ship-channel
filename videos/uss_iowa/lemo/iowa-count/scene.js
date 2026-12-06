@@ -16,7 +16,7 @@ window.render = (t) => {
   for (let i = 0; i < Math.min(P.n, k); i++) { const x = X0 + (i % COLS) * (MW + GX) - 300, y = Y0 + Math.floor(i / COLS) * (MH + GY); g.fillStyle = C.red; g.globalAlpha = 0.9; g.fillRect(x, y, MW, MH); }
   g.globalAlpha = 1;
   if (P.n2) { const k2 = Math.floor(Math.max(0, (t - P.n2_at) * P.rate)); const yb = Y0 + Math.ceil(P.n / COLS) * (MH + GY) + 110;
-    for (let i = 0; i < Math.min(P.n2, k2); i++) { const x = X0 - 300 + i * (MW + GX); g.strokeStyle = C.steel; g.lineWidth = 3; g.strokeRect(x, yb, MW, MH); }
+    for (let i = 0; i < Math.min(P.n2, k2); i++) { const x = X0 - 300 + i * (MW + GX); g.fillStyle = C.steel; g.globalAlpha = 0.85; g.fillRect(x, yb, MW, MH); g.globalAlpha = 1; }
     const a = eo(seg(t, P.n2_at + 0.3, P.n2_at + 0.6)); if (a > 0) { g.globalAlpha = a; T(g, P.n2_text, X0 - 300, yb + MH + 54, '500 34px JM', C.ice, 'left', TX); g.globalAlpha = 1; } }
   const a = eo(seg(t, P.big_at, P.big_at + 0.4)); if (a > 0) { g.globalAlpha = a; T(g, P.big, 450, 560, '700 260px IB', C.red, 'center', TX); T(g, P.sub, 450, 630, '700 40px IB', C.ice, 'center', TX); g.globalAlpha = 1; }
   if (P.title) T(g, P.title, 120, 130, '700 56px IB', C.ice, 'left', TX);

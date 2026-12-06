@@ -1,0 +1,164 @@
+[
+ {
+  "id": "m01",
+  "pick": "A",
+  "look": "tele",
+  "scene": "iowa-tele",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m02",
+  "pick": "A",
+  "look": "board",
+  "scene": "iowa-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m03",
+  "pick": "A",
+  "look": "paper",
+  "scene": "iowa-tally",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m04",
+  "pick": "B",
+  "look": "board",
+  "scene": "iowa-board",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m05",
+  "pick": "B",
+  "look": "tele",
+  "scene": "iowa-tele",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m06",
+  "pick": "A",
+  "look": "dawn",
+  "scene": "iowa-eras",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m07",
+  "pick": "B",
+  "look": "line",
+  "scene": "iowa-scale",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m08",
+  "pick": "B",
+  "look": "paper",
+  "scene": "iowa-section",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m09",
+  "pick": "A",
+  "look": "line",
+  "scene": "iowa-plan",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m10",
+  "pick": "A",
+  "look": "line",
+  "scene": "iowa-breech",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m11",
+  "pick": "B",
+  "look": "count",
+  "scene": "iowa-count",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m12",
+  "pick": "A",
+  "look": "paper",
+  "scene": "iowa-bars",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m13",
+  "pick": "A",
+  "look": "line",
+  "scene": "iowa-breech",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m14",
+  "pick": "A",
+  "look": "board",
+  "scene": "iowa-board",
+  "how": "critics split: tie rule (higher 'proves the words' score, then look A)",
+  "c1": "B",
+  "c2": "A"
+ },
+ {
+  "id": "m15",
+  "pick": "A",
+  "look": "paper",
+  "scene": "iowa-scale",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m16",
+  "pick": "B",
+  "look": "tele",
+  "scene": "iowa-tele",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "B",
+  "c2": "A"
+ },
+ {
+  "id": "m17",
+  "pick": "A",
+  "look": "paper",
+  "scene": "iowa-bars",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m18",
+  "pick": "A",
+  "look": "light",
+  "scene": "iowa-light",
+  "how": "critics split: tie rule (higher 'proves the words' score, then look A)",
+  "c1": "A",
+  "c2": "B"
+ }
+]

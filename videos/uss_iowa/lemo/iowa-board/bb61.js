@@ -109,7 +109,7 @@ export function turretSection(g, th, cx, deckY, s, { k = 1, lit = {}, labels = 1
   // lit levels first (fills)
   for (const lv of LEVELS) {
     const a = lit[lv.id] || 0; if (a <= 0) continue;
-    g.save(); g.shadowBlur = 0; g.fillStyle = C.red; g.globalAlpha = 0.22 * a;
+    g.save(); g.shadowBlur = 0; g.fillStyle = th.litFill || C.red; g.globalAlpha = (th.litFill ? 0.35 : 0.22) * a;
     if (lv.id === 'house') { const [x, y] = P([-26, 12]); g.fillRect(x, y, 56 * s, 12 * s); }
     else if (lv.id === 'mag') { let [x, y] = P([-R - 22, lv.y1]); g.fillRect(x, y, 22 * s, 12 * s); [x, y] = P([R, lv.y1]); g.fillRect(x, y, 22 * s, 12 * s); }
     else if (lv.id === 'annular') { let [x, y] = P([-R - 8, lv.y1]); g.fillRect(x, y, (2 * R + 16) * s, 10 * s); }
@@ -172,11 +172,11 @@ export function breech(g, th, x0, yc, s, { shellAt = 74, bags = 5, bagLen = 30, 
   // gun body outline
   g.save(); g.lineWidth = 1.6; g.globalAlpha *= 0.7; pline(g, [P(0, 28), P(260, 28), P(xEnd, 20)], k); pline(g, [P(0, -28), P(260, -28), P(xEnd, -20)], k); pline(g, [P(0, -28), P(0, -ch)], k); pline(g, [P(0, 28), P(0, ch)], k); g.restore();
   // breech plug (swings down when open)
-  g.save(); const [px, py] = P(0, -ch); g.translate(px, py); g.rotate(open * Math.PI / 2); g.lineWidth = 2.2; g.strokeRect(-18 * s, 0, 18 * s, 2 * ch * s); g.restore();
+  g.save(); g.lineWidth = 2.2; if (open > 0.5) { const [px, py] = P(-20, -30); g.strokeRect(px, py, 18 * s, 2 * ch * s); g.setLineDash([5, 6]); g.beginPath(); g.moveTo(...P(-2, -ch)); g.lineTo(px + 18 * s, py); g.stroke(); } else { const [px, py] = P(-18, ch); g.strokeRect(px, py, 18 * s, 2 * ch * s); } g.restore();
   // shell: base at shellAt, length 72 in, nose to the right
   const sb = shellAt, sl = 72;
   pline(g, [P(sb, -bore + 0.4), P(sb + sl * 0.62, -bore + 0.4), P(sb + sl, 0), P(sb + sl * 0.62, bore - 0.4), P(sb, bore - 0.4), P(sb, -bore + 0.4)], k);
-  T(g, 'SHELL', ...P(sb + sl * 0.4, bore + 8), '500 28px JM', th.text, 'center', TX);
+  { const [lx, ly] = P(sb + sl * 0.5, 0); g.save(); g.strokeStyle = th.soft; g.lineWidth = 1.5; g.beginPath(); g.moveTo(lx, ly - 4 * s); g.lineTo(lx, ly - 36 * s); g.stroke(); g.restore(); T(g, 'SHELL', lx, ly - 40 * s, '500 32px JM', th.text, 'center', TX); }
   // powder bags: 5 cylinders behind the shell; bagPush moves them (and the rammer) forward
   for (let i = 0; i < bags; i++) {
     const xb = sb - (i + 1) * (bagLen + bagGap) + bagPush; const r = 7.6;

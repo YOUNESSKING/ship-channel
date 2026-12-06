@@ -13,7 +13,7 @@ import { C, params, theme, sheet, T, turretSection, LEVELS, R, seg, eo, eio } fr
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 5, theme: 'line', seq: [{ id: 'mag', at: 0.8 }, { id: 'annular', at: 1.4 }, { id: 'house', at: 2.2 }], hoist_at: 1.6, hoist_dur: 1.6, counts: [],
   title: 'INSIDE A 16-INCH TURRET', kicker: 'ANIMATION · SCHEMATIC · LEVELS APPROX.', gun: 2, zoom: 1, zoom_at: 3, fx: 0.5, fy: 0.4 });
-window.DUR = P.dur; const th = theme(P.theme);
+window.DUR = P.dur; const th = theme(P.theme); if (P.lit_steel) th.litFill = '#7FA6BA';
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 const S = 12.5, CX = 1000, DY = 360; let TX = [];
 window.render = (t) => {

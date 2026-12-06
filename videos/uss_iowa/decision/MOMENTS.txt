@@ -16,3 +16,4 @@ m15 | c06 | the Navy's earlier tests used wooden pellets, not real powder bags |
 m16 | c06 / c07 | three investigations: Navy 1989, Sandia 1990, Kelso 1991 | A: case iowa-case | B: tele iowa-tele
 m17 | c08 | twice as long asleep as awake: 36 y 9 m inactive vs 18 y 11 m active | A: paper iowa-bars | B: dawn iowa-eras
 m18 | c08 | why it was never fixed: retiring / cost / no cause (answer recap) | A: light iowa-light | B: board iowa-board
+Decision sheet: https://claude.ai/artifact/29HpyMxd7ebzQZMLHgWELF
