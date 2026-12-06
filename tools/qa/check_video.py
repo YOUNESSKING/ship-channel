@@ -9,6 +9,16 @@ from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 MAX_SHOT, MIN_SHOT, SHORT_WARN, STILL_HOLD, REUSE_GAP, MAX_USES, CUT_FX_SHARE = 6.0, 1.0, 1.5, 4.0, 180.0, 3, 0.60
+# owner 2026-12-06: screen-time mix of the approved USS Enterprise master (film 30, animation 30, text-over 20, photo 14, map 7 %)
+MIX = {'animation': (0.22, 0.35), 'film': (0.20, None), 'photo': (None, 0.25), 'map': (0.05, 0.18), 'text': (None, 0.25)}
+ANIM_TPL = ('anim', 'hull_break', 'depth_bars', 'map_tracks', 'timeline_bar', 'scale_ruler', 'horizon_ships', 'charge', 'abyss')
+def kind_of(s, f, j):
+    tpl = s['template']
+    if f.startswith('l_') or tpl.startswith(ANIM_TPL): return 'animation'
+    if f.startswith('p_') or tpl == 'three_scene' or 'map' in tpl: return 'map'
+    if tpl in ('kinetic', 'text_card', 'title_card', 'lower_third', 'doc_quote'): return 'text'
+    return (j or {}).get('kind') or 'other'
+
 FAILS, WARNS = [], []
 fail = lambda m: FAILS.append(m); warn = lambda m: WARNS.append(m)
 
@@ -22,8 +32,9 @@ def main():
     vd = os.path.abspath(sys.argv[1]); listen = "--listen" in sys.argv
     chs = [json.load(open(p)) for p in sorted(glob.glob(os.path.join(vd, "chapter", "c*.json"))) if re.search(r"/c\d+\.json$", p)]
     segs = {j["file"]: j for j in json.load(open(os.path.join(vd, "build", "segs.json")))} if os.path.exists(os.path.join(vd, "build", "segs.json")) else {}
-    last_use = {}
+    last_use = {}; mix = {}; tot = 0.0; looks = set()
     for ch in chs:
+        ch_anim = ch_n = 0
         off = float(ch.get("audio_offset", 0.0))
         for s, a, b in shots_of(ch):
             sid, d = f"{ch.get('key', '?')}:{s['id']}", b - a
@@ -33,6 +44,8 @@ def main():
             elif d < SHORT_WARN: warn(f"{sid} {d:.2f} s: quick cut, fine for action film, too short for text")
             if s["template"] == "three_scene": fail(f"{sid} live WebGL three_scene: pre-render it (lemo/prerender/render_all.sh)")
             j = segs.get(f)
+            k = kind_of(s, f, j); mix[k] = mix.get(k, 0) + d; tot += d; ch_n += 1; ch_anim += k == "animation"
+            if f.startswith("l_"): looks.add(re.sub(r"[_\d]+$", "", f[2:-4]))
             if j and j.get("kind") == "photo" and (j.get("move") in (None, "still")) and d > STILL_HOLD and "copeland" not in f and "doc" not in f:
                 warn(f"{sid} still photo held {d:.1f} s ({f})")
             if j and j.get("kind") in ("film", "photo") and not j.get("label"):
@@ -41,6 +54,12 @@ def main():
                 t = off + a
                 if f in last_use and t - last_use[f] < REUSE_GAP: fail(f"{sid} {f} reused {t - last_use[f]:.0f} s after its last use (< {REUSE_GAP:.0f} s)")
                 last_use[f] = t
+        if ch_n >= 8 and ch_anim / ch_n < 0.18: fail(f"{ch.get('key', '?')}: {ch_anim}/{ch_n} shots animated (rule: about 1 in 4 in every chapter)")
+    for k, (lo, hi) in MIX.items():
+        sh = mix.get(k, 0) / max(tot, 1e-9)
+        if (lo is not None and sh < lo) or (hi is not None and sh > hi): fail(f"screen mix: {k} {sh:.0%} (target {lo or 0:.0%}-{hi or 1:.0%}, approved Enterprise mix)")
+    print("screen mix: " + ", ".join(f"{k} {v / max(tot, 1e-9):.0%}" for k, v in sorted(mix.items(), key=lambda x: -x[1])))
+    if tot > 300 and len(looks) < 4: fail(f"only {len(looks)} different animation scenes (rule: at least 4 looks per video)")
     # Lemo scene pages: Oswald (+ document serif) only, no gold / yellow
     used = set()   # only the scene pages this video's build scripts name ("lemo/<page>")
     for py in glob.glob(os.path.join(vd, "build", "*.py")): used |= set(re.findall(r"lemo/([\w-]+)", open(py).read()))

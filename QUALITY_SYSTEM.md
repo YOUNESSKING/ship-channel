@@ -48,6 +48,10 @@ Every scene renders frame-exactly with the Lemo renderer (`node core/render/vide
    comparison, a time span, a process, a route, the inside of the ship, or a dispute. Film/photo wins only when it shows
    the exact ship or event being spoken about. At the shot-list gate, list every animation and every "could be animated"
    moment in one table for the owner.
+6a. **Screen-time mix (owner 2026-12-06, from the approved USS Enterprise master: film 30 %, animation 30 %, text over
+   film/photo 20 %, photo 14 %, map 7 %):** targets per video: animation 22-35 %, film >= 20 %, photos <= 25 %,
+   maps 5-18 %, text cards <= 25 %; AND in every chapter at least ~1 shot in 4 is an animation (the Enterprise packed its
+   animation into a few chapters; c04 had 0 of 29). `tools/qa/check_video.py` prints the mix and fails outside these.
 7. **Variety:** no single look for every animation. One video uses at least 4 different looks from the table in point 2
    (e.g. cutaway, paper chart, investigation board, map, dawn silhouettes, telestrator over a real photo). No two
    neighbouring animations share a look unless they are steps of one scene.
