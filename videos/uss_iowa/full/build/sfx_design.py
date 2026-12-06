@@ -46,7 +46,7 @@ CUES = [
  ("the Iowa was some two hundred", "Iowa", "whoosh", "map: northeast of Puerto Rico", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
  ("in a fleet exercise", "fleet", "boom", "turret fires (film)", G("c03_s03.mp4", "ov:gun_mid", "16-inch turret fires on film", at=0.07)),
  ("do not use these powder bags", "use", "tick", "typewriter: the warning", E("ov:typewriter")),
- ("to make the old guns shoot farther", "farther", "boom", "broadside (film)", G("c03_s20.mp4", "ov:gun_distant", "broadside on film", pan=0.2)),
+ ("to make the old guns shoot farther", "farther", "boom", "broadside (film)", G("c03_s20.mp4", "ov:gun_small", "broadside on film", pan=0.2)),
  ("The government's auditors later called it", "improperly", "tick", "page turn: GAO", E("ov:page_turn")),
  # c04
  ("about fourteen feet a second", "fourteen", "pop", "14 FT/S", {}),
