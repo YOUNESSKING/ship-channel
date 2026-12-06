@@ -4,9 +4,9 @@ The powder in that gun was made during the Second World War. The cans it came in
 
 So why does the Iowa still carry a turret nobody fixed? Most people think the Navy found out what happened that morning. It didn't. The answer is in five bags of old powder, a drop test in Virginia, and a law passed in 1999.
 
-To understand that turret, you have to understand why the Iowa was at sea at all in 1989. She was a ship from another age. She was commissioned in February 1943. Later that year she carried President Roosevelt across the Atlantic, and an American destroyer fired a torpedo at her by mistake. It missed. She fought in the Pacific, and she was in Tokyo Bay when the war ended. Then Korea. Then she was laid up in reserve, for decades.
+To understand that turret, you have to understand why the Iowa was at sea at all in 1989. She was a ship from another age. She was commissioned in February 1943. Later that year she carried President Roosevelt across the Atlantic, and an American destroyer fired a torpedo at her by mistake. The torpedo missed. She fought in the Pacific, and she was in Tokyo Bay when the war ended. Then Korea. Then she was laid up in reserve, for decades.
 
-In 1984, she came back. The Navy brought all four Iowa-class battleships out of reserve, and spent about one point seven billion dollars to do it. They got cruise missiles, radar, new electronics. But the heart of the ship was the same. Nine guns, in three turrets, each barrel sixty-six feet long. Guns designed in the late nineteen-thirties.
+In 1984, she came back. The Navy brought all four Iowa-class battleships out of reserve, and spent about one point seven billion dollars to do it. They got cruise missiles, radar, new electronics. The Vice President, George Bush, was at the ceremony when the Iowa came back. But the heart of the ship was the same. Nine guns, in three turrets, each barrel sixty-six feet long. Guns designed in the late nineteen-thirties.
 
 And that was a problem nobody saw at the time. The men who had run these guns in wartime were long gone. Years later, the government's auditors found there was no approved training plan for the battleship guns. Many of the training records they asked for had been destroyed, never existed, or were missing.
 
@@ -18,7 +18,7 @@ On the morning of the nineteenth of April, 1989, the Iowa was some two hundred a
 
 Turret One fired first. Its left gun misfired. It did not go off. The captain moved on to Turret Two.
 
-In Turret Two, the left and right guns reported ready. The centre gun did not. Over the phones, the crew heard there was a problem. In that gun was a practice shell of twenty-seven hundred pounds, with five bags of powder behind it, not six. The powder dated from the Second World War. It had been repacked in the nineteen-eighties, and it had spent the summer of 1988 on covered barges. And the cans carried that warning: do not use these powder bags with a twenty-seven hundred pound projectile.
+In Turret Two, the left and right guns reported ready. The centre gun did not. Over the phones, the crew heard there was a problem. In that gun was a practice shell of twenty-seven hundred pounds. It carried no explosive. The only explosive thing in that gun was the powder: five bags of it behind the shell, not six. The powder dated from the Second World War. It had been repacked in the nineteen-eighties, and it had spent the summer of 1988 on covered barges. And the cans carried that warning: do not use these powder bags with a twenty-seven hundred pound projectile.
 
 Why load it that way? Because some of the Iowa's gunnery officers were running experiments, to make the old guns shoot farther. The government's auditors later called it improperly approved gunpowder experimentation. And the man at the rammer that morning had never run it in a live firing before.
 
@@ -30,13 +30,13 @@ About a dozen men survived. They were at the very bottom, in the magazine area. 
 
 The next day, a giant Air Force transport plane opened its nose at Dover, in Delaware, and the forty-seven came home.
 
-Five days later, the President of the United States stood in a hangar in Norfolk, in front of the crew and the families. And he made them a promise.
+Five days later, the President of the United States stood in a hangar in Norfolk, in front of the crew and the families. Five years earlier, as Vice President, he had watched this ship come back to life. Now he made them a promise.
 
 I promise you today, we will find out why.
 
 Keep that promise in mind.
 
-Here is how that gun is loaded, step by step. The shell goes in first, rammed hard and fast up into the barrel, about fourteen feet a second. Then the powder bags. They are supposed to go in slowly, one or two feet a second. The rammer that pushes them is a long steel chain. And nothing on the rammer physically stopped it from pushing the bags at shell speed.
+Here is how that gun is loaded, step by step. The shell goes in first, rammed hard and fast up into the barrel, about fourteen feet a second. Next come the powder bags. They are supposed to go in slowly, one or two feet a second. The rammer that pushes them is a long steel chain. And nothing on the rammer physically stopped it from pushing the bags at shell speed.
 
 When investigators measured the rammer of the centre gun, it had gone in about two feet farther than it should. Keep that number in mind too.
 
@@ -50,7 +50,7 @@ Think about that. Forty-seven families buried their sons. And one of those famil
 
 His family refused to accept it. So did many of the surviving crew. And in Congress, senators started asking the question the Navy had not answered: what if it was an accident?
 
-By March 1990, a committee of the House of Representatives had published its own report on how the Navy handled the case. Its title called it an investigative failure.
+By March 1990, a committee of the House of Representatives had published its own report on how the Navy handled the case. Its title: an investigative failure.
 
 Congress had its auditors look again, and the auditors brought in a laboratory. Not a Navy lab. Sandia National Laboratories, in New Mexico, a lab that engineers parts of America's nuclear weapons. A small team of its scientists went through the evidence, and through the turret itself.
 
@@ -68,7 +68,7 @@ It looked like the answer had been found. It hadn't. Sandia never said it had pr
 
 And while the Navy was still testing, it was already letting the battleships go. The Cold War was ending. On the twenty-sixth of October 1990, the Iowa was decommissioned in Norfolk. The Navy's own ship history says it plainly: Turret Two remained unrepaired.
 
-A year later, on the seventeenth of October 1991, the Navy's top admiral, Frank Kelso, gave the final word. And he said this: neither an intentional act nor an accidental cause can be proven or dismissed.
+A year later, on the seventeenth of October 1991, the Navy's top admiral, Frank Kelso, gave the final word. And he said this: neither an intentional act nor an accidental cause can be proven or dismissed. Despite all efforts, he said, no certain answer regarding the cause of this terrible tragedy can be found.
 
 There was no clear and convincing proof that Clayton Hartwig did it. So the Navy withdrew the accusation. Kelso extended his sincere regrets to the Hartwig family, and said he was apologizing for the burden it had caused them to bear.
 
@@ -80,9 +80,9 @@ It could have ended there. A broken ship, retired, and forgotten. It didn't.
 
 In 1995, all four Iowa-class battleships were struck from the Navy's list. Then Congress stepped in. A law said the Navy had to keep two battleships ready to come back, for gunfire support. The Navy chose the New Jersey over the Iowa. Its reason, in a government report: the Iowa had one of its sixteen inch gun turrets rendered inoperable, and repairing it would cost more.
 
-Then, in the defence law for 1999, Congress wrote the Iowa's name into the law itself. In January 1999, she went back on the list. A battleship held ready for war, with one of her three turrets still out of action. The Navy kept twenty-six spare sixteen inch barrels in storage. The report even listed fixing the damaged turret as work that might be needed one day. Congress also said she should be based in San Francisco. So in 2001 she was towed west, to the reserve fleet in Suisun Bay.
+Then, in the defence law for 1999, Congress wrote the Iowa's name into the law itself. In January 1999, she went back on the list. A battleship held ready for war, with one of her three turrets still out of action. The Navy kept twenty-six spare sixteen inch barrels in storage, and about fifteen thousand rounds of sixteen inch ammunition. The same law asked the Navy about keeping the giant hammerhead crane needed to lift a battleship's turret. A government report even listed fixing the damaged turret as work that might be needed one day. Congress also said she should be based in San Francisco. So in 2001 she was towed west, to the reserve fleet in Suisun Bay.
 
-The repair never came. In 2006, Congress let the Navy strike her for good. By then, she had spent twice as long in reserve as at sea. In 2012, tugs towed her under the Golden Gate Bridge and south to Los Angeles. In July 2012, she opened as a museum. And even now, the law that let her go says that in a national emergency, the museum must hand her back.
+The repair never came. In 2006, Congress let the Navy strike her for good. By then, she had spent twice as long in reserve as at sea. In 2012, tugs towed her under the Golden Gate Bridge and south to Los Angeles. In July 2012, she opened as a museum. And even now, the law that let her go says that in a national emergency, the museum must hand her back. In December 2025, Washington announced it would build a new class of battleship. None will be ready before the 2030s. The only battleships America has are museums.
 
 So why was Turret Two never fixed? Because by the time the investigation ended, the Navy was already retiring her. Because when she was needed again, the repair cost more than using another ship. And because, underneath even that, nobody could ever say for certain what broke. The cause was never found.
 

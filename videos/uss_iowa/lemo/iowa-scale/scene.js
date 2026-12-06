@@ -25,7 +25,7 @@ window.render = (t) => {
   const gap = Math.max(2.4 * P.ftpx, 230); let x = 240; const tot = (P.items || []).reduce((s, it) => s + SH[it.kind].w * P.ftpx + gap, -gap); x = (W - tot) / 2;
   for (const it of P.items || []) { const sh = SH[it.kind], a = eo(seg(t, it.at, it.at + 0.45)); const w = sh.w * P.ftpx;
     if (a > 0) { g.save(); g.globalAlpha = a; g.translate(0, (1 - a) * 30); g.strokeStyle = it.red ? C.red : th.line; g.lineWidth = 3.2; g.lineJoin = 'round'; g.lineCap = 'round';
-      if (th.glow) { g.shadowColor = g.strokeStyle; g.shadowBlur = 12; } g.fillStyle = it.red ? 'rgba(217,87,43,0.16)' : th.fillDim; sh.draw(x); g.fill(); g.stroke(); g.restore();
+      if (th.glow) { g.shadowColor = g.strokeStyle; g.shadowBlur = 12; } g.fillStyle = it.red ? 'rgba(217,87,43,0.16)' : th.fillDim; sh.draw(x); g.fill(); g.stroke(); if (it.trim) { g.fillStyle = C.red; g.globalAlpha = 0.9 * a; g.fillRect(x + w - 0.32 * P.ftpx, GY - 1.35 * P.ftpx, 0.22 * P.ftpx, 1.35 * P.ftpx); } if (it.wood) { g.fillStyle = th.soft; for (let q = 0; q < 26; q++) { const qx = x + 0.4 * P.ftpx + (q * 37 % 100) / 100 * 1.6 * P.ftpx, qy = GY - 0.25 * P.ftpx - (q * 53 % 100) / 100 * 0.85 * P.ftpx; g.beginPath(); g.arc(qx, qy, 4, 0, 7); g.fill(); } } g.restore();
       g.globalAlpha = a; T(g, it.label, x + w / 2, GY + 130, '700 40px IB', it.red ? C.red : th.text, 'center', TX); if (it.sub) T(g, it.sub, x + w / 2, GY + 175, '500 32px JM', th.sub, 'center', TX); g.globalAlpha = 1; }
     x += w + gap; }
   T(g, P.title, 120, 130, '700 56px IB', th.text, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', th.sub, 'left', TX);

@@ -10,7 +10,7 @@ html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 // one man), then optional grey marks (survivors). Params: dur, bg, n, at, rate (marks per s), big, big_at, sub, n2, n2_at, n2_text, title, kicker
 import { C, params, seg, eo, T } from './bb61.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
-const P = params({ dur: 5, bg: 'bg.jpg', n: 47, at: 0.3, rate: 30, big: '47', big_at: 1.9, sub: 'KILLED IN TURRET TWO', n2: 0, n2_at: 3, n2_text: 'ABOUT A DOZEN SURVIVED BELOW', title: '', kicker: 'ANIMATION · ONE MARK PER MAN' });
+const P = params({ dur: 5, bg: 'bg.jpg', n: 47, at: 0.3, rate: 30, big: '47', big_at: 1.9, sub: 'KILLED IN TURRET TWO', n2: 0, n2_at: 3, n2_text: 'ABOUT A DOZEN SURVIVED BELOW', hl: -1, hl_at: 9, hl_text: '', title: '', kicker: 'ANIMATION · ONE MARK PER MAN' });
 window.DUR = P.dur;
 const bgi = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = P.bg; });
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
@@ -23,6 +23,7 @@ window.render = (t) => {
   const k = Math.floor(Math.max(0, (t - P.at) * P.rate)); 
   for (let i = 0; i < Math.min(P.n, k); i++) { const x = X0 + (i % COLS) * (MW + GX) - 300, y = Y0 + Math.floor(i / COLS) * (MH + GY); g.fillStyle = C.red; g.globalAlpha = 0.9; g.fillRect(x, y, MW, MH); }
   g.globalAlpha = 1;
+  if (P.hl >= 0) { const a = eo(seg(t, P.hl_at, P.hl_at + 0.4)); if (a > 0) { const i = P.hl, x = X0 + (i % COLS) * (MW + GX) - 300, y = Y0 + Math.floor(i / COLS) * (MH + GY); g.save(); g.globalAlpha = a; g.strokeStyle = C.ice; g.lineWidth = 4; g.strokeRect(x - 8, y - 8, MW + 16, MH + 16); g.restore(); g.globalAlpha = a; T(g, P.hl_text, x + MW / 2, y - 24, '500 32px JM', C.ice, 'center', TX); g.globalAlpha = 1; } }
   if (P.n2) { const k2 = Math.floor(Math.max(0, (t - P.n2_at) * P.rate)); const yb = Y0 + Math.ceil(P.n / COLS) * (MH + GY) + 110;
     for (let i = 0; i < Math.min(P.n2, k2); i++) { const x = X0 - 300 + i * (MW + GX); g.fillStyle = C.steel; g.globalAlpha = 0.85; g.fillRect(x, yb, MW, MH); g.globalAlpha = 1; }
     const a = eo(seg(t, P.n2_at + 0.3, P.n2_at + 0.6)); if (a > 0) { g.globalAlpha = a; T(g, P.n2_text, X0 - 300, yb + MH + 54, '500 34px JM', C.ice, 'left', TX); g.globalAlpha = 1; } }

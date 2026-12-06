@@ -1,0 +1,37 @@
+"""c01 Hook (0:00-~1:05). First frame = a map (Los Angeles). Sharpest real sources: 2014 Army b-roll on the museum ship, the 2023
+museum photo, LT Jarrell's 19 Apr 1989 bridge photo (used once, captioned), the 1986 powder bags on the centre gun's tray."""
+from shots_common import *
+
+SHOTS = [
+ ("Right now", mapshot("california",
+     [{"t": 0, "lon": -119.6, "lat": 31.9, "alt": 760, "look": [-118.4, 33.8], "fov": 38}, {"t": 4.5, "lon": -118.9, "lat": 32.7, "alt": 420, "look": [-118.28, 33.74], "fov": 36}],
+     [banner("LOS ANGELES", "TODAY"), pin("USS IOWA MUSEUM, SAN PEDRO", True), pin("PACIFIC OCEAN")],
+     [{"fixed": [36, 78], "at": 0}, {"lon": SANPEDRO[0], "lat": SANPEDRO[1], "at": "@Angeles"}, {"lon": -119.4, "lat": 32.6, "at": 0.3}],
+     rings=[{"lon": SANPEDRO[0], "lat": SANPEDRO[1], "color": 0xD9572B, "radius": 8, "at": "@Angeles"}])),
+ ("you can walk the deck", F("dvids_vid_342950", 12.0, "U.S. ARMY VIDEO · THE MUSEUM SHIP USS IOWA, SAN PEDRO, 2014", grade="none")),
+ ("You can stand under", F("dvids_vid_342950", 149.0, "U.S. ARMY VIDEO · USS IOWA'S FORWARD 16-INCH TURRETS, SAN PEDRO, 2014", grade="none")),
+ ("But one of her three turrets", L("iowa-tele", items=[], span=None, circle={"cx": 1000, "cy": 700, "rx": 260, "ry": 190, "at": "@turrets"}, title="TURRET TWO: NEVER REPAIRED",
+     ph="USS IOWA MUSEUM, SAN PEDRO, MARCH 2023 · PHOTO CC BY-SA (COMMONS)", assets={"bg.jpg": PH(MUSEUM23)})),
+ ("It has not fired since", P("nara_6444430", "THE IOWA COMES HOME TO NORFOLK, TURRET TWO DAMAGED, 23 APR 1989 (U.S. NAVY)", "in", [0.45, 0.45])),
+ ("when it killed forty-seven", L("iowa-count", n=47, at=0.2, rate=40, big="47", big_at="@forty", sub="KILLED, 19 APRIL 1989", kicker="ANIMATION · ONE MARK PER MAN",
+     assets={"bg.jpg": PH(HALFMAST)})),
+ ("The powder in that gun", P(BAGS86, "POWDER BAGS ON THE TRAY OF TURRET TWO'S CENTRE GUN, 1986 (U.S. NAVY)", "in", [0.5, 0.55])),
+ ("The cans it came in", L("iowa-board", head="THE WARNING ON THE CANS ", head_red="", bg="bg.jpg", cards=[{"tag": "SENATE ARMED SERVICES HEARING, 1989", "at": "@warning", "kind": "quote",
+     "lines": ["“Do not use these powder", "bags with 2,700 pound", "projectile.”"], "small": "READ INTO THE SENATE RECORD"}], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_6464463")})),
+ ("The shell in the gun weighed", N(P("nara_6464458", "A 2,700-POUND DUMMY PROJECTILE ON IOWA, 1986 (U.S. NAVY)", "in", [0.5, 0.5]), "THE SHELL IN THE GUN", "2,700 LB", "@hundred")),
+ ("The Navy's first report blamed", P("nara_6451674", "REAR ADM. RICHARD MILLIGAN RELEASES THE NAVY'S REPORT, PENTAGON, SEP 1989", "in", [0.5, 0.35])),
+ ("Then a government laboratory", F("nara_79616", 52.0, f"{ILL}{NAVY_F} · POWDER BAGS RAMMED INTO A 16-INCH GUN, USS MISSOURI, 1950")),
+ ("and on the eighteenth try", L("iowa-tally", start=0.05, step=0.09, last_at="@eighteenth", title="THE DROP TEST, DAHLGREN, VIRGINIA", kicker="ANIMATION · NAVY TESTS FOR THE SANDIA REVIEW, MAY 1990")),
+ ("Today, more than thirty-five years", L("iowa-board", head="THE OFFICIAL CAUSE: ", head_red="", bg="bg.jpg", cards=[{"tag": "NAVY, SEP 1989", "at": 0.15, "kind": "quote", "lines": ["“a wrongful", "intentional act”"]},
+     {"tag": "ADM. KELSO, OCT 1991", "at": "@later", "kind": "quote", "lines": ["“neither ... can be", "proven or dismissed”"]}], verdict="UNDETERMINED", verdict_at="@undetermined", assets={"bg.jpg": PH(KELSO)})),
+ ("And ten years after the blast", L("iowa-tele", y0=1988, y1=2008, items=[{"year": 1990, "label": "RETIRED", "at": 0.1}, {"year": 1999, "label": "CONGRESS: KEEP HER", "at": "@Congress", "red": True}],
+     span={"from": 1999, "to": 2006, "at": "@ready", "text": "READY, NOT REPAIRED"}, title="THE BROKEN SHIP CONGRESS KEPT", ph="SOURCES: GAO/NSIAD-99-62 · FY1999 DEFENSE LAW", assets={"bg.jpg": PH(SEALBEACH)})),
+ ("So why does the Iowa still carry", K(F("dvids_vid_342950", 164.0, "U.S. ARMY VIDEO · USS IOWA'S 16-INCH BARRELS, SAN PEDRO, 2014", grade="none"),
+     [{"text": "WHY WAS IT", "at": 0.1, "size": 96}, {"text": "NEVER FIXED?", "at": "@nobody", "size": 120, "color": "#D9572B"}], dim=.5)),
+ ("Most people think", F("nara_636171244", 40.0, "WHITE HOUSE VIDEO · MEMORIAL SERVICE FOR THE 47, NORFOLK, 24 APR 1989")),
+ ("It didn't", F("ia_gov_dod_dimoc_804615", 5.0, "U.S. NAVY VIDEO · USS IOWA'S BRIDGE, 1988")),
+ ("The answer is in five bags", L("iowa-scale", theme="paper", ftpx=95, items=[{"kind": "bag", "label": "FIVE BAGS", "sub": "OLD POWDER", "at": "@five", "red": True}],
+     title="THE ANSWER IS IN...", kicker="ANIMATION · SCHEMATIC")),
+ ("a drop test in Virginia", L("iowa-rig", theme="line", **{"from": 18}, drops_at=[0.9], ignite=False, title="A DROP TEST IN VIRGINIA", kicker="ANIMATION · SCHEMATIC · DAHLGREN, 1990")),
+ ("and a law passed in 1999", P("nara_6455011", "USS IOWA UNDERWAY, NOVEMBER 1989 (U.S. NAVY)", "in", [0.5, 0.5])),
+]

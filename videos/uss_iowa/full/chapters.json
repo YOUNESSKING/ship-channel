@@ -1,0 +1,78 @@
+{
+ "duration": 832.301,
+ "fps": 30,
+ "chapters": [
+  {
+   "key": "c01",
+   "title": "Hook",
+   "start": 0.0,
+   "voice_end": 72.391,
+   "words": 195,
+   "end": 72.941,
+   "duration": 72.941
+  },
+  {
+   "key": "c02",
+   "title": "Another Age",
+   "start": 72.941,
+   "voice_end": 192.675,
+   "words": 315,
+   "end": 193.225,
+   "duration": 120.284
+  },
+  {
+   "key": "c03",
+   "title": "The Morning",
+   "start": 193.225,
+   "voice_end": 318.281,
+   "words": 328,
+   "end": 318.831,
+   "duration": 125.606
+  },
+  {
+   "key": "c04",
+   "title": "The Promise",
+   "start": 318.831,
+   "voice_end": 381.051,
+   "words": 176,
+   "end": 381.601,
+   "duration": 62.77
+  },
+  {
+   "key": "c05",
+   "title": "The Blame",
+   "start": 381.601,
+   "voice_end": 457.534,
+   "words": 189,
+   "end": 458.084,
+   "duration": 76.483
+  },
+  {
+   "key": "c06",
+   "title": "The Drop Test",
+   "start": 458.084,
+   "voice_end": 551.068,
+   "words": 246,
+   "end": 551.618,
+   "duration": 93.534
+  },
+  {
+   "key": "c07",
+   "title": "Undetermined",
+   "start": 551.618,
+   "voice_end": 642.638,
+   "words": 229,
+   "end": 643.188,
+   "duration": 91.57
+  },
+  {
+   "key": "c08",
+   "title": "The Turret Nobody Fixed",
+   "start": 643.188,
+   "voice_end": 831.301,
+   "words": 486,
+   "end": 832.301,
+   "duration": 189.113
+  }
+ ]
+}

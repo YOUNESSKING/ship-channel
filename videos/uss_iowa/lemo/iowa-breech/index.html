@@ -12,7 +12,7 @@ html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 import { C, params, theme, sheet, T, breech, seg, eo, eio, lerp } from './bb61.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 5, theme: 'line', mode: 'overram', ram_at: 0.6, ram_dur: 1.4, over: 21, over_dur: 0.9, bags: 5, glow_at: -1, label: '', label_at: 3.2,
-  title: 'THE CENTRE GUN, TURRET TWO', kicker: 'ANIMATION · SCHEMATIC · NOT TO SCALE', ruler_text: 'ABOUT 2 FT TOO FAR', open_label: 'BREECH OPEN', stop_label: 'WHERE THE BAGS SHOULD STOP' });
+  device_at: -1, device_text: "THE NAVY'S THEORY: A DEVICE HERE", title: 'THE CENTRE GUN, TURRET TWO', kicker: 'ANIMATION · SCHEMATIC · NOT TO SCALE', ruler_text: 'ABOUT 2 FT TOO FAR', open_label: 'BREECH OPEN', stop_label: 'WHERE THE BAGS SHOULD STOP' });
 window.DUR = P.dur; const th = theme(P.theme);
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 const X0 = 860, YC = 500, S = 5.2, SB = 74, BL = 30, OUT = 70; let TX = [];
@@ -33,6 +33,8 @@ window.render = (t) => {
     g.save(); g.setLineDash([8, 8]); g.lineWidth = 2; g.strokeStyle = th.soft; g.beginPath(); g.moveTo(xs, y - 22); g.lineTo(xs, YC + 30 * S); g.stroke(); g.restore(); T(g, P.stop_label, xs, YC + 30 * S + 40, '500 28px JM', th.sub, 'center', TX);
     g.beginPath(); g.moveTo(xs, y - 22); g.lineTo(xs, y + 22); g.moveTo(xs, y); g.lineTo(xe, y); g.moveTo(xe, y - 22); g.lineTo(xe, y + 22); g.stroke(); g.restore();
     g.globalAlpha = eo(seg(t, P.ram_at + P.ram_dur + 0.2, P.ram_at + P.ram_dur + 0.5)); T(g, P.ruler_text, (xs + xe) / 2, y - 40, '700 52px IB', C.red, 'center', TX); g.globalAlpha = 1; }
+  if (P.device_at >= 0) { const a = eo(seg(t, P.device_at, P.device_at + 0.4)); if (a > 0) { const xd = X0 + (rear + 2 * bl) * S; g.save(); g.globalAlpha = a; g.strokeStyle = C.red; g.lineWidth = 4; g.setLineDash([10, 8]);
+    g.strokeRect(xd - 26, YC - 9 * S, 52, 18 * S); g.setLineDash([]); g.beginPath(); g.moveTo(xd, YC - 9 * S); g.lineTo(xd, YC - 150); g.stroke(); g.restore(); g.globalAlpha = a; T(g, P.device_text, xd, YC - 170, '700 46px IB', C.red, 'center', TX); g.globalAlpha = 1; } }
   if (P.label) { const a = eo(seg(t, P.label_at, P.label_at + 0.35)); if (a > 0) { g.globalAlpha = a; T(g, P.label, W / 2, 930, '700 64px IB', P.mode === 'overram' ? C.red : th.text, 'center', TX); g.globalAlpha = 1; } }
   T(g, P.title, 120, 130, '700 56px IB', th.text, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', th.sub, 'left', TX);
 };

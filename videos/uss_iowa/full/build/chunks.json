@@ -1,0 +1,1782 @@
+{
+ "voice": "archive (bm_fable 0.40 + am_michael 0.40 + bm_lewis 0.20)",
+ "style_md5": "c9ce4988",
+ "speed": 0.92,
+ "question_speed": 0.8522,
+ "duration": 832.301,
+ "chunks": [
+  {
+   "text": "Right now, in Los Angeles, you can walk the deck of the battleship Iowa.",
+   "start": 0.35,
+   "end": 4.758,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "0c889c17a15d.wav"
+  },
+  {
+   "text": "You can stand under her nine sixteen inch guns.",
+   "start": 5.058,
+   "end": 7.858,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "e19cbdf16f13.wav"
+  },
+  {
+   "text": "But one of her three turrets was never repaired.",
+   "start": 8.158,
+   "end": 10.914,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "3d41520d8f58.wav"
+  },
+  {
+   "text": "It has not fired since a morning in 1989, when it killed forty-seven men in a few seconds.",
+   "start": 11.214,
+   "end": 17.536,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "82407b7504db.wav"
+  },
+  {
+   "text": "The powder in that gun was made during the Second World War.",
+   "start": 18.236,
+   "end": 21.809,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "33c5e8fbbaea.wav"
+  },
+  {
+   "text": "The cans it came in carried a warning: do not use with twenty-seven hundred pound shells.",
+   "start": 22.109,
+   "end": 27.641,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "40e6a50e8475.wav"
+  },
+  {
+   "text": "The shell in the gun weighed twenty-seven hundred pounds.",
+   "start": 27.941,
+   "end": 31.111,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "2aa3102a5f43.wav"
+  },
+  {
+   "text": "The Navy's first report blamed one of the dead sailors.",
+   "start": 31.411,
+   "end": 34.778,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "7d92fadec725.wav"
+  },
+  {
+   "text": "Then a government laboratory in New Mexico started testing powder bags, and on the eighteenth try, they blew up.",
+   "start": 35.078,
+   "end": 41.786,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "499c7bfc4445.wav"
+  },
+  {
+   "text": "Today, more than thirty-five years later, the official cause is still one word: undetermined.",
+   "start": 42.086,
+   "end": 47.761,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "6505e6475ba0.wav"
+  },
+  {
+   "text": "And ten years after the blast, Congress ordered the Navy to keep this ship ready for war, broken turret and all.",
+   "start": 48.061,
+   "end": 54.825,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "6f61f554a2e9.wav"
+  },
+  {
+   "text": "So why does the Iowa still carry a turret nobody fixed?",
+   "start": 55.525,
+   "end": 59.196,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.8522,
+   "file": "be8dc3bfe5af.wav"
+  },
+  {
+   "text": "Most people think the Navy found out what happened that morning.",
+   "start": 59.496,
+   "end": 63.133,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.92,
+   "file": "75649e7cff8a.wav"
+  },
+  {
+   "text": "It didn't.",
+   "start": 63.433,
+   "end": 64.395,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.92,
+   "file": "ee5295f03bd6.wav"
+  },
+  {
+   "text": "The answer is in five bags of old powder, a drop test in Virginia, and a law passed in 1999.",
+   "start": 64.695,
+   "end": 72.391,
+   "chapter": "c01",
+   "para": 2,
+   "speed": 0.92,
+   "file": "0fcca653a92a.wav"
+  },
+  {
+   "text": "To understand that turret, you have to understand why the Iowa was at sea at all in 1989.",
+   "start": 73.391,
+   "end": 79.844,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "65bf3d91b5e3.wav"
+  },
+  {
+   "text": "She was a ship from another age.",
+   "start": 80.144,
+   "end": 81.962,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "2fb097432b67.wav"
+  },
+  {
+   "text": "She was commissioned in February 1943.",
+   "start": 82.262,
+   "end": 85.521,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "2363b7e281c3.wav"
+  },
+  {
+   "text": "Later that year she carried President Roosevelt across the Atlantic, and an American destroyer fired a torpedo at her by mistake.",
+   "start": 85.821,
+   "end": 93.733,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "ff7cf77a6cef.wav"
+  },
+  {
+   "text": "The torpedo missed.",
+   "start": 94.033,
+   "end": 95.458,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "09e1ba1e9ce7.wav"
+  },
+  {
+   "text": "She fought in the Pacific, and she was in Tokyo Bay when the war ended.",
+   "start": 95.758,
+   "end": 99.935,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "e48d469113a1.wav"
+  },
+  {
+   "text": "Then Korea.",
+   "start": 100.235,
+   "end": 101.26,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "d85789730637.wav"
+  },
+  {
+   "text": "Then she was laid up in reserve, for decades.",
+   "start": 101.56,
+   "end": 104.19,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "a23e7105ab9b.wav"
+  },
+  {
+   "text": "In 1984, she came back.",
+   "start": 104.89,
+   "end": 107.481,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "3a9663c18788.wav"
+  },
+  {
+   "text": "The Navy brought all four Iowa-class battleships out of reserve, and spent about one point seven billion dollars to do it.",
+   "start": 107.781,
+   "end": 115.199,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "be6445f2d69d.wav"
+  },
+  {
+   "text": "They got cruise missiles, radar, new electronics.",
+   "start": 115.499,
+   "end": 118.687,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "cbb921212fbe.wav"
+  },
+  {
+   "text": "The Vice President, George Bush, was at the ceremony when the Iowa came back.",
+   "start": 118.987,
+   "end": 123.743,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "4be79c4c7f42.wav"
+  },
+  {
+   "text": "But the heart of the ship was the same.",
+   "start": 124.043,
+   "end": 126.197,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "0dcbb918d658.wav"
+  },
+  {
+   "text": "Nine guns, in three turrets, each barrel sixty-six feet long.",
+   "start": 126.497,
+   "end": 130.586,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "5f4cf31a0625.wav"
+  },
+  {
+   "text": "Guns designed in the late nineteen-thirties.",
+   "start": 130.886,
+   "end": 133.505,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "144a445f5a59.wav"
+  },
+  {
+   "text": "And that was a problem nobody saw at the time.",
+   "start": 134.205,
+   "end": 137.104,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "d25d5790962b.wav"
+  },
+  {
+   "text": "The men who had run these guns in wartime were long gone.",
+   "start": 137.404,
+   "end": 140.769,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "f8fd141acde0.wav"
+  },
+  {
+   "text": "Years later, the government's auditors found there was no approved training plan for the battleship guns.",
+   "start": 141.069,
+   "end": 146.958,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "c135f5305013.wav"
+  },
+  {
+   "text": "Many of the training records they asked for had been destroyed, never existed, or were missing.",
+   "start": 147.258,
+   "end": 152.918,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "afbc01a23bd7.wav"
+  },
+  {
+   "text": "Think about what those guns fire.",
+   "start": 153.618,
+   "end": 155.621,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "0a59d382b73a.wav"
+  },
+  {
+   "text": "A shell of twenty-seven hundred pounds, about the weight of a small car, thrown more than twenty miles.",
+   "start": 155.921,
+   "end": 162.267,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "6143a5b3b3fa.wav"
+  },
+  {
+   "text": "Behind each shell, the crew loads the powder by hand: six silk bags, each one about ninety-four pounds.",
+   "start": 162.567,
+   "end": 169.443,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "cf6fe23c3be7.wav"
+  },
+  {
+   "text": "Remember those bags.",
+   "start": 169.743,
+   "end": 171.163,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "f0c25e5707ce.wav"
+  },
+  {
+   "text": "And a turret is not just the box you see on deck.",
+   "start": 171.863,
+   "end": 174.749,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "ee1fd73eb65f.wav"
+  },
+  {
+   "text": "It goes down through the ship like a tower, six levels deep.",
+   "start": 175.049,
+   "end": 178.649,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "72d9e2cba352.wav"
+  },
+  {
+   "text": "At the top, the gun room.",
+   "start": 178.949,
+   "end": 180.54,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "505711ab360d.wav"
+  },
+  {
+   "text": "Below it, decks of standing shells.",
+   "start": 180.84,
+   "end": 182.883,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "911b81b8db9d.wav"
+  },
+  {
+   "text": "At the bottom, the powder magazines.",
+   "start": 183.183,
+   "end": 185.339,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "1a6f6142d68c.wav"
+  },
+  {
+   "text": "A turret was built for a wartime crew of about ninety men.",
+   "start": 185.639,
+   "end": 189.373,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "051a2d908ae1.wav"
+  },
+  {
+   "text": "On a peacetime firing day, there were nearly sixty.",
+   "start": 189.673,
+   "end": 192.675,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "6180f9de1466.wav"
+  },
+  {
+   "text": "On the morning of the nineteenth of April, 1989, the Iowa was some two hundred and sixty nautical miles northeast of Puerto Rico, in a fleet exercise.",
+   "start": 193.675,
+   "end": 204.21,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "541329649adb.wav"
+  },
+  {
+   "text": "It was not a battle.",
+   "start": 204.51,
+   "end": 205.821,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "30ebc59b29ab.wav"
+  },
+  {
+   "text": "It was gunnery practice.",
+   "start": 206.121,
+   "end": 207.736,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "ed581155d5f0.wav"
+  },
+  {
+   "text": "Turret One fired first.",
+   "start": 208.436,
+   "end": 210.225,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "fc1c5bff342c.wav"
+  },
+  {
+   "text": "Its left gun misfired.",
+   "start": 210.525,
+   "end": 212.136,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "5a3eb7cb4234.wav"
+  },
+  {
+   "text": "It did not go off.",
+   "start": 212.436,
+   "end": 213.698,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "f6c06cb05ee3.wav"
+  },
+  {
+   "text": "The captain moved on to Turret Two.",
+   "start": 213.998,
+   "end": 215.955,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "fe88cbb2780e.wav"
+  },
+  {
+   "text": "In Turret Two, the left and right guns reported ready.",
+   "start": 216.655,
+   "end": 220.024,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "a2d9588e9972.wav"
+  },
+  {
+   "text": "The centre gun did not.",
+   "start": 220.324,
+   "end": 222.111,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "cba461e4e7f6.wav"
+  },
+  {
+   "text": "Over the phones, the crew heard there was a problem.",
+   "start": 222.411,
+   "end": 225.287,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "da11cfc61f8c.wav"
+  },
+  {
+   "text": "In that gun was a practice shell of twenty-seven hundred pounds.",
+   "start": 225.587,
+   "end": 229.285,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "51dcd1dd8942.wav"
+  },
+  {
+   "text": "It carried no explosive.",
+   "start": 229.585,
+   "end": 231.268,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "95e88c1b7b43.wav"
+  },
+  {
+   "text": "The only explosive thing in that gun was the powder: five bags of it behind the shell, not six.",
+   "start": 231.568,
+   "end": 237.572,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "76acce4bfe76.wav"
+  },
+  {
+   "text": "The powder dated from the Second World War.",
+   "start": 237.872,
+   "end": 240.461,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "5ca169becd80.wav"
+  },
+  {
+   "text": "It had been repacked in the nineteen-eighties, and it had spent the summer of 1988 on covered barges.",
+   "start": 240.761,
+   "end": 247.875,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "15bd3c0c7e9c.wav"
+  },
+  {
+   "text": "And the cans carried that warning: do not use these powder bags with a twenty-seven hundred pound projectile.",
+   "start": 248.175,
+   "end": 254.718,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "50e26e46109c.wav"
+  },
+  {
+   "text": "Why load it that way?",
+   "start": 255.418,
+   "end": 256.879,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.8522,
+   "file": "22b44c41222b.wav"
+  },
+  {
+   "text": "Because some of the Iowa's gunnery officers were running experiments, to make the old guns shoot farther.",
+   "start": 257.179,
+   "end": 263.156,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.92,
+   "file": "dd5ff6e4107d.wav"
+  },
+  {
+   "text": "The government's auditors later called it improperly approved gunpowder experimentation.",
+   "start": 263.456,
+   "end": 268.748,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.92,
+   "file": "b6baaa2261f7.wav"
+  },
+  {
+   "text": "And the man at the rammer that morning had never run it in a live firing before.",
+   "start": 269.048,
+   "end": 273.712,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.92,
+   "file": "1d2288874bff.wav"
+  },
+  {
+   "text": "Just before ten in the morning, with the breech of the centre gun still open, the powder went off.",
+   "start": 274.412,
+   "end": 279.921,
+   "chapter": "c03",
+   "para": 12,
+   "speed": 0.92,
+   "file": "dad7fb0db70f.wav"
+  },
+  {
+   "text": "The fireball filled the gun room and raced down through the turret.",
+   "start": 280.621,
+   "end": 284.385,
+   "chapter": "c03",
+   "para": 13,
+   "speed": 0.92,
+   "file": "619a6c4e6ee7.wav"
+  },
+  {
+   "text": "Forty-seven men were killed, on five of the turret's six levels.",
+   "start": 284.685,
+   "end": 288.679,
+   "chapter": "c03",
+   "para": 13,
+   "speed": 0.92,
+   "file": "1ad0e6e1fdae.wav"
+  },
+  {
+   "text": "Some of the men on the shell decks below were not burned.",
+   "start": 288.979,
+   "end": 292.102,
+   "chapter": "c03",
+   "para": 13,
+   "speed": 0.92,
+   "file": "cd98350c684c.wav"
+  },
+  {
+   "text": "They suffocated.",
+   "start": 292.402,
+   "end": 293.538,
+   "chapter": "c03",
+   "para": 13,
+   "speed": 0.92,
+   "file": "87ae09d7cb2f.wav"
+  },
+  {
+   "text": "The youngest who died were nineteen.",
+   "start": 293.838,
+   "end": 295.905,
+   "chapter": "c03",
+   "para": 13,
+   "speed": 0.92,
+   "file": "6bf9cd7ca3f3.wav"
+  },
+  {
+   "text": "The oldest, the turret's senior chief, was thirty-nine.",
+   "start": 296.205,
+   "end": 299.425,
+   "chapter": "c03",
+   "para": 13,
+   "speed": 0.92,
+   "file": "5c8207fbe480.wav"
+  },
+  {
+   "text": "About a dozen men survived.",
+   "start": 300.125,
+   "end": 301.978,
+   "chapter": "c03",
+   "para": 14,
+   "speed": 0.92,
+   "file": "5108409d6fa9.wav"
+  },
+  {
+   "text": "They were at the very bottom, in the magazine area.",
+   "start": 302.278,
+   "end": 305.252,
+   "chapter": "c03",
+   "para": 14,
+   "speed": 0.92,
+   "file": "7ba536caecbd.wav"
+  },
+  {
+   "text": "The crew flooded the magazines to stop a second blast, and fought the fire.",
+   "start": 305.552,
+   "end": 310.046,
+   "chapter": "c03",
+   "para": 14,
+   "speed": 0.92,
+   "file": "2ed7c1a9276b.wav"
+  },
+  {
+   "text": "The next day, a giant Air Force transport plane opened its nose at Dover, in Delaware, and the forty-seven came home.",
+   "start": 310.746,
+   "end": 318.281,
+   "chapter": "c03",
+   "para": 15,
+   "speed": 0.92,
+   "file": "fddc0f0171a7.wav"
+  },
+  {
+   "text": "Five days later, the President of the United States stood in a hangar in Norfolk, in front of the crew and the families.",
+   "start": 319.281,
+   "end": 326.403,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "a5c9810c4438.wav"
+  },
+  {
+   "text": "Five years earlier, as Vice President, he had watched this ship come back to life.",
+   "start": 326.703,
+   "end": 331.52,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "774038f14618.wav"
+  },
+  {
+   "text": "Now he made them a promise.",
+   "start": 331.82,
+   "end": 333.532,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "a09f277190a5.wav"
+  },
+  {
+   "text": "I promise you today, we will find out why.",
+   "start": 334.232,
+   "end": 337.332,
+   "chapter": "c04",
+   "para": 17,
+   "speed": 0.92,
+   "file": "clip_879a29b34b.wav"
+  },
+  {
+   "text": "Keep that promise in mind.",
+   "start": 338.032,
+   "end": 339.778,
+   "chapter": "c04",
+   "para": 18,
+   "speed": 0.92,
+   "file": "4d5de5100d15.wav"
+  },
+  {
+   "text": "Here is how that gun is loaded, step by step.",
+   "start": 340.478,
+   "end": 343.549,
+   "chapter": "c04",
+   "para": 19,
+   "speed": 0.92,
+   "file": "8b515dc9e18c.wav"
+  },
+  {
+   "text": "The shell goes in first, rammed hard and fast up into the barrel, about fourteen feet a second.",
+   "start": 343.849,
+   "end": 349.805,
+   "chapter": "c04",
+   "para": 19,
+   "speed": 0.92,
+   "file": "4ac5963f05f7.wav"
+  },
+  {
+   "text": "Next come the powder bags.",
+   "start": 350.105,
+   "end": 351.699,
+   "chapter": "c04",
+   "para": 19,
+   "speed": 0.92,
+   "file": "452e255b68e6.wav"
+  },
+  {
+   "text": "They are supposed to go in slowly, one or two feet a second.",
+   "start": 351.999,
+   "end": 355.58,
+   "chapter": "c04",
+   "para": 19,
+   "speed": 0.92,
+   "file": "d5faa37f034b.wav"
+  },
+  {
+   "text": "The rammer that pushes them is a long steel chain.",
+   "start": 355.88,
+   "end": 358.91,
+   "chapter": "c04",
+   "para": 19,
+   "speed": 0.92,
+   "file": "5ccb5d63d6d9.wav"
+  },
+  {
+   "text": "And nothing on the rammer physically stopped it from pushing the bags at shell speed.",
+   "start": 359.21,
+   "end": 363.658,
+   "chapter": "c04",
+   "para": 19,
+   "speed": 0.92,
+   "file": "2d31ed438288.wav"
+  },
+  {
+   "text": "When investigators measured the rammer of the centre gun, it had gone in about two feet farther than it should.",
+   "start": 364.358,
+   "end": 370.54,
+   "chapter": "c04",
+   "para": 20,
+   "speed": 0.92,
+   "file": "ccc6bbca7d82.wav"
+  },
+  {
+   "text": "Keep that number in mind too.",
+   "start": 370.84,
+   "end": 372.621,
+   "chapter": "c04",
+   "para": 20,
+   "speed": 0.92,
+   "file": "e003ddd4d07a.wav"
+  },
+  {
+   "text": "Within weeks, the Washington Post reported that experts said the turret could be fixed.",
+   "start": 373.321,
+   "end": 378.269,
+   "chapter": "c04",
+   "para": 21,
+   "speed": 0.92,
+   "file": "276a14c1dac4.wav"
+  },
+  {
+   "text": "It would be.",
+   "start": 378.569,
+   "end": 379.498,
+   "chapter": "c04",
+   "para": 21,
+   "speed": 0.92,
+   "file": "83f282c1a9e0.wav"
+  },
+  {
+   "text": "Or so it seemed.",
+   "start": 379.798,
+   "end": 381.051,
+   "chapter": "c04",
+   "para": 21,
+   "speed": 0.92,
+   "file": "44f2e50dea87.wav"
+  },
+  {
+   "text": "Now the Navy needed an answer.",
+   "start": 382.051,
+   "end": 384.02,
+   "chapter": "c05",
+   "para": 22,
+   "speed": 0.92,
+   "file": "feae4dcd9902.wav"
+  },
+  {
+   "text": "Rear Admiral Richard Milligan led the investigation.",
+   "start": 384.32,
+   "end": 387.881,
+   "chapter": "c05",
+   "para": 22,
+   "speed": 0.92,
+   "file": "b035b3cc089b.wav"
+  },
+  {
+   "text": "His report rejected an accident.",
+   "start": 388.181,
+   "end": 390.445,
+   "chapter": "c05",
+   "para": 22,
+   "speed": 0.92,
+   "file": "e357deb526b3.wav"
+  },
+  {
+   "text": "And in September 1989, the Navy gave its answer.",
+   "start": 390.745,
+   "end": 394.802,
+   "chapter": "c05",
+   "para": 22,
+   "speed": 0.92,
+   "file": "6f11a25a9d24.wav"
+  },
+  {
+   "text": "A wrongful, intentional act.",
+   "start": 395.102,
+   "end": 396.964,
+   "chapter": "c05",
+   "para": 22,
+   "speed": 0.92,
+   "file": "40a131d753a3.wav"
+  },
+  {
+   "text": "It said that act was most probably committed by one of the dead men: Gunner's Mate Second Class Clayton Hartwig, twenty-four years old, the gun captain of the centre gun.",
+   "start": 397.264,
+   "end": 407.779,
+   "chapter": "c05",
+   "para": 22,
+   "speed": 0.92,
+   "file": "d235568c04ba.wav"
+  },
+  {
+   "text": "The theory was that he had hidden a detonator between the powder bags.",
+   "start": 408.479,
+   "end": 412.104,
+   "chapter": "c05",
+   "para": 23,
+   "speed": 0.92,
+   "file": "1bcd9ea05c56.wav"
+  },
+  {
+   "text": "The Navy pointed to traces of foreign material it said it found in the gun.",
+   "start": 412.404,
+   "end": 417.051,
+   "chapter": "c05",
+   "para": 23,
+   "speed": 0.92,
+   "file": "92e945e86d49.wav"
+  },
+  {
+   "text": "FBI analysts wrote a report about his state of mind.",
+   "start": 417.351,
+   "end": 421.022,
+   "chapter": "c05",
+   "para": 23,
+   "speed": 0.92,
+   "file": "b8b13afb410d.wav"
+  },
+  {
+   "text": "He could not answer any of it.",
+   "start": 421.322,
+   "end": 423.023,
+   "chapter": "c05",
+   "para": 23,
+   "speed": 0.92,
+   "file": "3aee2212d09e.wav"
+  },
+  {
+   "text": "He was dead.",
+   "start": 423.323,
+   "end": 424.308,
+   "chapter": "c05",
+   "para": 23,
+   "speed": 0.92,
+   "file": "67b17df8ff59.wav"
+  },
+  {
+   "text": "Think about that.",
+   "start": 425.008,
+   "end": 426.169,
+   "chapter": "c05",
+   "para": 24,
+   "speed": 0.92,
+   "file": "68b81e82de84.wav"
+  },
+  {
+   "text": "Forty-seven families buried their sons.",
+   "start": 426.469,
+   "end": 429.057,
+   "chapter": "c05",
+   "para": 24,
+   "speed": 0.92,
+   "file": "e8723507be11.wav"
+  },
+  {
+   "text": "And one of those families was told their son had killed the others.",
+   "start": 429.357,
+   "end": 433.052,
+   "chapter": "c05",
+   "para": 24,
+   "speed": 0.92,
+   "file": "6f8c7fba7731.wav"
+  },
+  {
+   "text": "His family refused to accept it.",
+   "start": 433.752,
+   "end": 435.85,
+   "chapter": "c05",
+   "para": 25,
+   "speed": 0.92,
+   "file": "720ec1496ba9.wav"
+  },
+  {
+   "text": "So did many of the surviving crew.",
+   "start": 436.15,
+   "end": 438.344,
+   "chapter": "c05",
+   "para": 25,
+   "speed": 0.92,
+   "file": "14227d5c219b.wav"
+  },
+  {
+   "text": "And in Congress, senators started asking the question the Navy had not answered: what if it was an accident?",
+   "start": 438.644,
+   "end": 445.393,
+   "chapter": "c05",
+   "para": 25,
+   "speed": 0.8522,
+   "file": "875e83717438.wav"
+  },
+  {
+   "text": "By March 1990, a committee of the House of Representatives had published its own report on how the Navy handled the case.",
+   "start": 446.093,
+   "end": 454.883,
+   "chapter": "c05",
+   "para": 26,
+   "speed": 0.92,
+   "file": "2eab78a24610.wav"
+  },
+  {
+   "text": "Its title: an investigative failure.",
+   "start": 455.183,
+   "end": 457.534,
+   "chapter": "c05",
+   "para": 26,
+   "speed": 0.92,
+   "file": "4d7f15eb43d7.wav"
+  },
+  {
+   "text": "Congress had its auditors look again, and the auditors brought in a laboratory.",
+   "start": 458.534,
+   "end": 463.234,
+   "chapter": "c06",
+   "para": 27,
+   "speed": 0.92,
+   "file": "8163b57b7f48.wav"
+  },
+  {
+   "text": "Not a Navy lab.",
+   "start": 463.534,
+   "end": 464.782,
+   "chapter": "c06",
+   "para": 27,
+   "speed": 0.92,
+   "file": "40587a42f555.wav"
+  },
+  {
+   "text": "Sandia National Laboratories, in New Mexico, a lab that engineers parts of America's nuclear weapons.",
+   "start": 465.082,
+   "end": 471.868,
+   "chapter": "c06",
+   "para": 27,
+   "speed": 0.92,
+   "file": "881e77d0d87a.wav"
+  },
+  {
+   "text": "A small team of its scientists went through the evidence, and through the turret itself.",
+   "start": 472.168,
+   "end": 476.971,
+   "chapter": "c06",
+   "para": 27,
+   "speed": 0.92,
+   "file": "5a5d7502a516.wav"
+  },
+  {
+   "text": "They found the Navy had missed something.",
+   "start": 477.671,
+   "end": 479.626,
+   "chapter": "c06",
+   "para": 28,
+   "speed": 0.92,
+   "file": "2443f7a03128.wav"
+  },
+  {
+   "text": "The Navy had already tested overrams, bags pushed too far and too fast.",
+   "start": 479.926,
+   "end": 484.655,
+   "chapter": "c06",
+   "para": 28,
+   "speed": 0.92,
+   "file": "171b1048bb02.wav"
+  },
+  {
+   "text": "But according to the Navy's own history, those earlier tests did not use real powder bags.",
+   "start": 484.955,
+   "end": 490.496,
+   "chapter": "c06",
+   "para": 28,
+   "speed": 0.92,
+   "file": "9a26a2e1f67f.wav"
+  },
+  {
+   "text": "They used bags of wooden pellets, with powder only at the ends.",
+   "start": 490.796,
+   "end": 494.726,
+   "chapter": "c06",
+   "para": 28,
+   "speed": 0.92,
+   "file": "84c19bf8daf1.wav"
+  },
+  {
+   "text": "And the old powder?",
+   "start": 495.426,
+   "end": 496.774,
+   "chapter": "c06",
+   "para": 29,
+   "speed": 0.8522,
+   "file": "99def703193c.wav"
+  },
+  {
+   "text": "It was not the problem on its own.",
+   "start": 497.074,
+   "end": 499.06,
+   "chapter": "c06",
+   "para": 29,
+   "speed": 0.92,
+   "file": "7ebd0f6b4013.wav"
+  },
+  {
+   "text": "The auditors found no sign that it had gone chemically unstable.",
+   "start": 499.361,
+   "end": 503.22,
+   "chapter": "c06",
+   "para": 29,
+   "speed": 0.92,
+   "file": "723b3b4d9f5c.wav"
+  },
+  {
+   "text": "The danger was in what happened to it in the gun.",
+   "start": 503.52,
+   "end": 506.208,
+   "chapter": "c06",
+   "para": 29,
+   "speed": 0.92,
+   "file": "1e29ee9be7d7.wav"
+  },
+  {
+   "text": "Sandia looked closely at the real bags.",
+   "start": 506.908,
+   "end": 509.421,
+   "chapter": "c06",
+   "para": 30,
+   "speed": 0.92,
+   "file": "5e696c933136.wav"
+  },
+  {
+   "text": "When the old powder was repacked, a thin layer of extra pellets had been added at one end of each bag.",
+   "start": 509.721,
+   "end": 515.727,
+   "chapter": "c06",
+   "para": 30,
+   "speed": 0.92,
+   "file": "7d33522ed255.wav"
+  },
+  {
+   "text": "Crushed hard enough, against the back of a heavy shell, could those pellets catch fire?",
+   "start": 516.027,
+   "end": 520.873,
+   "chapter": "c06",
+   "para": 30,
+   "speed": 0.8522,
+   "file": "614cece8a216.wav"
+  },
+  {
+   "text": "So the Navy tested it, at its proving ground in Dahlgren, Virginia.",
+   "start": 521.573,
+   "end": 525.902,
+   "chapter": "c06",
+   "para": 31,
+   "speed": 0.92,
+   "file": "7da4ffaaf8fc.wav"
+  },
+  {
+   "text": "Real bags.",
+   "start": 526.202,
+   "end": 527.251,
+   "chapter": "c06",
+   "para": 31,
+   "speed": 0.92,
+   "file": "57ae546cf13f.wav"
+  },
+  {
+   "text": "A heavy weight dropped on them, again and again, to copy a fast ram.",
+   "start": 527.551,
+   "end": 532.008,
+   "chapter": "c06",
+   "para": 31,
+   "speed": 0.92,
+   "file": "72a6f3dcd0b8.wav"
+  },
+  {
+   "text": "Seventeen drops: nothing.",
+   "start": 532.308,
+   "end": 534.224,
+   "chapter": "c06",
+   "para": 31,
+   "speed": 0.92,
+   "file": "e2ea1b458eda.wav"
+  },
+  {
+   "text": "On the eighteenth, on the twenty-fourth of May 1990, the powder bags exploded and wrecked the test rig.",
+   "start": 534.524,
+   "end": 541.397,
+   "chapter": "c06",
+   "para": 31,
+   "speed": 0.92,
+   "file": "fc47e4fed00f.wav"
+  },
+  {
+   "text": "The next day, Sandia's scientists were in front of the Senate.",
+   "start": 542.097,
+   "end": 545.446,
+   "chapter": "c06",
+   "para": 32,
+   "speed": 0.92,
+   "file": "165d958f67e5.wav"
+  },
+  {
+   "text": "The Navy reopened the investigation, and stopped all firing of its sixteen inch guns.",
+   "start": 545.746,
+   "end": 551.068,
+   "chapter": "c06",
+   "para": 32,
+   "speed": 0.92,
+   "file": "2c4ac9da5c93.wav"
+  },
+  {
+   "text": "It looked like the answer had been found.",
+   "start": 552.068,
+   "end": 554.069,
+   "chapter": "c07",
+   "para": 33,
+   "speed": 0.92,
+   "file": "d43f3756ec52.wav"
+  },
+  {
+   "text": "It hadn't.",
+   "start": 554.369,
+   "end": 555.249,
+   "chapter": "c07",
+   "para": 33,
+   "speed": 0.92,
+   "file": "80f2121ac6d6.wav"
+  },
+  {
+   "text": "Sandia never said it had proved what happened.",
+   "start": 555.549,
+   "end": 558.437,
+   "chapter": "c07",
+   "para": 33,
+   "speed": 0.92,
+   "file": "b73457410695.wav"
+  },
+  {
+   "text": "It said an overram could have done it.",
+   "start": 558.737,
+   "end": 560.93,
+   "chapter": "c07",
+   "para": 33,
+   "speed": 0.92,
+   "file": "32f7e0a1d927.wav"
+  },
+  {
+   "text": "In its final report, it warned that it may be difficult ever to develop a clear and unambiguous explanation of what happened in that gun room.",
+   "start": 561.23,
+   "end": 570.102,
+   "chapter": "c07",
+   "para": 33,
+   "speed": 0.92,
+   "file": "ad4ba63754a4.wav"
+  },
+  {
+   "text": "And while the Navy was still testing, it was already letting the battleships go.",
+   "start": 570.802,
+   "end": 575.064,
+   "chapter": "c07",
+   "para": 34,
+   "speed": 0.92,
+   "file": "7ccdd941d252.wav"
+  },
+  {
+   "text": "The Cold War was ending.",
+   "start": 575.364,
+   "end": 576.889,
+   "chapter": "c07",
+   "para": 34,
+   "speed": 0.92,
+   "file": "981bb5e68575.wav"
+  },
+  {
+   "text": "On the twenty-sixth of October 1990, the Iowa was decommissioned in Norfolk.",
+   "start": 577.189,
+   "end": 582.831,
+   "chapter": "c07",
+   "para": 34,
+   "speed": 0.92,
+   "file": "f17f016d510a.wav"
+  },
+  {
+   "text": "The Navy's own ship history says it plainly: Turret Two remained unrepaired.",
+   "start": 583.131,
+   "end": 588.034,
+   "chapter": "c07",
+   "para": 34,
+   "speed": 0.92,
+   "file": "26ee9af405c4.wav"
+  },
+  {
+   "text": "A year later, on the seventeenth of October 1991, the Navy's top admiral, Frank Kelso, gave the final word.",
+   "start": 588.734,
+   "end": 596.893,
+   "chapter": "c07",
+   "para": 35,
+   "speed": 0.92,
+   "file": "fdf2c8d5f34a.wav"
+  },
+  {
+   "text": "And he said this: neither an intentional act nor an accidental cause can be proven or dismissed.",
+   "start": 597.193,
+   "end": 603.485,
+   "chapter": "c07",
+   "para": 35,
+   "speed": 0.92,
+   "file": "76bfb8087b03.wav"
+  },
+  {
+   "text": "Despite all efforts, he said, no certain answer regarding the cause of this terrible tragedy can be found.",
+   "start": 603.785,
+   "end": 610.31,
+   "chapter": "c07",
+   "para": 35,
+   "speed": 0.92,
+   "file": "fa73b38f8a78.wav"
+  },
+  {
+   "text": "There was no clear and convincing proof that Clayton Hartwig did it.",
+   "start": 611.01,
+   "end": 614.923,
+   "chapter": "c07",
+   "para": 36,
+   "speed": 0.92,
+   "file": "f161c5c45d18.wav"
+  },
+  {
+   "text": "So the Navy withdrew the accusation.",
+   "start": 615.223,
+   "end": 617.543,
+   "chapter": "c07",
+   "para": 36,
+   "speed": 0.92,
+   "file": "158a7165b1f2.wav"
+  },
+  {
+   "text": "Kelso extended his sincere regrets to the Hartwig family, and said he was apologizing for the burden it had caused them to bear.",
+   "start": 617.843,
+   "end": 625.424,
+   "chapter": "c07",
+   "para": 36,
+   "speed": 0.92,
+   "file": "5c2129fee8ab.wav"
+  },
+  {
+   "text": "But look at what that answer leaves.",
+   "start": 626.124,
+   "end": 627.98,
+   "chapter": "c07",
+   "para": 37,
+   "speed": 0.92,
+   "file": "f9365d4e4664.wav"
+  },
+  {
+   "text": "Not sabotage.",
+   "start": 628.28,
+   "end": 629.511,
+   "chapter": "c07",
+   "para": 37,
+   "speed": 0.92,
+   "file": "91a21ee95814.wav"
+  },
+  {
+   "text": "Not an accident.",
+   "start": 629.811,
+   "end": 631.077,
+   "chapter": "c07",
+   "para": 37,
+   "speed": 0.92,
+   "file": "94f7738e42a7.wav"
+  },
+  {
+   "text": "The cause of the deaths of forty-seven sailors was never determined.",
+   "start": 631.377,
+   "end": 635.604,
+   "chapter": "c07",
+   "para": 37,
+   "speed": 0.92,
+   "file": "1abafc5bfba3.wav"
+  },
+  {
+   "text": "It still hasn't been.",
+   "start": 635.904,
+   "end": 637.183,
+   "chapter": "c07",
+   "para": 37,
+   "speed": 0.92,
+   "file": "0073e4e177b9.wav"
+  },
+  {
+   "text": "The President had promised, we will find out why.",
+   "start": 637.883,
+   "end": 640.824,
+   "chapter": "c07",
+   "para": 38,
+   "speed": 0.92,
+   "file": "7c0a83b50af6.wav"
+  },
+  {
+   "text": "Nobody ever did.",
+   "start": 641.124,
+   "end": 642.638,
+   "chapter": "c07",
+   "para": 38,
+   "speed": 0.92,
+   "file": "4367541dc738.wav"
+  },
+  {
+   "text": "It could have ended there.",
+   "start": 643.638,
+   "end": 644.924,
+   "chapter": "c08",
+   "para": 39,
+   "speed": 0.92,
+   "file": "55655d009d5c.wav"
+  },
+  {
+   "text": "A broken ship, retired, and forgotten.",
+   "start": 645.224,
+   "end": 647.734,
+   "chapter": "c08",
+   "para": 39,
+   "speed": 0.92,
+   "file": "21e02c5ce829.wav"
+  },
+  {
+   "text": "It didn't.",
+   "start": 648.034,
+   "end": 648.995,
+   "chapter": "c08",
+   "para": 39,
+   "speed": 0.92,
+   "file": "ee5295f03bd6.wav"
+  },
+  {
+   "text": "In 1995, all four Iowa-class battleships were struck from the Navy's list.",
+   "start": 649.695,
+   "end": 655.089,
+   "chapter": "c08",
+   "para": 40,
+   "speed": 0.92,
+   "file": "7a2cbe235cca.wav"
+  },
+  {
+   "text": "Then Congress stepped in.",
+   "start": 655.389,
+   "end": 656.956,
+   "chapter": "c08",
+   "para": 40,
+   "speed": 0.92,
+   "file": "3a783de1ae14.wav"
+  },
+  {
+   "text": "A law said the Navy had to keep two battleships ready to come back, for gunfire support.",
+   "start": 657.256,
+   "end": 662.595,
+   "chapter": "c08",
+   "para": 40,
+   "speed": 0.92,
+   "file": "6d6b375a76b7.wav"
+  },
+  {
+   "text": "The Navy chose the New Jersey over the Iowa.",
+   "start": 662.895,
+   "end": 665.695,
+   "chapter": "c08",
+   "para": 40,
+   "speed": 0.92,
+   "file": "61243c768681.wav"
+  },
+  {
+   "text": "Its reason, in a government report: the Iowa had one of its sixteen inch gun turrets rendered inoperable, and repairing it would cost more.",
+   "start": 665.995,
+   "end": 674.531,
+   "chapter": "c08",
+   "para": 40,
+   "speed": 0.92,
+   "file": "d57ff9e4d620.wav"
+  },
+  {
+   "text": "Then, in the defence law for 1999, Congress wrote the Iowa's name into the law itself.",
+   "start": 675.231,
+   "end": 681.75,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "a7400d94c30b.wav"
+  },
+  {
+   "text": "In January 1999, she went back on the list.",
+   "start": 682.05,
+   "end": 685.927,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "c9e05737fdd1.wav"
+  },
+  {
+   "text": "A battleship held ready for war, with one of her three turrets still out of action.",
+   "start": 686.227,
+   "end": 690.706,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "88e3725746d1.wav"
+  },
+  {
+   "text": "The Navy kept twenty-six spare sixteen inch barrels in storage, and about fifteen thousand rounds of sixteen inch ammunition.",
+   "start": 691.006,
+   "end": 698.749,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "8b2aa04c091e.wav"
+  },
+  {
+   "text": "The same law asked the Navy about keeping the giant hammerhead crane needed to lift a battleship's turret.",
+   "start": 699.049,
+   "end": 705.578,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "43eaea2d58ce.wav"
+  },
+  {
+   "text": "A government report even listed fixing the damaged turret as work that might be needed one day.",
+   "start": 705.878,
+   "end": 712.071,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "2148dbeebcf2.wav"
+  },
+  {
+   "text": "Congress also said she should be based in San Francisco.",
+   "start": 712.371,
+   "end": 715.837,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "852827816037.wav"
+  },
+  {
+   "text": "So in 2001 she was towed west, to the reserve fleet in Suisun Bay.",
+   "start": 716.137,
+   "end": 721.005,
+   "chapter": "c08",
+   "para": 41,
+   "speed": 0.92,
+   "file": "70e8913b6133.wav"
+  },
+  {
+   "text": "The repair never came.",
+   "start": 721.705,
+   "end": 723.16,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "0dce9edb73b8.wav"
+  },
+  {
+   "text": "In 2006, Congress let the Navy strike her for good.",
+   "start": 723.46,
+   "end": 727.298,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "e39ff9d5598c.wav"
+  },
+  {
+   "text": "By then, she had spent twice as long in reserve as at sea.",
+   "start": 727.598,
+   "end": 730.964,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "ff5463428ce5.wav"
+  },
+  {
+   "text": "In 2012, tugs towed her under the Golden Gate Bridge and south to Los Angeles.",
+   "start": 731.264,
+   "end": 737.18,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "e29fe92ac371.wav"
+  },
+  {
+   "text": "In July 2012, she opened as a museum.",
+   "start": 737.48,
+   "end": 741.059,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "c85e707c162f.wav"
+  },
+  {
+   "text": "And even now, the law that let her go says that in a national emergency, the museum must hand her back.",
+   "start": 741.359,
+   "end": 747.58,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "41d7129173b1.wav"
+  },
+  {
+   "text": "In December 2025, Washington announced it would build a new class of battleship.",
+   "start": 747.88,
+   "end": 753.731,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "5da03ddfb63a.wav"
+  },
+  {
+   "text": "None will be ready before the 2030s.",
+   "start": 754.031,
+   "end": 756.959,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "67b9fdff17e6.wav"
+  },
+  {
+   "text": "The only battleships America has are museums.",
+   "start": 757.259,
+   "end": 760.387,
+   "chapter": "c08",
+   "para": 42,
+   "speed": 0.92,
+   "file": "9ed796121f47.wav"
+  },
+  {
+   "text": "So why was Turret Two never fixed?",
+   "start": 761.087,
+   "end": 763.381,
+   "chapter": "c08",
+   "para": 43,
+   "speed": 0.8522,
+   "file": "fbb128e09cbe.wav"
+  },
+  {
+   "text": "Because by the time the investigation ended, the Navy was already retiring her.",
+   "start": 763.681,
+   "end": 768.648,
+   "chapter": "c08",
+   "para": 43,
+   "speed": 0.92,
+   "file": "43b57eca1f40.wav"
+  },
+  {
+   "text": "Because when she was needed again, the repair cost more than using another ship.",
+   "start": 768.948,
+   "end": 773.31,
+   "chapter": "c08",
+   "para": 43,
+   "speed": 0.92,
+   "file": "b8f07287ce47.wav"
+  },
+  {
+   "text": "And because, underneath even that, nobody could ever say for certain what broke.",
+   "start": 773.61,
+   "end": 778.334,
+   "chapter": "c08",
+   "para": 43,
+   "speed": 0.92,
+   "file": "96a0dfcfc9b5.wav"
+  },
+  {
+   "text": "The cause was never found.",
+   "start": 778.634,
+   "end": 780.405,
+   "chapter": "c08",
+   "para": 43,
+   "speed": 0.92,
+   "file": "e0f3fdfb973f.wav"
+  },
+  {
+   "text": "Today, the museum does not hide it.",
+   "start": 781.105,
+   "end": 783.36,
+   "chapter": "c08",
+   "para": 44,
+   "speed": 0.92,
+   "file": "7e7bc9249276.wav"
+  },
+  {
+   "text": "Turret Two has its own memorial.",
+   "start": 783.66,
+   "end": 785.818,
+   "chapter": "c08",
+   "para": 44,
+   "speed": 0.92,
+   "file": "0c0cc6b4093b.wav"
+  },
+  {
+   "text": "Every year, on the nineteenth of April, the museum remembers the forty-seven.",
+   "start": 786.118,
+   "end": 790.664,
+   "chapter": "c08",
+   "para": 44,
+   "speed": 0.92,
+   "file": "82b5f085fe40.wav"
+  },
+  {
+   "text": "More than a hundred thousand people a year walk these decks.",
+   "start": 790.964,
+   "end": 794.491,
+   "chapter": "c08",
+   "para": 44,
+   "speed": 0.92,
+   "file": "e6f48bd86535.wav"
+  },
+  {
+   "text": "The gunnery tour goes inside Turret One.",
+   "start": 794.791,
+   "end": 797.309,
+   "chapter": "c08",
+   "para": 44,
+   "speed": 0.92,
+   "file": "e31a211c55a7.wav"
+  },
+  {
+   "text": "Turret Two is where visitors are asked to stop, and remember.",
+   "start": 797.609,
+   "end": 801.228,
+   "chapter": "c08",
+   "para": 44,
+   "speed": 0.92,
+   "file": "9a3779fe1dd8.wav"
+  },
+  {
+   "text": "And in Norfolk, where the Iowa brought her dead home, a plaque at the naval station reads: we remember Turret Two.",
+   "start": 801.528,
+   "end": 808.33,
+   "chapter": "c08",
+   "para": 44,
+   "speed": 0.92,
+   "file": "59ff08a8b068.wav"
+  },
+  {
+   "text": "So here is the question.",
+   "start": 809.03,
+   "end": 810.619,
+   "chapter": "c08",
+   "para": 45,
+   "speed": 0.92,
+   "file": "8842cbc824e8.wav"
+  },
+  {
+   "text": "If nobody can ever prove what happened inside a gun, should anyone have been blamed at all?",
+   "start": 810.919,
+   "end": 816.419,
+   "chapter": "c08",
+   "para": 45,
+   "speed": 0.8522,
+   "file": "b1c560b7bb70.wav"
+  },
+  {
+   "text": "Tell me in the comments.",
+   "start": 817.119,
+   "end": 818.522,
+   "chapter": "c08",
+   "para": 46,
+   "speed": 0.92,
+   "file": "34d606d8aa27.wav"
+  },
+  {
+   "text": "Right now, in Los Angeles, the Iowa still carries nine big guns.",
+   "start": 819.222,
+   "end": 823.537,
+   "chapter": "c08",
+   "para": 47,
+   "speed": 0.92,
+   "file": "16923398e589.wav"
+  },
+  {
+   "text": "Three of them sit in a turret that was never repaired, and the cause of what happened inside it is still one word: undetermined.",
+   "start": 823.837,
+   "end": 831.301,
+   "chapter": "c08",
+   "para": 47,
+   "speed": 0.92,
+   "file": "fd92f16d01ea.wav"
+  }
+ ]
+}
