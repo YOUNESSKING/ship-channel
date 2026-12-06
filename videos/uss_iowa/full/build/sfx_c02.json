@@ -1,0 +1,13 @@
+{
+ "chapter": "c02",
+ "cues": [
+  {
+   "shot": "s06",
+   "at": 2.2,
+   "role": "impact",
+   "note": "torpedo launch (compressed air)",
+   "file": "ov:airblast",
+   "gain": -3
+  }
+ ]
+}

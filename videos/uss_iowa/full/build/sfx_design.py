@@ -25,10 +25,13 @@ SEG = os.path.join(FULL, "segments")
 def flash(seg, lo=0.15):
     """time (s into the cut segment) of the biggest frame-to-frame brightness jump = the muzzle flash"""
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(SEG, seg), "-vf", "scale=96:54,format=gray", "-f", "rawvideo", "-"], capture_output=True)
-    y = np.frombuffer(r.stdout, np.uint8).reshape(-1, 54 * 96).mean(1); d = np.diff(y); i = int(np.argmax(d[int(lo * 30):])) + int(lo * 30) + 1
+    y = np.frombuffer(r.stdout, np.uint8).reshape(-1, 54 * 96).mean(1)
+    # a muzzle flash = a short brightness spike above the frames around it (a scene cut is a step, not a spike)
+    sp = np.array([y[i] - max(y[max(0, i - 4)], y[min(len(y) - 1, i + 4)]) for i in range(len(y))]); k = int(lo * 30)
+    i = int(np.argmax(sp[k:])) + k
     return round(i / 30, 3)
-def G(seg, file, note, pan=0.0):
-    return {"abs_seg": seg, "file": file, "note": note, "pan": pan}
+def G(seg, file, note, pan=0.0, at=None):
+    return {"abs_seg": seg, "file": file, "note": note, "pan": pan, "at_fix": at}
 CUES = [
  # c01 hook
  ("Right now, in Los Angeles", "Right", "whoosh", "first map: down to Los Angeles", {"at_shot": 0.25}),
@@ -38,13 +41,11 @@ CUES = [
  ("the official cause is still one word", "undetermined", "hit", "UNDETERMINED stamp", E("ov:stamp")),
  ("Congress ordered the Navy to keep", "Congress", "tick", "pen: Congress keeps her", E("ov:pen")),
  # c02
- ("thrown more than twenty miles", "thrown", "boom", "16-inch turrets fire (film)", G("c02_s27.mp4", "ov:gun_big", "16-inch guns fire on film")),
  ("an American destroyer fired a torpedo", "torpedo", "impact", "torpedo launch (compressed air)", E("ov:airblast") | {"gain": -3}),
  # c03 (the explosion and the dead: no sound)
  ("the Iowa was some two hundred", "Iowa", "whoosh", "map: northeast of Puerto Rico", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
- ("in a fleet exercise", "fleet", "boom", "turret fires (film)", G("c03_s03.mp4", "ov:gun_mid", "16-inch turret fires on film")),
+ ("in a fleet exercise", "fleet", "boom", "turret fires (film)", G("c03_s03.mp4", "ov:gun_mid", "16-inch turret fires on film", at=0.07)),
  ("do not use these powder bags", "use", "tick", "typewriter: the warning", E("ov:typewriter")),
- ("Why load it that way", "Why", "boom", "turret fires again (film)", G("c03_s19.mp4", "ov:gun_small", "16-inch turret fires on film")),
  ("to make the old guns shoot farther", "farther", "boom", "broadside (film)", G("c03_s20.mp4", "ov:gun_distant", "broadside on film", pan=0.2)),
  ("The government's auditors later called it", "improperly", "tick", "page turn: GAO", E("ov:page_turn")),
  # c04
@@ -59,7 +60,7 @@ CUES = [
  # c06
  ("Sandia National Laboratories", "Sandia", "whoosh", "map: New Mexico", {"at_shot": 0.25}),
  ("But according to the Navy's own history", "wooden", "tick", "pen: wooden pellets", E("ov:pen")),
- ("The danger was in what happened", "danger", "boom", "turrets fire (film)", G("c06_s12.mp4", "ov:gun_big", "16-inch turrets fire on film")),
+ ("The danger was in what happened", "danger", "boom", "turrets fire (film)", G("c06_s12.mp4", "ov:gun_big", "16-inch turrets fire on film", at=0.17)),
  ("Real bags. A heavy weight dropped", "dropped", "impact", "drop: thud", E("splash_a__1d6949d6.wav") | {"lowpass": 300}),
  ("On the eighteenth", "exploded", "explosion", "drop 18: the bags ignite (test rig)", E("charges_c__f6f10ea4.wav")),
  ("and stopped all firing", "stopped", "hit", "STOPPED stamp", E("ov:stamp")),
@@ -90,7 +91,7 @@ if __name__ == "__main__":
         t = t_of(phrase, word) if phrase else ex["abs"]
         if "abs_seg" in ex:   # a gun on film: land on the measured muzzle flash of that segment
             ex = dict(ex); seg = ex.pop("abs_seg"); ck_, sid_ = seg[:3], seg[4:7]; c_ = chs[ck_]; sh_ = next(s for s in c_["shots"] if s["id"] == sid_)
-            out[ck_].append(dict(shot=sid_, at=flash(seg), role=role, note=ex.pop("note"), file=ex["file"], pan=ex.get("pan", 0.0))); continue
+            out[ck_].append(dict(shot=sid_, at=ex.get("at_fix") if ex.get("at_fix") is not None else flash(seg), role=role, note=ex.pop("note"), file=ex["file"], pan=ex.get("pan", 0.0))); continue
         ck = max(k for k, c in chs.items() if c["audio_offset"] <= t + 1e-6); c = chs[ck]
         local = t - c["audio_offset"]; sh = [s for s in c["shots"] if float(s["start"][1:]) <= local + 1e-6][-1]
         st = float(sh["start"][1:]); ex = dict(ex); ex.pop("role_note", None)

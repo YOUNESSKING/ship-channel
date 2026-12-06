@@ -1,0 +1,42 @@
+{
+ "chapter": "c03",
+ "cues": [
+  {
+   "shot": "s02",
+   "at": 0.25,
+   "role": "whoosh",
+   "note": "map: northeast of Puerto Rico",
+   "file": "whoosh_b__8d9712d2.wav"
+  },
+  {
+   "shot": "s03",
+   "at": 0.07,
+   "role": "boom",
+   "note": "16-inch turret fires on film",
+   "file": "ov:gun_mid",
+   "pan": 0.0
+  },
+  {
+   "shot": "s18",
+   "at": 0.42,
+   "role": "tick",
+   "note": "typewriter: the warning",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s20",
+   "at": 0.4,
+   "role": "boom",
+   "note": "broadside on film",
+   "file": "ov:gun_distant",
+   "pan": 0.2
+  },
+  {
+   "shot": "s21",
+   "at": 2.161,
+   "role": "tick",
+   "note": "page turn: GAO",
+   "file": "ov:page_turn"
+  }
+ ]
+}

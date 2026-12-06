@@ -1,0 +1,48 @@
+{
+ "chapter": "c06",
+ "cues": [
+  {
+   "shot": "s03",
+   "at": 0.25,
+   "role": "whoosh",
+   "note": "map: New Mexico"
+  },
+  {
+   "shot": "s09",
+   "at": 1.163,
+   "role": "tick",
+   "note": "pen: wooden pellets",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s12",
+   "at": 0.17,
+   "role": "boom",
+   "note": "16-inch turrets fire on film",
+   "file": "ov:gun_big",
+   "pan": 0.0
+  },
+  {
+   "shot": "s18",
+   "at": 2.147,
+   "role": "impact",
+   "note": "drop: thud",
+   "file": "splash_a__1d6949d6.wav",
+   "lowpass": 300
+  },
+  {
+   "shot": "s21",
+   "at": 4.82,
+   "role": "explosion",
+   "note": "drop 18: the bags ignite (test rig)",
+   "file": "charges_c__f6f10ea4.wav"
+  },
+  {
+   "shot": "s24",
+   "at": 0.902,
+   "role": "hit",
+   "note": "STOPPED stamp",
+   "file": "ov:stamp"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "chapter": "c08",
+ "cues": [
+  {
+   "shot": "s05",
+   "at": 1.818,
+   "role": "tick",
+   "note": "pen: 2 battleships",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s11",
+   "at": 1.363,
+   "role": "hit",
+   "note": "CONGRESS: KEEP HER"
+  },
+  {
+   "shot": "s14",
+   "at": 0.718,
+   "role": "pop",
+   "note": "26 barrels"
+  },
+  {
+   "shot": "s15",
+   "at": 1.038,
+   "role": "pop",
+   "note": "15,000 rounds"
+  },
+  {
+   "shot": "s24",
+   "at": 1.916,
+   "role": "horn",
+   "note": "tug horn: the last tow"
+  },
+  {
+   "shot": "s33",
+   "at": 0.0,
+   "role": "riser",
+   "note": "into the answer",
+   "lead": true
+  },
+  {
+   "shot": "s34",
+   "at": 4.063,
+   "role": "tick",
+   "note": "tick 1"
+  },
+  {
+   "shot": "s35",
+   "at": 2.46,
+   "role": "tick",
+   "note": "tick 2"
+  },
+  {
+   "shot": "s36",
+   "at": 3.722,
+   "role": "tick",
+   "note": "tick 3"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.25,
+   "role": "whoosh",
+   "note": "first map: down to Los Angeles"
+  },
+  {
+   "shot": "s08",
+   "at": 1.739,
+   "role": "tick",
+   "note": "the warning card typed",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s09",
+   "at": 2.108,
+   "role": "hit",
+   "note": "2,700 LB lands"
+  },
+  {
+   "shot": "s12",
+   "at": 1.978,
+   "role": "boom",
+   "note": "drop 18: they blew up",
+   "file": "boom_b__240e5b47.wav"
+  },
+  {
+   "shot": "s13",
+   "at": 4.896,
+   "role": "hit",
+   "note": "UNDETERMINED stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s14",
+   "at": 2.521,
+   "role": "tick",
+   "note": "pen: Congress keeps her",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s13",
+   "at": 4.896,
+   "role": "boom",
+   "note": "last word: UNDETERMINED",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  }
+ ]
+}

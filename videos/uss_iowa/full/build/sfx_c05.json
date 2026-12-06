@@ -1,0 +1,33 @@
+{
+ "chapter": "c05",
+ "cues": [
+  {
+   "shot": "s05",
+   "at": 0.241,
+   "role": "tick",
+   "note": "typewriter: the Navy's finding",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s06",
+   "at": 1.423,
+   "role": "tick",
+   "note": "shutter: the claim card",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s11",
+   "at": 0.12,
+   "role": "tick",
+   "note": "page turn: GAO on the FBI",
+   "file": "ov:page_turn"
+  },
+  {
+   "shot": "s22",
+   "at": 1.062,
+   "role": "hit",
+   "note": "AN INVESTIGATIVE FAILURE stamp",
+   "file": "ov:stamp"
+  }
+ ]
+}

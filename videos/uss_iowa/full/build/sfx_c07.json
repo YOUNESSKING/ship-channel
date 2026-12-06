@@ -1,0 +1,27 @@
+{
+ "chapter": "c07",
+ "cues": [
+  {
+   "shot": "s12",
+   "at": 0.125,
+   "role": "tick",
+   "note": "shutter: Kelso's words",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s15",
+   "at": 1.722,
+   "role": "tick",
+   "note": "shutter: no clear proof",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s22",
+   "at": 3.366,
+   "role": "boom",
+   "note": "NOBODY EVER DID",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  }
+ ]
+}

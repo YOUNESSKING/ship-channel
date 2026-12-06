@@ -1,0 +1,25 @@
+{
+ "chapter": "c04",
+ "cues": [
+  {
+   "shot": "s09",
+   "at": 0.378,
+   "role": "pop",
+   "note": "14 FT/S"
+  },
+  {
+   "shot": "s14",
+   "at": 1.277,
+   "role": "impact",
+   "note": "ABOUT 2 FT TOO FAR",
+   "file": "charges_b__0ecb5c38.wav"
+  },
+  {
+   "shot": "s16",
+   "at": 1.6,
+   "role": "tick",
+   "note": "page turn: the headline",
+   "file": "ov:page_turn"
+  }
+ ]
+}
