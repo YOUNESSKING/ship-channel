@@ -60,15 +60,16 @@ for m in J('nara_photos_meta.jsonl'):
     addphoto(stem=m['stem'], group=g, file=m['file'], title=f"{loc or t}: {t}"[:300], url='https://catalog.archives.gov/id/' + nid,
              rights='NARA useRestriction: ' + json.dumps(m['use']), date=d or '', shows='NARA caption: ' + esc(m.get('note') if len(t) < 40 and m.get('note') else t)[:420],
              not_shows=NOTS.get(g, ''), source=src)
+AUTH = json.load(open(os.path.join(HERE, 'cc_authors.json'))) if os.path.exists(os.path.join(HERE, 'cc_authors.json')) else {}
 for m in J('commons_meta.jsonl'):
     t = m['title'][5:]
     lic = ', '.join(m['pdcats'][:3]); g = 'I'
     if re.search(r'Explosion|Blackened|HalfMast|Bush', t): g = 'E' if 'Explosion' in t else 'F'
     if 'mothballed' in t: g = 'B'
     if '80-G-446189' in t: g = 'A'
-    au = re.search(r'Author\s+(.*?)\s+(?:Permission|Licensing|Camera|Other)', m.get('licence', '') or '')
+    au = AUTH.get(m['stem'], '')
     addphoto(stem=m['stem'], group=g, file=m['file'], title=t, url=m['url'],
-             rights=f"Commons licence: {lic}. Page {m['url']}. Source field: {esc(m.get('source'))[:120]}",
+             rights=f"Commons licence: {lic}." + (f" Author: {au} (credit required)." if au else '') + f" Page {m['url']}. Source field: {esc(m.get('source'))[:120]}",
              date=esc(m.get('date', ''))[:40], shows='Commons: ' + t + ('. ' + esc(m.get('desc'))[:260] if m.get('desc') else ''),
              not_shows=NOTS[g] if g in NOTS else '', source='Wikimedia Commons' + (' (CC BY/BY-SA: attribution required, credit the author named on the page)' if 'CC-BY' in lic else ' (US Navy, PD)'),
              res_note=f"Commons original {m.get('w')}x{m.get('h')}; downloaded the {m.get('thumb_w')} px rendition")
@@ -115,7 +116,7 @@ IA = {'ia_gov_dod_dimoc_800824': ('gov.dod.dimoc.800824', 'Floating Fortress (US
       'ia_gov_dod_dimoc_804615': ('gov.dod.dimoc.804615', 'U.S. Navy: Around the Clock and Across the Globe (DoD PIN 804615, 1988)', '1988', CC0 + '. Use picture only (music track may be licensed library music)')}
 for stem, (iid, t, d, r) in IA.items():
     f = f'src/film/{stem}.mpeg'
-    if os.path.exists(f): META[stem] = dict(file=f, title=t, url='https://archive.org/details/' + iid, date=d, rights=r, source='archive.org (DoD DIMOC)', res='MPEG-2 original as uploaded (640x480 SD 4:3)')
+    if os.path.exists(f): META[stem] = dict(file=f, title=t, url='https://archive.org/details/' + iid, date=d, rights=r, source='archive.org (DoD DIMOC)', res='MPEG-2 original as uploaded, SD 4:3')
 F = []
 for stem, m in META.items():
     if not os.path.exists(m['file']): continue

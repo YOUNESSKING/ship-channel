@@ -1,21 +1,102 @@
 {
- "nara_6451357": {"shows": "From the bridge (LT Thomas Jarrell), 19 Apr 1989: looking down on Turret One (US flag painted on its roof) and Turret Two; Turret One's left gun is elevated; smoke starts to rise around Turret Two", "not": "First frame of the sequence; the exact second relative to the blast is not given in the caption"},
- "nara_6451358": {"shows": "From the bridge, 19 Apr 1989: a tan cloud bursts forward over the bow beside the forward turrets, sea beyond, a dark object in the air (NARA caption: 'captures the explosion of the No. 2 16-inch gun turret')", "not": "Caption is generic for the whole roll: it is not certain this frame is the Turret Two blast rather than a Turret One round; check before captioning as 'the moment'"},
- "nara_6451359": {"shows": "From the bridge: thick smoke boils around the barrels of Turret Two, Turret One's flag roof at top", "not": ""},
- "nara_6451360": {"shows": "From the bridge: white-tan smoke pours from Turret Two and spreads across the forecastle, Turret Two's barrels at different angles", "not": ""},
- "nara_6451361": {"shows": "THE photo (330-CFD-DN-SC-90-05388, LT Thomas Jarrell): orange-brown smoke and gas pour from Turret Two, its three barrels askew; Turret One with the painted flag in front; seen from the bridge", "not": "A still: no film exists. Commons hosts a 3000 px copy of the same frame (DNSC9005388)"},
- "nara_6451362": {"shows": "From the bridge, 19 Apr 1989: a hose team in red helmets plays water on Turret Two, decks running with water", "not": ""},
- "nara_6451363": {"shows": "From the bridge: hoses arc over Turret Two, water floods the deck around it, crews on hoses", "not": ""},
- "nara_6444430": {"shows": "23 Apr 1989 (PH2 Milton Savage, Fort Monroe): starboard beam close-up of Iowa returning to Norfolk, crew at the rails, the damaged Turret Two with its guns at odd angles, sailboat foreground", "not": "Damage hard to read at this distance (guns askew, scorch marks)"},
- "nara_6444432": {"shows": "23 Apr 1989: starboard beam of Iowa passing Fort Monroe, the damaged No. 2 turret, crew manning the rails", "not": ""},
- "nara_6444431": {"shows": "23 Apr 1989: a helicopter flies over the damaged No. 2 turret as Iowa passes Fort Monroe", "not": "Portrait crop"},
- "nara_6464463": {"shows": "14 Dec 1986: members of the gun crew place POWDER BAGS on the spanning tray of the centre gun of the No. 2 TURRET aboard Iowa (the gun and turret of the 1989 explosion; caption says 'Mark 7 15-inch' - typo for 16-inch)", "not": "1986 exercise, not 19 Apr 1989; crew not the 1989 crew"},
- "nara_6464464": {"shows": "14 Dec 1986: powder bags on the spanning tray behind the open breech of the centre gun, No. 2 turret, Iowa", "not": "1986 exercise"},
- "nara_6464462": {"shows": "14 Dec 1986: a 1,900-lb HC projectile is hoisted to the spanning tray of the centre gun, No. 2 turret, Iowa", "not": "1986 exercise"},
- "nara_6464465": {"shows": "14 Dec 1986: the breech end of the centre Mark 7 gun inside the No. 2 turret, Iowa", "not": "1986"},
- "nara_6464469": {"shows": "14 Dec 1986: Iowa fires the centre gun of No. 2 turret (her 1,000th round since recommissioning per the caption series)", "not": "1986; NOT 19 Apr 1989"},
- "nara_6464466": {"shows": "14 Dec 1986: CAPT Larry Seaquist, turret captain GM1 Mortenson and a master chief gunner's mate with the '1,000 USS IOWA' projectile", "not": "1986"},
- "nara_6404906": {"shows": "1 Jul 1984: overhead view of Iowa firing a full 9-gun (caption '15-gun' incl. 5-inch) broadside to starboard: fireballs, pressure rings on the sea", "not": "1984 exercise. Check whether this is the famous broadside photo before using that label"},
- "nara_6405393": {"shows": "7 Jun 1986: armored box launchers for Tomahawk on Iowa's deck", "not": ""},
- "nara_6440594": {"shows": "20 Apr 1989, Dover AFB (JOSN Oscar Sosa): the nose of a C-5 Galaxy opens to deliver the bodies of the Iowa sailors", "not": ""}
+ "nara_6451357": {
+  "shows": "From the bridge (LT Thomas Jarrell), 19 Apr 1989: looking down on Turret One (US flag painted on its roof) and Turret Two; Turret One's left gun is elevated; smoke starts to rise around Turret Two",
+  "not": "First frame of the sequence; the exact second relative to the blast is not given in the caption"
+ },
+ "nara_6451358": {
+  "shows": "From the bridge, 19 Apr 1989: a tan cloud bursts forward over the bow beside the forward turrets, sea beyond, a dark object in the air (NARA caption: 'captures the explosion of the No. 2 16-inch gun turret')",
+  "not": "Caption is generic for the whole roll: it is not certain this frame is the Turret Two blast rather than a Turret One round; check before captioning as 'the moment'"
+ },
+ "nara_6451359": {
+  "shows": "From the bridge: thick smoke boils around the barrels of Turret Two, Turret One's flag roof at top",
+  "not": ""
+ },
+ "nara_6451360": {
+  "shows": "From the bridge: white-tan smoke pours from Turret Two and spreads across the forecastle, Turret Two's barrels at different angles",
+  "not": ""
+ },
+ "nara_6451361": {
+  "shows": "THE photo (330-CFD-DN-SC-90-05388, LT Thomas Jarrell): orange-brown smoke and gas pour from Turret Two, its three barrels askew; Turret One with the painted flag in front; seen from the bridge",
+  "not": "A still: no film exists. Commons hosts a 3000 px copy of the same frame (DNSC9005388)"
+ },
+ "nara_6451362": {
+  "shows": "From the bridge, 19 Apr 1989: a hose team in red helmets plays water on Turret Two, decks running with water",
+  "not": ""
+ },
+ "nara_6451363": {
+  "shows": "From the bridge: hoses arc over Turret Two, water floods the deck around it, crews on hoses",
+  "not": ""
+ },
+ "nara_6444430": {
+  "shows": "23 Apr 1989 (PH2 Milton Savage, Fort Monroe): starboard beam close-up of Iowa returning to Norfolk, crew at the rails, the damaged Turret Two with its guns at odd angles, sailboat foreground",
+  "not": "Damage hard to read at this distance (guns askew, scorch marks)"
+ },
+ "nara_6444432": {
+  "shows": "23 Apr 1989: starboard beam of Iowa passing Fort Monroe, the damaged No. 2 turret, crew manning the rails",
+  "not": ""
+ },
+ "nara_6444431": {
+  "shows": "23 Apr 1989: a helicopter flies over the damaged No. 2 turret as Iowa passes Fort Monroe",
+  "not": "Portrait crop"
+ },
+ "nara_6464463": {
+  "shows": "14 Dec 1986: members of the gun crew place POWDER BAGS on the spanning tray of the centre gun of the No. 2 TURRET aboard Iowa (the gun and turret of the 1989 explosion; caption says 'Mark 7 15-inch' - typo for 16-inch)",
+  "not": "1986 exercise, not 19 Apr 1989; crew not the 1989 crew"
+ },
+ "nara_6464464": {
+  "shows": "14 Dec 1986: powder bags on the spanning tray behind the open breech of the centre gun, No. 2 turret, Iowa",
+  "not": "1986 exercise"
+ },
+ "nara_6464462": {
+  "shows": "14 Dec 1986: a 1,900-lb HC projectile is hoisted to the spanning tray of the centre gun, No. 2 turret, Iowa",
+  "not": "1986 exercise"
+ },
+ "nara_6464465": {
+  "shows": "14 Dec 1986: the breech end of the centre Mark 7 gun inside the No. 2 turret, Iowa",
+  "not": "1986"
+ },
+ "nara_6464469": {
+  "shows": "14 Dec 1986: Iowa fires the centre gun of No. 2 turret (her 1,000th round since recommissioning per the caption series)",
+  "not": "1986; NOT 19 Apr 1989"
+ },
+ "nara_6464466": {
+  "shows": "14 Dec 1986: CAPT Larry Seaquist, turret captain GM1 Mortenson and a master chief gunner's mate with the '1,000 USS IOWA' projectile",
+  "not": "1986"
+ },
+ "nara_6404906": {
+  "shows": "1 Jul 1984: overhead view of Iowa firing a full 9-gun (caption '15-gun' incl. 5-inch) broadside to starboard: fireballs, pressure rings on the sea",
+  "not": "1984 exercise. Check whether this is the famous broadside photo before using that label"
+ },
+ "nara_6405393": {
+  "shows": "7 Jun 1986: armored box launchers for Tomahawk on Iowa's deck",
+  "not": ""
+ },
+ "nara_6440594": {
+  "shows": "20 Apr 1989, Dover AFB (JOSN Oscar Sosa): the nose of a C-5 Galaxy opens to deliver the bodies of the Iowa sailors",
+  "not": ""
+ },
+ "cm_DN_SC_92_03081_25206343183": {
+  "group": "G",
+  "shows": "330-CFD-DN-SC-92-03081, 1 Oct 1991 (per Commons): CNO ADM Frank B. Kelso II answers reporters at the Pentagon on the reopened Iowa investigation (the October 1991 statement)",
+  "not": "Press conference; Commons/Flickr copy 1920 px"
+ },
+ "cm_IowaTurretExplosion1": {
+  "shows": "Commons copy (portrait, 1920 px) of one frame of LT Jarrell's 19 Apr 1989 bridge sequence: smoke from Turret Two",
+  "not": "Duplicate of a NARA frame (6451357-6451363 series); use the NARA 3000 px scan"
+ },
+ "cm_USS_Iowa_BB61_Iowa_Explosion_1989": {
+  "not": "Duplicate of nara_6451361"
+ },
+ "cm_IowaBlackenedTurret": {
+  "group": "F",
+  "shows": "Commons (PD US Navy), Apr 1989: Iowa returning to Norfolk with crew at the rails; the No. 2 turret blackened (caption)",
+  "not": "1280 px only; the NARA homecoming scans are larger"
+ },
+ "cm_IowaHalfMast": {
+  "group": "F"
+ },
+ "cm_BushIowaCeremony": {
+  "group": "F",
+  "not": "1280 px only; NARA 6456621 is the same event at 2850 px"
+ }
 }
