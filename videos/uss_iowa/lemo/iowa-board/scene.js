@@ -28,7 +28,7 @@ window.render = (t) => {
     g.fillStyle = COL.paper; g.fillRect(x, CY, CW, CH); g.fillStyle = COL.ink;
     if (c.kind === 'number') { g.font = '700 120px IB'; g.fillStyle = c.red ? COL.red : COL.ink; g.fillText(c.lines[0], x + 34, CY + 160); g.font = '34px JM'; g.fillStyle = '#3a3a36'; (c.lines.slice(1)).forEach((l, j) => g.fillText(l, x + 36, CY + 220 + j * 44)); }
     else { g.font = 'italic 44px SI'; c.lines.forEach((l, j) => g.fillText(l, x + 34, CY + 78 + j * 60)); }
-    if (c.small) { g.font = '24px JM'; g.fillStyle = '#5a5a55'; g.fillText(c.small, x + 36, CY + CH - 26); }
+    if (c.small) { g.font = '28px JM'; g.fillStyle = '#5a5a55'; g.fillText(c.small, x + 36, CY + CH - 26); }
     g.globalAlpha = 1; push('c' + i, c.tag + ': ' + c.lines.join(' '), x, CY, x + CW, CY + CH); });
   if (P.verdict && t >= P.verdict_at) { const a = clamp((t - P.verdict_at) / 0.1); g.globalAlpha = a; g.strokeStyle = COL.red; g.lineWidth = 3; g.setLineDash([16, 11]); g.strokeRect(460, 690, 1000, 190); g.setLineDash([]);
     g.font = '700 130px IB'; g.fillStyle = COL.red; g.textAlign = 'center'; g.fillText(P.verdict, 960, 835); g.textAlign = 'left'; g.globalAlpha = 1; push('v', P.verdict, 480, 700, 1440, 850); }

@@ -1,0 +1,236 @@
+[
+ {
+  "id": "m01",
+  "ch": "c01 hook",
+  "words": "one of her three turrets was never repaired",
+  "A": {
+   "look": "tele",
+   "scene": "iowa-tele"
+  },
+  "B": {
+   "look": "line",
+   "scene": "iowa-plan"
+  }
+ },
+ {
+  "id": "m02",
+  "ch": "c01 hook / c03",
+  "words": "the cans carried a warning: do not use with 2,700-lb shells",
+  "A": {
+   "look": "board",
+   "scene": "iowa-board"
+  },
+  "B": {
+   "look": "paper",
+   "scene": "iowa-scale"
+  }
+ },
+ {
+  "id": "m03",
+  "ch": "c01 hook / c06",
+  "words": "on the eighteenth try, they blew up",
+  "A": {
+   "look": "paper",
+   "scene": "iowa-tally"
+  },
+  "B": {
+   "look": "line",
+   "scene": "iowa-rig"
+  }
+ },
+ {
+  "id": "m04",
+  "ch": "c01 hook / c07",
+  "words": "the official cause is still one word: undetermined",
+  "A": {
+   "look": "case",
+   "scene": "iowa-case"
+  },
+  "B": {
+   "look": "board",
+   "scene": "iowa-board"
+  }
+ },
+ {
+  "id": "m05",
+  "ch": "c01 hook / c08",
+  "words": "Congress ordered the Navy to keep this ship ready for war, broken turret and all",
+  "A": {
+   "look": "dawn",
+   "scene": "iowa-eras"
+  },
+  "B": {
+   "look": "tele",
+   "scene": "iowa-tele"
+  }
+ },
+ {
+  "id": "m06",
+  "ch": "c02",
+  "words": "the Navy brought all four Iowa-class battleships back, about $1.7 billion",
+  "A": {
+   "look": "dawn",
+   "scene": "iowa-eras"
+  },
+  "B": {
+   "look": "paper",
+   "scene": "iowa-bars"
+  }
+ },
+ {
+  "id": "m07",
+  "ch": "c02",
+  "words": "a shell of 2,700 pounds, about the weight of a small car",
+  "A": {
+   "look": "paper",
+   "scene": "iowa-scale"
+  },
+  "B": {
+   "look": "line",
+   "scene": "iowa-scale"
+  }
+ },
+ {
+  "id": "m08",
+  "ch": "c02 / c04",
+  "words": "each turret goes down through the ship like a tower, five levels deep",
+  "A": {
+   "look": "line",
+   "scene": "iowa-section"
+  },
+  "B": {
+   "look": "paper",
+   "scene": "iowa-section"
+  }
+ },
+ {
+  "id": "m09",
+  "ch": "c03",
+  "words": "Turret One misfired; the captain had Turret Two load and fire",
+  "A": {
+   "look": "line",
+   "scene": "iowa-plan"
+  },
+  "B": {
+   "look": "tele",
+   "scene": "iowa-tele"
+  }
+ },
+ {
+  "id": "m10",
+  "ch": "c03 / c04",
+  "words": "five bags, not six, behind a 2,700-lb practice shell; breech open",
+  "A": {
+   "look": "line",
+   "scene": "iowa-breech"
+  },
+  "B": {
+   "look": "paper",
+   "scene": "iowa-breech"
+  }
+ },
+ {
+  "id": "m11",
+  "ch": "c03",
+  "words": "47 killed in the upper turret; about a dozen survived in the magazines below",
+  "A": {
+   "look": "line",
+   "scene": "iowa-section"
+  },
+  "B": {
+   "look": "count",
+   "scene": "iowa-count"
+  }
+ },
+ {
+  "id": "m12",
+  "ch": "c04",
+  "words": "shell rammed fast; powder bags slowly, about 1.5 ft/s",
+  "A": {
+   "look": "paper",
+   "scene": "iowa-bars"
+  },
+  "B": {
+   "look": "line",
+   "scene": "iowa-breech"
+  }
+ },
+ {
+  "id": "m13",
+  "ch": "c04",
+  "words": "the rammer went about two feet farther than it should",
+  "A": {
+   "look": "line",
+   "scene": "iowa-breech"
+  },
+  "B": {
+   "look": "paper",
+   "scene": "iowa-breech"
+  }
+ },
+ {
+  "id": "m14",
+  "ch": "c05",
+  "words": "the Navy's answer: a wrongful intentional act, most probably by Hartwig",
+  "A": {
+   "look": "board",
+   "scene": "iowa-board"
+  },
+  "B": {
+   "look": "case",
+   "scene": "iowa-case"
+  }
+ },
+ {
+  "id": "m15",
+  "ch": "c06",
+  "words": "the Navy's earlier tests used wooden pellets, not real powder bags",
+  "A": {
+   "look": "paper",
+   "scene": "iowa-scale"
+  },
+  "B": {
+   "look": "board",
+   "scene": "iowa-board"
+  }
+ },
+ {
+  "id": "m16",
+  "ch": "c06 / c07",
+  "words": "three investigations: Navy 1989, Sandia 1990, Kelso 1991",
+  "A": {
+   "look": "case",
+   "scene": "iowa-case"
+  },
+  "B": {
+   "look": "tele",
+   "scene": "iowa-tele"
+  }
+ },
+ {
+  "id": "m17",
+  "ch": "c08",
+  "words": "twice as long asleep as awake: 36 y 9 m inactive vs 18 y 11 m active",
+  "A": {
+   "look": "paper",
+   "scene": "iowa-bars"
+  },
+  "B": {
+   "look": "dawn",
+   "scene": "iowa-eras"
+  }
+ },
+ {
+  "id": "m18",
+  "ch": "c08",
+  "words": "why it was never fixed: retiring / cost / no cause (answer recap)",
+  "A": {
+   "look": "light",
+   "scene": "iowa-light"
+  },
+  "B": {
+   "look": "board",
+   "scene": "iowa-board"
+  }
+ }
+]

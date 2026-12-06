@@ -23,10 +23,10 @@ window.render = (t) => {
   if (P.circle) { const c = P.circle, k = eo(seg(t, c.at || 0.2, (c.at || 0.2) + 0.7)); const pts = []; for (let a = 0; a <= 1.08; a += 0.02) { const th = -Math.PI / 2 + a * Math.PI * 2; pts.push([c.cx + Math.cos(th) * c.rx * (1 + 0.03 * a), c.cy + Math.sin(th) * c.ry * (1 + 0.03 * a)]); } pen(pts, k); }
   if (P.title) { g.font = '700 56px IB'; g.fillStyle = '#CFE8F2'; g.fillText(P.title, 120, 130); push('t', P.title, 120, 80, 1400, 140); }
   if (P.ph) { g.font = '28px JM'; g.fillStyle = '#9FDCF0'; g.fillText(P.ph, 120, 180); push('ph', P.ph, 120, 152, 1500, 186); }
-  pen([[XA, Y], [XB, Y + 6]], eo(seg(t, 0, 0.6)), 6);
+  if (P.items.length) pen([[XA, Y], [XB, Y + 6]], eo(seg(t, 0, 0.6)), 6);
   P.items.forEach((it, i) => { const a = seg(t, it.at, it.at + 0.25); if (a <= 0) return; const x = X(it.year);
     g.globalAlpha = a; pen([[x - 16, Y - 16], [x + 16, Y + 16]], 1, 6); pen([[x + 16, Y - 16], [x - 16, Y + 16]], 1, 6);
-    label(String(it.year), x, Y - 46, '700 84px IB', '#FFFFFF'); label(it.label, x, Y + 70, '700 38px IB', it.red ? '#D9572B' : '#CFE8F2');
+    label(it.text || String(it.year), x, Y - 46, '700 84px IB', '#FFFFFF'); label(it.label, x, Y + 70, '700 38px IB', it.red ? '#D9572B' : '#CFE8F2');
     push('i' + i, it.year + ' ' + it.label, x - 200, Y - 120, x + 200, Y + 80); g.globalAlpha = 1; });
   if (P.span) { const k = eo(seg(t, P.span.at, P.span.at + 0.6)); if (k > 0) { const a = X(P.span.from), b = X(P.span.from) + (X(P.span.to) - X(P.span.from)) * k, yb = Y + 110;
     pen([[a, yb - 20], [a + 10, yb], [b - 10, yb + 4], [b, yb - 18]], 1, 6);

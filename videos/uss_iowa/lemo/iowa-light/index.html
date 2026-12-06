@@ -28,8 +28,9 @@ P.ticks = [0, 1, 2, 3, 4].map((i) => (P['tk' + i] !== undefined ? P['tk' + i] : 
 await document.fonts.load('italic 40px SI');
 const IMG = await Promise.all([0, 1, 2, 3, 4].map((i) => new Promise((r) => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = 'img' + i + '.jpg'; })));
 // [label, caption, x, y, rotation]; card 1 is a crop of the NASA world map around Panama (no PD canal photo on file)
-const CARDS = [['THE BLOCK WAS TOO BIG', 'REACTOR COMPARTMENT ON ITS BARGE (DOE)', 170, 250, -0.05], ['TOO WIDE FOR THE CANAL', 'PANAMA (NASA BLUE MARBLE)', 760, 220, 0.04],
+const CARDS0 = [['THE BLOCK WAS TOO BIG', 'REACTOR COMPARTMENT ON ITS BARGE (DOE)', 170, 250, -0.05], ['TOO WIDE FOR THE CANAL', 'PANAMA (NASA BLUE MARBLE)', 760, 220, 0.04],
   ['TOO BIG FOR THE TRENCH', 'TRENCH 94, HANFORD (DOE)', 1340, 260, -0.03], ['THE ONLY YARD WAS FULL', 'A NAVAL SHIPYARD, 1968 (NAVY)', 470, 610, 0.03], ['A NEW METHOD, TRIED FIRST', 'MOBILE, NOV 2026 (USACE)', 1060, 620, -0.04]];
+const CARDS = P.cards ? P.cards.map((c, i) => [c.label, c.cap, ...CARDS0[i].slice(2)]) : CARDS0;
 function cover(im, x, y, w, h, crop) { if (!im) return; let sx = 0, sy = 0, sw = im.width, sh = im.height; if (crop) { [sx, sy, sw, sh] = crop.map((v, i) => v * (i % 2 ? im.height : im.width)); }
   const s = Math.max(w / sw, h / sh); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = 'grayscale(1) contrast(1.1)'; g.drawImage(im, sx, sy, sw, sh, x + (w - sw * s) / 2, y + (h - sh * s) / 2, sw * s, sh * s); g.restore(); }
 window.render = (t) => {
@@ -37,9 +38,8 @@ window.render = (t) => {
   const gr = g.createRadialGradient(960, 540, 100, 960, 540, 1100); gr.addColorStop(0, '#2a4a66'); gr.addColorStop(1, C.ink); g.fillStyle = gr; g.fillRect(0, 0, W, H);
   g.save(); const cx = f ? f[2] + 230 : 960, cy = f ? f[3] + 150 : 540, k = seg(t, 0, P.dur) * 0.2; g.translate(960, 540); g.scale(z, z); g.translate(-(960 + (cx - 960) * k), -(540 + (cy - 540) * k));
   CARDS.forEach(([label, cap, x, y, r], i) => { g.save(); g.translate(x + 230, y + 150); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 390); g.shadowBlur = 0;
-    cover(IMG[i], -230, -150, 460, 290, i === 1 ? [0.249, 0.409, 0.06, 0.08] : null);
-    if (i === 1) { g.fillStyle = C.red; g.beginPath(); g.arc(0, -5, 10, 0, 7); g.fill(); }
-    g.font = '700 34px IB'; g.fillStyle = C.ink; g.fillText(label, -225, 182); g.font = '18px JM'; g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 208);
+    cover(IMG[i], -230, -150, 460, 290, null);
+    g.font = '700 34px IB'; g.fillStyle = C.ink; g.fillText(label, -225, 182); g.font = '28px JM'; g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 212);
     const tk = eo(seg(t, P.ticks[i], P.ticks[i] + 0.35)); if (tk > 0) { g.strokeStyle = C.red; g.lineWidth = 10; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(150, 120);
       const p1 = [185, 160], p2 = [255, 70]; if (tk < 0.4) g.lineTo(150 + (p1[0] - 150) * tk / 0.4, 120 + (p1[1] - 120) * tk / 0.4); else { g.lineTo(...p1); const q = (tk - 0.4) / 0.6; g.lineTo(p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q); } g.stroke(); }
     g.restore(); push('c' + i, label, x - 20, y - 20, x + 480, y + 380); });

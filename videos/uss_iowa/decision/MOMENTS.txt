@@ -1,0 +1,18 @@
+m01 | c01 hook | one of her three turrets was never repaired | A: tele iowa-tele | B: line iowa-plan
+m02 | c01 hook / c03 | the cans carried a warning: do not use with 2,700-lb shells | A: board iowa-board | B: paper iowa-scale
+m03 | c01 hook / c06 | on the eighteenth try, they blew up | A: paper iowa-tally | B: line iowa-rig
+m04 | c01 hook / c07 | the official cause is still one word: undetermined | A: case iowa-case | B: board iowa-board
+m05 | c01 hook / c08 | Congress ordered the Navy to keep this ship ready for war, broken turret and all | A: dawn iowa-eras | B: tele iowa-tele
+m06 | c02 | the Navy brought all four Iowa-class battleships back, about $1.7 billion | A: dawn iowa-eras | B: paper iowa-bars
+m07 | c02 | a shell of 2,700 pounds, about the weight of a small car | A: paper iowa-scale | B: line iowa-scale
+m08 | c02 / c04 | each turret goes down through the ship like a tower, five levels deep | A: line iowa-section | B: paper iowa-section
+m09 | c03 | Turret One misfired; the captain had Turret Two load and fire | A: line iowa-plan | B: tele iowa-tele
+m10 | c03 / c04 | five bags, not six, behind a 2,700-lb practice shell; breech open | A: line iowa-breech | B: paper iowa-breech
+m11 | c03 | 47 killed in the upper turret; about a dozen survived in the magazines below | A: line iowa-section | B: count iowa-count
+m12 | c04 | shell rammed fast; powder bags slowly, about 1.5 ft/s | A: paper iowa-bars | B: line iowa-breech
+m13 | c04 | the rammer went about two feet farther than it should | A: line iowa-breech | B: paper iowa-breech
+m14 | c05 | the Navy's answer: a wrongful intentional act, most probably by Hartwig | A: board iowa-board | B: case iowa-case
+m15 | c06 | the Navy's earlier tests used wooden pellets, not real powder bags | A: paper iowa-scale | B: board iowa-board
+m16 | c06 / c07 | three investigations: Navy 1989, Sandia 1990, Kelso 1991 | A: case iowa-case | B: tele iowa-tele
+m17 | c08 | twice as long asleep as awake: 36 y 9 m inactive vs 18 y 11 m active | A: paper iowa-bars | B: dawn iowa-eras
+m18 | c08 | why it was never fixed: retiring / cost / no cause (answer recap) | A: light iowa-light | B: board iowa-board
