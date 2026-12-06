@@ -33,6 +33,6 @@ SHOTS = [
  ("It didn't", F("ia_gov_dod_dimoc_804615", 5.0, "U.S. NAVY VIDEO · USS IOWA'S BRIDGE, 1988")),
  ("The answer is in five bags", L("iowa-scale", theme="paper", ftpx=95, gap=40, items=[{"kind": "bag", "label": "FIVE BAGS" if i == 2 else "", "sub": "OF OLD POWDER" if i == 2 else "", "at": f"@five+{0.08 * i:.2f}", "red": True} for i in range(5)],
      title="THE ANSWER IS IN...", kicker="ANIMATION · SCHEMATIC")),
- ("a drop test in Virginia", mapshot("chesapeake", [{"t": 0, "lon": -77.6, "lat": 37.3, "alt": 560, "look": [-77.0, 38.3], "fov": 38}, {"t": 3.0, "lon": -77.4, "lat": 37.6, "alt": 460, "look": [-77.03, 38.33], "fov": 36}], [banner("DAHLGREN, VIRGINIA", "NAVAL PROVING GROUND"), pin("DAHLGREN", True)], [{"fixed": [36, 78], "at": 0}, {"lon": DAHLGREN[0], "lat": DAHLGREN[1], "at": "@Virginia"}], rings=[{"lon": DAHLGREN[0], "lat": DAHLGREN[1], "color": 0xD9572B, "radius": 6, "at": "@Virginia"}])),
+ ("a drop test in Virginia", mapshot("us_east_gulf", [{"t": 0, "lon": -77.6, "lat": 37.3, "alt": 560, "look": [-77.0, 38.3], "fov": 38}, {"t": 3.0, "lon": -77.4, "lat": 37.6, "alt": 460, "look": [-77.03, 38.33], "fov": 36}], [banner("DAHLGREN, VIRGINIA", "NAVAL PROVING GROUND"), pin("DAHLGREN", True)], [{"fixed": [36, 78], "at": 0}, {"lon": DAHLGREN[0], "lat": DAHLGREN[1], "at": "@Virginia"}], rings=[{"lon": DAHLGREN[0], "lat": DAHLGREN[1], "color": 0xD9572B, "radius": 6, "at": "@Virginia"}])),
  ("and a law passed in 1999", P("nara_6455011", "USS IOWA UNDERWAY, NOVEMBER 1989 (U.S. NAVY)", "in", [0.5, 0.5])),
 ]

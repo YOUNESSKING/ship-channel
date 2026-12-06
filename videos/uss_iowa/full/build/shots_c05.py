@@ -27,7 +27,7 @@ SHOTS = [
  ("And in Congress, senators", P("nara_6456625", "IOWA'S FLAG AT HALF-MAST, NORFOLK, APRIL 1989 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("what if it was an accident", K(P("nara_6420277", "USS IOWA UNDERWAY, 1987 (U.S. NAVY)", "in", [0.5, 0.5]),
      [{"text": "WHAT IF IT WAS", "at": "@what", "size": 96}, {"text": "AN ACCIDENT?", "at": "@accident", "size": 120, "color": "#D9572B"}], dim=.5)),
- ("By March 1990", mapshot("chesapeake",
+ ("By March 1990", mapshot("us_east_gulf",
      [{"t": 0, "lon": -77.3, "lat": 37.6, "alt": 560, "look": [-77.0, 38.9], "fov": 38}, {"t": 4.0, "lon": -77.1, "lat": 38.2, "alt": 420, "look": [-77.01, 38.89], "fov": 36}],
      [banner("WASHINGTON, D.C.", "MARCH 1990"), pin("U.S. CONGRESS", True), pin("NORFOLK")],
      [{"fixed": [36, 78], "at": 0}, {"lon": -77.01, "lat": 38.89, "at": "@House"}, {"lon": NORFOLK[0], "lat": NORFOLK[1], "at": 0.3}],

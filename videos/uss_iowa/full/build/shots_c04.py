@@ -3,7 +3,7 @@ from shots_common import *
 
 SHOTS = [
  ("Five days later", F("nara_636171244", 940.0, "WHITE HOUSE VIDEO · MEMORIAL SERVICE FOR THE 47, NAVAL STATION NORFOLK, 24 APR 1989")),
- ("stood in a hangar in Norfolk", mapshot("chesapeake",
+ ("stood in a hangar in Norfolk", mapshot("us_east_gulf",
      [{"t": 0, "lon": -76.0, "lat": 35.6, "alt": 520, "look": [-76.3, 36.9], "fov": 38}, {"t": 4.0, "lon": -76.2, "lat": 36.1, "alt": 400, "look": [-76.3, 36.95], "fov": 36}],
      [banner("NAVAL STATION NORFOLK", "24 APRIL 1989"), pin("NORFOLK", True), pin("CHESAPEAKE BAY")],
      [{"fixed": [36, 78], "at": 0}, {"lon": NORFOLK[0], "lat": NORFOLK[1], "at": "@Norfolk"}, {"lon": -76.1, "lat": 37.6, "at": 0.3}],

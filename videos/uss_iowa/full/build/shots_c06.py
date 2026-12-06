@@ -28,7 +28,7 @@ SHOTS = [
  ("had been added at one end", F("nara_79616", 132.0, f"{ILL}{NAVY_F} · A 16-INCH SHELL DECK, USS MISSOURI, 1950")),
  ("Crushed hard enough", L("iowa-breech", theme="line", mode="overram", ram_at=0.05, ram_dur=0.5, over_dur=1.0, ruler_text="CRUSHED AGAINST THE SHELL?", title="THE QUESTION",
      kicker="ANIMATION · SCHEMATIC · NOT TO SCALE")),
- ("So the Navy tested it", mapshot("chesapeake",
+ ("So the Navy tested it", mapshot("us_east_gulf",
      [{"t": 0, "lon": -77.6, "lat": 37.1, "alt": 560, "look": [-77.0, 38.3], "fov": 38}, {"t": 4.0, "lon": -77.3, "lat": 37.6, "alt": 420, "look": [-77.03, 38.33], "fov": 36}],
      [banner("DAHLGREN, VIRGINIA", "NAVAL PROVING GROUND, MAY 1990"), pin("DAHLGREN", True), pin("POTOMAC RIVER")],
      [{"fixed": [36, 78], "at": 0}, {"lon": DAHLGREN[0], "lat": DAHLGREN[1], "at": "@Dahlgren"}, {"lon": -76.9, "lat": 38.0, "at": 0.3}],

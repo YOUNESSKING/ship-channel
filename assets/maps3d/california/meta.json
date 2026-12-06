@@ -1,24 +1,24 @@
 {
  "bounds": [
-  -124.0,
-  32.6,
-  -116.8,
-  38.8
+  -127.0,
+  29.0,
+  -111.0,
+  43.0
  ],
  "sat": [
-  1639,
-  1411
+  3641,
+  3186
  ],
  "height": [
-  819,
-  705
+  1820,
+  1593
  ],
- "hmin": -4899.71875,
- "hmax": 4355.0,
+ "hmin": -5037.0,
+ "hmax": 4281.0,
  "offset": 11000,
  "grid": [
-  409,
-  352
+  910,
+  796
  ],
  "credits": [
   "Blue Marble Next Generation w/ topography & bathymetry: NASA Earth Observatory (public domain), via NASA GIBS",

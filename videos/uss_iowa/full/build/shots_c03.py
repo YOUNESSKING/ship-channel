@@ -5,7 +5,7 @@ from shots_common import *
 SHOTS = [
  ("On the morning of the nineteenth", P("nara_6452206", "USS IOWA UNDERWAY, OCTOBER 1987 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("the Iowa was some two hundred", mapshot("puerto_rico",
-     [{"t": 0, "lon": -66.8, "lat": 15.6, "alt": 1300, "look": [-65.0, 19.6], "fov": 40}, {"t": 4.5, "lon": -64.9, "lat": 17.4, "alt": 900, "look": [-63.4, 20.9], "fov": 38}],
+     [{"t": 0, "lon": -66.0, "lat": 14.6, "alt": 1100, "look": [-65.2, 19.2], "fov": 40}, {"t": 4.5, "lon": -65.0, "lat": 16.4, "alt": 850, "look": [-64.5, 19.9], "fov": 38}],
      [banner("NORTHEAST OF PUERTO RICO", "19 APRIL 1989"), pin("USS IOWA, ~260 NM NE OF PUERTO RICO", True), pin("PUERTO RICO")],
      [{"fixed": [36, 78], "at": 0}, {"lon": BLAST[0], "lat": BLAST[1], "at": "@northeast"}, {"lon": PR[0], "lat": PR[1], "at": 0.3}],
      rings=[{"lon": BLAST[0], "lat": BLAST[1], "color": 0xD9572B, "radius": 30, "at": "@northeast"}], dashed=[{"pts": [PR, BLAST], "t0": 0.4, "dur": 1.2, "color": 0xCFE8F2, "dash": 12, "gap": 9, "width": 4}])),
@@ -45,6 +45,6 @@ SHOTS = [
      title="THE BOTTOM OF THE TURRET", kicker="ANIMATION · SCHEMATIC · LEVELS APPROX.")),
  ("The crew flooded the magazines", P("nara_6451362", "A HOSE TEAM ON TURRET TWO, 19 APR 1989 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("and fought the fire", P("nara_6451363", "HOSES OVER TURRET TWO, 19 APR 1989 (U.S. NAVY)", "in", [0.5, 0.5])),
- ("The next day", mapshot("chesapeake", [{"t": 0, "lon": -75.9, "lat": 37.9, "alt": 520, "look": [-75.5, 39.1], "fov": 38}, {"t": 3.0, "lon": -75.7, "lat": 38.2, "alt": 430, "look": [-75.47, 39.13], "fov": 36}], [banner("DOVER AIR FORCE BASE, DELAWARE", "20 APRIL 1989"), pin("DOVER", True), pin("NORFOLK")], [{"fixed": [36, 78], "at": 0}, {"lon": DOVER[0], "lat": DOVER[1], "at": "@Dover"}, {"lon": NORFOLK[0], "lat": NORFOLK[1], "at": 0.3}], rings=[{"lon": DOVER[0], "lat": DOVER[1], "color": 0xD9572B, "radius": 5, "at": "@Dover"}])),
+ ("The next day", mapshot("us_east_gulf", [{"t": 0, "lon": -75.9, "lat": 37.9, "alt": 520, "look": [-75.5, 39.1], "fov": 38}, {"t": 3.0, "lon": -75.7, "lat": 38.2, "alt": 430, "look": [-75.47, 39.13], "fov": 36}], [banner("DOVER AIR FORCE BASE, DELAWARE", "20 APRIL 1989"), pin("DOVER", True), pin("NORFOLK")], [{"fixed": [36, 78], "at": 0}, {"lon": DOVER[0], "lat": DOVER[1], "at": "@Dover"}, {"lon": NORFOLK[0], "lat": NORFOLK[1], "at": 0.3}], rings=[{"lon": DOVER[0], "lat": DOVER[1], "color": 0xD9572B, "radius": 5, "at": "@Dover"}])),
  ("and the forty-seven came home", P("nara_6440583", "NAVY PALLBEARERS AT DOVER AIR FORCE BASE, APRIL 1989 (U.S. NAVY)", "in", [0.5, 0.5])),
 ]

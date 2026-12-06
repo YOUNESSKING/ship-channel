@@ -1,0 +1,72 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;overflow:hidden;background:#000}
+#root{position:relative;width:1280px;height:720px;overflow:hidden;background:#000;font-family:"Cormorant Garamond",serif;color:#f6efe0}
+.shot{position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden;background:#050505}
+.ov{position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden;pointer-events:none}
+.aivid{position:absolute;left:0;top:0;width:1280px;height:720px;object-fit:cover;background:#000}
+.ph{position:absolute;left:0;top:0;width:1280px;height:720px;background:linear-gradient(#56626a,#2b343b 60%,#1c2329)}
+.phlabel{position:absolute;left:0;right:0;bottom:34px;text-align:center;font:500 24px Jost;color:#fff;opacity:.85}
+.shade{position:absolute;left:0;top:0;width:1280px;height:720px;background:radial-gradient(ellipse at center,rgba(0,0,0,.15),rgba(0,0,0,.62))}
+.transp{background:transparent!important}
+.kb{position:absolute;left:0;top:0;width:1280px;height:720px}
+.kb>svg{position:absolute;left:0;top:0}
+.op0{opacity:0}
+/* ---- style C: nature-doc cinematic ---- */
+.bar{position:absolute;left:0;right:0;height:92px;background:#000;z-index:5}
+.cg{font-family:"Cormorant Garamond",serif;font-weight:600;color:#f6efe0;font-variant-numeric:lining-nums;text-shadow:0 2px 24px rgba(0,0,0,.6);white-space:nowrap;line-height:1}
+.cg i{font-style:italic;font-weight:600}
+.deg{font-family:Jost,sans-serif;font-weight:500;font-size:.62em;vertical-align:.52em;margin:0 .02em 0 .06em}
+.jo{font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#e9dcc0;text-shadow:0 2px 14px rgba(0,0,0,.7);white-space:nowrap;font-size:25px}   /* r23 (critics: 4 type systems, kickers too small): Oswald like the rest, larger */
+.jo.gold{color:#cfe0ec}   /* Fleet's End: no gold/yellow (CLAUDE.md); steel-blue accent */
+.it{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:#f4f1ea;text-shadow:0 2px 16px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.5);white-space:nowrap;line-height:1.1}
+.gr{height:2px;width:64px;background:#D9572B;margin:20px auto}
+.gr.l{margin-left:0}
+.blk{position:absolute;text-align:center}
+.abs{position:absolute;left:0;right:0;text-align:center}
+.scrimL{position:absolute;left:0;top:0;width:900px;height:720px;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.35) 60%,rgba(0,0,0,0))}
+.scrimB{position:absolute;left:0;bottom:0;width:1280px;height:260px;background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,0))}
+.scrimR{position:absolute;left:0;top:0;width:1280px;height:720px;background:radial-gradient(ellipse 85% 78% at 85% 100%,rgba(0,0,0,.85),rgba(0,0,0,.4) 45%,rgba(0,0,0,0) 100%)}
+.lblm{font-family:Jost;font-weight:500;font-size:22px;fill:#f6efe0;letter-spacing:.3em;paint-order:stroke;stroke:rgba(0,0,0,.75);stroke-width:6px;stroke-linejoin:round}
+.itsv{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;fill:#f4f1ea}
+.tbl{font-family:Jost;font-weight:500;font-size:14px;fill:#e9dcc0;letter-spacing:.28em;opacity:.85}
+.dimmer{position:absolute;left:0;top:0;width:1280px;height:720px;background:#000;opacity:0;z-index:30}
+#fade{position:absolute;left:0;top:0;width:1280px;height:720px;background:#000;opacity:0;z-index:60}
+/* tier board: charcoal + gold hairlines */
+.board{background:#1b1d20!important}
+.tl-title{position:absolute;left:90px;top:26px;font:500 16px Jost;letter-spacing:.32em;color:#9fb6c9;text-transform:uppercase}
+.trow{position:absolute;left:90px;width:1100px;height:92px;display:flex;background:#25282c;border:1px solid rgba(201,164,92,.55)}
+.tlabel{width:190px;height:90px;display:flex;align-items:center;justify-content:center;font:600 28px "Cormorant Garamond";color:#f6efe0;text-align:center;line-height:1.05;border-right:1px solid rgba(201,164,92,.55);text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.tzone{flex:1}
+.pool{position:absolute;left:90px;top:582px;width:1100px;height:116px;border:1px dashed rgba(201,164,92,.5)}
+.tile{position:absolute;left:0;top:0;width:150px;height:100px;background:#111;padding:5px 5px 0;border:1px solid #9fb6c9;box-shadow:0 8px 20px rgba(0,0,0,.6)}
+.tile .ph2{width:138px;height:62px;background:url(assets/icy_sea.jpg) center/cover}
+.tile .cap{font:italic 600 19px "Cormorant Garamond";color:#f6efe0;text-align:center;line-height:1;margin-top:6px}
+.cursor{position:absolute;left:0;top:0;filter:drop-shadow(0 3px 3px rgba(0,0,0,.6))}
+.ring{position:absolute;left:-20px;top:-20px;width:40px;height:40px;border:2px solid #9fb6c9;border-radius:50%;opacity:0}
+.shade.dk{background:radial-gradient(ellipse at center,rgba(0,0,0,.5),rgba(0,0,0,.78))}
+/* 3D scene pins (three_scene): labels projected onto real coordinates */
+.pin3d{font:600 18px Oswald,sans-serif;letter-spacing:.14em;color:#fff;text-shadow:0 2px 8px #000,0 0 2px #000;z-index:6}
+.pin3d.c{font-weight:500;font-size:16px;color:#e8eef2}
+.pin3d i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#D9572B;border:2px solid #fff;margin-right:10px;vertical-align:-1px;box-shadow:0 0 12px #D9572B}
+.pin3d.depth{font-size:84px;font-weight:700;letter-spacing:.04em}
+
+/* documentary map kit (owner 2026-12-03; after Real Time History / TimeGhost): fleet symbols, title banner, portrait badge, inset, distance */
+.pin3d.sym{font:600 17px Oswald,sans-serif;letter-spacing:.12em}
+.pin3d.sym b{display:inline-block;width:16px;height:16px;margin:0 10px 0 -8px;vertical-align:-2px}
+.pin3d.us b{background:#3f8fe0;border:2px solid #fff;transform:rotate(45deg);box-shadow:0 0 14px #3f8fe0}
+.pin3d.jp b{width:0;height:0;border-left:11px solid transparent;border-right:11px solid transparent;border-bottom:19px solid #D9572B;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 8px #D9572B)}
+.pin3d.badge{display:flex;align-items:center;gap:10px;background:rgba(10,14,18,.78);border-left:4px solid #D9572B;padding:6px 12px 6px 6px;font:600 15px Oswald,sans-serif;letter-spacing:.1em}
+.pin3d.badge.us{border-left-color:#3f8fe0}
+.pin3d.badge img{width:46px;height:56px;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.pin3d.badge small{display:block;font-weight:400;font-size:12px;color:#b9c6cf;letter-spacing:.14em}
+.pin3d.banner{background:rgba(10,14,18,.82);border-left:6px solid #D9572B;padding:10px 20px 12px;font:700 30px Oswald,sans-serif;letter-spacing:.08em;line-height:1.05}
+.pin3d.banner small{display:block;font:500 16px Oswald,sans-serif;letter-spacing:.2em;color:#9fb6c9;margin-top:6px}
+.pin3d.place{font:500 15px Oswald,sans-serif;letter-spacing:.32em;color:#f1efe8;text-transform:uppercase}
+.pin3d.dist{font:600 20px Oswald,sans-serif;letter-spacing:.14em;background:rgba(217,87,43,.92);padding:3px 10px}
+.pin3d.inset{width:200px;height:136px;border:2px solid #e8eef2;box-shadow:0 4px 18px rgba(0,0,0,.6);background-size:cover;filter:saturate(.6) contrast(1.05);overflow:hidden}
+.pin3d.inset span{position:absolute;border:2px solid #D9572B;box-shadow:0 0 8px #D9572B}
+.pin3d.esc b{width:11px;height:11px;margin:0}
+.pin3d.big7{font:700 58px Oswald,sans-serif;letter-spacing:.06em}
+.pin3d.big7 small{display:block;font:500 17px Oswald,sans-serif;letter-spacing:.24em;color:#9fb6c9}
+.pin3d.sym{margin-top:-0.62em}                       /* symbol centre sits on its lon/lat point */
+.pin3d.big7 small{letter-spacing:.12em}
