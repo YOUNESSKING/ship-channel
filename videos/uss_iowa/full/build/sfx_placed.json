@@ -175,35 +175,6 @@
    "note": "pen: Congress keeps her"
   },
   {
-   "event": 91.961,
-   "shot": "c02:s06",
-   "at": 2.2,
-   "role": "whoosh",
-   "file": "/home/user/ship-channel/assets/sfx/openverse/airblast.wav",
-   "src": 0.0,
-   "start": 91.961,
-   "end": 93.461,
-   "end_allowed": 93.461,
-   "ring_max": 1.5,
-   "audible_end": 93.394,
-   "event_shot": "c02:s06",
-   "cut": 93.911,
-   "at_cut": false,
-   "transition": false,
-   "level_db": -16.0,
-   "gain_db": -3.0,
-   "lowpass": null,
-   "eq": null,
-   "gap_carry": null,
-   "cut_fade": null,
-   "sync": "onset",
-   "punch": false,
-   "measured": 91.961,
-   "offset_frames": 0.0,
-   "pan": 0.0,
-   "note": "torpedo launch (compressed air)"
-  },
-  {
    "event": 197.682,
    "shot": "c03:s02",
    "at": 0.2667,
@@ -214,12 +185,12 @@
    "end": 199.182,
    "end_allowed": 199.182,
    "ring_max": 1.5,
-   "audible_end": 199.104,
+   "audible_end": 199.086,
    "event_shot": "c03:s02",
    "cut": 202.695,
    "at_cut": false,
    "transition": false,
-   "level_db": -14.8,
+   "level_db": -16.0,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -272,12 +243,12 @@
    "end": 251.493,
    "end_allowed": 252.308,
    "ring_max": 1.5,
-   "audible_end": 251.426,
+   "audible_end": 251.427,
    "event_shot": "c03:s18",
    "cut": 255.295,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.3,
+   "level_db": -22.8,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -306,7 +277,7 @@
    "cut": 263.335,
    "at_cut": false,
    "transition": false,
-   "level_db": -14.5,
+   "level_db": -14.3,
    "gain_db": -2.0,
    "lowpass": null,
    "eq": null,
@@ -335,7 +306,7 @@
    "cut": 268.925,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.6,
+   "level_db": -23.5,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -393,7 +364,7 @@
    "cut": 370.721,
    "at_cut": false,
    "transition": false,
-   "level_db": -11.3,
+   "level_db": -11.6,
    "gain_db": -3.0,
    "lowpass": null,
    "eq": null,
@@ -422,7 +393,7 @@
    "cut": 378.451,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.2,
+   "level_db": -23.3,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -446,7 +417,7 @@
    "end": 395.899,
    "end_allowed": 396.714,
    "ring_max": 1.5,
-   "audible_end": 395.833,
+   "audible_end": 395.832,
    "event_shot": "c05:s05",
    "cut": 397.141,
    "at_cut": false,
@@ -480,7 +451,7 @@
    "cut": 401.521,
    "at_cut": false,
    "transition": false,
-   "level_db": -22.5,
+   "level_db": -23.2,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -509,7 +480,7 @@
    "cut": 421.201,
    "at_cut": false,
    "transition": false,
-   "level_db": -22.8,
+   "level_db": -22.5,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -538,7 +509,7 @@
    "cut": 458.084,
    "at_cut": false,
    "transition": false,
-   "level_db": -11.1,
+   "level_db": -10.8,
    "gain_db": -3.0,
    "lowpass": null,
    "eq": null,
@@ -552,22 +523,22 @@
    "note": "AN INVESTIGATIVE FAILURE stamp"
   },
   {
-   "event": 465.231,
-   "shot": "c06:s03",
+   "event": 463.681,
+   "shot": "c06:s02",
    "at": 0.2667,
    "role": "whoosh",
-   "file": "whoosh_b__8d9712d2.wav",
-   "src": 0.2,
-   "start": 465.091,
-   "end": 466.731,
-   "end_allowed": 466.731,
+   "file": "whoosh_a__689b1489.wav",
+   "src": 0.15,
+   "start": 463.441,
+   "end": 465.181,
+   "end_allowed": 465.181,
    "ring_max": 1.5,
-   "audible_end": 466.654,
-   "event_shot": "c06:s03",
+   "audible_end": 465.111,
+   "event_shot": "c06:s02",
    "cut": 468.244,
    "at_cut": false,
    "transition": false,
-   "level_db": -14.5,
+   "level_db": -15.1,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -575,14 +546,14 @@
    "cut_fade": null,
    "sync": "onset",
    "punch": false,
-   "measured": 465.231,
+   "measured": 463.681,
    "offset_frames": 0.0,
    "pan": 0.0,
    "note": "map: New Mexico"
   },
   {
    "event": 491.841,
-   "shot": "c06:s09",
+   "shot": "c06:s08",
    "at": 1.1667,
    "role": "tick",
    "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
@@ -591,12 +562,12 @@
    "end": 491.866,
    "end_allowed": 493.341,
    "ring_max": 1.5,
-   "audible_end": 491.863,
-   "event_shot": "c06:s09",
+   "audible_end": 491.864,
+   "event_shot": "c06:s08",
    "cut": 495.304,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.7,
+   "level_db": -22.5,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -610,22 +581,22 @@
    "note": "pen: wooden pellets"
   },
   {
-   "event": 503.571,
+   "event": 506.951,
    "shot": "c06:s12",
    "at": 0.1667,
    "role": "boom",
    "file": "/home/user/ship-channel/assets/sfx/openverse/gun_big.wav",
    "src": 0.0,
-   "start": 503.404,
-   "end": 504.196,
-   "end_allowed": 505.071,
+   "start": 506.784,
+   "end": 507.576,
+   "end_allowed": 508.451,
    "ring_max": 1.5,
-   "audible_end": 504.105,
+   "audible_end": 507.485,
    "event_shot": "c06:s12",
-   "cut": 506.784,
+   "cut": 509.604,
    "at_cut": false,
    "transition": false,
-   "level_db": -14.8,
+   "level_db": -14.7,
    "gain_db": -2.0,
    "lowpass": null,
    "eq": null,
@@ -633,14 +604,14 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": true,
-   "measured": 503.569,
+   "measured": 506.949,
    "offset_frames": -0.05,
    "pan": 0.0,
    "note": "16-inch turrets fire on film"
   },
   {
    "event": 528.217,
-   "shot": "c06:s18",
+   "shot": "c06:s17",
    "at": 2.1333,
    "role": "impact",
    "file": "splash_a__1d6949d6.wav",
@@ -650,11 +621,11 @@
    "end_allowed": 529.717,
    "ring_max": 1.5,
    "audible_end": 529.174,
-   "event_shot": "c06:s18",
+   "event_shot": "c06:s17",
    "cut": 530.434,
    "at_cut": false,
    "transition": false,
-   "level_db": -10.1,
+   "level_db": -10.8,
    "gain_db": -3.0,
    "lowpass": 300,
    "eq": null,
@@ -669,7 +640,7 @@
   },
   {
    "event": 539.237,
-   "shot": "c06:s21",
+   "shot": "c06:s20",
    "at": 4.8333,
    "role": "explosion",
    "file": "charges_c__f6f10ea4.wav",
@@ -678,12 +649,12 @@
    "end": 539.684,
    "end_allowed": 539.684,
    "ring_max": 1.5,
-   "audible_end": 539.553,
-   "event_shot": "c06:s21",
+   "audible_end": 539.56,
+   "event_shot": "c06:s20",
    "cut": 539.684,
    "at_cut": true,
    "transition": false,
-   "level_db": -7.9,
+   "level_db": -7.1,
    "gain_db": -4.5,
    "lowpass": 6000,
    "eq": null,
@@ -698,7 +669,7 @@
   },
   {
    "event": 548.144,
-   "shot": "c06:s24",
+   "shot": "c06:s23",
    "at": 0.9,
    "role": "hit",
    "file": "/home/user/ship-channel/assets/sfx/openverse/stamp.wav",
@@ -708,7 +679,7 @@
    "end_allowed": 549.644,
    "ring_max": 1.5,
    "audible_end": 548.465,
-   "event_shot": "c06:s24",
+   "event_shot": "c06:s23",
    "cut": 551.618,
    "at_cut": false,
    "transition": false,
@@ -736,12 +707,12 @@
    "end": 599.811,
    "end_allowed": 600.101,
    "ring_max": 1.5,
-   "audible_end": 598.63,
+   "audible_end": 598.629,
    "event_shot": "c07:s12",
    "cut": 603.668,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.2,
+   "level_db": -23.9,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -770,7 +741,7 @@
    "cut": 615.098,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.3,
+   "level_db": -23.2,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -799,7 +770,7 @@
    "cut": 643.188,
    "at_cut": false,
    "transition": false,
-   "level_db": -13.6,
+   "level_db": -14.3,
    "gain_db": -2.0,
    "lowpass": 140,
    "eq": null,
@@ -828,7 +799,7 @@
    "cut": 662.778,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.1,
+   "level_db": -22.6,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -857,7 +828,7 @@
    "cut": 681.928,
    "at_cut": false,
    "transition": false,
-   "level_db": -11.2,
+   "level_db": -11.1,
    "gain_db": -3.0,
    "lowpass": null,
    "eq": null,
@@ -886,7 +857,7 @@
    "cut": 694.608,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.3,
+   "level_db": -23.2,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -915,7 +886,7 @@
    "cut": 698.928,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.6,
+   "level_db": -23.3,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -944,7 +915,7 @@
    "cut": 763.558,
    "at_cut": false,
    "transition": false,
-   "level_db": -21.0,
+   "level_db": -20.6,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -973,7 +944,7 @@
    "cut": 768.828,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.7,
+   "level_db": -24.0,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -997,12 +968,12 @@
    "end": 771.34,
    "end_allowed": 772.795,
    "ring_max": 1.5,
-   "audible_end": 771.309,
+   "audible_end": 771.308,
    "event_shot": "c08:s35",
    "cut": 773.488,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.0,
+   "level_db": -23.7,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -1026,12 +997,12 @@
    "end": 777.266,
    "end_allowed": 778.518,
    "ring_max": 1.5,
-   "audible_end": 777.234,
+   "audible_end": 777.236,
    "event_shot": "c08:s36",
    "cut": 778.518,
    "at_cut": false,
    "transition": false,
-   "level_db": -23.7,
+   "level_db": -23.0,
    "gain_db": 0.0,
    "lowpass": null,
    "eq": null,
@@ -1045,22 +1016,22 @@
    "note": "tick 3"
   },
   {
-   "event": 830.411,
-   "shot": "c08:s51",
-   "at": 0.1333,
+   "event": 830.405,
+   "shot": "c08:s50",
+   "at": 3.6667,
    "role": "boom",
    "file": "/home/user/ship-channel/assets/sfx/openverse/sub_thunder.wav",
    "src": 0.0,
-   "start": 830.278,
-   "end": 830.466,
-   "end_allowed": 831.911,
+   "start": 828.46,
+   "end": 830.46,
+   "end_allowed": 831.778,
    "ring_max": 1.5,
-   "audible_end": 830.466,
-   "event_shot": "c08:s51",
-   "cut": 834.948,
+   "audible_end": 830.46,
+   "event_shot": "c08:s50",
+   "cut": 831.778,
    "at_cut": false,
    "transition": false,
-   "level_db": -14.4,
+   "level_db": -14.7,
    "gain_db": -2.0,
    "lowpass": 140,
    "eq": null,
@@ -1068,24 +1039,13 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": true,
-   "measured": 830.413,
-   "offset_frames": 0.05,
+   "measured": 830.405,
+   "offset_frames": 0.0,
    "pan": -0.12,
    "note": "last word: UNDETERMINED"
   }
  ],
  "beds": [
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
-   "start": 34.96,
-   "end": 39.3,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c01:s11",
-   "end_shot": "c01:s11",
-   "note": "projector loop under archive film"
-  },
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
@@ -1188,6 +1148,17 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
+   "start": 189.551,
+   "end": 193.225,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s37",
+   "end_shot": "c02:s37",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
    "start": 202.695,
    "end": 208.315,
    "level_db": -29,
@@ -1216,17 +1187,6 @@
    "fade": 0.25,
    "shot": "c03:s11",
    "end_shot": "c03:s12",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
-   "start": 243.265,
-   "end": 248.055,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c03:s16",
-   "end_shot": "c03:s16",
    "note": "projector loop under archive film"
   },
   {
@@ -1331,45 +1291,12 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
-   "start": 463.414,
-   "end": 464.964,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c06:s02",
-   "end_shot": "c06:s02",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
-   "start": 468.244,
-   "end": 472.044,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c06:s04",
-   "end_shot": "c06:s04",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
    "start": 479.804,
    "end": 484.834,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c06:s07",
-   "end_shot": "c06:s07",
-   "note": "projector loop under archive film"
-  },
-  {
-   "role": "projector",
-   "file": "projector_b__5648e70b.wav",
-   "start": 490.674,
-   "end": 495.304,
-   "level_db": -29,
-   "fade": 0.25,
-   "shot": "c06:s09",
-   "end_shot": "c06:s09",
+   "shot": "c06:s06",
+   "end_shot": "c06:s06",
    "note": "projector loop under archive film"
   },
   {
@@ -1379,8 +1306,8 @@
    "end": 506.784,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c06:s12",
-   "end_shot": "c06:s12",
+   "shot": "c06:s11",
+   "end_shot": "c06:s11",
    "note": "projector loop under archive film"
   },
   {
@@ -1390,8 +1317,8 @@
    "end": 515.904,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c06:s15",
-   "end_shot": "c06:s15",
+   "shot": "c06:s14",
+   "end_shot": "c06:s14",
    "note": "projector loop under archive film"
   },
   {
@@ -1401,8 +1328,8 @@
    "end": 532.184,
    "level_db": -29,
    "fade": 0.25,
-   "shot": "c06:s19",
-   "end_shot": "c06:s19",
+   "shot": "c06:s18",
+   "end_shot": "c06:s18",
    "note": "projector loop under archive film"
   },
   {
@@ -1953,11 +1880,11 @@
   [
    "c03:s23",
    274.295,
-   278.675
+   275.995
   ],
   [
    "c03:s24",
-   278.675,
+   275.995,
    280.505
   ],
   [
@@ -2003,10 +1930,15 @@
   [
    "c03:s33",
    310.625,
-   316.465
+   313.365
   ],
   [
    "c03:s34",
+   313.365,
+   316.465
+  ],
+  [
+   "c03:s35",
    316.465,
    318.831
   ],
@@ -2213,115 +2145,110 @@
   [
    "c06:s02",
    463.414,
-   464.964
-  ],
-  [
-   "c06:s03",
-   464.964,
    468.244
   ],
   [
-   "c06:s04",
+   "c06:s03",
    468.244,
    472.044
   ],
   [
-   "c06:s05",
+   "c06:s04",
    472.044,
    477.554
   ],
   [
-   "c06:s06",
+   "c06:s05",
    477.554,
    479.804
   ],
   [
-   "c06:s07",
+   "c06:s06",
    479.804,
    484.834
   ],
   [
-   "c06:s08",
+   "c06:s07",
    484.834,
    490.674
   ],
   [
-   "c06:s09",
+   "c06:s08",
    490.674,
    495.304
   ],
   [
-   "c06:s10",
+   "c06:s09",
    495.304,
    499.244
   ],
   [
-   "c06:s11",
+   "c06:s10",
    499.244,
    503.404
   ],
   [
-   "c06:s12",
+   "c06:s11",
    503.404,
    506.784
   ],
   [
-   "c06:s13",
+   "c06:s12",
    506.784,
    509.604
   ],
   [
-   "c06:s14",
+   "c06:s13",
    509.604,
    513.524
   ],
   [
-   "c06:s15",
+   "c06:s14",
    513.524,
    515.904
   ],
   [
-   "c06:s16",
+   "c06:s15",
    515.904,
    521.454
   ],
   [
-   "c06:s17",
+   "c06:s16",
    521.454,
    526.084
   ],
   [
-   "c06:s18",
+   "c06:s17",
    526.084,
    530.434
   ],
   [
-   "c06:s19",
+   "c06:s18",
    530.434,
    532.184
   ],
   [
-   "c06:s20",
+   "c06:s19",
    532.184,
    534.404
   ],
   [
-   "c06:s21",
+   "c06:s20",
    534.404,
    539.684
   ],
   [
-   "c06:s22",
+   "c06:s21",
    539.684,
    541.974
   ],
   [
-   "c06:s23",
+   "c06:s22",
    541.974,
    547.244
   ],
   [
-   "c06:s24",
+   "c06:s23",
    547.244,
    551.618
   ],
@@ -2683,21 +2610,21 @@
   [
    "c08:s50",
    826.738,
-   830.278
+   831.778
   ],
   [
    "c08:s51",
-   830.278,
-   834.948
+   831.778,
+   835.948
   ],
   [
    "c08:s52",
-   834.948,
-   839.628
+   835.948,
+   840.128
   ],
   [
    "c08:s53",
-   839.628,
+   840.128,
    844.301
   ]
  ],
