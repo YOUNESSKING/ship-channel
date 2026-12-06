@@ -17,7 +17,7 @@ build/words_v7.json), build/chunks.json, chapters.json, build/voice_gate.json (w
   ONLY_VOICE=1 python3 build/voice.py   # voice only (no whisper)"""
 import difflib, hashlib, json, os, re, shutil, sys, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); FULL = os.path.dirname(HERE); ROOT = os.path.abspath(os.path.join(FULL, "../../.."))
-NARR = os.environ.get("NARR", os.path.join(ROOT, "videos/uss_iowa/script/NARRATION_v1.txt"))
+NARR = os.environ.get("NARR", os.path.join(ROOT, "videos/uss_iowa/script/NARRATION_v2.txt"))
 STYLE_FILE = os.path.join(ROOT, "tts/voices/archive_style.npy")
 VOICE_TAG, SPEED = "archive", 0.92
 QSPEED = round(SPEED * 0.88 / 0.95, 4)          # 0.8522: the am_michael take read questions at 0.88 against 0.95
@@ -34,10 +34,13 @@ PHON_FIX.update(json.load(open(os.path.join(HERE, "phon_fix.json"))) if os.path.
 # hook: the approved test-v4 phrase splits and pauses (speed None = SPEED, else the question speed). The SS United States
 # sentences of paragraph 5 are read from the narration file (they will be re-written after 12 November), so they are not here.
 HOOK = []
-CHAPTERS = [("c01", "Hook", "Right now, on the Mobile River"), ("c02", "The Atom Ship", "Start with what she was."),
-            ("c03", "Proving It", "She was barely a year old"), ("c04", "The Fire", "The atom made the Enterprise fearless."),
-            ("c05", "Fifty-One Years", "She had already made history in Vietnam."), ("c06", "The Trap", "It looked like a happy ending."),
-            ("c07", "Fourteen Years", "So for years, the Enterprise just sat at the pier."), ("c08", "The Bill", "So here is the bill")]
+CHAPTERS = [("c01", "Hook", "Right now, in Los Angeles, you can walk"), ("c02", "Another Age", "To understand that turret"),
+            ("c03", "The Morning", "On the morning of the nineteenth of April"), ("c04", "The Promise", "Five days later, the President"),
+            ("c05", "The Blame", "Now the Navy needed an answer."), ("c06", "The Drop Test", "Congress had its auditors look again"),
+            ("c07", "Undetermined", "It looked like the answer had been found."), ("c08", "The Turret Nobody Fixed", "It could have ended there.")]
+# real archive audio spoken by the person on film (not TTS): sentence -> (film, start s, end s). Iowa: President Bush at the
+# Norfolk memorial service, 24 Apr 1989 (NARA 636171244, White House TV, public domain), 579.15-582.25 s.
+CLIPS = {"I promise you today, we will find out why.": (os.path.join(ROOT, "videos/uss_iowa/footage/src/film/nara_636171244.mp4"), 579.15, 582.25)}
 SPLIT = lambda p: [s.strip() for s in re.findall(r"[^.?!]+[.?!]+[\"”]?(?:\s|$)", p + " ") if s.strip()]
 
 paras = [p.strip() for p in open(NARR).read().split("\n\n") if p.strip()]
@@ -114,7 +117,13 @@ if __name__ == "__main__":
     for i, (text, gap, spd, ch, pi) in enumerate(chunks):
         sp = spd or SPEED
         cf = os.path.join(CD, f"{chunk_key(text, sp)}.wav")
-        if os.path.exists(cf): a, _ = sf.read(cf, dtype="float32")
+        if text in CLIPS:
+            src, c0, c1 = CLIPS[text]; cf = os.path.join(CD, f"clip_{hashlib.md5(f'{src}{c0}{c1}'.encode()).hexdigest()[:10]}.wav")
+            if not os.path.exists(cf):
+                import subprocess; subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", str(c0), "-t", str(c1 - c0), "-i", src, "-ac", "1", "-ar", str(sr),
+                    "-af", "highpass=f=90,afade=t=in:d=0.04,afade=t=out:st=%.3f:d=0.08,loudnorm=I=-20:TP=-3" % (c1 - c0 - 0.08), cf], check=True)
+            a, _ = sf.read(cf, dtype="float32"); a = a * (0.89 / max(1e-6, np.abs(a).max()))
+        elif os.path.exists(cf): a, _ = sf.read(cf, dtype="float32")
         else:
             a, fx = synth(text, sp); sf.write(cf, a, sr, subtype="FLOAT")   # v8: float, Kokoro peaks can pass 1.0
             if fx: fixes.add(text[:40])
