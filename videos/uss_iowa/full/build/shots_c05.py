@@ -17,7 +17,7 @@ SHOTS = [
      title="WHAT THE NAVY CLAIMED", kicker="ANIMATION · SCHEMATIC · NO SUCH DEVICE WAS EVER FOUND (GAO, 1991)")),
  ("The Navy pointed to traces", P("nara_6451679", "MILLIGAN POINTS TO A PHOTOGRAPH, PENTAGON, SEP 1989 (U.S. NAVY)", "in", [0.5, 0.4])),
  ("FBI analysts wrote", L("iowa-board", head="A PSYCHOLOGICAL ANALYSIS ", head_red="", bg="bg.jpg", cards=[{"tag": "GAO/NSIAD-91-4, JAN 1991", "at": 0.3, "kind": "quote",
-     "lines": ["the Navy “relied on a", "psychological analysis", "the FBI prepared”"], "small": "GAO ON THE NAVY'S REPORT"}], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_6440576")})),
+     "lines": ["the Navy “relied on a", "psychological analysis”", "prepared by the FBI"], "small": "GAO ON THE NAVY'S REPORT"}], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_6440576")})),
  ("He could not answer", F("nara_636171244", 48.0, "WHITE HOUSE VIDEO · IOWA'S SAILORS AT THE MEMORIAL SERVICE, 24 APR 1989")),
  ("Think about that", L("iowa-count", n=47, at=0.0, rate=200, big="47", big_at=0.1, sub="FAMILIES", hl=-1, kicker="ANIMATION · ONE MARK PER MAN",
      assets={"bg.jpg": PH("nara_6440589")})),

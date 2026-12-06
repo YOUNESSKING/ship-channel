@@ -26,7 +26,7 @@ SHOTS = [
      kicker="ANIMATION · SCHEMATIC · NOT TO SCALE · 21 IN (NAVY) TO 24 IN (SANDIA)")),
  ("Keep that number in mind too", K(F("ia_gov_dod_dimoc_800824", 142.0, f"{ILL}{NAVY_F} · POWDER BAGS RAMMED, IOWA-CLASS BATTLESHIP, 1952"),
      [{"text": "≈ 2 FT", "at": 0.1, "size": 180, "color": "#D9572B"}], kicker="HOW FAR THE RAMMER WENT TOO FAR", dim=.5)),
- ("Within weeks, the Washington Post", L("iowa-board", head="MAY 1989 ", head_red="", bg="bg.jpg", cards=[{"tag": "THE WASHINGTON POST, 3 MAY 1989 (HEADLINE)", "at": 0.3, "kind": "quote",
-     "lines": ["“Experts find", "Iowa's turret", "can be fixed”"]}], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_6444443")})),
+ ("Within weeks, the Washington Post", L("iowa-board", head="MAY 1989 ", head_red="", bg="bg.jpg", cards=[{"tag": "THE WASHINGTON POST, 3 MAY 1989", "at": 0.3, "kind": "quote",
+     "lines": ["experts said the", "turret could", "be fixed"], "small": "PARAPHRASED"}], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_6444443")})),
  ("It would be", P("nara_6444447", "TURRET TWO LOOMS OVER THE PIER, NORFOLK, APRIL 1989 (U.S. NAVY)", "in", [0.5, 0.4])),
 ]

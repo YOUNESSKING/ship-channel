@@ -140,7 +140,7 @@
     "from": 1999,
     "to": 2006,
     "at": 3.6,
-    "text": "BACK ON THE LIST, NOT REPAIRED"
+    "text": "KEPT, NOT REPAIRED"
    },
    "title": "THE BROKEN SHIP CONGRESS KEPT",
    "ph": "SOURCES: GAO/NSIAD-99-62 · FY1999 DEFENSE LAW",
@@ -775,14 +775,15 @@
    "bg": "bg.jpg",
    "cards": [
     {
-     "tag": "THE WASHINGTON POST, 3 MAY 1989 (HEADLINE)",
+     "tag": "THE WASHINGTON POST, 3 MAY 1989",
      "at": 0.3,
      "kind": "quote",
      "lines": [
-      "“Experts find",
-      "Iowa's turret",
-      "can be fixed”"
-     ]
+      "experts said the",
+      "turret could",
+      "be fixed"
+     ],
+     "small": "PARAPHRASED"
     }
    ],
    "verdict": "",
@@ -904,8 +905,8 @@
      "kind": "quote",
      "lines": [
       "the Navy “relied on a",
-      "psychological analysis",
-      "the FBI prepared”"
+      "psychological analysis”",
+      "prepared by the FBI"
      ],
      "small": "GAO ON THE NAVY'S REPORT"
     }

@@ -16,7 +16,7 @@ window.render = (t) => {
   let k = -1; for (let i = 0; i < P.drops_at.length; i++) if (t >= P.drops_at[i] - 0.6) k = i;
   const last = k === P.drops_at.length - 1 && P.ignite; const td = k >= 0 ? P.drops_at[k] : 99;
   // weight: lifts up, falls on td (accelerating), bounces a little
-  let wy; if (k < 0) wy = TOP; else { const up = seg(t, td - 0.6, td - 0.3), fall = seg(t, td - 0.3, td); wy = t < td ? (fall > 0 ? TOP + (BASE - 230 - TOP) * fall * fall : (k > 0 ? (BASE - 230) + (TOP - BASE + 230) * eo(up) : TOP)) : BASE - 230 - 12 * Math.exp(-(t - td) * 8) * Math.abs(Math.sin((t - td) * 30)); }
+  let wy; if (k < 0) wy = P.drops_at.length === 1 ? (BASE - 230) + (TOP - BASE + 230) * eo(seg(t, 0.2, Math.max(0.6, P.drops_at[0] - 0.8))) : TOP; else { const up = seg(t, td - 0.6, td - 0.3), fall = seg(t, td - 0.3, td); wy = t < td ? (fall > 0 ? TOP + (BASE - 230 - TOP) * fall * fall : (k > 0 ? (BASE - 230) + (TOP - BASE + 230) * eo(up) : TOP)) : BASE - 230 - 12 * Math.exp(-(t - td) * 8) * Math.abs(Math.sin((t - td) * 30)); }
   const wr = last ? eo(seg(t, td, td + 0.6)) : 0; if (wr > 0) wy = BASE - 230 - 330 * wr;
   g.save(); g.translate(CX, wy - 60); g.rotate(0.35 * wr); g.translate(-CX, -(wy - 60));
   g.strokeRect(CX - 140, wy - 120, 280, 120); g.beginPath(); for (let i = 1; i < 4; i++) { g.moveTo(CX - 140, wy - 120 + i * 30); g.lineTo(CX + 140, wy - 120 + i * 30); } g.stroke(); g.restore();
@@ -28,7 +28,8 @@ window.render = (t) => {
   g.restore();
   if (ig > 0) { const gr = g.createRadialGradient(CX, BASE - 140, 0, CX, BASE - 140, 520 * ig); gr.addColorStop(0, 'rgba(244,241,234,0.85)'); gr.addColorStop(0.3, 'rgba(217,87,43,0.6)'); gr.addColorStop(1, 'rgba(217,87,43,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, H); }
   T(g, 'WEIGHT', CX + 200, Math.min(wy - 50, BASE - 300), '500 30px JM', th.sub, 'left', TX); T(g, 'POWDER BAGS', CX + 200, BASE - 120, '500 30px JM', last && ig > 0 ? C.red : th.sub, 'left', TX); T(g, 'STEEL PLATE', CX + 200, BASE - 14, '500 30px JM', th.sub, 'left', TX);
-  if (last && t >= td + 0.35) T(g, 'RIG WRECKED', 300, 760, '700 52px IB', C.red, 'center', TX);
+  if (last && t >= td + 0.12) T(g, 'RIG WRECKED', 300, 760, '700 52px IB', C.red, 'center', TX);
+  if (k < 0 && P.drops_at.length === 1) { T(g, P.label, 300, 470, '500 40px JM', th.sub, 'center', TX); T(g, String(P.from), 300, 640, '700 180px IB', th.text, 'center', TX); }
   if (k >= 0) { T(g, P.label, 300, 470, '500 40px JM', th.sub, 'center', TX); T(g, String(P.from + k), 300, 640, '700 180px IB', last ? C.red : th.text, 'center', TX); }
   T(g, P.title, 120, 130, '700 56px IB', th.text, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', th.sub, 'left', TX);
 };

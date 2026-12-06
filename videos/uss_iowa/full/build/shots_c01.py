@@ -25,7 +25,7 @@ SHOTS = [
  ("Today, more than thirty-five years", L("iowa-board", head="WHAT CAUSED IT? ", head_red="", bg="bg.jpg", cards=[{"tag": "NAVY'S FIRST CLAIM, SEP 1989", "at": 0.15, "kind": "quote", "lines": ["“a wrongful", "intentional act”"], "stamp": "WITHDRAWN, OCT 1991", "stamp_at": "@later-0.6", "strike": True},
      {"tag": "ADM. KELSO, OCT 1991", "at": "@later", "kind": "quote", "lines": ["“neither an intentional", "act nor an accidental", "cause can be proven", "or dismissed”"]}], verdict="UNDETERMINED", verdict_at="@undetermined", assets={"bg.jpg": PH(KELSO)})),
  ("And ten years after the blast", L("iowa-tele", y0=1988, y1=2008, items=[{"year": 1990, "label": "RETIRED", "at": 0.1}, {"year": 1999, "label": "CONGRESS: KEEP HER", "at": "@Congress", "red": True}],
-     span={"from": 1999, "to": 2006, "at": "@keep", "text": "BACK ON THE LIST, NOT REPAIRED"}, title="THE BROKEN SHIP CONGRESS KEPT", ph="SOURCES: GAO/NSIAD-99-62 · FY1999 DEFENSE LAW", assets={"bg.jpg": PH(SEALBEACH)})),
+     span={"from": 1999, "to": 2006, "at": "@keep", "text": "KEPT, NOT REPAIRED"}, title="THE BROKEN SHIP CONGRESS KEPT", ph="SOURCES: GAO/NSIAD-99-62 · FY1999 DEFENSE LAW", assets={"bg.jpg": PH(SEALBEACH)})),
  ("broken turret and all", P("nara_6444431", "TURRET TWO'S GUNS, AS IOWA COMES HOME TO NORFOLK, 23 APR 1989 (U.S. NAVY)", "in", [0.55, 0.86])),
  ("So why does the Iowa still carry", K(F("dvids_vid_342950", 164.0, "U.S. ARMY VIDEO · USS IOWA'S 16-INCH BARRELS, SAN PEDRO, 2014", grade="none"),
      [{"text": "WHY WAS IT", "at": 0.1, "size": 96}, {"text": "NEVER FIXED?", "at": "@nobody", "size": 120, "color": "#D9572B"}], dim=.5)),

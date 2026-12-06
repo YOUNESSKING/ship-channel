@@ -30,9 +30,9 @@ window.render = (t) => {
   TX = []; const f = P.focus >= 0 ? CARDS[P.focus] : null, z = 1 + 0.03 * seg(t, 0, P.dur);
   const gr = g.createRadialGradient(960, 540, 100, 960, 540, 1100); gr.addColorStop(0, '#2a4a66'); gr.addColorStop(1, C.ink); g.fillStyle = gr; g.fillRect(0, 0, W, H);
   g.save(); const cx = f ? POSG[P.focus][0] : 960, cy = f ? POSG[P.focus][1] : 540, k = seg(t, 0, P.dur) * 0.2; g.translate(960, 540); g.scale(z, z); g.translate(-(960 + (cx - 960) * k), -(540 + (cy - 540) * k));
-  CARDS.forEach(([label, cap, x0_, y0_, r], i) => { const POS = POSG[i]; const x = POS[0] - 230, y = POS[1] - 150; g.save(); g.translate(x + 230, y + 150); g.scale(0.8, 0.8); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 390); g.shadowBlur = 0;
+  CARDS.forEach(([label, cap, x0_, y0_, r], i) => { const POS = POSG[i]; const x = POS[0] - 230, y = POS[1] - 150; g.save(); g.translate(x + 230, y + 150); g.scale(0.8, 0.8); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 425); g.shadowBlur = 0;
     cover(IMG[i], -230, -150, 460, 290, null);
-    g.font = '700 42px IB'; g.fillStyle = C.ink; g.fillText(label, -225, 186); g.font = '36px JM'; g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 222);
+    g.font = '700 42px IB'; g.fillStyle = C.ink; g.fillText(label, -225, 186); g.font = '32px JM'; g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 226);
     const tk = eo(seg(t, P.ticks[i], P.ticks[i] + 0.35)); if (tk > 0) { g.strokeStyle = C.red; g.lineWidth = 10; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(150, 120);
       const p1 = [185, 160], p2 = [255, 70]; if (tk < 0.4) g.lineTo(150 + (p1[0] - 150) * tk / 0.4, 120 + (p1[1] - 120) * tk / 0.4); else { g.lineTo(...p1); const q = (tk - 0.4) / 0.6; g.lineTo(p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q); } g.stroke(); }
     g.restore(); push('c' + i, label, POS[0] - 180, POS[1] + 125, POS[0] + 30, POS[1] + 165); });

@@ -45,3 +45,8 @@ Sensitivity: Hartwig blame attributed and marked withdrawn everywhere, except th
 | 12:00 | Suisun tow untracked | dashed tow line through the Golden Gate, pins from 0.3 s |
 
 Not done (NICE, kept for round 2 if the owner wants): Roosevelt picture at 1:26; 66 FT measure line; breech marker at 3:40; "visitors asked to stop" picture at 13:17; a calmer end-screen tail.
+
+## Verification pass (after round 1 re-render)
+33 of 37 rows FIXED, 4 PARTLY, 0 not fixed. Scores: first 2 min 7.5, whole video 7.
+Final small pass (round 3): 0:52 caption cut off -> "KEPT, NOT REPAIRED"; drop-18 shot: counter "18" from frame 1, weight winched up while the line runs, "RIG WRECKED" 0.12 s after the blast; answer-board captions fit the card; 6:57 FBI quote marks end at "analysis", "prepared by the FBI" outside; 6:13 WaPo card is a paraphrase without quotation marks (exact headline not verified).
+Kept as is: the card camera move that crops the neighbouring card (house board design); the white shutter flash on each card (designed, 0.12 s); the 1943 reels at 1:16-1:25 are the sharpest Iowa film of that year on file (still soft).
