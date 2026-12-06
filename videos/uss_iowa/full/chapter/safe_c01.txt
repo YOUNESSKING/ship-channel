@@ -1,4 +1,5 @@
 safe_area.js adjusted:
   size 25->25.4: THE SHELL IN THE GUN
+  size 25->25.4: THE LAW THAT KEPT HER
   fit x0.94: 2,700 LB
-PASS: no text breaks the size / safe-area / font rules (58.4 s checked every 0.5 s)
+PASS: no text breaks the size / safe-area / font rules (70.8 s checked every 0.5 s)

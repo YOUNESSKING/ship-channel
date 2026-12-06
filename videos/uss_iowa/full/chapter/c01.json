@@ -142,90 +142,14 @@
    "id": "s11",
    "start": "t34.96",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "A GOVERNMENT LABORATORY<small>NEW MEXICO</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>SANDIA NATIONAL LABORATORIES",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "new_mexico",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -106.0,
-       "lat": 31.6,
-       "alt": 900,
-       "look": [
-        -106.5,
-        35.0
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.0,
-       "lon": -106.3,
-       "lat": 32.8,
-       "alt": 640,
-       "look": [
-        -106.54,
-        35.05
-       ],
-       "fov": 37
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -106.54,
-       "lat": 35.05,
-       "at": "@New"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -106.54,
-       "lat": 35.05,
-       "color": 14243627,
-       "radius": 8,
-       "at": "@New"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s11.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s12",
