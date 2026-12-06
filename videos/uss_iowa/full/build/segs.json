@@ -137,6 +137,7 @@
   "ss": 88.0,
   "label": "U.S. NAVY FILM · USS IOWA ON HER SHAKEDOWN CRUISE, 1943",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c02_s01.mp4",
   "dur": 3.64
  },
@@ -146,15 +147,17 @@
   "ss": 115.0,
   "label": "U.S. NAVY FILM · IOWA'S FORWARD TURRETS TRAIN, 1943",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c02_s02.mp4",
   "dur": 4.14
  },
  {
   "kind": "film",
   "src": "nara_77705.mp4",
-  "ss": 30.0,
+  "ss": 146.0,
   "label": "U.S. NAVY FILM · COMMISSIONING OF USS IOWA, NEW YORK, 22 FEB 1943",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c02_s04.mp4",
   "dur": 3.91
  },
@@ -164,6 +167,7 @@
   "ss": 22.0,
   "label": "U.S. NAVY FILM · USS IOWA AT SEA, 1944",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c02_s05.mp4",
   "dur": 4.41
  },
@@ -173,6 +177,7 @@
   "ss": 376.0,
   "label": "U.S. NAVY FILM · USS IOWA AT SEA, 1943",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c02_s06.mp4",
   "dur": 4.5
  },
@@ -182,6 +187,7 @@
   "ss": 380.0,
   "label": "U.S. NAVY FILM · USS IOWA'S FORWARD TURRETS TRAINED, 1944",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c02_s07.mp4",
   "dur": 3.18
  },
@@ -196,11 +202,11 @@
  },
  {
   "kind": "photo",
-  "src": "nara_404794572.jpg",
+  "src": "nara_404794572_crop.jpg",
   "label": "USS IOWA AND USS MISSOURI SIDE BY SIDE, KOREAN WAR ERA, 1952 (U.S. NAVY)",
   "move": "in",
   "focus": [
-   0.5,
+   0.7,
    0.5
   ],
   "grade": "ship",
@@ -576,7 +582,7 @@
  {
   "kind": "film",
   "src": "nara_79616.mp4",
-  "ss": 8.0,
+  "ss": 19.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH GUN'S RAMMER AND BREECH, USS MISSOURI, 1950",
   "grade": "ship",
   "file": "c03_s22.mp4",
@@ -1028,7 +1034,7 @@
  {
   "kind": "film",
   "src": "nara_79616.mp4",
-  "ss": 8.0,
+  "ss": 19.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A 16-INCH RAMMER AND BREECH, USS MISSOURI, 1950",
   "grade": "ship",
   "file": "c06_s19.mp4",
@@ -1084,6 +1090,7 @@
   "ss": 380.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · 16-INCH TURRETS TRAINED, 1944",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c07_s05.mp4",
   "dur": 6.0
  },
@@ -1160,7 +1167,7 @@
  {
   "kind": "film",
   "src": "nara_636171244.mp4",
-  "ss": 1090.0,
+  "ss": 1066.0,
   "label": "WHITE HOUSE VIDEO · FAMILIES AT THE MEMORIAL SERVICE, 24 APR 1989",
   "grade": "ship",
   "file": "c07_s18.mp4",
@@ -1205,7 +1212,7 @@
   "kind": "film",
   "src": "ia_gov_dod_dimoc_25338.mpeg",
   "ss": 1058.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A BATTLESHIP TOWED INTO RESERVE STORAGE (USS NEW JERSEY), 1960s",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A BATTLESHIP IN A NAVY YARD (USS NEW JERSEY), 1960s",
   "grade": "ship",
   "file": "c08_s01.mp4",
   "dur": 2.27
@@ -1356,6 +1363,7 @@
   "ss": 362.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE FACE OF A 16-INCH TURRET, 1944",
   "grade": "ship",
+  "crop": "600:338:60:6",
   "file": "c08_s19.mp4",
   "dur": 3.2
  },
@@ -1501,11 +1509,15 @@
   "dur": 4.27
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_756935.mp4",
-  "ss": 302.0,
-  "label": "U.S. NAVY VIDEO · THE TURRET TWO MEMORIAL PLAQUE, NAVAL STATION NORFOLK, 2020",
-  "grade": "none",
+  "kind": "photo",
+  "src": "nara_6466943.jpg",
+  "label": "CHIEFS PASS THE TURRET TWO PLAQUE ABOARD IOWA, 26 OCT 1990 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
   "file": "c08_s43.mp4",
   "dur": 3.47
  },

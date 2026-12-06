@@ -294,179 +294,27 @@
    "id": "s20",
    "start": "t69.06",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "SAN FRANCISCO<small>FY1999 LAW: HOMEPORT</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>SAN FRANCISCO",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -120.6,
-       "lat": 35.6,
-       "alt": 760,
-       "look": [
-        -122.3,
-        37.7
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.0,
-       "lon": -121.2,
-       "lat": 36.4,
-       "alt": 600,
-       "look": [
-        -122.4,
-        37.78
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -122.42,
-       "lat": 37.77,
-       "at": "@Francisco"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s20.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s21",
    "start": "t72.83",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "SUISUN BAY RESERVE FLEET<small>2001-2011</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>SUISUN BAY",
-      "cls": ""
-     },
-     {
-      "text": "SAN FRANCISCO",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -121.1,
-       "lat": 36.2,
-       "alt": 620,
-       "look": [
-        -122.1,
-        37.9
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.5,
-       "lon": -121.6,
-       "lat": 36.9,
-       "alt": 430,
-       "look": [
-        -122.1,
-        37.95
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -122.06,
-       "lat": 38.07,
-       "at": "@Suisun"
-      },
-      {
-       "lon": -122.42,
-       "lat": 37.77,
-       "at": 0.2
-      }
-     ],
-     "rings": [
-      {
-       "lon": -122.06,
-       "lat": 38.07,
-       "color": 14243627,
-       "radius": 5,
-       "at": "@Suisun"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s21.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s22",
@@ -496,126 +344,14 @@
    "id": "s24",
    "start": "t87.96",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "THE LAST TOW<small>MAY-JUNE 2012</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>SAN PEDRO",
-      "cls": ""
-     },
-     {
-      "text": "GOLDEN GATE",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -122.9,
-       "lat": 36.6,
-       "alt": 900,
-       "look": [
-        -121.0,
-        35.6
-       ],
-       "fov": 40
-      },
-      {
-       "t": 5.0,
-       "lon": -120.2,
-       "lat": 33.0,
-       "alt": 760,
-       "look": [
-        -119.0,
-        34.6
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -118.277,
-       "lat": 33.738,
-       "at": "@Angeles"
-      },
-      {
-       "lon": -122.478,
-       "lat": 37.819,
-       "at": "@Golden"
-      }
-     ],
-     "dashed": [
-      [
-       [
-        -122.36,
-        37.92
-       ],
-       [
-        -122.478,
-        37.819
-       ],
-       [
-        -122.75,
-        37.7
-       ],
-       [
-        -122.3,
-        36.8
-       ],
-       [
-        -121.4,
-        35.6
-       ],
-       [
-        -120.5,
-        34.4
-       ],
-       [
-        -119.2,
-        33.9
-       ],
-       [
-        -118.277,
-        33.738
-       ]
-      ]
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s24.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s25",
@@ -960,90 +696,14 @@
    "id": "s48",
    "start": "t175.91",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "LOS ANGELES<small>TODAY</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>USS IOWA, SAN PEDRO",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -119.4,
-       "lat": 32.3,
-       "alt": 700,
-       "look": [
-        -118.3,
-        33.75
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.5,
-       "lon": -118.9,
-       "lat": 32.8,
-       "alt": 430,
-       "look": [
-        -118.28,
-        33.74
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -118.277,
-       "lat": 33.738,
-       "at": "@Angeles"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -118.277,
-       "lat": 33.738,
-       "color": 14243627,
-       "radius": 8,
-       "at": "@Angeles"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s48.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s49",

@@ -17,99 +17,14 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "LOS ANGELES<small>TODAY</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>USS IOWA MUSEUM, SAN PEDRO",
-      "cls": ""
-     },
-     {
-      "text": "PACIFIC OCEAN",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -119.6,
-       "lat": 31.9,
-       "alt": 760,
-       "look": [
-        -118.4,
-        33.8
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.5,
-       "lon": -118.9,
-       "lat": 32.7,
-       "alt": 420,
-       "look": [
-        -118.28,
-        33.74
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -118.277,
-       "lat": 33.738,
-       "at": "@Angeles"
-      },
-      {
-       "lon": -119.4,
-       "lat": 32.6,
-       "at": 0.3
-      }
-     ],
-     "rings": [
-      {
-       "lon": -118.277,
-       "lat": 33.738,
-       "color": 14243627,
-       "radius": 8,
-       "at": "@Angeles"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s01.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s02",
@@ -350,90 +265,14 @@
    "id": "s20",
    "start": "t67.59",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "DAHLGREN, VIRGINIA<small>NAVAL PROVING GROUND</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>DAHLGREN",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "chesapeake",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -77.6,
-       "lat": 37.3,
-       "alt": 560,
-       "look": [
-        -77.0,
-        38.3
-       ],
-       "fov": 38
-      },
-      {
-       "t": 3.0,
-       "lon": -77.4,
-       "lat": 37.6,
-       "alt": 460,
-       "look": [
-        -77.03,
-        38.33
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -77.03,
-       "lat": 38.33,
-       "at": "@Virginia"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -77.03,
-       "lat": 38.33,
-       "color": 14243627,
-       "radius": 6,
-       "at": "@Virginia"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s20.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s21",

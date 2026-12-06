@@ -264,99 +264,14 @@
    "id": "s19",
    "start": "t64.37",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "WASHINGTON, D.C.<small>MARCH 1990</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>U.S. CONGRESS",
-      "cls": ""
-     },
-     {
-      "text": "NORFOLK",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "chesapeake",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -77.3,
-       "lat": 37.6,
-       "alt": 560,
-       "look": [
-        -77.0,
-        38.9
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.0,
-       "lon": -77.1,
-       "lat": 38.2,
-       "alt": 420,
-       "look": [
-        -77.01,
-        38.89
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -77.01,
-       "lat": 38.89,
-       "at": "@House"
-      },
-      {
-       "lon": -76.3,
-       "lat": 36.95,
-       "at": 0.3
-      }
-     ],
-     "rings": [
-      {
-       "lon": -77.01,
-       "lat": 38.89,
-       "color": 14243627,
-       "radius": 5,
-       "at": "@House"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c05_s19.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s20",

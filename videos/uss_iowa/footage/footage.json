@@ -2150,6 +2150,21 @@
    "w": 2000,
    "h": 1333,
    "res_flag": ""
+  },
+  {
+   "stem": "nara_404794572_crop",
+   "group": "A",
+   "file": "src/photos/nara_404794572_crop.jpg",
+   "title": "80-G-447937: USS Iowa and USS Missouri, Side by Side",
+   "url": "https://catalog.archives.gov/id/404794572",
+   "rights": "NARA useRestriction: {\"status\": \"Unrestricted\"}",
+   "date": "1953-10-22",
+   "shows": "NARA caption: Original Caption: DATE: REC'D 7 Nov. 1952  CAPTION: USS IOWA (BB-61) & USS MISSOURI (BB-63) SIDE BY SIDE.",
+   "not_shows": " Cropped copy: NARA caption strip on the left removed.",
+   "source": "NARA",
+   "w": 2996,
+   "h": 2650,
+   "res_flag": ""
   }
  ],
  "films": [

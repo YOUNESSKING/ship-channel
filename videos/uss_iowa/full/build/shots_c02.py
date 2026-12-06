@@ -2,16 +2,16 @@
 from shots_common import *
 
 SHOTS = [
- ("To understand that turret", F("nara_77499", 88.0, f"{NAVY_F} · USS IOWA ON HER SHAKEDOWN CRUISE, 1943")),
- ("why the Iowa was at sea", F("nara_77499", 115.0, f"{NAVY_F} · IOWA'S FORWARD TURRETS TRAIN, 1943")),
+ ("To understand that turret", F("nara_77499", 88.0, f"{NAVY_F} · USS IOWA ON HER SHAKEDOWN CRUISE, 1943", crop="600:338:60:6")),
+ ("why the Iowa was at sea", F("nara_77499", 115.0, f"{NAVY_F} · IOWA'S FORWARD TURRETS TRAIN, 1943", crop="600:338:60:6")),
  ("She was a ship from another age", L("iowa-eras", eras=[{"year": "1943", "text": "COMMISSIONED", "at": 0.1}], kicker="SCHEMATIC · USS IOWA (BB-61)")),
- ("She was commissioned in February", F("nara_77705", 30.0, f"{NAVY_F} · COMMISSIONING OF USS IOWA, NEW YORK, 22 FEB 1943")),
- ("Later that year she carried", F("nara_77708", 22.0, f"{NAVY_F} · USS IOWA AT SEA, 1944")),
- ("and an American destroyer fired", K(F("nara_77499", 376.0, f"{NAVY_F} · USS IOWA AT SEA, 1943"), [{"text": "A TORPEDO", "at": "@torpedo", "size": 110}, {"text": "FROM HER OWN SIDE", "at": "@mistake", "size": 80, "color": "#D9572B"}],
+ ("She was commissioned in February", F("nara_77705", 146.0, f"{NAVY_F} · COMMISSIONING OF USS IOWA, NEW YORK, 22 FEB 1943", crop="600:338:60:6")),
+ ("Later that year she carried", F("nara_77708", 22.0, f"{NAVY_F} · USS IOWA AT SEA, 1944", crop="600:338:60:6")),
+ ("and an American destroyer fired", K(F("nara_77499", 376.0, f"{NAVY_F} · USS IOWA AT SEA, 1943", crop="600:338:60:6"), [{"text": "A TORPEDO", "at": "@torpedo", "size": 110}, {"text": "FROM HER OWN SIDE", "at": "@mistake", "size": 80, "color": "#D9572B"}],
      kicker="USS WILLIAM D. PORTER, 14 NOV 1943 (DANFS)", dim=.5)),
- ("The torpedo missed", F("nara_77708", 380.0, f"{NAVY_F} · USS IOWA'S FORWARD TURRETS TRAINED, 1944")),
+ ("The torpedo missed", F("nara_77708", 380.0, f"{NAVY_F} · USS IOWA'S FORWARD TURRETS TRAINED, 1944", crop="600:338:60:6")),
  ("and she was in Tokyo Bay", F("nara_79377", 12.0, f"{NAVY_F} · FILMED ABOARD USS IOWA, TOKYO BAY, 1 SEP 1945")),
- ("Then Korea", P("nara_404794572", "USS IOWA AND USS MISSOURI SIDE BY SIDE, KOREAN WAR ERA, 1952 (U.S. NAVY)", "in", [0.5, 0.5])),
+ ("Then Korea", P("nara_404794572_crop", "USS IOWA AND USS MISSOURI SIDE BY SIDE, KOREAN WAR ERA, 1952 (U.S. NAVY)", "in", [0.7, 0.5])),
  ("Then she was laid up", L("iowa-eras", eras=[{"year": "1958", "text": "LAID UP IN RESERVE", "at": 0.1}], drift=60, kicker="SCHEMATIC · USS IOWA (BB-61)")),
  ("In 1984, she came back", P("nara_6353372", "IOWA IS TOWED OUT OF RESERVE STORAGE, 1982 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("The Navy brought all four", F("nara_81398", 250.0, f"{ILL}{NAVY_F} · THE FOUR IOWA-CLASS BATTLESHIPS TOGETHER, 1954")),

@@ -50,99 +50,14 @@
    "id": "s03",
    "start": "t6.88",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "SANDIA NATIONAL LABORATORIES<small>ALBUQUERQUE, NEW MEXICO</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>SANDIA, ALBUQUERQUE",
-      "cls": ""
-     },
-     {
-      "text": "NEW MEXICO",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "new_mexico",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -106.0,
-       "lat": 32.2,
-       "alt": 720,
-       "look": [
-        -106.5,
-        35.0
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.0,
-       "lon": -106.3,
-       "lat": 33.3,
-       "alt": 520,
-       "look": [
-        -106.54,
-        35.05
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -106.54,
-       "lat": 35.05,
-       "at": "@Sandia"
-      },
-      {
-       "lon": -106.0,
-       "lat": 33.4,
-       "at": 0.3
-      }
-     ],
-     "rings": [
-      {
-       "lon": -106.54,
-       "lat": 35.05,
-       "color": 14243627,
-       "radius": 8,
-       "at": "@Sandia"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c06_s03.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s04",
@@ -319,99 +234,14 @@
    "id": "s17",
    "start": "t63.37",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "DAHLGREN, VIRGINIA<small>NAVAL PROVING GROUND, MAY 1990</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>DAHLGREN",
-      "cls": ""
-     },
-     {
-      "text": "POTOMAC RIVER",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "chesapeake",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -77.6,
-       "lat": 37.1,
-       "alt": 560,
-       "look": [
-        -77.0,
-        38.3
-       ],
-       "fov": 38
-      },
-      {
-       "t": 4.0,
-       "lon": -77.3,
-       "lat": 37.6,
-       "alt": 420,
-       "look": [
-        -77.03,
-        38.33
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -77.03,
-       "lat": 38.33,
-       "at": "@Dahlgren"
-      },
-      {
-       "lon": -76.9,
-       "lat": 38.0,
-       "at": 0.3
-      }
-     ],
-     "rings": [
-      {
-       "lon": -77.03,
-       "lat": 38.33,
-       "color": 14243627,
-       "radius": 6,
-       "at": "@Dahlgren"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c06_s17.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s18",

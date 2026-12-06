@@ -3,7 +3,7 @@ the closing question, last line = the hook image (Los Angeles map, Turret Two ci
 from shots_common import *
 
 SHOTS = [
- ("It could have ended there", F("ia_gov_dod_dimoc_25338", 1058.0, f"{ILL}{NAVY_F} · A BATTLESHIP TOWED INTO RESERVE STORAGE (USS NEW JERSEY), 1960s")),
+ ("It could have ended there", F("ia_gov_dod_dimoc_25338", 1058.0, f"{ILL}{NAVY_F} · A BATTLESHIP IN A NAVY YARD (USS NEW JERSEY), 1960s")),
  ("A broken ship, retired", P("cm_USS_Iowa_and_USS_Wisconsin_mothballed", "IOWA (AND WISCONSIN) IN RESERVE STORAGE, PHILADELPHIA (U.S. NAVY)", "in", [0.5, 0.5])),
  ("In 1995, all four", F("nara_81398", 222.0, f"{ILL}{NAVY_F} · IOWA-CLASS BATTLESHIPS, 1954")),
  ("Then Congress stepped in", K(F("nara_81398", 245.0, f"{ILL}{NAVY_F} · THE FOUR IOWA-CLASS BATTLESHIPS IN COLUMN, 1954"), [{"text": "CONGRESS STEPS IN", "at": 0.1, "size": 110}], dim=.5)),
@@ -26,7 +26,7 @@ SHOTS = [
  ("needed to lift a battleship's turret", P("nara_178141272", "INSTALLING THE GUNS ON USS IOWA, 1942 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("A government report even listed", K(P("nara_6444447", "TURRET TWO OVER THE PIER, NORFOLK, APRIL 1989 (U.S. NAVY)", "in", [0.5, 0.4]),
      [{"text": "“REPAIR OF THE", "at": "@fixing", "size": 84}, {"text": "DAMAGED TURRET”", "at": "@damaged", "size": 100, "color": "#D9572B"}], kicker="GAO/NSIAD-99-62: POSSIBLE FUTURE WORK", dim=.5)),
- ("as work that might be needed", F("nara_77708", 362.0, f"{ILL}{NAVY_F} · THE FACE OF A 16-INCH TURRET, 1944")),
+ ("as work that might be needed", F("nara_77708", 362.0, f"{ILL}{NAVY_F} · THE FACE OF A 16-INCH TURRET, 1944", crop="600:338:60:6")),
  ("Congress also said", mapshot("california",
      [{"t": 0, "lon": -120.6, "lat": 35.6, "alt": 760, "look": [-122.3, 37.7], "fov": 38}, {"t": 4.0, "lon": -121.2, "lat": 36.4, "alt": 600, "look": [-122.4, 37.78], "fov": 36}],
      [banner("SAN FRANCISCO", "FY1999 LAW: HOMEPORT"), pin("SAN FRANCISCO", True)],
@@ -42,7 +42,7 @@ SHOTS = [
  ("In 2012, tugs towed her", mapshot("california",
      [{"t": 0, "lon": -122.9, "lat": 36.6, "alt": 900, "look": [-121.0, 35.6], "fov": 40}, {"t": 5.0, "lon": -120.2, "lat": 33.0, "alt": 760, "look": [-119.0, 34.6], "fov": 38}],
      [banner("THE LAST TOW", "MAY-JUNE 2012"), pin("SAN PEDRO", True), pin("GOLDEN GATE")],
-     [{"fixed": [36, 78], "at": 0}, {"lon": SANPEDRO[0], "lat": SANPEDRO[1], "at": "@Angeles"}, {"lon": GOLDEN[0], "lat": GOLDEN[1], "at": "@Golden"}], dashed=[TOW12])),
+     [{"fixed": [36, 78], "at": 0}, {"lon": SANPEDRO[0], "lat": SANPEDRO[1], "at": "@Angeles"}, {"lon": GOLDEN[0], "lat": GOLDEN[1], "at": "@Golden"}], dashed=[{"pts": TOW12, "t0": 0.3, "dur": 3.0, "color": 0xD9572B, "dash": 14, "gap": 9, "width": 5}])),
  ("and south to Los Angeles", P(SEALBEACH, "THE FORMER USS IOWA OFF SEAL BEACH, CALIFORNIA, 1 JUN 2012 (U.S. NAVY)", "in", [0.45, 0.55], grade="none")),
  ("In July 2012, she opened", P("cm_Battleship_USS_Iowa_at_the_Port_of_Los_Angeles", "THE MUSEUM SHIP IOWA AT THE PORT OF LOS ANGELES (COMMONS, CC BY-SA)", "in", [0.5, 0.5], grade="none")),
  ("And even now, the law that let her go", L("iowa-board", head="IN A NATIONAL EMERGENCY ", head_red="", bg="bg.jpg", cards=[{"tag": "FY2006 DEFENSE LAW, SEC. 1014(d)", "at": "@emergency", "kind": "quote",
@@ -73,7 +73,7 @@ SHOTS = [
  ("The gunnery tour goes inside", L("iowa-plan", theme="paper", hl=2, hl_at="@goes+0.6", callouts=[{"text": "THE TOUR: TURRET ONE", "n": 1, "at": "@One", "up": 120, "red": False}, {"text": "THE MEMORIAL: TURRET TWO", "n": 2, "at": "@goes+0.6", "up": 270}],
      title="USS IOWA MUSEUM, SAN PEDRO", kicker="SCHEMATIC · SIDE VIEW")),
  ("Turret Two is where visitors", P("cm_200515_N_LW757_1064_49909913281", "USS IOWA AT THE PORT OF LOS ANGELES, MAY 2020 (U.S. NAVY)", "in", [0.5, 0.5], grade="none")),
- ("And in Norfolk", F("dvids_vid_756935", 302.0, "U.S. NAVY VIDEO · THE TURRET TWO MEMORIAL PLAQUE, NAVAL STATION NORFOLK, 2020", grade="none")),
+ ("And in Norfolk", P("nara_6466943", "CHIEFS PASS THE TURRET TWO PLAQUE ABOARD IOWA, 26 OCT 1990 (U.S. NAVY)", "in", [0.5, 0.45])),
  ("a plaque at the naval station reads", F("dvids_vid_756935", 3.0, "U.S. NAVY VIDEO · THE TURRET TWO MARKER, NAVAL STATION NORFOLK, 2020", grade="none")),
  ("So here is the question", K(P("nara_6444449", "IOWA AT SUNSET, NORFOLK, FOUR DAYS AFTER THE EXPLOSION, APRIL 1989 (U.S. NAVY)", "in", [0.5, 0.5]),
      [{"text": "IF NOBODY CAN PROVE IT...", "at": "@nobody", "size": 90}], dim=.5)),

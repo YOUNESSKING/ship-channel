@@ -34,7 +34,7 @@ SHOTS = [
      [{"fixed": [36, 78], "at": 0}, {"lon": DAHLGREN[0], "lat": DAHLGREN[1], "at": "@Dahlgren"}, {"lon": -76.9, "lat": 38.0, "at": 0.3}],
      rings=[{"lon": DAHLGREN[0], "lat": DAHLGREN[1], "color": 0xD9572B, "radius": 6, "at": "@Dahlgren"}])),
  ("Real bags", L("iowa-rig", theme="line", **{"from": 1}, drops_at=["@dropped", "@again", "@again+0.9"], ignite=False, title="THE DROP TEST", kicker="ANIMATION · SCHEMATIC · DAHLGREN, VIRGINIA, MAY 1990")),
- ("to copy a fast ram", F("nara_79616", 8.0, f"{ILL}{NAVY_F} · A 16-INCH RAMMER AND BREECH, USS MISSOURI, 1950")),
+ ("to copy a fast ram", F("nara_79616", 19.0, f"{ILL}{NAVY_F} · A 16-INCH RAMMER AND BREECH, USS MISSOURI, 1950")),
  ("Seventeen drops", L("iowa-tally", theme="paper", start=0.05, step=0.1, last_at=99, title="THE DROP TEST, DAHLGREN, VIRGINIA", kicker="ANIMATION · NAVY TEST FOR THE SANDIA REVIEW, MAY 1990")),
  ("On the eighteenth", L("iowa-rig", theme="line", **{"from": 18}, drops_at=["@exploded"], ignite=True, title="DROP 18", kicker="ANIMATION · SCHEMATIC · 24 MAY 1990")),
  ("and wrecked the test rig", K(P("nara_6464469", "IOWA FIRES TURRET TWO'S CENTRE GUN, DEC 1986 (U.S. NAVY)", "in", [0.5, 0.5]), [{"text": "24 MAY 1990", "at": 0.05, "size": 110}, {"text": "THE BAGS IGNITE", "at": "@test", "size": 90, "color": "#D9572B"}], kicker="NAVY TEST, DAHLGREN", dim=.5)),
