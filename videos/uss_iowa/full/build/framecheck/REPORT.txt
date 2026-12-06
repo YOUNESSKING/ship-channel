@@ -1,2 +1,4 @@
-
-71 jobs, 0 with problems
+l_c01_s13.mp4 (iowa-board): t2.99 overlap "WITHDRAWN, OCT 1991" / "NAVY'S FIRST CLAIM, SEP 1989: “a wrongful intentional act”" | t5.93 overlap "WITHDRAWN, OCT 1991" / "NAVY'S FIRST CLAIM, SEP 1989: “a wrongful intentional act”"
+l_c05_s06.mp4 (iowa-board): t2.19 overlap "LATER WITHDRAWN (1991)" / "THE NAVY'S CLAIM: “most probably” GMG2 Clayton Hartwig" | t4.34 overlap "LATER WITHDRAWN (1991)" / "THE NAVY'S CLAIM: “most probably” GMG2 Clayton Hartwig"
+72 jobs, 2 with problems
+Round 2: 72 jobs; 2 flags = the red WITHDRAWN stamp drawn inside its own card (by design, checked by eye: l_c01_s13, l_c05_s06).

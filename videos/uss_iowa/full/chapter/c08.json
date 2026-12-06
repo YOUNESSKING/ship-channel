@@ -736,7 +736,7 @@
      },
      {
       "text": "UNDETERMINED",
-      "at": "@still",
+      "at": "@undetermined",
       "size": 130,
       "color": "#D9572B"
      }
@@ -746,7 +746,7 @@
   },
   {
    "id": "s51",
-   "start": "t187.09",
+   "start": "t188.59",
    "sfx": false,
    "clip": {
     "file": "c08_s51.mp4",
@@ -758,7 +758,7 @@
   },
   {
    "id": "s52",
-   "start": "t191.76",
+   "start": "t192.76",
    "sfx": false,
    "clip": {
     "file": "c08_s52.mp4",
@@ -770,7 +770,7 @@
   },
   {
    "id": "s53",
-   "start": "t196.44",
+   "start": "t196.94",
    "sfx": false,
    "clip": {
     "file": "c08_s53.mp4",

@@ -211,7 +211,7 @@
      }
     ],
     "dim": 0.5,
-    "kicker": "ADM. KELSO, 17 OCT 1991 (TIME)"
+    "kicker": "ADM. KELSO, 17 OCT 1991, AS REPORTED BY TIME"
    }
   },
   {
@@ -234,9 +234,20 @@
     "file": "c07_s16.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ACCUSATION WITHDRAWN",
+      "at": "@withdrew",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "ADM. KELSO, 17 OCT 1991"
+   }
   },
   {
    "id": "s17",

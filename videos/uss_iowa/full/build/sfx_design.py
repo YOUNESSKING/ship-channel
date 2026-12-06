@@ -41,7 +41,6 @@ CUES = [
  ("the official cause is still one word", "undetermined", "hit", "UNDETERMINED stamp", E("ov:stamp")),
  ("Congress ordered the Navy to keep", "Congress", "tick", "pen: Congress keeps her", E("ov:pen")),
  # c02
- ("an American destroyer fired a torpedo", "torpedo", "whoosh", "torpedo launch (compressed air)", E("ov:airblast") | {"gain": -3}),
  # c03 (the explosion and the dead: no sound)
  ("the Iowa was some two hundred", "Iowa", "whoosh", "map: northeast of Puerto Rico", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
  ("in a fleet exercise", "fleet", "boom", "turret fires (film)", G("c03_s03.mp4", "ov:gun_mid", "16-inch turret fires on film", at=0.07)),

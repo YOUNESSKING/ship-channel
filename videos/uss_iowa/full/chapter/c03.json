@@ -217,15 +217,15 @@
    "params": {
     "lines": [
      {
-      "text": "COVERED BARGES",
-      "at": "@barges",
-      "size": 100
-     },
-     {
       "text": "SUMMER 1988",
-      "at": "@barges+0.4",
+      "at": "@summer",
       "size": 90,
       "color": "#D9572B"
+     },
+     {
+      "text": "ON COVERED BARGES",
+      "at": "@covered",
+      "size": 100
      }
     ],
     "dim": 0.5,
@@ -334,7 +334,7 @@
   },
   {
    "id": "s24",
-   "start": "t85.45",
+   "start": "t82.77",
    "sfx": false,
    "clip": {
     "file": "c03_s24.mp4",
@@ -455,10 +455,22 @@
   },
   {
    "id": "s34",
-   "start": "t123.24",
+   "start": "t120.14",
    "sfx": false,
    "clip": {
     "file": "c03_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t123.24",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s35.mp4",
     "push": null
    },
    "template": "clip_plain",

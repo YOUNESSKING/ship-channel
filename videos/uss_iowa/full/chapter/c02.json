@@ -98,7 +98,7 @@
      }
     ],
     "dim": 0.5,
-    "kicker": "USS WILLIAM D. PORTER, 14 NOV 1943 (DANFS)"
+    "kicker": "FIRED BY MISTAKE FROM USS WILLIAM D. PORTER, 14 NOV 1943 (DANFS)"
    }
   },
   {
@@ -373,9 +373,13 @@
     "file": "c02_s27.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "RANGE (GAO)",
+    "number": "20+ MILES",
+    "number_at": "@twenty"
+   }
   },
   {
    "id": "s28",

@@ -65,7 +65,8 @@ def expand(ck, shots):
     ch = CHS[ck]; c0 = ch["start"]; cend = ch["end"] + (END_SCREEN if ck == max(CHS) else 0.0)
     after = c0; t0s = []
     for n, (anchor, _) in enumerate(shots):
-        i = find(anchor, after); t0s.append(c0 if n == 0 else W[i]["start"] - 0.12); after = W[i]["start"] + 0.05
+        anc, off = (anchor.split("|") + ["0"])[:2]   # 'phrase|+1.5' = cut 1.5 s after the phrase's usual cut
+        i = find(anc, after); t0s.append(c0 if n == 0 else W[i]["start"] - 0.12 + float(off)); after = W[i]["start"] + 0.05
     out = []
     for n, (anchor, sp) in enumerate(shots):
         a = t0s[n]; b = t0s[n + 1] if n + 1 < len(shots) else cend
@@ -94,7 +95,8 @@ def build_chapter(ck, shots):
             for k, v in list(p.items()):
                 if isinstance(v, str) and v.startswith("@"): p[k] = word_t(v, a)
                 if isinstance(v, list):
-                    for it in v:
+                    for i_, it in enumerate(v):
+                        if isinstance(it, str) and it.startswith("@"): v[i_] = word_t(it, a)
                         if isinstance(it, dict):
                             for k2, v2 in list(it.items()):
                                 if isinstance(v2, str) and v2.startswith("@"): it[k2] = word_t(v2, a)
