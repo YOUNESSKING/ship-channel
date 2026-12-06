@@ -1,0 +1,14 @@
+safe_area.js adjusted:
+  size 25->25.4: USS WILLIAM D. PORTER, 14 NOV 
+  size 25->25.4: TO BRING ALL FOUR BACK (GAO)
+  size 25->25.4: EACH BARREL
+  size 25->25.4: GAO ON THE TRAINING RECORDS, 1
+  size 25->25.4: IN TURRET TWO, 19 APRIL 1989
+  wrap: TO BRING ALL FOUR BACK (GAO)
+  fit x0.91: “DESTROYED, NEVER EXISTED,
+  wrap: IN TURRET TWO, 19 APRIL 1989
+  lift 10px: TO BRING ALL FOUR BACK (GAO)$1
+  lift 10px: IN TURRET TWO, 19 APRIL 1989≈ 
+  lift 28px: TO BRING ALL FOUR BACK (GAO)$1
+  lift 28px: IN TURRET TWO, 19 APRIL 1989≈ 
+PASS: no text breaks the size / safe-area / font rules (119.6 s checked every 0.5 s)

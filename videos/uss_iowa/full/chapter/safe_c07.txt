@@ -1,0 +1,9 @@
+safe_area.js adjusted:
+  size 25->25.4: SANDIA FINAL REPORT, AUG 1991
+  size 25->25.4: ADM. KELSO, 17 OCT 1991 (TIME)
+  size 25->25.4: ADM. KELSO TO THE HARTWIG FAMI
+  fit x0.92: “A CLEAR AND UNAMBIGUOUS
+  fit x0.83: EXPLANATION”: MAYBE NEVER
+  fit x0.91: NEVER DETERMINED
+  fit x0.95: “WE WILL FIND OUT WHY”
+PASS: no text breaks the size / safe-area / font rules (89.9 s checked every 0.5 s)

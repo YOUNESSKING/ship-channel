@@ -1,0 +1,5 @@
+safe_area.js adjusted:
+  size 25->25.4: THE PRESIDENT’S PROMISE, 24 AP
+  size 25->25.4: HOW FAR THE RAMMER WENT TOO FA
+  fit x0.91: “WE WILL FIND OUT WHY”
+PASS: no text breaks the size / safe-area / font rules (53.0 s checked every 0.5 s)

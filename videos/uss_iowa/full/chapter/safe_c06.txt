@@ -1,0 +1,6 @@
+safe_area.js adjusted:
+  size 25->25.4: NAVY TEST, DAHLGREN
+  size 25->25.4: NAVY, MAY 1990
+  fit x0.86: SANDIA NATIONAL LABORATORIES
+  fit x0.81: ENGINEERS PARTS OF U.S. NUCLEA
+PASS: no text breaks the size / safe-area / font rules (90.9 s checked every 0.5 s)

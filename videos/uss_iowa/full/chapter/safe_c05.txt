@@ -1,0 +1,5 @@
+safe_area.js adjusted:
+  size 25->25.4: KILLED IN TURRET TWO
+  fit x0.92: GM2 CLAYTON HARTWIG, 24
+  fit x0.87: A REPORT FROM CONGRESS
+PASS: no text breaks the size / safe-area / font rules (69.3 s checked every 0.5 s)
