@@ -43,6 +43,22 @@ Every scene renders frame-exactly with the Lemo renderer (`node core/render/vide
    (`STYLE_LOCK_V6.md` reference video), would a naval-history viewer trust it. Log the choice in the video's BUILD notes.
 5. Animations are labelled ANIMATION (or SCHEMATIC for profiles), drawn from real plans or photos where they exist, and
    rendered frame-exactly with `node core/render/video.mjs` (never live WebGL).
+6. **How much animation (owner 2026-12-04, USS Enterprise lesson):** about 1 shot in 4 per chapter is an animation, in
+   every chapter. Having a photo or film is NOT a reason to skip one: animate when the words are a number, a cost, a
+   comparison, a time span, a process, a route, the inside of the ship, or a dispute. Film/photo wins only when it shows
+   the exact ship or event being spoken about. At the shot-list gate, list every animation and every "could be animated"
+   moment in one table for the owner.
+7. **Variety:** no single look for every animation. One video uses at least 4 different looks from the table in point 2
+   (e.g. cutaway, paper chart, investigation board, map, dawn silhouettes, telestrator over a real photo). No two
+   neighbouring animations share a look unless they are steps of one scene.
+8. **Reuse limit for animations:** the same drawing (same scene, same view) at most 2 times, 3+ min apart, like film.
+   A third use must show another side of it (another view, zoom, mode or style).
+9. **One decision sheet, not many rounds:** before building, make ONE preview page: every animation moment, 2 candidate
+   looks each (existing animations included), stills side by side. Two critic subagents pick per row against point 4.
+   Ties: the critic who scored "proves the words" higher wins; if still tied, keep the existing look. The owner sees the
+   sheet with the critics' picks once and only answers where they disagree. Log picks in BUILD_NOTES.md.
+10. **Frame check every new or restyled scene** at 3 times (start, middle, last frame) before the full render: no
+   overlapping text, nothing cut off by the frame or a camera drift, text clear of the banner and the bottom 10 %.
 
 ## 3. Automatic checks (run before any critic or owner review)
 `python3 tools/qa/check_video.py <video_dir>` (e.g. `videos/uss_samuel_b_roberts/test90`). It fails on:
@@ -71,6 +87,9 @@ Every scene renders frame-exactly with the Lemo renderer (`node core/render/vide
 - Labels: ILLUSTRATIVE on stand-in film, ANIMATION on animation; no text in the bottom 10 % or top-right corner.
 - Sound matches the picture (no gun over a drawing or a still photo); each big reveal has its own sound.
 - Stand-in film: avoid readable hull numbers of a different class when a cleaner clip exists.
+- Picture quality: no photo or map below 1080 px on its shown area (no upscaled crops of a world map; build a 3D map bake
+  of the region instead). Every photo fits the moment's era, place and tone (no unrelated people in modern dress over a
+  historical line); when in doubt, a critic judges it at phone size.
 
 ## 6. Learn from real viewers
 After each upload: day 7-14 retention graph (Studio). Every drop over 5 % gets one new line in section 5.
