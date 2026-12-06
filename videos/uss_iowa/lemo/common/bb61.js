@@ -20,6 +20,7 @@ export function theme(name) {
     : { name: 'line', bg: C.navy, line: C.cyan, soft: C.steel, text: C.ice, sub: C.steel, glow: 14, grid: 'rgba(159,220,240,0.07)', fillDim: 'rgba(159,220,240,0.06)' };
 }
 export function sheet(g, th, W = 1920, H = 1080) {
+  if (!th || typeof th !== 'object') th = theme('line');
   if (th.name === 'paper') {
     g.fillStyle = C.paper; g.fillRect(0, 0, W, H);
     let sd = 7; for (let i = 0; i < 7000; i++) { sd = (sd * 16807) % 2147483647; const x = sd % W; sd = (sd * 16807) % 2147483647; const y = sd % H; g.fillStyle = 'rgba(11,26,44,0.035)'; g.fillRect(x, y, 2, 2); }
