@@ -117,90 +117,14 @@
    "id": "s08",
    "start": "t25.45",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "NORFOLK, VIRGINIA<small>26 OCTOBER 1990</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>IOWA DECOMMISSIONED",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "us_east_gulf",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -76.0,
-       "lat": 35.7,
-       "alt": 520,
-       "look": [
-        -76.3,
-        36.9
-       ],
-       "fov": 38
-      },
-      {
-       "t": 3.5,
-       "lon": -76.2,
-       "lat": 36.1,
-       "alt": 420,
-       "look": [
-        -76.3,
-        36.95
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -76.3,
-       "lat": 36.95,
-       "at": "@Norfolk"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -76.3,
-       "lat": 36.95,
-       "color": 14243627,
-       "radius": 6,
-       "at": "@Norfolk"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c07_s08.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s09",

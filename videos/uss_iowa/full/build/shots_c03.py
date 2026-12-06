@@ -6,7 +6,7 @@ SHOTS = [
  ("On the morning of the nineteenth", P("nara_6452206", "USS IOWA UNDERWAY, OCTOBER 1987 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("the Iowa was some two hundred", mapshot("puerto_rico",
      [{"t": 0, "lon": -66.0, "lat": 14.6, "alt": 1100, "look": [-65.2, 19.2], "fov": 40}, {"t": 4.5, "lon": -65.0, "lat": 16.4, "alt": 850, "look": [-64.5, 19.9], "fov": 38}],
-     [banner("NORTHEAST OF PUERTO RICO", "19 APRIL 1989"), pin("USS IOWA, ~260 NM NE OF PUERTO RICO", True), pin("PUERTO RICO")],
+     [banner("NORTHEAST OF PUERTO RICO", "19 APRIL 1989"), pin("USS IOWA", True), pin("PUERTO RICO")],
      [{"fixed": [36, 78], "at": 0}, {"lon": BLAST[0], "lat": BLAST[1], "at": "@northeast"}, {"lon": PR[0], "lat": PR[1], "at": 0.3}],
      rings=[{"lon": BLAST[0], "lat": BLAST[1], "color": 0xD9572B, "radius": 30, "at": "@northeast"}], dashed=[{"pts": [PR, BLAST], "t0": 0.4, "dur": 1.2, "color": 0xCFE8F2, "dash": 12, "gap": 9, "width": 4}])),
  ("in a fleet exercise", F("nara_78300", 10.1, f"{ILL}{NAVY_F} · A 16-INCH TURRET FIRES (USS NEW JERSEY), 1953")),

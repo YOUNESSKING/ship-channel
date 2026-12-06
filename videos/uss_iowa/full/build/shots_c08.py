@@ -40,7 +40,7 @@ SHOTS = [
  ("By then, she had spent twice", L("iowa-bars", bg="bg.jpg", title="THE IOWA'S LIFE, TO 1999", kicker="GAO/NSIAD-99-62", items=[{"label": "AT SEA (IN COMMISSION)", "value": 18.9, "at": 0.1, "text": "18 YRS 11 MOS"},
      {"label": "IN RESERVE", "value": 36.75, "at": "@twice", "hero": True, "text": "36 YRS 9 MOS"}], assets={"bg.jpg": PH("nara_6420277")})),
  ("In 2012, tugs towed her", mapshot("california",
-     [{"t": 0, "lon": -122.9, "lat": 36.6, "alt": 900, "look": [-121.0, 35.6], "fov": 40}, {"t": 5.0, "lon": -120.2, "lat": 33.0, "alt": 760, "look": [-119.0, 34.6], "fov": 38}],
+     [{"t": 0, "lon": -120.6, "lat": 33.4, "alt": 1000, "look": [-120.4, 36.3], "fov": 40}, {"t": 5.0, "lon": -119.6, "lat": 32.8, "alt": 940, "look": [-119.7, 35.6], "fov": 40}],
      [banner("THE LAST TOW", "MAY-JUNE 2012"), pin("SAN PEDRO", True), pin("GOLDEN GATE")],
      [{"fixed": [36, 78], "at": 0}, {"lon": SANPEDRO[0], "lat": SANPEDRO[1], "at": "@Angeles"}, {"lon": GOLDEN[0], "lat": GOLDEN[1], "at": "@Golden"}], dashed=[{"pts": TOW12, "t0": 0.3, "dur": 3.0, "color": 0xD9572B, "dash": 14, "gap": 9, "width": 5}])),
  ("and south to Los Angeles", P(SEALBEACH, "THE FORMER USS IOWA OFF SEAL BEACH, CALIFORNIA, 1 JUN 2012 (U.S. NAVY)", "in", [0.45, 0.55], grade="none")),

@@ -29,119 +29,14 @@
    "id": "s02",
    "start": "t4.19",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "NORTHEAST OF PUERTO RICO<small>19 APRIL 1989</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>USS IOWA, ~260 NM NE OF PUERTO RICO",
-      "cls": ""
-     },
-     {
-      "text": "PUERTO RICO",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "puerto_rico",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -66.0,
-       "lat": 14.6,
-       "alt": 1100,
-       "look": [
-        -65.2,
-        19.2
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.5,
-       "lon": -65.0,
-       "lat": 16.4,
-       "alt": 850,
-       "look": [
-        -64.5,
-        19.9
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -62.84,
-       "lat": 21.54,
-       "at": "@northeast"
-      },
-      {
-       "lon": -66.45,
-       "lat": 18.22,
-       "at": 0.3
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         -66.45,
-         18.22
-        ],
-        [
-         -62.84,
-         21.54
-        ]
-       ],
-       "t0": 0.4,
-       "dur": 1.2,
-       "color": 13625586,
-       "dash": 12,
-       "gap": 9,
-       "width": 4
-      }
-     ],
-     "rings": [
-      {
-       "lon": -62.84,
-       "lat": 21.54,
-       "color": 14243627,
-       "radius": 30,
-       "at": "@northeast"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c03_s02.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s03",
@@ -549,99 +444,14 @@
    "id": "s33",
    "start": "t117.40",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "DOVER AIR FORCE BASE, DELAWARE<small>20 APRIL 1989</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>DOVER",
-      "cls": ""
-     },
-     {
-      "text": "NORFOLK",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "us_east_gulf",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -75.9,
-       "lat": 37.9,
-       "alt": 520,
-       "look": [
-        -75.5,
-        39.1
-       ],
-       "fov": 38
-      },
-      {
-       "t": 3.0,
-       "lon": -75.7,
-       "lat": 38.2,
-       "alt": 430,
-       "look": [
-        -75.47,
-        39.13
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -75.466,
-       "lat": 39.13,
-       "at": "@Dover"
-      },
-      {
-       "lon": -76.3,
-       "lat": 36.95,
-       "at": 0.3
-      }
-     ],
-     "rings": [
-      {
-       "lon": -75.466,
-       "lat": 39.13,
-       "color": 14243627,
-       "radius": 5,
-       "at": "@Dover"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c03_s33.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES"
   },
   {
    "id": "s34",
