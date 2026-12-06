@@ -17,7 +17,7 @@ for j in segs: used.setdefault(j["src"], []).append(j)
 
 C = ["# USS Iowa (BB-61): credits", "",
      "Every file on screen and every recording heard. Rights read per item (footage/FOOTAGE_LIST.md quotes each rights field).",
-     "Only public domain (US federal works: U.S. Navy, DoD/DIMOC, NARA, DVIDS, USACE, DOE), CC0 and CC BY. No NC/ND, no news footage.", "",
+     "Only public domain (US federal works: U.S. Navy, U.S. Army, DoD/DIMOC, NARA, DVIDS, GAO), CC0, CC BY and CC BY-SA (museum-ship photos from Wikimedia Commons; authors in footage/tools/cc_authors.json). No NC/ND, no news footage, no museum-produced video.", "",
      "## Film and video", "", "| file | title | source | rights | used at |", "|---|---|---|---|---|"]
 M = ["# USS Iowa (BB-61): film manifest", "", "Every film/video clip on screen: source window, burned-in label, what it shows, what it does NOT show.", "",
      "| at | segment | source | window (s) | label | shows | does NOT show |", "|---|---|---|---|---|---|---|"]
@@ -43,13 +43,14 @@ C += ["", "## Photographs used inside animations (dimmed backgrounds, evidence c
 for b, shots in sorted(AN.items()):
     m = BYFILE[b]; C.append(f"| {b} | {(m.get('title') or '')[:90]} | {m.get('url', '')} | {(m.get('rights') or '')[:140]} | {', '.join(sorted(set(shots)))} |")
 C += ["", "## Maps and drawings", "",
-      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (us_east_gulf, us_south, caribbean, hawaii, pacific_nw, se_asia).",
-      "- 2D world maps (Sea Orbit, 9/11, Panama): NASA Blue Marble (public domain, NASA GIBS).",
-      "- Line art of USS Enterprise (plan view, scale sheet, reactors, dismantling): original SCHEMATIC drawings for this video (`videos/uss_iowa/lemo/common/bb61.js`), labelled SCHEMATIC / ANIMATION; reactor positions approximate.",
+      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (california, puerto_rico, chesapeake, new_mexico).",
+      "- Line art of USS Iowa (side profile, 16-inch turret section, breech, drop rig, scale sheet): original SCHEMATIC drawings for this video (`videos/uss_iowa/lemo/common/bb61.js`), after published dimensions and the Navy's 1987 16-inch turret diagram (DTIC); labelled SCHEMATIC / ANIMATION; levels and positions approximate.",
+      "- Documents shown: GAO/NSIAD-91-4S (Sandia final report, 1991, US government work via DTIC), Senate Armed Services hearing record (1989-90), Navy 1987 turret paper (DTIC): public domain.",
+      "", "## Archive voice", "", "- President George H. W. Bush, memorial service, Naval Station Norfolk, 24 Apr 1989: 3 s of his own words (\"I promise you today, we will find out why\") from White House Television cassette MT290A, NARA 636171244 (Unrestricted, public domain).",
       "", "## Music", "", "- Chris Zabriskie, *Music from Neptune Flux* (tracks 01, 02, 03), CC BY 4.0, https://chriszabriskie.com/ — credit in the description: \"Music: Chris Zabriskie, Neptune Flux, CC BY 4.0\".",
       "", "## Sound effects", "",
       "- Epidemic Sound (owner's subscription licence): files `assets/sfx/epidemic/*` (IDs in `assets/sfx/EPIDEMIC_SFX.md`).",
-      "- Openverse / Freesound (CC0 / CC BY), see `assets/sfx/OPENVERSE_SFX.md`. CC BY credits for the description: shutter.wav (InspectorJ, CC BY 4.0), grinder.wav (brunoboselli, CC BY 4.0)."]
+      "- Openverse / Freesound (CC0 / CC BY), see `assets/sfx/OPENVERSE_SFX.md`. CC BY credits for the description: shutter.wav (InspectorJ, CC BY 4.0)."]
 sp = os.path.join(HERE, "sfx_placed.json")
 if os.path.exists(sp):
     from collections import Counter
