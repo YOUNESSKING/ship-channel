@@ -2,13 +2,13 @@
  "chapter": "c06",
  "cues": [
   {
-   "shot": "s03",
+   "shot": "s02",
    "at": 0.25,
    "role": "whoosh",
    "note": "map: New Mexico"
   },
   {
-   "shot": "s09",
+   "shot": "s08",
    "at": 1.163,
    "role": "tick",
    "note": "pen: wooden pellets",
@@ -23,7 +23,7 @@
    "pan": 0.0
   },
   {
-   "shot": "s18",
+   "shot": "s17",
    "at": 2.147,
    "role": "impact",
    "note": "drop: thud",
@@ -31,14 +31,14 @@
    "lowpass": 300
   },
   {
-   "shot": "s21",
+   "shot": "s20",
    "at": 4.82,
    "role": "explosion",
    "note": "drop 18: the bags ignite (test rig)",
    "file": "charges_c__f6f10ea4.wav"
   },
   {
-   "shot": "s24",
+   "shot": "s23",
    "at": 0.902,
    "role": "hit",
    "note": "STOPPED stamp",

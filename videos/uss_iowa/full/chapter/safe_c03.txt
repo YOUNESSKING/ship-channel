@@ -2,5 +2,4 @@ safe_area.js adjusted:
   size 25->25.4: NAVY INVESTIGATION, 1989
   size 25->25.4: NAVY INVESTIGATION, 1989
   size 25->25.4: GAO/NSIAD-91–4, 1991
-  fit x0.79: GUNPOWDER EXPERIMENTATION”
 PASS: no text breaks the size / safe-area / font rules (74.8 s checked every 0.5 s)
