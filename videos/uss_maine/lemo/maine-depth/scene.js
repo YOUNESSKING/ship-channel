@@ -7,7 +7,7 @@ const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 5, max: 4000, sink_at: 0.4, sink_dur: 3, to: 3770, unit2: '≈1,150 M', marks: [], big: '', big_at: 99, title: '', kicker: 'ANIMATION · SCHEMATIC · DEPTHS APPROXIMATE' });
 window.DUR = P.dur; const th = theme('line');
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
-const SURF = 250, FLOOR = 940, AX = 760, yOf = (ft) => SURF + (FLOOR - SURF) * ft / P.max; let TX = [];
+const SURF = 250, FLOOR0 = 940, AX = 760, yOf = (ft) => SURF + (FLOOR0 - SURF) * ft / P.max, FLOOR = yOf(P.floor ?? P.max); let TX = [];
 window.render = (t) => {
   TX = []; sheet(g, th);
   const gr = g.createLinearGradient(0, SURF, 0, FLOOR); gr.addColorStop(0, 'rgba(18,48,74,0.9)'); gr.addColorStop(1, 'rgba(5,13,24,0.95)'); g.fillStyle = gr; g.fillRect(0, SURF, W, FLOOR - SURF);

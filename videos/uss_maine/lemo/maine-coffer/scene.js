@@ -19,11 +19,12 @@ function wreckPlan(cx, cy, s, a = 1) {   // hull outline seen from above (324 x 
 window.render = (t) => {
   TX = []; sheet(g, th);
   if (P.mode === 'plan') {
-    const cx = 980, cy = 590, s = 3.0, rx = 230 * s, ry = 70 * s, R = 25 * s * 0.55;
+    const cx = 960, cy = 600, s = 3.0, rx = 222 * s, ry = 96 * s, R = 25 * s;
     // harbour water
     g.fillStyle = 'rgba(18,48,74,0.10)'; g.fillRect(0, 230, W, H - 230);
     wreckPlan(cx, cy, s);
-    for (let i = 0; i < P.n; i++) { const a = i / P.n * Math.PI * 2, x = cx + Math.cos(a) * rx * 0.5 * 1.18, y = cy + Math.sin(a) * ry * 1.1;
+    const ring = []; let per = 0, prev = [cx + rx, cy]; for (let q = 1; q <= 720; q++) { const a = q / 720 * Math.PI * 2, p2 = [cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]; per += Math.hypot(p2[0] - prev[0], p2[1] - prev[1]); ring.push([per, p2]); prev = p2; }
+    for (let i = 0; i < P.n; i++) { const want = per * i / P.n, hit = ring.find((r) => r[0] >= want) || ring[0], x = i ? hit[1][0] : cx + rx, y = i ? hit[1][1] : cy;
       const ti = P.drive_at + P.drive_dur * i / P.n, k = eo(seg(t, ti, ti + 0.25)); if (k <= 0) continue;
       g.save(); g.globalAlpha = k; g.beginPath(); g.arc(x, y, R * (0.6 + 0.4 * k), 0, 7); g.fillStyle = 'rgba(11,26,44,0.18)'; g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); g.restore(); }
     const kk = Math.min(P.n, Math.max(0, Math.floor((t - P.drive_at) / P.drive_dur * P.n) + 1));
