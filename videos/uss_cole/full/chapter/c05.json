@@ -1,0 +1,651 @@
+{
+ "key": "c05",
+ "title": "USS Cole · Who Did This",
+ "words": "../build/words.json",
+ "audio_offset": 353.177,
+ "clips_dir": "../segments",
+ "duration": 112.16,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t4.74",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s02.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHO DID THIS?",
+      "at": "@who",
+      "size": 100
+     },
+     {
+      "text": "HOW WAS IT ALLOWED?",
+      "at": "@how",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t8.74",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t11.19",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t16.03",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t20.14",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t25.34",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t30.88",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t33.46",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t37.47",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s10.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NO ONE PUNISHED",
+      "at": "@punished",
+      "size": 110
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t39.13",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t44.07",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SHIPS IN TRANSIT<small>THE COMMISSION'S CONCERN</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "RED SEA",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ADEN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 41.5,
+       "lat": 11.2,
+       "alt": 1500,
+       "look": [
+        44,
+        13.6
+       ],
+       "fov": 42
+      },
+      {
+       "t": 4.0,
+       "lon": 42.2,
+       "lat": 11.4,
+       "alt": 1300,
+       "look": [
+        44.6,
+        13.4
+       ],
+       "fov": 42
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 41.6,
+       "lat": 15.5,
+       "at": 0.3
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": 0.6
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         41.2,
+         16.5
+        ],
+        [
+         43.2,
+         12.7
+        ],
+        [
+         44.98,
+         12.79
+        ],
+        [
+         48,
+         12.5
+        ],
+        [
+         50.5,
+         12.2
+        ]
+       ],
+       "color": 14243627,
+       "at": 0.2,
+       "dur": 2.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t48.63",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t51.18",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s14.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NO INDIVIDUAL BLAME",
+      "at": "@blame",
+      "size": 100
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "ITS ORDERS FROM THE DEFENSE SECRETARY"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t55.88",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t58.64",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t62.56",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t66.68",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t69.71",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t73.89",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THEY WAITED",
+      "at": "@waited",
+      "size": 90
+     },
+     {
+      "text": "FOR THE NEXT SHIP",
+      "at": "@next",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t77.90",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s21.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NOBODY IN AMERICA KNEW",
+      "at": "@Nobody",
+      "size": 90
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t82.79",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t86.61",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t89.07",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t92.50",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t97.80",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t100.17",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s27.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NEITHER FACED",
+      "at": "@Neither",
+      "size": 96
+     },
+     {
+      "text": "A U.S. JURY",
+      "at": "@jury",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s28",
+   "start": "t103.03",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t105.17",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MARIB, YEMEN<small>1 JAN 2019 · U.S. STRIKE (CENTCOM)</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>JAMAL AL-BADAWI KILLED",
+      "cls": ""
+     },
+     {
+      "text": "ADEN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 44.4,
+       "lat": 12.6,
+       "alt": 950,
+       "look": [
+        45.3,
+        15.4
+       ],
+       "fov": 40
+      },
+      {
+       "t": 6.0,
+       "lon": 44.8,
+       "lat": 13.4,
+       "alt": 700,
+       "look": [
+        45.32,
+        15.45
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 45.32,
+       "lat": 15.46,
+       "at": "@killed"
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": 45.32,
+       "lat": 15.46,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@killed"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s30",
+   "start": "t109.67",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s30.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ONE NAME",
+      "at": "@name",
+      "size": 120
+     }
+    ],
+    "dim": 0.55
+   }
+  }
+ ]
+}

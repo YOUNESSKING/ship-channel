@@ -1,0 +1,348 @@
+{
+ "key": "c03",
+ "title": "USS Cole · Ninety-Six Hours",
+ "words": "../build/words.json",
+ "audio_offset": 194.756,
+ "clips_dir": "../segments",
+ "duration": 69.685,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t4.54",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t6.25",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t11.66",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.36",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t18.92",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ADEN, OCTOBER 2000<small>NO NAVY SHIPYARD OR DRY DOCK NEARBY</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS COLE",
+      "cls": ""
+     },
+     {
+      "text": "YEMEN",
+      "cls": "place"
+     },
+     {
+      "text": "GULF OF ADEN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 45.0,
+       "lat": 10.6,
+       "alt": 1500,
+       "look": [
+        45.5,
+        13.5
+       ],
+       "fov": 42
+      },
+      {
+       "t": 4.5,
+       "lon": 45.0,
+       "lat": 10.9,
+       "alt": 1300,
+       "look": [
+        45.3,
+        13.2
+       ],
+       "fov": 42
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": 0.3
+      },
+      {
+       "lon": 45.6,
+       "lat": 15.2,
+       "at": 0.6
+      },
+      {
+       "lon": 47.5,
+       "lat": 12.3,
+       "at": 0.8
+      }
+     ],
+     "rings": [
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "color": 14243627,
+       "radius": 8,
+       "at": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t23.62",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t25.47",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t29.71",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t33.34",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t36.56",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t39.73",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s12.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THE FIGHT TO KEEP HER AFLOAT",
+    "number": "96+",
+    "number_at": "@ninety",
+    "unit": "HOURS"
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t42.75",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s13.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WAS ANOTHER BOAT",
+      "at": "@another",
+      "size": 90
+     },
+     {
+      "text": "COMING?",
+      "at": "@coming",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t47.36",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t51.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t56.65",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t59.83",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t64.79",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

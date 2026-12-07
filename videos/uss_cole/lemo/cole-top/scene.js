@@ -1,7 +1,7 @@
 // ANIMATION · SCHEMATIC (paper chart look): USS Cole seen from above at her mooring, bow to the right, port side up. Dolphins and
 // lines draw on; a small boat runs in along a dashed track to her port side; a red ring marks the blast point; labels on their words.
 // Params: dur, theme ('paper'|'line'), title, kicker, moor_at, boat {from:[x,y], at, dur, text}, blast {at, text}, labels [{text, x, y, at, red}],
-// clock {text, at}, tugs [{at}] (two harbour tugs pull her off), zoom, zoom_at
+// clock {text, at}, boat.stop (0..1: the boat stops short, e.g. founders), tugs [{at}] (two harbour tugs pull her off), zoom, zoom_at
 import { C, params, theme, sheet, T, seg, eo, eio, lerp } from './acr1.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 5, theme: 'paper', title: 'ADEN HARBOUR, 12 OCT 2000', kicker: 'ANIMATION · SCHEMATIC · NOT TO SCALE', moor_at: 0.2, boat: null, blast: null, labels: [], clock: null, zoom: 1, zoom_at: 0 });
@@ -26,7 +26,7 @@ window.render = (t) => {
   if (km > 0) { g.save(); g.globalAlpha = km; g.strokeStyle = th.line; g.lineWidth = 3; for (const x of [-70, 575]) { const [cx, cy] = P_(x, -60); g.strokeRect(cx - 22, cy - 22, 44, 44); }
     g.lineWidth = 1.6; for (const [a, b] of [[[-70, -60], [10, -22]], [[-70, -60], [60, -30]], [[575, -60], [480, -15]], [[575, -60], [420, -26]]]) { g.beginPath(); g.moveTo(...P_(...a)); g.lineTo(...P_(...b)); g.stroke(); }
     g.restore(); }
-  if (P.boat) { const b = P.boat, k = eio(seg(t, b.at, b.at + (b.dur || 2.5))); if (k > 0) { const [sx, sy] = P_(...(b.from || [430, 150])), [ex, ey] = P_(286, 38); const x = lerp(sx, ex, k), y = lerp(sy, ey, k);
+  if (P.boat) { const b = P.boat, k = eio(seg(t, b.at, b.at + (b.dur || 2.5))) * (b.stop || 1); if (k > 0) { const [sx, sy] = P_(...(b.from || [430, 150])), [ex, ey] = P_(286, 38); const x = lerp(sx, ex, k), y = lerp(sy, ey, k);
       g.save(); g.strokeStyle = C.red; g.lineWidth = 3; g.setLineDash([12, 10]); g.beginPath(); g.moveTo(sx, sy); g.lineTo(x, y); g.stroke(); g.setLineDash([]);
       const a = Math.atan2(ey - sy, ex - sx); g.translate(x, y); g.rotate(a); g.fillStyle = C.red; g.beginPath(); g.moveTo(18, 0); g.lineTo(-12, -8); g.lineTo(-16, 0); g.lineTo(-12, 8); g.closePath(); g.fill(); g.restore();
       if (b.text) { g.globalAlpha = eo(seg(t, b.at, b.at + 0.4)); T(g, b.text, sx + 20, sy - 30, '700 38px IB', C.red, 'left', TX); if (b.sub) T(g, b.sub, sx + 20, sy + 8, '500 28px JM', th.sub, 'left', TX); g.globalAlpha = 1; } } }

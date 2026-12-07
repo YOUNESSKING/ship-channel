@@ -1,0 +1,1556 @@
+[
+ {
+  "file": "l_c01_s04.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": 0.05,
+    "dur": 2.2,
+    "text": "A SMALL BOAT",
+    "sub": "TWO MEN ABOARD"
+   },
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 2.75
+  }
+ },
+ {
+  "file": "l_c01_s05.mp4",
+  "scene": "cole-plan",
+  "p": {
+   "draw": 0.9,
+   "hole": {
+    "at": 2.8,
+    "dur": 0.6,
+    "text": "PORT SIDE",
+    "sub": "AT THE WATERLINE, AMIDSHIPS"
+   },
+   "title": "USS COLE (DDG-67)",
+   "kicker": "ANIMATION · SCHEMATIC · ARLEIGH BURKE CLASS",
+   "dur": 5.36
+  }
+ },
+ {
+  "file": "l_c01_s06.mp4",
+  "scene": "cole-count",
+  "p": {
+   "n": 17,
+   "at": 0.05,
+   "rate": 12,
+   "big": "17",
+   "big_at": 1.56,
+   "sub": "SAILORS KILLED · 12 OCT 2000",
+   "kicker": "ANIMATION · ONE MARK PER SAILOR · U.S. NAVY",
+   "dur": 2.61
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Cole_Memorial_at_Naval_Station_Norfolk_DVIDS.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s14.mp4",
+  "scene": "cole-tele",
+  "p": {
+   "y0": 2000,
+   "y1": 2028,
+   "items": [
+    {
+     "year": 2002,
+     "label": "CAPTURED",
+     "at": 0.1
+    },
+    {
+     "year": 2026,
+     "label": "NO VERDICT",
+     "at": 3.92,
+     "red": true
+    }
+   ],
+   "span": {
+    "from": 2002,
+    "to": 2026,
+    "at": 0.64,
+    "text": "24 YEARS"
+   },
+   "title": "IN AMERICAN HANDS",
+   "ph": "",
+   "dur": 5.43
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s19.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE ANSWER RUNS THROUGH ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "ADEN, 2000",
+     "at": -1,
+     "kind": "number",
+     "lines": [
+      "A REFUELLING",
+      "STOP"
+     ]
+    },
+    {
+     "tag": "CIA, 2002-06",
+     "at": 0.58,
+     "kind": "number",
+     "lines": [
+      "A SECRET",
+      "PRISON"
+     ]
+    },
+    {
+     "tag": "GUANTÁNAMO, 2008-26",
+     "at": 1.66,
+     "kind": "number",
+     "lines": [
+      "A COURT THAT",
+      "KEPT STARTING OVER"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.37
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s03.mp4",
+  "scene": "cole-route",
+  "p": {
+   "route": [
+    [
+     -76.3,
+     36.9
+    ],
+    [
+     -60,
+     37
+    ],
+    [
+     -30,
+     37
+    ],
+    [
+     -6,
+     35.9
+    ],
+    [
+     5,
+     37.5
+    ],
+    [
+     15,
+     35
+    ],
+    [
+     28,
+     33
+    ],
+    [
+     32.3,
+     31.3
+    ],
+    [
+     32.55,
+     29.9
+    ],
+    [
+     34.5,
+     27
+    ],
+    [
+     38,
+     21.5
+    ],
+    [
+     41.5,
+     15.5
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     44.98,
+     12.79
+    ]
+   ],
+   "draw": [
+    0.1,
+    3.4
+   ],
+   "view0": {
+    "lon": -15,
+    "lat": 28,
+    "ppd": 13
+   },
+   "title": "NORFOLK TO THE MIDDLE EAST, 2000",
+   "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
+   "pins": [
+    {
+     "lon": -76.3,
+     "lat": 36.9,
+     "text": "NORFOLK",
+     "at": 0.1
+    },
+    {
+     "lon": 15,
+     "lat": 38,
+     "text": "MEDITERRANEAN",
+     "at": 1.82,
+     "dy": -40
+    },
+    {
+     "lon": 50,
+     "lat": 26,
+     "text": "MIDDLE EAST",
+     "at": 3.0,
+     "dx": -30,
+     "red": true
+    }
+   ],
+   "dur": 4.24
+  }
+ },
+ {
+  "file": "l_c02_s04.mp4",
+  "scene": "cole-plan",
+  "p": {
+   "draw": 1.4,
+   "scale": {
+    "at": 2.58,
+    "text": "ABOUT 500 FEET (505 FT)"
+   },
+   "title": "USS COLE (DDG-67)",
+   "kicker": "SCHEMATIC · ARLEIGH BURKE-CLASS DESTROYER · PORT SIDE",
+   "dur": 4.65
+  }
+ },
+ {
+  "file": "l_c02_s08.mp4",
+  "scene": "cole-route",
+  "p": {
+   "route": [
+    [
+     32.3,
+     31.3
+    ],
+    [
+     32.55,
+     29.9
+    ],
+    [
+     34.5,
+     27
+    ],
+    [
+     38,
+     21.5
+    ],
+    [
+     41.5,
+     15.5
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     44.98,
+     12.79
+    ],
+    [
+     45.5,
+     12.2
+    ],
+    [
+     52,
+     14
+    ],
+    [
+     56.5,
+     24
+    ],
+    [
+     52,
+     26.5
+    ]
+   ],
+   "draw": [
+    0.1,
+    4.0
+   ],
+   "view0": {
+    "lon": 42,
+    "lat": 22,
+    "ppd": 34
+   },
+   "title": "THROUGH SUEZ, TOWARD THE GULF",
+   "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
+   "pins": [
+    {
+     "lon": 32.55,
+     "lat": 29.95,
+     "text": "SUEZ CANAL",
+     "at": 1.44,
+     "align": "right"
+    },
+    {
+     "lon": 38.5,
+     "lat": 19.5,
+     "text": "RED SEA",
+     "at": 2.82,
+     "align": "right"
+    },
+    {
+     "lon": 51,
+     "lat": 27,
+     "text": "PERSIAN GULF",
+     "at": 4.16,
+     "red": true
+    }
+   ],
+   "dur": 5.51
+  }
+ },
+ {
+  "file": "l_c02_s12.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THAT MORNING ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "NAVY INVESTIGATION / CRS",
+     "at": 1.56,
+     "kind": "number",
+     "lines": [
+      "THREAT CONDITION",
+      "BRAVO"
+     ],
+     "small": "A RAISED STATE OF ALERT"
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.97
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6610460.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s15.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": 9,
+   "labels": [
+    {
+     "text": "NOT A PIER",
+     "x": 960,
+     "y": 900,
+     "at": 0.1,
+     "red": true
+    }
+   ],
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 2.35
+  }
+ },
+ {
+  "file": "l_c02_s16.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": 0.1,
+   "labels": [
+    {
+     "text": "REFUELLING DOLPHIN",
+     "sub": "A PLATFORM OUT IN THE HARBOUR",
+     "x": 420,
+     "y": 860,
+     "at": 1.6
+    }
+   ],
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 4.54
+  }
+ },
+ {
+  "file": "l_c02_s17.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "clock": {
+    "text": "9:30",
+    "sub": "MOORED",
+    "at": 0.1
+   },
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 2.69
+  }
+ },
+ {
+  "file": "l_c02_s18.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "clock": {
+    "text": "10:30",
+    "sub": "FUEL FLOWING",
+    "at": 0.1
+   },
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 3.18
+  }
+ },
+ {
+  "file": "l_c02_s19.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE FIRST ACCOUNT ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "U.S. NAVY, OCT 2000",
+     "at": 0.46,
+     "kind": "number",
+     "lines": [
+      "HIDDEN AMONG",
+      "THE MOORING BOATS"
+     ]
+    }
+   ],
+   "verdict": "WITHDRAWN",
+   "verdict_at": 4.903,
+   "dur": 6.02
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s20.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "clock": {
+    "text": "≈2 HOURS",
+    "sub": "TIED UP BEFORE THE ATTACK",
+    "at": 0.1
+   },
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 3.26
+  }
+ },
+ {
+  "file": "l_c02_s21.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": 1.44,
+    "dur": 2.6,
+    "text": "A SMALL BOAT",
+    "sub": "PORT SIDE, AMIDSHIPS"
+   },
+   "clock": {
+    "text": "11:18",
+    "at": 0.24,
+    "red": true
+   },
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 5.39
+  }
+ },
+ {
+  "file": "l_c02_s22.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": -3,
+    "dur": 0.1
+   },
+   "labels": [
+    {
+     "text": "TWO MEN",
+     "x": 1050,
+     "y": 360,
+     "at": 0.1,
+     "red": true
+    }
+   ],
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 1.87
+  }
+ },
+ {
+  "file": "l_c02_s23.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE 9/11 COMMISSION REPORT ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "9/11 COMMISSION REPORT, 2004, CH. 6",
+     "at": 3.28,
+     "kind": "number",
+     "lines": [
+      "THEY MADE",
+      "FRIENDLY GESTURES",
+      "TO THE CREW"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.6
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_001.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s24.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": -3,
+    "dur": 0.1
+   },
+   "blast": {
+    "at": 0.8,
+    "text": "11:18 AM"
+   },
+   "title": "ADEN HARBOUR, 12 OCT 2000",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 2.64
+  }
+ },
+ {
+  "file": "l_c02_s25.mp4",
+  "scene": "cole-plan",
+  "p": {
+   "draw": 0.01,
+   "hole": {
+    "at": 0.2,
+    "dur": 0.5,
+    "text": "NEAR THE WATERLINE",
+    "sub": "AMIDSHIPS, PORT SIDE"
+   },
+   "title": "USS COLE · THE BLAST",
+   "kicker": "ANIMATION · SCHEMATIC · POSITION APPROXIMATE",
+   "dur": 4.32
+  }
+ },
+ {
+  "file": "l_c02_s27.mp4",
+  "scene": "cole-cut",
+  "p": {
+   "zoom_at": -2,
+   "hole": {
+    "at": -1,
+    "dur": 0.1,
+    "text": "40 × 60 FT · NAVAL HISTORY AND HERITAGE COMMAND"
+   },
+   "title": "THE HOLE, BY THE NAVY'S HISTORIANS",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 4.16
+  }
+ },
+ {
+  "file": "l_c02_s29.mp4",
+  "scene": "cole-cut",
+  "p": {
+   "zoom_at": -2,
+   "hole": {
+    "at": -1,
+    "dur": 0.1
+   },
+   "flood": [
+    {
+     "id": "mer1",
+     "at": 0.1,
+     "dur": 2.2
+    },
+    {
+     "id": "amr2",
+     "at": 0.4,
+     "dur": 2.2
+    }
+   ],
+   "labels": [
+    {
+     "id": "mer1",
+     "at": 0.6,
+     "text": "WATER POURS IN"
+    }
+   ],
+   "title": "BEHIND THE HOLE",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 3.65
+  }
+ },
+ {
+  "file": "l_c03_s02.mp4",
+  "scene": "cole-cut",
+  "p": {
+   "flood": [
+    {
+     "id": "mer1",
+     "at": -1,
+     "dur": 0.1,
+     "to": 0.6
+    },
+    {
+     "id": "amr2",
+     "at": 0,
+     "dur": 1.2,
+     "to": 0.8
+    },
+    {
+     "id": "mer2",
+     "at": 0.3,
+     "dur": 1.2,
+     "to": 0.3
+    }
+   ],
+   "title": "FLOODING",
+   "zoom_at": -2,
+   "hole": {
+    "at": -1,
+    "dur": 0.1
+   },
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 2.06
+  }
+ },
+ {
+  "file": "l_c03_s03.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE PENTAGON'S REVIEW ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "COLE COMMISSION CO-CHAIRS, 2 NOV 2000",
+     "at": 4.14,
+     "kind": "number",
+     "lines": [
+      "SHE HAD BEEN",
+      "IN DANGER",
+      "OF SINKING"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.76
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Crouch_and_Gehman.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s05.mp4",
+  "scene": "cole-cut",
+  "p": {
+   "lit": [
+    {
+     "id": "mer1",
+     "at": 0.2,
+     "v": 0.5
+    },
+    {
+     "id": "amr2",
+     "at": 0.2,
+     "v": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "id": "mer1",
+     "at": 0.3,
+     "text": "FUEL AND WIRING",
+     "red": true
+    }
+   ],
+   "title": "THE KIND OF DAMAGE THAT STARTS FIRES",
+   "zoom_at": -2,
+   "hole": {
+    "at": -1,
+    "dur": 0.1
+   },
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 3.91
+  }
+ },
+ {
+  "file": "l_c03_s14.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE NAVY'S HISTORIANS ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "DIRECTOR, NAVAL HISTORY AND HERITAGE COMMAND",
+     "at": 1.12,
+     "kind": "number",
+     "lines": [
+      "IN HIS VIEW"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s15.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE NAVY'S HISTORIANS ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "NHHC DIRECTOR S. J. COX, H-GRAM 055",
+     "at": 1.94,
+     "kind": "quote",
+     "lines": [
+      "“would have sunk any",
+      "other warship of that",
+      "size in any other navy”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 6.0
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s04.mp4",
+  "scene": "cole-route",
+  "p": {
+   "route": [
+    [
+     44.98,
+     12.79
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     -76.3,
+     36.9
+    ]
+   ],
+   "draw": [
+    9,
+    1
+   ],
+   "view0": {
+    "lon": -15,
+    "lat": 22,
+    "ppd": 12
+   },
+   "title": "ACROSS AN OCEAN?",
+   "kicker": "ANIMATION · MAP: NATURAL EARTH",
+   "pins": [
+    {
+     "lon": 44.98,
+     "lat": 12.79,
+     "text": "ADEN",
+     "at": 0.1,
+     "red": true
+    },
+    {
+     "lon": -76.3,
+     "lat": 36.9,
+     "text": "HOME",
+     "at": 0.4
+    }
+   ],
+   "dur": 3.68
+  }
+ },
+ {
+  "file": "l_c04_s08.mp4",
+  "scene": "cole-lift",
+  "p": {
+   "sink": [
+    0.1,
+    3.2
+   ],
+   "float": [
+    99,
+    1
+   ],
+   "rise": [
+    99,
+    1
+   ],
+   "labels": [
+    {
+     "text": "TANKS FLOODED: THE DECK SINKS",
+     "x": 150,
+     "y": 930,
+     "at": 0.64
+    }
+   ],
+   "title": "HOW YOU CARRY A DESTROYER",
+   "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE",
+   "dur": 4.76
+  }
+ },
+ {
+  "file": "l_c04_s09.mp4",
+  "scene": "cole-lift",
+  "p": {
+   "sink": [
+    -5,
+    0.1
+   ],
+   "float": [
+    0.0,
+    2.6
+   ],
+   "rise": [
+    99,
+    1
+   ],
+   "labels": [
+    {
+     "text": "COLE PULLED IN OVER THE DECK",
+     "x": 150,
+     "y": 930,
+     "at": 0.2
+    }
+   ],
+   "title": "HOW YOU CARRY A DESTROYER",
+   "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE",
+   "dur": 3.13
+  }
+ },
+ {
+  "file": "l_c04_s10.mp4",
+  "scene": "cole-lift",
+  "p": {
+   "sink": [
+    -9,
+    0.1
+   ],
+   "float": [
+    -7,
+    0.1
+   ],
+   "rise": [
+    0.2,
+    2.6
+   ],
+   "labels": [
+    {
+     "text": "TANKS PUMPED DRY: SHE RISES",
+     "x": 150,
+     "y": 930,
+     "at": 0.3
+    }
+   ],
+   "title": "HOW YOU CARRY A DESTROYER",
+   "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE",
+   "dur": 3.45
+  }
+ },
+ {
+  "file": "l_c04_s15.mp4",
+  "scene": "cole-route",
+  "p": {
+   "route": [
+    [
+     44.98,
+     12.79
+    ],
+    [
+     50.5,
+     11.6
+    ],
+    [
+     51.5,
+     5
+    ],
+    [
+     44,
+     -6
+    ],
+    [
+     41.5,
+     -15
+    ],
+    [
+     36.5,
+     -26
+    ],
+    [
+     31,
+     -32
+    ],
+    [
+     20,
+     -36.2
+    ],
+    [
+     12,
+     -30
+    ],
+    [
+     0,
+     -15
+    ],
+    [
+     -20,
+     0
+    ],
+    [
+     -45,
+     10
+    ],
+    [
+     -60,
+     14.5
+    ],
+    [
+     -75,
+     15.5
+    ],
+    [
+     -85,
+     20.5
+    ],
+    [
+     -86.5,
+     25
+    ],
+    [
+     -88.56,
+     30.35
+    ]
+   ],
+   "draw": [
+    0.1,
+    4.2
+   ],
+   "view0": {
+    "lon": -18,
+    "lat": -2,
+    "ppd": 11
+   },
+   "title": "THE LONG WAY HOME",
+   "kicker": "ANIMATION · ROUTE AS REPORTED, NOV 2000 · MAP: NATURAL EARTH",
+   "pins": [
+    {
+     "lon": 44.98,
+     "lat": 12.79,
+     "text": "ADEN",
+     "at": 0.1,
+     "red": true
+    },
+    {
+     "lon": 19,
+     "lat": -35,
+     "text": "CAPE OF GOOD HOPE",
+     "at": 1.9,
+     "dy": 40
+    },
+    {
+     "lon": 32.5,
+     "lat": 30,
+     "text": "SUEZ: AVOIDED",
+     "at": 3.9,
+     "align": "right"
+    }
+   ],
+   "dur": 5.26
+  }
+ },
+ {
+  "file": "l_c04_s20.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE REPAIR ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "U.S. NAVY",
+     "at": 0.38,
+     "kind": "number",
+     "lines": [
+      "14 MONTHS"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 2.07
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001224_N_3580W_540.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s21.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE REPAIR ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "U.S. NAVY",
+     "at": -1,
+     "kind": "number",
+     "lines": [
+      "14 MONTHS"
+     ]
+    },
+    {
+     "tag": "NEW STEEL",
+     "at": 1.14,
+     "kind": "number",
+     "lines": [
+      "550+ TONS"
+     ]
+    },
+    {
+     "tag": "COST",
+     "at": 3.58,
+     "kind": "number",
+     "lines": [
+      "≈ $250 MILLION"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.86
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_010914_N_0000X_002_USS_Cole_Refloat.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s03.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "REQUIRED IN PORT",
+     "kind": "number",
+     "lines": [
+      "62 SECURITY",
+      "MEASURES"
+     ],
+     "at": 0.2
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head_red": "",
+   "dur": 2.8
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s04.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "REQUIRED IN PORT",
+     "kind": "number",
+     "lines": [
+      "62 SECURITY",
+      "MEASURES"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "NAVY INVESTIGATING OFFICER",
+     "kind": "number",
+     "lines": [
+      "ABOUT HALF:",
+      "NOT IN PLACE"
+     ],
+     "at": 2.56
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head_red": "",
+   "dur": 5.19
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s05.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "REQUIRED IN PORT",
+     "kind": "number",
+     "lines": [
+      "62 SECURITY",
+      "MEASURES"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "NAVY INVESTIGATING OFFICER",
+     "kind": "number",
+     "lines": [
+      "ABOUT HALF:",
+      "NOT IN PLACE"
+     ],
+     "at": -1
+    }
+   ],
+   "verdict": "NOT IN PLACE",
+   "verdict_at": 2.98,
+   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head_red": "",
+   "dur": 4.46
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s06.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "REQUIRED IN PORT",
+     "kind": "number",
+     "lines": [
+      "62 SECURITY",
+      "MEASURES"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "NAVY INVESTIGATING OFFICER",
+     "kind": "number",
+     "lines": [
+      "ABOUT HALF:",
+      "NOT IN PLACE"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "ADMIRALS WHO REVIEWED IT",
+     "kind": "number",
+     "lines": [
+      "CAPTAIN ACTED",
+      "REASONABLY"
+     ],
+     "at": 4.26
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head_red": "",
+   "dur": 5.55
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s07.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "NAVY INVESTIGATING OFFICER",
+     "kind": "number",
+     "lines": [
+      "ABOUT HALF:",
+      "NOT IN PLACE"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "ADMIRALS WHO REVIEWED IT",
+     "kind": "number",
+     "lines": [
+      "CAPTAIN ACTED",
+      "REASONABLY"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "ADMIRALS WHO REVIEWED IT",
+     "kind": "number",
+     "lines": [
+      "FULL SECURITY WOULD",
+      "NOT HAVE STOPPED IT"
+     ],
+     "at": 4.3
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head_red": "",
+   "dur": 5.89
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s09.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE NAVY'S TOP ADMIRAL ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "ADM. VERN CLARK, CHIEF OF NAVAL OPERATIONS, JAN 2001",
+     "at": 0.3,
+     "kind": "quote",
+     "lines": [
+      "“the system – all of us –",
+      "did not equip this",
+      "Skipper for success”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.36
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s13.mp4",
+  "scene": "cole-count",
+  "p": {
+   "n": 53,
+   "at": 0.05,
+   "rate": 30,
+   "big": "53",
+   "big_at": 0.44,
+   "sub": "RECOMMENDATIONS · USS COLE COMMISSION, 9 JAN 2001",
+   "kicker": "ANIMATION · ONE MARK PER RECOMMENDATION",
+   "dur": 2.9
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Crouch_and_Gehman.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s16.mp4",
+  "scene": "cole-tele",
+  "p": {
+   "y0": 1999.6,
+   "y1": 2001.2,
+   "items": [
+    {
+     "year": 2000.0,
+     "text": "JAN 2000",
+     "label": "THE SULLIVANS: FAILED",
+     "at": 2.24,
+     "red": true
+    },
+    {
+     "year": 2000.78,
+     "text": "OCT 2000",
+     "label": "COLE",
+     "at": 0.2
+    }
+   ],
+   "span": null,
+   "title": "TWO ATTEMPTS, ONE HARBOUR",
+   "ph": "",
+   "dur": 4.27
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s17.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": 0.3,
+    "dur": 3.0,
+    "stop": 0.55,
+    "text": "THE SAME PLAN",
+    "sub": "9/11 COMMISSION REPORT"
+   },
+   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
+   "dur": 4.47
+  }
+ },
+ {
+  "file": "l_c05_s18.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": -6,
+    "dur": 0.1,
+    "stop": 0.55
+   },
+   "labels": [
+    {
+     "text": "USS THE SULLIVANS (DDG-68)",
+     "sub": "THE SAME CLASS AS THE COLE",
+     "x": 960,
+     "y": 900,
+     "at": 0.1
+    }
+   ],
+   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
+   "dur": 3.39
+  }
+ },
+ {
+  "file": "l_c05_s19.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": -6,
+    "dur": 0.1,
+    "stop": 0.55
+   },
+   "labels": [
+    {
+     "text": "OVERLOADED: IT FOUNDERED",
+     "x": 1250,
+     "y": 260,
+     "at": 1.1,
+     "red": true
+    }
+   ],
+   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
+   "dur": 4.52
+  }
+ },
+ {
+  "file": "l_c05_s22.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "WHO WAS BEHIND IT ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "9/11 COMMISSION REPORT, 2004",
+     "at": 2.48,
+     "kind": "quote",
+     "lines": [
+      "“a full-fledged",
+      "al Qaeda operation”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.17
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6612074.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s23.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "WHO WAS BEHIND IT ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "9/11 COMMISSION REPORT, 2004",
+     "at": -1,
+     "kind": "quote",
+     "lines": [
+      "“a full-fledged",
+      "al Qaeda operation”"
+     ]
+    },
+    {
+     "tag": "9/11 COMMISSION REPORT, 2004",
+     "at": 0.12,
+     "kind": "quote",
+     "lines": [
+      "“supervised directly",
+      "by Bin Ladin”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 2.81
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6612074.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s24.mp4",
+  "scene": "cole-tele",
+  "p": {
+   "y0": 1999.6,
+   "y1": 2002.2,
+   "items": [
+    {
+     "year": 2000.78,
+     "text": "OCT 2000",
+     "label": "THE COLE",
+     "at": 0.1
+    },
+    {
+     "year": 2001.7,
+     "text": "SEPT 2001",
+     "label": "9/11",
+     "at": 1.88,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "LESS THAN A YEAR LATER",
+   "ph": "",
+   "dur": 3.78
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6612057.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s25.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "NEW YORK, MAY 2003 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "U.S. DEPARTMENT OF JUSTICE",
+     "at": 3.0,
+     "kind": "number",
+     "lines": [
+      "TWO YEMENI MEN",
+      "INDICTED"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.65
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6610793.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s26.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "NEW YORK, MAY 2003 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "U.S. DEPARTMENT OF JUSTICE",
+     "at": -1,
+     "kind": "number",
+     "lines": [
+      "TWO YEMENI MEN",
+      "INDICTED"
+     ]
+    },
+    {
+     "tag": "AN INDICTMENT IS AN ACCUSATION",
+     "at": 0.56,
+     "kind": "number",
+     "lines": [
+      "ALLEGED",
+      "PART IN THE PLOT"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 2.72
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6610793.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s28.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "NEW YORK, MAY 2003 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "INDICTED 2003, NEVER TRIED",
+     "at": 1.44,
+     "kind": "number",
+     "lines": [
+      "JAMAL",
+      "AL-BADAWI"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 2.49
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6640521.jpg"
+  }
+ }
+]

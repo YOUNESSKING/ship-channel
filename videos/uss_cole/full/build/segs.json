@@ -1,0 +1,716 @@
+[
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 42.0,
+  "label": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c01_s02.mp4",
+  "dur": 3.19
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
+  "label": "THE HOLE IN USS COLE'S PORT SIDE, ADEN, 12 OCT 2000 (DOD PHOTO)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c01_s07.mp4",
+  "dur": 3.92
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 82.0,
+  "label": "INSIDE THE DAMAGED COLE, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c01_s08.mp4",
+  "dur": 4.23
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_578152.mp4",
+  "ss": 20.0,
+  "label": "COLE'S CREW ASLEEP ON DECK AFTER THE ATTACK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c01_s09.mp4",
+  "dur": 2.37
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6610002.jpg",
+  "label": "USS COLE ON THE HEAVY-LIFT SHIP MV BLUE MARLIN OFF ADEN, 31 OCT 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c01_s10.mp4",
+  "dur": 3.56
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 613.0,
+  "label": "USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c01_s11.mp4",
+  "dur": 2.2
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_64536.jpg",
+  "label": "CAMP JUSTICE, SITE OF THE MILITARY COMMISSIONS, GUANTÁNAMO BAY (DOD / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c01_s12.mp4",
+  "dur": 4.79
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 89.0,
+  "label": "JUDGE'S CHAIR, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c01_s13.mp4",
+  "dur": 2.4
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 625.0,
+  "label": "USS COLE, PORT SIDE, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c01_s15.mp4",
+  "dur": 5.82
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg",
+  "label": "THE DAMAGED COLE IN ADEN HARBOUR, 12 OCT 2000 (DOD PHOTO)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c01_s16.mp4",
+  "dur": 2.53
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 2.0,
+  "label": "SPECTATOR GALLERY, COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c01_s17.mp4",
+  "dur": 3.46
+ },
+ {
+  "kind": "photo",
+  "src": "cm_ISS047_E_111687_View_of_Earth.jpg",
+  "label": "ADEN, YEMEN, FROM THE SPACE STATION, 2016 (NASA)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c01_s18.mp4",
+  "dur": 3.09
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Green_Lighthouse.jpg",
+  "label": "THE HARBOUR ENTRANCE, ADEN, YEMEN · PHOTO: WIKIMEDIA COMMONS (SEE CREDITS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s01.mp4",
+  "dur": 4.28
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6495417.jpg",
+  "label": "THE NEW USS COLE, 1996 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s05.mp4",
+  "dur": 3.03
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Cole_DS_USMC.jpg",
+  "label": "SGT. DARRELL S. COLE, USMCR, MEDAL OF HONOR, KILLED ON IWO JIMA, 1945 (USMC)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "grade": "ship",
+  "file": "c02_s06.mp4",
+  "dur": 5.43
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_971211.mp4",
+  "ss": 20.5,
+  "label": "USS COLE'S ENSIGN, 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s07.mp4",
+  "dur": 3.02
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_939943.mp4",
+  "ss": 47.0,
+  "label": "USS COLE'S ENGINEERING SPACES, 2024 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s09.mp4",
+  "dur": 2.94
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Aden_Steamer_Point_Aug_2013_9727320943.jpg",
+  "label": "FUEL TANKS AT STEAMER POINT, ADEN, 2013 · PHOTO: WIKIMEDIA COMMONS (SEE CREDITS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s11.mp4",
+  "dur": 4.71
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6610461.jpg",
+  "label": "USS COLE IN THE PERSIAN GULF, 1998 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s13.mp4",
+  "dur": 4.41
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6610792.jpg",
+  "label": "USS COLE AT SEA, 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s14.mp4",
+  "dur": 3.13
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
+  "label": "THE HOLE IN USS COLE'S PORT SIDE, ADEN, 12 OCT 2000 (DOD PHOTO)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c02_s26.mp4",
+  "dur": 3.6
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 96.0,
+  "label": "INSIDE THE DAMAGED COLE, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c02_s28.mp4",
+  "dur": 4.17
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 298.0,
+  "label": "THE SHIP'S BELL TOLLS FOR THE 17, USS COLE MEMORIAL, 2014 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s30.mp4",
+  "dur": 2.61
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6612018.jpg",
+  "label": "WOUNDED COLE SAILORS ARRIVE HOME FROM GERMANY, OCT 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s31.mp4",
+  "dur": 4.06
+ },
+ {
+  "kind": "photo",
+  "src": "grab_769201_lakeina_m_francis.jpg",
+  "label": "MESS MANAGEMENT SPECIALIST SEAMAN LAKEINA M. FRANCIS, 19 · OFFICIAL U.S. NAVY PORTRAIT",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c02_s32.mp4",
+  "dur": 4.35
+ },
+ {
+  "kind": "photo",
+  "src": "grab_769201_andrew_triplett.jpg",
+  "label": "LT. (JG) ANDREW TRIPLETT, 31 · OFFICIAL U.S. NAVY PORTRAIT",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c02_s33.mp4",
+  "dur": 4.36
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_769201.mp4",
+  "ss": 2754.0,
+  "label": "THE SHIP'S BELL, 20TH ANNIVERSARY, NORFOLK, 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s34.mp4",
+  "dur": 2.51
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_428101.mp4",
+  "ss": 5.0,
+  "label": "COLE REMEMBRANCE CEREMONY, ARLINGTON NATIONAL CEMETERY · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s35.mp4",
+  "dur": 3.71
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 586.0,
+  "label": "A WREATH FOR THE 17 BESIDE USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s36.mp4",
+  "dur": 2.7
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_578152.mp4",
+  "ss": 16.2,
+  "label": "SHORING TIMBERS BRACED INSIDE COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c03_s01.mp4",
+  "dur": 4.89
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 66.0,
+  "label": "WATER AND OIL ON A DECK INSIDE COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c03_s04.mp4",
+  "dur": 4.05
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_578152.mp4",
+  "ss": 20.3,
+  "label": "COLE'S CREW ASLEEP ON DECK BETWEEN SHIFTS, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c03_s07.mp4",
+  "dur": 2.2
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_729296.mp4",
+  "ss": 21.0,
+  "label": "ILLUSTRATIVE · A DAMAGE-CONTROL DRILL ON ANOTHER DESTROYER, USS KIDD · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c03_s08.mp4",
+  "dur": 4.59
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 30.5,
+  "label": "HOSES AND A FIREFIGHTER'S HELMET ON A FLOODED DECK, COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c03_s09.mp4",
+  "dur": 3.98
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 109.5,
+  "label": "SHORING BRACED AGAINST A BULKHEAD, COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c03_s10.mp4",
+  "dur": 3.57
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_725546.mp4",
+  "ss": 13.0,
+  "label": "ILLUSTRATIVE · A HOSE TEAM ON ANOTHER DESTROYER, USS PINCKNEY · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c03_s11.mp4",
+  "dur": 3.52
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 116.0,
+  "label": "HOSES RUN DOWN INTO A SPACE INSIDE COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c03_s12.mp4",
+  "dur": 3.37
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001015_N_0000X_001.jpg",
+  "label": "THE DAMAGED COLE IN ADEN HARBOUR, 15 OCT 2000 (DOD PHOTO)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s13.mp4",
+  "dur": 4.95
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 642.5,
+  "label": "USS COLE'S PORT SIDE AMIDSHIPS, WHERE SHE WAS HIT, 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c03_s16.mp4",
+  "dur": 3.53
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 133.0,
+  "label": "COLE'S PORT SIDE, THE HOLE COVERED, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c03_s17.mp4",
+  "dur": 5.31
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Cole_DDG_67_Departs.jpg",
+  "label": "USS COLE UNDER TOW OUT OF ADEN, THE HOLE IN HER SIDE, 29 OCT 2000 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c03_s18.mp4",
+  "dur": 5.24
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6514889.jpg",
+  "label": "A NAVY HONOR GUARD SALUTES A FALLEN COLE SAILOR, DOVER AIR FORCE BASE, OCT 2000 (DOD / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c04_s02.mp4",
+  "dur": 3.82
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 135.0,
+  "label": "COLE'S PORT SIDE, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c04_s03.mp4",
+  "dur": 3.57
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6612203.jpg",
+  "label": "USS COLE BEING TOWED FROM ADEN HARBOUR, 29 OCT 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c04_s05.mp4",
+  "dur": 6.01
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365984.mp4",
+  "ss": 36.0,
+  "label": "THE HEAVY-LIFT SHIP MV BLUE MARLIN, 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c04_s06.mp4",
+  "dur": 4.07
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6668930.jpg",
+  "label": "A MARLIN-CLASS SEMI-SUBMERSIBLE HEAVY-LIFT SHIP (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c04_s07.mp4",
+  "dur": 4.17
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365984.mp4",
+  "ss": 21.0,
+  "label": "COLE SETTLING ONTO BLUE MARLIN'S DECK OFF ADEN, OCT 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c04_s11.mp4",
+  "dur": 3.92
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6610002.jpg",
+  "label": "USS COLE ON MV BLUE MARLIN OFF ADEN, 31 OCT 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c04_s12.mp4",
+  "dur": 4.54
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001030_M_0557M_012.jpg",
+  "label": "COLE LIFTED FROM THE WATER BY MV BLUE MARLIN, 30 OCT 2000 (U.S. MARINE CORPS / DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c04_s13.mp4",
+  "dur": 3.87
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365984.mp4",
+  "ss": 143.0,
+  "label": "COLE'S PROPELLERS OUT OF THE WATER ON BLUE MARLIN, 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c04_s14.mp4",
+  "dur": 3.89
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365984.mp4",
+  "ss": 48.0,
+  "label": "BLUE MARLIN CARRIES USS COLE AT SEA, 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c04_s16.mp4",
+  "dur": 3.07
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365984.mp4",
+  "ss": 110.0,
+  "label": "BLUE MARLIN BRINGS COLE PAST THE INGALLS YARD, PASCAGOULA, DEC 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c04_s18.mp4",
+  "dur": 4.29
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_769201.mp4",
+  "ss": 1107.0,
+  "label": "INGALLS SHIPBUILDING, PASCAGOULA: “RETURN USS COLE TO FLEET” · ARCHIVE PHOTO IN A U.S. NAVY VIDEO (DVIDS)",
+  "grade": "none",
+  "file": "c04_s19.mp4",
+  "dur": 4.34
+ },
+ {
+  "kind": "photo",
+  "src": "cm_US_Navy_020425_N_1110A_506_USS_Cole_returns_to_h.jpg",
+  "label": "USS COLE RETURNS TO NORFOLK AFTER REPAIRS, 25 APR 2002 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c04_s22.mp4",
+  "dur": 4.84
+ },
+ {
+  "kind": "photo",
+  "src": "cm_US_Navy_020425_N_3692H_007_Family_members_greet.jpg",
+  "label": "FAMILIES GREET USS COLE IN NORFOLK, 25 APR 2002 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c04_s23.mp4",
+  "dur": 3.77
+ },
+ {
+  "kind": "photo",
+  "src": "cm_William_Cohen_announces_release_of_unclassified.jpg",
+  "label": "DEFENSE SECRETARY WILLIAM COHEN ON THE USS COLE COMMISSION REPORT, JAN 2001 (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c05_s01.mp4",
+  "dur": 5.09
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768849.mp4",
+  "ss": 254.5,
+  "label": "MEMORIAL PLAQUE ABOARD USS COLE · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s02.mp4",
+  "dur": 4.34
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 117.0,
+  "label": "USS COLE'S OFFICERS AND CHIEFS IN RANKS, 2014 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s08.mp4",
+  "dur": 2.93
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768849.mp4",
+  "ss": 3.0,
+  "label": "USS COLE'S ENSIGN · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s10.mp4",
+  "dur": 2.01
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Crouch_and_Gehman.jpg",
+  "label": "GEN. WILLIAM CROUCH AND ADM. HAROLD GEHMAN, CO-CHAIRS OF THE USS COLE COMMISSION (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c05_s11.mp4",
+  "dur": 5.29
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768849.mp4",
+  "ss": 291.0,
+  "label": "MEMORIAL FLAGS ABOARD USS COLE · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s14.mp4",
+  "dur": 5.05
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Green_Lighthouse.jpg",
+  "label": "THE HARBOUR ENTRANCE, ADEN · PHOTO: WIKIMEDIA COMMONS (SEE CREDITS)",
+  "move": "in",
+  "focus": [
+   0.4,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s15.mp4",
+  "dur": 3.11
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Aden_Steamer_Point_Aug_2013_9727320943.jpg",
+  "label": "STEAMER POINT, ADEN, 2013 · PHOTO: WIKIMEDIA COMMONS (SEE CREDITS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s20.mp4",
+  "dur": 4.36
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_971211.mp4",
+  "ss": 0.5,
+  "label": "USS COLE'S FORECASTLE, 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s21.mp4",
+  "dur": 5.24
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 45.0,
+  "label": "EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c05_s27.mp4",
+  "dur": 3.21
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+  "label": "THE MILITARY COMMISSIONS COURTHOUSE, GUANTÁNAMO BAY (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s30.mp4",
+  "dur": 2.84
+ }
+]
