@@ -29,7 +29,7 @@ function cover(im, x, y, w, h, crop) { if (!im) return; let sx = 0, sy = 0, sw =
 window.render = (t) => {
   TX = []; const f = P.focus >= 0 ? CARDS[P.focus] : null, z = 1 + 0.03 * seg(t, 0, P.dur);
   const gr = g.createRadialGradient(960, 540, 100, 960, 540, 1100); gr.addColorStop(0, '#2a4a66'); gr.addColorStop(1, C.ink); g.fillStyle = gr; g.fillRect(0, 0, W, H);
-  g.save(); const cx = f ? POSG[P.focus][0] : 960, cy = f ? POSG[P.focus][1] : 540, k = f ? eio(seg(t, 0, 0.9)) : 0; const zz = z * (f ? 1 + (POSG[P.focus][1] > 600 ? 0.4 : 0.6) * k : 1); g.translate(960, 540); g.scale(zz, zz); g.translate(-(960 + (cx - 960) * k), -(540 + (cy - 540) * k));
+  g.save(); const cx = f ? POSG[P.focus][0] : 960, cy = f ? POSG[P.focus][1] : 540, k = f ? eio(seg(t, 0, 0.9)) : 0; const zz = z * (f ? 1 + (POSG[P.focus][1] > 600 ? 0.3 : 0.6) * k : 1); g.translate(960, 540); g.scale(zz, zz); g.translate(-(960 + (cx - 960) * k), -(540 + (cy - 540) * k));
   CARDS.forEach(([label, cap, x0_, y0_, r], i) => { const POS = POSG[i]; const x = POS[0] - 230, y = POS[1] - 150; g.save(); g.translate(x + 230, y + 150); g.scale(CARDS.length <= 3 ? 1.12 : 0.8, CARDS.length <= 3 ? 1.12 : 0.8); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 425); g.shadowBlur = 0;
     cover(IMG[i], -230, -150, 460, 290, null);
     g.font = '700 42px IB'; g.fillStyle = C.ink; g.fillText(label, -225, 186); g.font = '32px JM'; g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 226);
@@ -37,6 +37,7 @@ window.render = (t) => {
       const p1 = [185, 160], p2 = [255, 70]; if (tk < 0.4) g.lineTo(150 + (p1[0] - 150) * tk / 0.4, 120 + (p1[1] - 120) * tk / 0.4); else { g.lineTo(...p1); const q = (tk - 0.4) / 0.6; g.lineTo(p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q); } g.stroke(); }
     g.restore(); push('c' + i, label, POS[0] - 180, POS[1] + 125, POS[0] + 30, POS[1] + 165); });
   g.restore();
+  { const gb = g.createLinearGradient(0, 0, 0, 230); gb.addColorStop(0, 'rgba(11,26,44,0.96)'); gb.addColorStop(0.7, 'rgba(11,26,44,0.88)'); gb.addColorStop(1, 'rgba(11,26,44,0)'); g.fillStyle = gb; g.fillRect(0, 0, W, 230); }
   txt('t', P.title, 120, 120, '700 56px IB', C.ice); txt('k', P.kicker, 120, 166, '28px JM', C.steel);
 };
 window.EV = P.ticks.filter((a) => a < 90).map((a) => ({ t: a, type: 'pen' }));

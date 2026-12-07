@@ -6,4 +6,9 @@ safe_area.js adjusted:
   size 25->25.4: BY A FEDERAL JUDGE
   size 25->25.4: WHILE HE WAS RULING ON THE CAS
   size 25->25.4: D.C. CIRCUIT, 16 APR 2019
+  fit x0.97: SETTLED FOR DECADES
+  wrap: LEAD DEFENCE LAWYERS QUIT
+  fit x0.86: THE GENERAL’S CONVICTION
+  lift 10px: LEAD DEFENCE LAWYERS QUIT2017
+  lift 28px: LEAD DEFENCE LAWYERS QUIT2017
 PASS: no text breaks the size / safe-area / font rules (89.1 s checked every 0.5 s)

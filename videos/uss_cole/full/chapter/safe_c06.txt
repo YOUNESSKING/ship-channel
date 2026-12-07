@@ -1,5 +1,4 @@
 safe_area.js adjusted:
   size 25->25.4: AN ACCUSATION, NOT A FINDING
   size 25->25.4: CIA DIRECTOR’S TESTIMONY · CIA
-  fit x0.77: THE GOVERNMENT’S OWN RECORDS
 PASS: no text breaks the size / safe-area / font rules (50.5 s checked every 0.5 s)

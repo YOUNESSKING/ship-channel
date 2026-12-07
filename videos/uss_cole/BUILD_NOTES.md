@@ -56,3 +56,14 @@ Looks used in the shot list: line-art cutaway (cole-cut), side profile (cole-pla
 - Case file look: a dimmed, blurred moving photo behind it (owner: no plain dark cards). Telestrator photos in neutral B&W.
 - "WITHDRAWN" -> "CORRECTED" (the Navy's first account); "≈10:30"; The Sullivans timeline carries "9/11 COMMISSION REPORT, 2004".
 - Blue Marlin lift: Cole sits on keel blocks; bigger boat marker in the mooring chart; overlapping labels fixed (frame check).
+
+## Shot list, pre-render checks
+- 237 shots in 9 chapters; screen mix after every fix round: animation 34 %, film 21 %, text 21 %, photo 17 %, map 6 %; every chapter >= 1 in 4 animated (`check_video.py` re-run after EVERY fix round, before each re-render).
+- Pre-render words-vs-picture critic (`full/prerender_check/CRITIC.md`): 31 MUST, all fixed (no Guantánamo picture for the CIA prisons; labels vs frames; reuse; card timings).
+- Film windows re-checked frame by frame (`full/prerender_check/FILM_WINDOWS.md`): 38 of 92 fixed; the cutting engine's internal-cut skip moved two windows, both relabelled / replaced.
+- Blank-film gate in every render chain (0 fail of 147-148 each time); one dark close-up (microphone) caught and replaced before v1.
+
+## Render, critics, fixes
+- v1 (14:46): QA --listen 0 fail. Critic round 1 (5 critics): first 2 min 7 / 7.5; chapters 6.5-7.5. ~60 MUST, fixed (`CRITICS_r1.md`). Hook tightened: title question 48.0 -> 45.4 s; the namesake line cut.
+- v2 (14:38): QA --listen 0 fail. Verification critic (`full/critics/verify/VERIFY.md`): first 2 min 7.5, whole 7; 47 of 61 fixed, 10 partly, 4 not; 8 new. Round 2 fixed: courtroom film full-frame (the off-centre pillarbox), Norfolk on the east-coast map (no tile edge), portraits as 16:9 composites, the SSCI page under a board (no text over the bright page), Marib map, "FOUNDERED" big, prosecutors' line over the chief prosecutor's photo, repeats (tents, gallery, ensign, SSCI page, tow), wrong label (flag), Lippold card on time, Cohen and Kammen faces, light-table zoom and header band.
+- v3/v4: QA --listen 0 fail; frame check 77/77; blank gate 0/147.
