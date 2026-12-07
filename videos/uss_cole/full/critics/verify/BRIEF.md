@@ -1,0 +1,481 @@
+# Material for review: 0-879 s of a YouTube documentary (draft)
+
+Channel: Fleet's End, faceless naval-history documentaries (14-24 min), AI narration, public-domain imagery only. Video: USS Cole (DDG-67), working title “The USS Cole Was Saved in 4 Days. The Trial Took 26 Years.” (14:46). Sensitive topic: 17 sailors killed in Aden, 12 Oct 2000; the accused, Abd al-Rahim al-Nashiri, faces a capital military commission at Guantánamo (jury selection began 2 Nov 2026; he has pleaded not guilty, no verdict). Legal rules: he is always 'accused'/'alleged'; findings attributed; no news footage, no courtroom sketches; no explosion sound over the blast, the damage or the dead; no picture of the explosion exists (the blast is shown only as a schematic animation). Owner sound rules: no sound on every cut (long form); no drone/waves beds.
+House style (owner-locked, do not critique the style itself, only how well it is executed): Oswald type, navy/cyan line art with one red accent, documentary 3D maps pre-rendered, labels on every film/photo (ILLUSTRATIVE when not this ship/event), neutral B&W grade on archive film. Sound rules (owner): NO sound effect on every cut (that is short-form style), effects only on moments that earn one; no drone or waves bed; projector bed under archive film only; one quiet music bed under the whole film with 2-3 planned silences.
+
+## Narration (start s, sentence)
+
+-    0.3  Right now, at an American naval base in Cuba, military officers are being questioned for a jury.
+-    6.6  The attack at the centre of the case happened twenty six years ago, in a harbour in Yemen.
+-   11.9  A small boat.
+-   13.1  Two men.
+-   13.9  And a load of explosives, set off against the side of an American destroyer.
+-   18.7  Seventeen sailors were killed.
+-   20.8  The blast tore a hole about forty feet wide in her steel.
+-   24.2  By the Pentagon's own account, she was in danger of sinking.
+-   27.9  Her crew would not let her.
+-   29.8  She came home riding on the back of another ship.
+-   32.8  She still sails today.
+-   34.5  The man accused of planning the attack was captured in 2002.
+-   38.7  He has pleaded not guilty.
+-   40.6  Twenty four years in American hands, and he has never faced a verdict.
+-   45.4  So why did it take twenty six years to put the USS Cole bombing on trial?
+-   50.8  Most people remember the attack.
+-   53.0  Almost nobody knows what happened to the case.
+-   56.1  The answer runs through a refuelling stop, a secret prison, and a courtroom that kept starting over.
+-   63.2  To understand that courtroom, you have to start in Aden.
+-   66.8  In August 2000, the USS Cole left Norfolk, Virginia, on a deployment to the Mediterranean and the Middle East.
+-   74.9  She was a guided missile destroyer, about five hundred feet long, with a crew of about three hundred sailors.
+-   81.9  Her captain was Commander Kirk Lippold.
+-   84.6  Her orders took her through the Suez Canal and the Red Sea, toward the Persian Gulf.
+-   89.7  And on the way, she needed fuel.
+-   92.3  So on the morning of the twelfth of October, she pulled into Aden, a port on the southern coast of Yemen, for a stop of a few hours.
+-  100.7  The ship was at Threat Condition Bravo, a raised state of alert, but this was routine.
+-  106.3  Twenty seven times before, American warships had stopped at Aden for fuel without being attacked.
+-  113.1  She did not tie up at a pier.
+-  115.1  She moored at a refuelling dolphin, a platform out in the harbour.
+-  119.3  By half past nine, she was secure.
+-  121.6  By about ten thirty, the fuel was flowing.
+-  124.5  The Navy first said the attackers had hidden among the boats that helped her moor.
+-  128.8  That was wrong.
+-  130.1  She had been tied up for nearly two hours.
+-  133.1  At eleven eighteen, a small boat came alongside her port side, amidships.
+-  138.1  Two men were in it.
+-  139.6  According to the 9/11 Commission, they made friendly gestures to the crew.
+-  144.9  Then the boat exploded.
+-  147.2  The blast hit the Cole near the waterline, in the middle of the ship.
+-  151.1  It tore a hole about forty feet wide in her side.
+-  154.4  The Navy's history office puts it at forty feet by sixty.
+-  158.2  Steel twisted.
+-  159.7  Sailors were trapped in the wreckage.
+-  162.0  Water poured into the spaces behind the hole.
+-  165.3  Seventeen sailors were killed.
+-  167.6  Thirty seven were wounded, by the Navy's official count.
+-  171.3  Among the dead were Lakeina Francis, a seaman, nineteen years old, and Lieutenant junior grade Andrew Triplett, thirty one.
+-  179.3  Five of the dead were nineteen.
+-  181.4  Think about that.
+-  182.9  They had not fired a shot.
+-  184.8  They had not even left the harbour.
+-  187.5  What happened next is the part of this story most people never hear.
+-  191.7  The Cole was flooding.
+-  193.4  The two men who led the Pentagon's review later said she had been in danger of sinking.
+-  198.8  Fuel oil had burst out of broken lines, and wiring was torn open, the kind of damage that starts fires.
+-  206.1  There was no shipyard, no dry dock, and no American base nearby.
+-  210.8  There was the crew.
+-  212.6  They cut the damaged electrical systems off before they could spark.
+-  216.9  They contained the spilled fuel, so no fire broke out.
+-  220.5  They pumped, and patched, and shored up the bulkheads, and when one leak was stopped, they went after the next.
+-  226.9  For more than ninety six hours, they kept her afloat, in a foreign harbour, not knowing whether another boat was coming.
+-  234.5  The head of the Navy's history office later put it bluntly.
+-  238.1  In his view, that damage would have sunk any other warship her size, in any other navy.
+-  243.8  They saved her.
+-  245.2  And that would matter later.
+-  247.0  Because the evidence of what happened to the Cole was not at the bottom of a harbour.
+-  251.9  It was still afloat, with the hole in her side, for investigators to see.
+-  257.2  Help came.
+-  258.4  American and British warships arrived.
+-  260.9  The dead were flown home through Dover Air Force Base.
+-  264.4  Then came the next problem: how do you get a destroyer with a hole in her side across an ocean?
+-  271.0  You carry her.
+-  272.2  On the twenty ninth of October, tugs towed the Cole out of Aden harbour.
+-  276.6  Waiting offshore was a ship built to carry other ships: a Norwegian owned heavy lift ship called the Blue Marlin.
+-  284.2  Blue Marlin flooded her own tanks until her deck sank beneath the sea.
+-  288.6  The Cole was pulled in over the sunken deck.
+-  291.4  Then Blue Marlin pumped her tanks dry, and rose, with a destroyer sitting on her back, out of the water.
+-  298.0  It is one of the strangest photographs the Navy has ever taken.
+-  302.2  A warship, lifted clear of the sea, the hole in her side laid bare above the water, carried home like cargo.
+-  309.3  She took the long way, around the Cape of Good Hope, away from the Suez Canal.
+-  314.2  The voyage took about six weeks.
+-  316.9  On the thirteenth of December 2000, Blue Marlin reached Pascagoula, Mississippi.
+-  322.5  That was the yard where the Cole had been built, six years earlier.
+-  326.4  There, workers cut out the wrecked steel and built her side again.
+-  330.4  It took fourteen months, more than five hundred and fifty tons of new steel, and about a quarter of a billion dollars.
+-  337.7  In April 2002, the Cole sailed home to Norfolk.
+-  342.2  It looked like a happy ending.
+-  344.0  It wasn't.
+-  345.9  Because back in Washington, the question was not how to fix the ship.
+-  350.3  It was who had done this, and how it had been allowed to happen.
+-  354.3  The Navy investigated first.
+-  356.8  Its investigating officer found that about half of the sixty two security measures the Cole was supposed to take in port were not in place.
+-  365.7  But the admirals who reviewed his report ruled that her captain had acted reasonably, and that even full security, under the rules in force, would not have stopped the attack.
+-  376.5  The Navy's top admiral put it this way: the system, all of us, did not equip this skipper for success.
+-  383.0  No one was punished.
+-  384.7  A separate Pentagon commission looked at the bigger picture, and found that ships passing through ports like Aden were not being protected the way they needed to be.
+-  394.2  It made fifty three recommendations.
+-  396.8  It had been told not to look for individual blame, and it did not.
+-  401.5  And then investigators found something worse.
+-  404.2  Nine months before the Cole, in January 2000, the same plotters had tried the same thing against another destroyer, the USS The Sullivans, in the same harbour.
+-  415.3  Their boat was so overloaded with explosives that it foundered.
+-  419.5  The plotters saved the explosives, and waited for the next ship.
+-  423.5  Nobody in America knew.
+-  426.0  The 9/11 Commission later called the Cole attack a full al Qaeda operation, supervised by Osama bin Laden.
+-  434.6  Less than a year after it, came September the eleventh.
+-  438.1  In 2003, American prosecutors indicted two Yemeni men in New York for their alleged part in the plot.
+-  445.7  Neither ever faced an American jury.
+-  448.6  One of them, Jamal al Badawi, was killed in an American air strike in Yemen in 2019.
+-  455.2  And one name kept coming up.
+-  458.1  His name is Abd al Rahim al Nashiri, a Saudi.
+-  461.6  American prosecutors say he planned the attack on the Cole.
+-  465.4  He has pleaded not guilty.
+-  467.4  In October 2002, he was captured in Dubai.
+-  471.1  Weeks later, he was handed to the CIA.
+-  474.4  What happened to him next is not a rumour.
+-  477.2  It is in the government's own records.
+-  479.7  For nearly four years, the CIA held him in secret prisons.
+-  483.8  The Senate Intelligence Committee says he was waterboarded, at least three times, in November 2002.
+-  490.6  Later, it says, he was threatened with a gun and a power drill.
+-  494.9  Remember that.
+-  496.3  It is a big part of the reason this trial took twenty six years.
+-  501.0  In 2006, he was moved to Guantánamo Bay, in Cuba.
+-  505.5  And the waiting began.
+-  507.1  Pieces of what was done to him came out over the years.
+-  510.7  The fullest account did not come until 2014, when the Senate committee published the summary of its report.
+-  518.1  By then, his case had already been in court for years.
+-  522.2  There was no ordinary courtroom for a case like this.
+-  525.5  So the government used a new one: a military commission, with its own rules, created after September the eleventh.
+-  532.8  Every one of those rules could be argued over, and nearly every one was.
+-  537.3  In an ordinary federal court, most of those questions had been settled for decades.
+-  542.6  What evidence counts.
+-  544.4  What a defendant may see.
+-  546.2  What a judge may keep secret.
+-  548.4  At Guantánamo, each one was new, and each answer could be appealed.
+-  553.1  The first charges came in 2008.
+-  556.0  The next year, after a new president halted the commissions, they were withdrawn.
+-  560.6  In 2011, they were filed again, and again the government said it would seek the death penalty.
+-  567.2  In November 2011, al Nashiri was arraigned.
+-  571.1  That was fifteen years ago.
+-  573.4  Then the case started going in circles.
+-  575.9  In 2017, his lead defence lawyers quit, over a suspected listening device.
+-  582.3  The judge held the chief defence counsel, a Marine general, in contempt, a conviction a federal judge later threw out.
+-  590.2  Then it came out that the judge himself had been applying for a job at the Justice Department, while he was ruling on this case.
+-  598.0  In 2019, a federal appeals court threw out more than two years of his rulings.
+-  604.0  It said his job application cast an intolerable cloud of partiality over them.
+-  609.7  Years of work, gone.
+-  611.7  Stop and look at the calendar.
+-  613.8  Since al Nashiri was captured, five presidential administrations have handled this case.
+-  619.4  The Cole has been repaired, sent back to sea, and deployed again and again.
+-  624.3  The sailors who were nineteen on that morning would be in their mid forties now.
+-  628.8  And the case had not yet reached a jury.
+-  632.3  New judges came.
+-  633.9  And in 2023, a military judge made the ruling that changed everything.
+-  639.5  The statements al Nashiri gave to FBI led interviewers at Guantánamo, in 2007, could not be used.
+-  647.2  The judge found they were tainted by the torture that came before.
+-  651.3  In 2025, an appeals court agreed.
+-  655.4  Think about that.
+-  656.9  The government had held, for more than twenty years, the man it accuses of planning the attack.
+-  662.5  And what it had done to him had cost it what may have been its strongest evidence.
+-  667.6  Even the families' fight for money went in circles.
+-  670.9  Survivors and families sued Sudan, accused of helping al Qaeda, and won more than three hundred million dollars in an American court.
+-  679.6  In 2019, the Supreme Court threw out that judgment, on a technicality about how the papers were served.
+-  687.2  In 2020, Sudan settled with the families and the wounded, without admitting wrongdoing.
+-  693.9  And there was one more turn.
+-  695.8  In early 2026, according to The New York Times, a plea deal agreed the year before, one that would have taken death off the table, was rejected.
+-  706.0  One survivor of the attack, a retired master chief, supported the deal, the Times reported.
+-  712.4  It was a senior Pentagon official who turned it down.
+-  715.8  So the case went to trial.
+-  718.3  His lawyers argued that the torture had left him unfit to stand trial at all.
+-  723.2  On the thirtieth of October 2026, the judge found him competent.
+-  728.5  And on the second of November, twenty six years after the attack, jury selection began, in the first death penalty trial the Guantánamo commissions have ever reached.
+-  739.6  So here is where it stands.
+-  741.6  In a courtroom at Guantánamo Bay, officers are being questioned about whether they can judge him fairly, and whether they could vote for death.
+-  750.1  Twenty are needed: twelve members and six alternates, plus one strike for each side.
+-  755.6  By mid November, eight had been chosen.
+-  758.3  The trial itself is expected to run into 2027.
+-  762.9  He is presumed innocent.
+-  764.9  There is no verdict.
+-  767.1  And the Cole?
+-  768.4  She is still in service.
+-  770.2  She deployed again in 2003, and many times since.
+-  774.2  Some of the sailors serving aboard her today were not yet born when she was hit.
+-  779.1  In 2024, she sailed back into the Gulf of Aden and the Red Sea, the same waters where she was hit, guarding the other ships of her group, and the Navy says she saw combat there.
+-  790.9  And in July 2025, the Cole tied up at Guantánamo Bay, the same base where the court sits.
+-  798.2  At Naval Station Norfolk, there is a memorial to her crew: twenty eight black pine trees.
+-  804.2  Seventeen for the sailors who died.
+-  806.7  Eleven for the children they left behind.
+-  809.9  So why did it take twenty six years?
+-  812.5  Because the attack came in a harbour where no one had planned well enough to protect a passing ship.
+-  818.0  Because the man accused of planning it disappeared into secret prisons, and what was done to him there poisoned some of the evidence against him.
+-  826.6  Because the court built to try him had to invent its own rules, and lost years every time one of them was challenged.
+-  834.1  And underneath even that, because a country that wanted both justice and secrecy found out that it could not easily have both.
+-  842.7  The crew of the Cole saved their ship in four days.
+-  845.9  Their country has taken twenty six years to start the trial.
+-  850.2  So what do you think?
+-  851.8  If a verdict ever comes, will it still be about the seventeen?
+-  856.0  Tell me in the comments.
+-  858.1  Because right now, in Cuba, a jury is still being chosen.
+-  862.0  And somewhere at sea, the ship they saved is still sailing.
+
+## Shot list (start s, length s, type, label / what it is)
+
+-    0.0   3.8s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-    3.8   2.7s  archive/Navy film (moving) | MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-    6.5   5.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   11.8   2.0s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 12 OCT 2000", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-   13.8   4.8s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "USS COLE (DDG-67) · AMIDSHIPS", "kicker": "ANIMATION · SCHEMATIC · ARLEIGH BURKE CLASS · POSITIONS APPROXIMATE"} | 
+-   18.6   2.1s  ANIMATION/SCHEMATIC line-art scene 'cole-count' {"big": "17", "kicker": "ANIMATION · ONE MARK PER SAILOR · U.S. NAVY"} | 
+-   20.7   3.4s  still photo, slow push + big number ≈40 FT (THE HOLE) landing on its word | THE HOLE IN USS COLE'S PORT SIDE, ADEN, 12 OCT 2000 (DOD PHOTO)
+-   24.1   3.7s  archive/Navy film (moving) + kinetic type: IN DANGER / OF SINKING | INSIDE THE DAMAGED COLE, ADEN · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-   27.8   1.8s  archive/Navy film (moving) | COLE'S CREW ASLEEP ON DECK AFTER THE ATTACK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)
+-   29.6   3.0s  still photo, slow push | USS COLE ON THE HEAVY-LIFT SHIP MV BLUE MARLIN OFF ADEN, END OF OCT 2000 (U.S. NAVY / NARA)
+-   32.7   1.7s  archive/Navy film (moving) | USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-   34.3   4.3s  still photo, slow push | CAMP JUSTICE, SITE OF THE MILITARY COMMISSIONS, GUANTÁNAMO BAY (DOD / DVIDS)
+-   38.6   1.9s  archive/Navy film (moving) + kinetic type: PLEADED / NOT GUILTY | JUDGE'S CHAIR, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-   40.5   4.8s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2002, "label": "CAPTURED", "at": 0.1}, {"year": 2026, "label": "NO VERDICT", "at": 3.92, "red": true}], "title": "IN AMERICAN HANDS"} | 
+-   45.2   5.5s  archive/Navy film (moving) + kinetic type: WHY DID IT TAKE / 26 YEARS? | USS COLE, PORT SIDE, OCT 2020 · U.S. NAVY (DVIDS)
+-   50.7   2.2s  still photo, slow push | THE DAMAGED COLE IN ADEN HARBOUR, 12 OCT 2000 (DOD PHOTO)
+-   52.9   3.1s  archive/Navy film (moving) | SPECTATOR GALLERY, COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)
+-   56.0   2.7s  still photo, slow push | ADEN, YEMEN, FROM THE SPACE STATION, 2016 (NASA)
+-   58.7   4.0s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "THE ANSWER RUNS THROUGH", "kicker": "THREE PLACES", "cards": [{"label": "A REFUELLING STOP", "cap": "ADEN, 12 OCT 2000"}, {"label": "A SECRET PRISON", "cap": "CIA, 2002-2006 (SENATE REPORT)"}, {"label": "A COURT STARTING OVER", "cap": "GUANTÁNAMO, 2008-2026"}]} | 
+-   62.8   3.9s  still photo, slow push | THE HARBOUR ENTRANCE LIGHT, ADEN, YEMEN · PHOTO T3N60, CC BY-SA 3.0 (COMMONS)
+-   66.7   4.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   70.9   3.9s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "NORFOLK TO THE MIDDLE EAST, 2000", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-   74.8   4.3s  ANIMATION/SCHEMATIC line-art scene 'cole-plan' {"title": "USS COLE (DDG-67)", "kicker": "SCHEMATIC · ARLEIGH BURKE-CLASS DESTROYER · PORT SIDE"} | 
+-   79.1   2.7s  still photo, slow push + big number ≈300 (HER CREW) landing on its word | THE NEW USS COLE, 1996 (U.S. NAVY / NARA)
+-   81.8   2.7s  archive/Navy film (moving) + kinetic type: CDR. KIRK LIPPOLD | USS COLE'S ENSIGN, 2025 · U.S. NAVY (DVIDS)
+-   84.5   5.2s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "THROUGH SUEZ, TOWARD THE GULF", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-   89.6   2.6s  still photo, slow push | ILLUSTRATIVE · USS COLE REFUELS AT SEA FROM USNS JOHN LENTHALL, 2015 (U.S. NAVY / DVIDS)
+-   92.2   4.0s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   96.2   4.4s  still photo, slow push | FUEL TANKS, STEAMER POINT, ADEN, 2013 · BRIAN HARRINGTON SPIER, CC BY-SA 2.0 (COMMONS)
+-  100.5   5.6s  archive/Navy film (moving) + big number BRAVO (THREAT CONDITION) landing on its word | A SAILOR ON WATCH ABOARD USS COLE, 2024 · U.S. NAVY (DVIDS)
+-  106.2   4.1s  still photo, slow push + big number 27 (U.S. NAVY FUEL STOPS AT ADEN BEFORE HER) landing on its word | USS COLE IN THE PERSIAN GULF, 1998 (U.S. NAVY / NARA)
+-  110.2   2.8s  still photo, slow push | USS COLE AT SEA, 2000 (U.S. NAVY / NARA)
+-  113.0   2.0s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 12 OCT 2000", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  115.0   4.2s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 12 OCT 2000", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  119.2   2.3s  still photo, slow push + big number 9:30 (MOORED IN ADEN BY) landing on its word | USS COLE AT THE FUEL DOLPHIN, ADEN HARBOUR, 15 OCT 2000 (DOD PHOTO)
+-  121.5   2.8s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 12 OCT 2000", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  124.4   5.7s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE FIRST ACCOUNT ", "cards": [{"tag": "U.S. NAVY, OCT 2000", "at": 0.46, "kind": "number", "lines": ["HIDDEN AMONG", "THE MOORING BOATS"]}]} | 
+-  130.0   2.9s  archive/Navy film (moving) + big number ≈2 (TIED UP BEFORE THE ATTACK) landing on its word | SAILORS AT USS COLE'S RAIL, 2022 · U.S. NAVY (DVIDS)
+-  132.9   5.0s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 12 OCT 2000", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  138.0   1.5s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 12 OCT 2000", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  139.5   5.2s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE 9/11 COMMISSION REPORT ", "cards": [{"tag": "9/11 COMMISSION REPORT, 2004, CH. 6", "at": 3.28, "kind": "number", "lines": ["THEY MADE", "FRIENDLY GESTURES", "TO THE CREW"]}]} | 
+-  144.8   2.3s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 12 OCT 2000", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  147.0   4.0s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "USS COLE · THE BLAST", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  151.0   3.2s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "THE HOLE", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} + big number ≈40 FT (THE HOLE) landing on its word | 
+-  154.3   3.8s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "THE HOLE, BY THE NAVY'S HISTORIANS", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} + big number 40 × 60 (NAVAL HISTORY AND HERITAGE COMMAND) landing on its word | 
+-  158.1   3.8s  archive/Navy film (moving) | INSIDE THE DAMAGED COLE, ADEN · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-  161.9   3.3s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "BEHIND THE HOLE", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  165.2   2.3s  archive/Navy film (moving) + big number 17 (KILLED, 12 OCT 2000) landing on its word | THE SHIP'S BELL TOLLS FOR THE 17, USS COLE MEMORIAL, 2014 · U.S. NAVY (DVIDS)
+-  167.5   3.7s  still photo, slow push + big number 37 (WOUNDED · NAVY'S OFFICIAL COUNT) landing on its word | WOUNDED COLE SAILORS ARRIVE HOME FROM GERMANY, OCT 2000 (U.S. NAVY / NARA)
+-  171.2   4.0s  still photo, slow push | MSSN LAKEINA M. FRANCIS, 19 · U.S. NAVY PORTRAIT (DVIDS, 2020)
+-  175.2   4.0s  still photo, slow push | LT. (JG) ANDREW TRIPLETT, 31 · U.S. NAVY PORTRAIT (DVIDS, 2020)
+-  179.2   2.2s  archive/Navy film (moving) + kinetic type: FIVE OF THEM / WERE 19 | THE SHIP'S BELL, 20TH ANNIVERSARY, NORFOLK, 2020 · U.S. NAVY (DVIDS)
+-  181.3   3.4s  archive/Navy film (moving) | COLE REMEMBRANCE CEREMONY, ARLINGTON NATIONAL CEMETERY · U.S. NAVY (DVIDS)
+-  184.7   2.3s  archive/Navy film (moving) | A WREATH FOR THE 17 BESIDE USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  187.0   4.5s  archive/Navy film (moving) | FIRE HOSES IN A PASSAGEWAY OF THE DAMAGED COLE · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-  191.6   1.7s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "FLOODING", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  193.3   5.4s  still photo, slow push + kinetic type: IN DANGER / OF SINKING | GEN. WILLIAM CROUCH AND ADM. HAROLD GEHMAN, WHO LED THE PENTAGON'S USS COLE REVIEW (DOD)
+-  198.7   3.7s  archive/Navy film (moving) | WATER AND OIL ON A DECK INSIDE COLE · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-  202.4   3.6s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "THE KIND OF DAMAGE THAT STARTS FIRES", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  206.0   4.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  210.7   1.8s  archive/Navy film (moving) | COLE'S CREW ASLEEP ON DECK BETWEEN SHIFTS, ADEN, OCT 2000 · ARCHIVE, U.S. NAVY (DVIDS)
+-  212.5   4.2s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "BEFORE IT COULD SPARK", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  216.7   3.6s  ANIMATION/SCHEMATIC line-art scene 'cole-cut' {"title": "NO FIRE BROKE OUT", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  220.4   3.2s  archive/Navy film (moving) | SHORING BRACED AGAINST A BULKHEAD, COLE · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-  223.6   3.2s  archive/Navy film (moving) | HOSES RUN DOWN INTO A SPACE INSIDE COLE · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-  226.8   3.0s  archive/Navy film (moving) + big number 96+ (THE FIGHT TO KEEP HER AFLOAT) landing on its word | ILLUSTRATIVE · COLE SAILORS IN FIREFIGHTING GEAR, 2017 · U.S. NAVY (DVIDS)
+-  229.8   4.6s  still photo, slow push + kinetic type: WAS ANOTHER BOAT / COMING? | THE DAMAGED COLE IN ADEN HARBOUR, 15 OCT 2000 (DOD PHOTO)
+-  234.4   3.6s  still photo, slow push | THE DAMAGED COLE IN ADEN HARBOUR, 12 OCT 2000 (DOD PHOTO)
+-  238.0   5.6s  still photo, slow push + kinetic type: “WOULD HAVE SUNK ANY OTHER / WARSHIP OF THAT SIZE” | THE DAMAGED COLE, ADEN, 12 OCT 2000 (DOD PHOTO)
+-  243.7   3.2s  archive/Navy film (moving) | USS COLE'S PORT SIDE AMIDSHIPS, WHERE SHE WAS HIT, 2020 · U.S. NAVY (DVIDS)
+-  246.9   5.0s  archive/Navy film (moving) | COLE'S PORT SIDE, THE HOLE COVERED, ADEN · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-  251.8   4.9s  still photo, slow push | USS COLE UNDER TOW OUT OF ADEN, THE HOLE IN HER SIDE, 29 OCT 2000 (U.S. NAVY)
+-  256.7   4.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  260.8   3.5s  still photo, slow push | A NAVY HONOR GUARD SALUTES A FALLEN COLE SAILOR, DOVER AIR FORCE BASE, OCT 2000 (DOD / NARA)
+-  264.3   3.2s  still photo, slow push | COLE'S CREW ESCORT THEIR SHIP, ADEN, 29 OCT 2000 (U.S. NAVY / NARA)
+-  267.5   3.3s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "ACROSS AN OCEAN?", "kicker": "ANIMATION · MAP: NATURAL EARTH"} | 
+-  270.8   5.7s  still photo, slow push | USS COLE BEING TOWED FROM ADEN HARBOUR, 29 OCT 2000 (U.S. NAVY / NARA)
+-  276.5   3.7s  archive/Navy film (moving) | THE HEAVY-LIFT SHIP MV BLUE MARLIN, 2000 · U.S. NAVY VIDEO, LOW-RES (DVIDS)
+-  280.2   3.8s  still photo, slow push | COLE BESIDE THE SUBMERGED BLUE MARLIN OFF ADEN, END OF OCT 2000 (USMC / DOD)
+-  284.0   4.4s  ANIMATION/SCHEMATIC line-art scene 'cole-lift' {"title": "HOW YOU CARRY A DESTROYER", "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE"} | 
+-  288.5   2.8s  ANIMATION/SCHEMATIC line-art scene 'cole-lift' {"title": "HOW YOU CARRY A DESTROYER", "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE"} | 
+-  291.2   3.1s  ANIMATION/SCHEMATIC line-art scene 'cole-lift' {"title": "HOW YOU CARRY A DESTROYER", "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE"} | 
+-  294.3   3.6s  archive/Navy film (moving) | COLE SETTLING ONTO BLUE MARLIN'S DECK OFF ADEN, OCT 2000 · U.S. NAVY VIDEO, LOW-RES (DVIDS)
+-  297.9   4.2s  still photo, slow push | USS COLE ON MV BLUE MARLIN OFF ADEN, END OF OCT 2000 (U.S. NAVY / NARA)
+-  302.1   3.5s  still photo, slow push | COLE LIFTED FROM THE WATER BY MV BLUE MARLIN, END OF OCT 2000 (USMC / DOD)
+-  305.6   3.5s  archive/Navy film (moving) | COLE ON BLUE MARLIN'S DECK, 2000 · U.S. NAVY VIDEO, LOW-RES (DVIDS)
+-  309.2   4.9s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "THE LONG WAY HOME", "kicker": "ANIMATION · ROUTE AS REPORTED, NOV 2000 · MAP: NATURAL EARTH"} | 
+-  314.1   2.7s  archive/Navy film (moving) | BLUE MARLIN CARRIES USS COLE AT SEA, 2000 · U.S. NAVY VIDEO, LOW-RES (DVIDS)
+-  316.8   5.6s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  322.4   3.9s  archive/Navy film (moving) | BLUE MARLIN BRINGS COLE PAST INGALLS, PASCAGOULA, DEC 2000 · U.S. NAVY VIDEO, LOW-RES (DVIDS)
+-  326.3   4.0s  archive/Navy film (moving) | INGALLS SHIPBUILDING, PASCAGOULA: “RETURN USS COLE TO FLEET” · ARCHIVE, U.S. NAVY (DVIDS)
+-  330.3   1.7s  archive/Navy film (moving) + big number 14 (THE REPAIR) landing on its word | USS COLE UNDER WAY AFTER HER REPAIR · ARCHIVE, U.S. NAVY (DVIDS)
+-  332.0   5.5s  archive/Navy film (moving) + big number ≈$250M (550+ TONS OF NEW STEEL · COST) landing on its word | COLE ON THE BLOCKS AT PASCAGOULA, DEC 2000 · U.S. NAVY VIDEO, LOW-RES (DVIDS)
+-  337.5   4.5s  still photo, slow push | USS COLE RETURNS TO NORFOLK AFTER REPAIRS, APR 2002 (U.S. NAVY)
+-  342.0   3.4s  still photo, slow push + kinetic type: A HAPPY ENDING? / IT WASN'T. | FAMILIES GREET USS COLE IN NORFOLK, APR 2002 (U.S. NAVY)
+-  345.5   4.7s  still photo, slow push | DEFENSE SECRETARY WILLIAM COHEN ON THE USS COLE COMMISSION REPORT, JAN 2001 (DOD)
+-  350.2   4.0s  archive/Navy film (moving) + kinetic type: WHO DID THIS? / HOW WAS IT ALLOWED? | THE HALL OF HEROES PLAQUES ABOARD USS COLE · U.S. NAVY (DVIDS)
+-  354.2   2.4s  archive/Navy film (moving) | USS COLE'S CREW IN RANKS, 2014 · U.S. NAVY (DVIDS)
+-  356.6   4.8s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"cards": [{"tag": "REQUIRED IN PORT", "kind": "number", "lines": ["62 SECURITY", "MEASURES"], "at": 0.1}, {"tag": "NAVY INVESTIGATING OFFICER", "kind": "number", "lines": ["ABOUT HALF:", "NOT IN PLACE"], "at": 2.56}], "head": "NAVY INQUIRY, 2001 "} | 
+-  361.5   4.1s  still photo, slow push + kinetic type: ABOUT HALF / NOT IN PLACE | USS COLE, NORFOLK, 1990s (U.S. NAVY / NARA)
+-  365.6   5.2s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"cards": [{"tag": "REQUIRED IN PORT", "kind": "number", "lines": ["62 SECURITY", "MEASURES"], "at": -1}, {"tag": "NAVY INVESTIGATING OFFICER", "kind": "number", "lines": ["ABOUT HALF:", "NOT IN PLACE"], "at": -1}, {"tag": "ADMIRALS WHO REVIEWED IT", "kind": "number", "lines": ["CAPTAIN ACTED", "REA | 
+-  370.8   5.5s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"cards": [{"tag": "NAVY INVESTIGATING OFFICER", "kind": "number", "lines": ["ABOUT HALF:", "NOT IN PLACE"], "at": -1}, {"tag": "ADMIRALS WHO REVIEWED IT", "kind": "number", "lines": ["CAPTAIN ACTED", "REASONABLY"], "at": -1}, {"tag": "ADMIRALS WHO REVIEWED IT", "kind": "number", "lines": ["FULL SEC | 
+-  376.3   2.6s  archive/Navy film (moving) | USS COLE'S OFFICERS AND CHIEFS IN RANKS, 2014 · U.S. NAVY (DVIDS)
+-  378.9   4.0s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE NAVY'S TOP ADMIRAL ", "cards": [{"tag": "ADM. VERN CLARK, CHIEF OF NAVAL OPERATIONS, JAN 2001", "at": 0.3, "kind": "quote", "lines": ["“the system – all of us –", "did not equip this", "Skipper for success”"]}]} | 
+-  382.9   1.7s  archive/Navy film (moving) + kinetic type: NO ONE PUNISHED | USS COLE'S ENSIGN, 2025 · U.S. NAVY (DVIDS)
+-  384.6   4.9s  still photo, slow push | GEN. WILLIAM CROUCH AND ADM. HAROLD GEHMAN, CO-CHAIRS OF THE USS COLE COMMISSION (DOD)
+-  389.5   4.6s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  394.1   2.5s  still photo, slow push + big number 53 (THE USS COLE COMMISSION, 9 JAN 2001) landing on its word | THE USS COLE COLOUR GUARD, 20TH ANNIVERSARY, NORFOLK, 2020 (U.S. NAVY / DVIDS)
+-  396.6   4.7s  archive/Navy film (moving) + kinetic type: NO INDIVIDUAL BLAME | MEMORIAL STARS SET IN COLE'S DECK · U.S. NAVY (DVIDS)
+-  401.3   2.8s  still photo, slow push | THE HARBOUR ENTRANCE LIGHT, ADEN · PHOTO T3N60, CC BY-SA 3.0 (COMMONS)
+-  404.1   3.9s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2000.0, "text": "JAN 2000", "label": "THE SULLIVANS", "at": 2.24, "red": true}, {"year": 2000.78, "text": "OCT 2000", "label": "COLE", "at": 0.2}], "title": "TWO ATTEMPTS, ONE HARBOUR"} | 
+-  408.0   4.1s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT"} | 
+-  412.1   3.0s  ANIMATION/SCHEMATIC line-art scene 'cole-top' {"title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT"} | 
+-  415.2   4.2s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2000.0, "text": "JAN 2000", "label": "BOAT FOUNDERED", "at": -1, "red": true}, {"year": 2000.78, "text": "OCT 2000", "label": "COLE", "at": -1}], "title": "TWO ATTEMPTS, ONE HARBOUR"} | 
+-  419.3   4.0s  still photo, slow push + kinetic type: THEY WAITED / FOR THE NEXT SHIP | STEAMER POINT, ADEN, 2013 · PHOTO BRIAN HARRINGTON SPIER, CC BY-SA 2.0 (COMMONS)
+-  423.4   4.9s  archive/Navy film (moving) + kinetic type: NOBODY IN AMERICA KNEW | USS COLE'S OFFICERS ON THE BRIDGE WING AT SEA, 2025 · U.S. NAVY (DVIDS)
+-  428.2   3.8s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "WHO WAS BEHIND IT ", "cards": [{"tag": "9/11 COMMISSION REPORT, 2004", "at": 2.48, "kind": "quote", "lines": ["“a full-fledged", "al Qaeda operation”"]}]} | 
+-  432.1   2.5s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "WHO WAS BEHIND IT ", "cards": [{"tag": "9/11 COMMISSION REPORT, 2004", "at": -1, "kind": "quote", "lines": ["“a full-fledged", "al Qaeda operation”"]}, {"tag": "9/11 COMMISSION REPORT, 2004", "at": 0.12, "kind": "quote", "lines": ["“supervised directly", "by Bin Ladin”"]}]} | 
+-  434.5   3.4s  archive/Navy film (moving) + kinetic type: LESS THAN A YEAR LATER: / SEPTEMBER 11, 2001 | THE FLAG ABOARD USS COLE, 2014 · U.S. NAVY (DVIDS)
+-  438.0   5.3s  archive/Navy film (moving) + big number 2 (INDICTED IN NEW YORK, MAY 2003) landing on its word | YOUNG SAILORS AT A COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)
+-  443.3   2.4s  still photo, slow push + kinetic type: AN ALLEGED PART / IN THE PLOT | USS COLE AT SEA, 2000 (U.S. NAVY / NARA)
+-  445.6   2.9s  archive/Navy film (moving) + kinetic type: NEITHER FACED / A U.S. JURY | EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  448.5   2.1s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "NEW YORK, MAY 2003 ", "cards": [{"tag": "INDICTED 2003, NEVER TRIED", "at": 0.05, "kind": "number", "lines": ["JAMAL AL-BADAWI"]}]} | 
+-  450.6   4.5s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  455.1   2.5s  still photo, slow push + kinetic type: ONE NAME | THE MILITARY COMMISSIONS COURTHOUSE, GUANTÁNAMO BAY (DOD)
+-  457.6   3.8s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE ACCUSED ", "cards": [{"tag": "ABD AL-RAHIM AL-NASHIRI · SAUDI · ACCUSED", "at": 0.57, "kind": "number", "lines": ["AL-NASHIRI"]}]} | 
+-  461.4   3.9s  still photo, slow push + kinetic type: PROSECUTORS SAY: / HE PLANNED IT | CAMP JUSTICE, GUANTÁNAMO BAY, 2008 (DOD / DVIDS)
+-  465.3   2.0s  archive/Navy film (moving) + kinetic type: PLEADED NOT GUILTY | THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  467.3   3.6s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "DUBAI, UNITED ARAB EMIRATES", "kicker": "ANIMATION · MAP: NATURAL EARTH"} | 
+-  471.0   3.3s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "DUBAI, UNITED ARAB EMIRATES", "kicker": "ANIMATION · MAP: NATURAL EARTH · SENATE INTELLIGENCE COMMITTEE"} | 
+-  474.3   5.3s  still photo, slow push + kinetic type: NOT A RUMOUR / THE GOVERNMENT'S OWN RECORDS | THE SENATE INTELLIGENCE COMMITTEE REPORT, 9 DEC 2014 (S. REPT. 113-288, PUBLIC DOMAIN)
+-  479.5   4.2s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2002.85, "text": "2002", "label": "TO THE CIA", "at": 0.1}, {"year": 2006.7, "text": "2006", "label": "GUANTÁNAMO", "at": 0.88}], "title": "NEARLY FOUR YEARS"} | 
+-  483.7   2.9s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"cards": [{"tag": "SSCI REPORT, 2014 · NOV 2002", "at": 2.22, "kind": "quote", "lines": ["“subjected to the", "waterboard at least", "three times”"]}], "head": "SENATE REPORT, 2014 "} | 
+-  486.6   3.9s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"cards": [{"tag": "SSCI REPORT, 2014 · NOV 2002", "at": -1, "kind": "quote", "lines": ["“subjected to the", "waterboard at least", "three times”"]}], "head": "SENATE REPORT, 2014 "} | 
+-  490.4   4.4s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"cards": [{"tag": "SSCI REPORT, 2014 · NOV 2002", "at": -1, "kind": "quote", "lines": ["“subjected to the", "waterboard at least", "three times”"]}, {"tag": "SSCI, CITING THE CIA IG", "at": 2.42, "kind": "number", "lines": ["A GUN AND", "A POWER DRILL"]}], "head": "SENATE REPORT, 2014 "} | 
+-  494.8   5.9s  archive/Navy film (moving) + kinetic type: REMEMBER THAT / A BIG PART / OF THE 26 YEARS | COLE REMEMBRANCE CEREMONY, ARLINGTON NATIONAL CEMETERY · U.S. NAVY (DVIDS)
+-  500.8   4.6s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  505.4   1.6s  archive/Navy film (moving) | THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  507.0   3.5s  still photo, slow push + kinetic type: 2008 · 2009 / IT CAME OUT IN PIECES | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  510.5   3.9s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.1, "text": "2008", "label": "CONFIRMED", "at": 0.05}, {"year": 2009.6, "text": "2009", "label": "IG REPORT", "at": 0.3}, {"year": 2014.9, "text": "2014", "label": "SENATE REPORT", "at": 2.34, "red": true}], "title": "IT CAME OUT IN PIECES"} | 
+-  514.4   3.6s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"cards": [{"tag": "SSCI, 9 DEC 2014", "at": 1.24, "kind": "number", "lines": ["THE SUMMARY", "MADE PUBLIC"]}], "head": "SENATE REPORT, 2014 "} | 
+-  518.0   3.7s  archive/Navy film (moving) | THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)
+-  521.7   3.6s  archive/Navy film (moving) | INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  525.4   2.2s  archive/Navy film (moving) | CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  527.6   5.1s  archive/Navy film (moving) + kinetic type: A MILITARY COMMISSION / ITS OWN RULES | CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  532.7   4.5s  still photo, slow push + kinetic type: ARGUED OVER | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  537.2   5.3s  archive/Navy film (moving) + kinetic type: A FEDERAL COURT: / SETTLED FOR DECADES | A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)
+-  542.5   5.8s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "AT GUANTÁNAMO, ALL NEW ", "cards": [{"tag": "QUESTION 1", "at": 0.05, "kind": "number", "lines": ["WHAT EVIDENCE", "COUNTS"]}, {"tag": "QUESTION 2", "at": 2.182, "kind": "number", "lines": ["WHAT A DEFENDANT", "MAY SEE"]}, {"tag": "QUESTION 3", "at": 4.06, "kind": "number", "lines": ["WHAT | 
+-  548.3   4.7s  archive/Navy film (moving) + kinetic type: EVERY ANSWER / COULD BE APPEALED | A WATCHTOWER AT CAMP DELTA, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  553.0   2.9s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": 1.68}], "title": "THE CASE, 2008-2011"} | 
+-  555.9   4.6s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": -1}, {"year": 2009.1, "text": "2009", "label": "WITHDRAWN", "at": 3.74}], "title": "THE CASE, 2008-2011"} | 
+-  560.5   3.2s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": -1}, {"year": 2009.1, "text": "2009", "label": "WITHDRAWN", "at": -1}, {"year": 2011.3, "text": "2011", "label": "CHARGED AGAIN", "at": 0.26, "red": true}], "title": "THE CASE, 2008-2011"} | 
+-  563.7   3.4s  still photo, slow push + kinetic type: DEATH PENALTY | BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011 (U.S. NAVY)
+-  567.1   3.8s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": -1}, {"year": 2009.1, "text": "2009", "label": "WITHDRAWN", "at": -1}, {"year": 2011.3, "text": "2011", "label": "CHARGED AGAIN", "at": -1, "red": true}], "title": "THE CASE, 2008-2011"} | 
+-  570.9   2.3s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2011.86, "text": "2011", "label": "ARRAIGNED", "at": -1}, {"year": 2026, "text": "2026", "label": "STILL NO VERDICT", "at": 0.2, "red": true}], "title": "THE CASE, 2011-2026"} | 
+-  573.2   2.5s  archive/Navy film (moving) + kinetic type: IN CIRCLES | USS COLE'S OFFICERS AND CHIEFS IN RANKS, 2014 · U.S. NAVY (DVIDS)
+-  575.7   3.6s  still photo, slow push + big number 2017 (LEAD DEFENCE LAWYERS QUIT) landing on its word | RICHARD KAMMEN, THEN LEAD DEFENCE COUNSEL FOR AL-NASHIRI, GUANTÁNAMO, NOV 2014 (DOD)
+-  579.4   2.8s  archive/Navy film (moving) + kinetic type: A SUSPECTED / LISTENING DEVICE | THE SPECTATOR GALLERY, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  582.1   4.9s  archive/Navy film (moving) + kinetic type: HELD IN CONTEMPT | A FENCED WALKWAY, EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  587.1   3.0s  archive/Navy film (moving) + kinetic type: THE GENERAL'S CONVICTION / THROWN OUT, 2018 | CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  590.1   3.5s  archive/Navy film (moving) + kinetic type: AND THE JUDGE? | THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)
+-  593.6   4.3s  archive/Navy film (moving) + kinetic type: APPLYING FOR A JOB / AT THE JUSTICE DEPT. | THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  597.9   6.0s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "2019 ", "cards": [{"tag": "U.S. COURT OF APPEALS, D.C. CIRCUIT", "at": 3.54, "kind": "number", "lines": ["2+ YEARS OF RULINGS", "THROWN OUT"]}]} | 
+-  603.9   5.7s  archive/Navy film (moving) + kinetic type: “AN INTOLERABLE CLOUD / OF PARTIALITY” | THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  609.5   2.1s  archive/Navy film (moving) + kinetic type: YEARS OF WORK, / GONE | ROWS OF DEFENCE TABLES, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  611.6   2.1s  archive/Navy film (moving) | A WELDER IN USS COLE'S WORKSHOP, 2024 · U.S. NAVY (DVIDS)
+-  613.7   5.6s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2002, "label": "BUSH", "at": 0.1}, {"year": 2009, "label": "OBAMA", "at": 0.9}, {"year": 2017, "label": "TRUMP", "at": 1.7}, {"year": 2021, "label": "BIDEN", "at": 2.5}, {"year": 2025, "label": "TRUMP", "at": 3.3, "red": true}], "title": "FIVE ADMINISTRATIONS"} | 
+-  619.3   2.5s  archive/Navy film (moving) | USS COLE RETURNS TO NORFOLK FROM DEPLOYMENT, 2022 · U.S. NAVY (DVIDS)
+-  621.8   2.4s  archive/Navy film (moving) | USS COLE UNDER WAY AFTER HER REPAIR · ARCHIVE, U.S. NAVY (DVIDS)
+-  624.2   4.5s  ANIMATION/SCHEMATIC line-art scene 'cole-eras' {"kicker": "SCHEMATIC · USS COLE (DDG-67)"} | 
+-  628.7   3.2s  archive/Navy film (moving) | EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  631.9   2.0s  archive/Navy film (moving) + kinetic type: NEW JUDGES | THE JUDGE'S BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)
+-  633.8   5.6s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"], "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"}, {"date": "2025", "tag": "APPEALS COURT (CMCR)" | 
+-  639.4   5.7s  archive/Navy film (moving) | COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  645.1   2.0s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "AUGUST 2023 ", "cards": [{"tag": "STATEMENTS TO FBI-LED INTERVIEWERS, 2007", "at": 0.05, "kind": "number", "lines": ["CANNOT", "BE USED"]}]} | 
+-  647.1   4.1s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "AUGUST 2023 ", "cards": [{"tag": "STATEMENTS TO FBI-LED INTERVIEWERS, 2007", "at": -1, "kind": "number", "lines": ["CANNOT", "BE USED"]}, {"tag": "THE MILITARY JUDGE'S RULING", "at": 1.22, "kind": "number", "lines": ["TAINTED BY THE", "TORTURE BEFORE"]}]} | 
+-  651.2   4.1s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"], "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"}, {"date": "2025", "tag": "APPEALS COURT (CMCR)" | 
+-  655.3   2.7s  archive/Navy film (moving) + kinetic type: THINK ABOUT THAT | ILLUSTRATIVE · INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  658.0   4.4s  still photo, slow push + big number 20+ (HELD BY THE U.S. GOVERNMENT) landing on its word | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  662.4   5.0s  archive/Navy film (moving) + kinetic type: WHAT MAY HAVE BEEN / ITS STRONGEST EVIDENCE | COURTROOM TABLES, GUANTÁNAMO COMMISSIONS, 2011 · DOD (DVIDS)
+-  667.4   3.4s  still photo, slow push | FAMILIES AT THE COLE MEMORIAL SERVICE, NORFOLK, 18 OCT 2000 (U.S. NAVY / NARA)
+-  670.8   4.9s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "SUDAN", "kicker": "ANIMATION · MAP: NATURAL EARTH"} | 
+-  675.8   3.8s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE FAMILIES v. SUDAN ", "cards": [{"tag": "U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)", "at": 0.84, "kind": "number", "lines": ["$300M+", "FOR THE FAMILIES"]}]} | 
+-  679.5   4.4s  archive/Navy film (moving) + kinetic type: THE SUPREME COURT, 2019: / JUDGMENT THROWN OUT | A SAILOR WITH THE FLAG, USS COLE MEMORIAL CEREMONY, 2014 · U.S. NAVY (DVIDS)
+-  683.9   3.2s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE FAMILIES v. SUDAN ", "cards": [{"tag": "U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)", "at": -1, "kind": "number", "lines": ["$300M+", "FOR THE FAMILIES"]}, {"tag": "U.S. SUPREME COURT, MAR 2019, 8-1", "at": 0.05, "kind": "number", "lines": ["JUDGMENT", "THROWN OUT"]}]} | 
+-  687.1   4.6s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE FAMILIES v. SUDAN ", "cards": [{"tag": "U.S. SUPREME COURT, MAR 2019, 8-1", "at": -1, "kind": "number", "lines": ["JUDGMENT", "THROWN OUT"]}, {"tag": "FEB 2020", "at": 2.14, "kind": "number", "lines": ["SUDAN SETTLES", "NO ADMISSION"]}]} | 
+-  691.7   2.1s  still photo, slow push | A WREATH AT THE USS COLE MEMORIAL, NORFOLK, 12 OCT 2011 (U.S. NAVY)
+-  693.8   1.9s  archive/Navy film (moving) + kinetic type: ONE MORE TURN | A WREATH AT THE GRAVES, COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)
+-  695.7   4.4s  archive/Navy film (moving) + kinetic type: THE NEW YORK TIMES | THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)
+-  700.1   2.4s  archive/Navy film (moving) + kinetic type: A PLEA DEAL, / AGREED IN 2025 | USS COLE FAMILIES ON THE PIER, NORFOLK, 2022 · U.S. NAVY (DVIDS)
+-  702.5   3.4s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "EARLY 2026 ", "cards": [{"tag": "THE NEW YORK TIMES, 5 FEB 2026 (PRESS REPORT)", "at": -1, "kind": "number", "lines": ["A PLEA DEAL,", "AGREED IN 2025"]}, {"tag": "THE DEAL", "at": 0.96, "kind": "number", "lines": ["NO DEATH", "PENALTY"]}]} | 
+-  705.9   2.8s  still photo, slow push | RETIRED MASTER CHIEF PAUL ABNEY, A COLE SURVIVOR, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)
+-  708.7   3.5s  archive/Navy film (moving) | USS COLE AT THE NORFOLK PIER, 20TH ANNIVERSARY, 2020 · U.S. NAVY (DVIDS)
+-  712.3   3.4s  still photo, slow push + kinetic type: TURNED DOWN | THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)
+-  715.7   2.5s  archive/Navy film (moving) | CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  718.2   4.9s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE DEFENCE ", "cards": [{"tag": "HIS LAWYERS ARGUED", "at": 2.7, "kind": "number", "lines": ["UNFIT TO", "STAND TRIAL?"]}]} | 
+-  723.1   5.3s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"], "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"}, {"date": "2025", "tag": "APPEALS COURT (CMCR)" | 
+-  728.4   4.1s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"], "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"}, {"date": "2025", "tag": "APPEALS COURT (CMCR)" | 
+-  732.5   3.6s  archive/Navy film (moving) + kinetic type: THE FIRST / DEATH-PENALTY TRIAL | THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)
+-  736.1   3.0s  archive/Navy film (moving) | CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  739.1   2.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  741.4   4.0s  archive/Navy film (moving) | THE SPECTATOR GALLERY, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  745.4   2.6s  archive/Navy film (moving) | THE BENCH, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  748.0   2.0s  still photo, slow push + kinetic type: COULD THEY / VOTE FOR DEATH? | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  750.0   5.5s  ANIMATION/SCHEMATIC line-art scene 'cole-count' {"big": "20", "kicker": "ANIMATION · ONE MARK PER OFFICER · JUST SECURITY"} | 
+-  755.5   2.6s  ANIMATION/SCHEMATIC line-art scene 'cole-bars' {"title": "THE JURY: 8 OF 20 CHOSEN", "kicker": "AS OF 18 NOV 2026 · JUST SECURITY (LAST PRESS REPORT)", "items": [{"label": "CHOSEN", "value": 8, "at": 1.32, "hero": true, "text": "8"}, {"label": "NEEDED", "value": 20, "at": 0.1, "text": "20"}], "big": ""} | 
+-  758.1   4.7s  still photo, slow push + big number 2027 (THE TRIAL IS EXPECTED TO RUN INTO) landing on its word | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  762.8   4.1s  archive/Navy film (moving) + kinetic type: PRESUMED INNOCENT / NO VERDICT | A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)
+-  766.9   3.1s  archive/Navy film (moving) | USS COLE COMES HOME TO NORFOLK, 2022 · U.S. NAVY (DVIDS)
+-  770.0   2.1s  still photo, slow push | USS COLE ON HER FIRST DEPLOYMENT SINCE THE ATTACK, DEC 2003 (U.S. NAVY)
+-  772.1   2.0s  archive/Navy film (moving) | A SAILOR AT WORK ON USS COLE'S DECK, 2024 · U.S. NAVY (DVIDS)
+-  774.1   4.9s  archive/Navy film (moving) | USS COLE'S CREW ON THE BRIDGE, 2017 · U.S. NAVY (DVIDS)
+-  779.0   5.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  784.2   4.1s  still photo, slow push | USS COLE TRANSITS THE U.S. CENTRAL COMMAND AREA, 4 DEC 2024 (U.S. NAVY / DVIDS)
+-  788.3   2.5s  still photo, slow push | USS COLE RETURNS TO NORFOLK, 23 DEC 2024 (U.S. NAVY / DVIDS)
+-  790.8   3.6s  archive/Navy film (moving) | USS COLE ENTERS GUANTÁNAMO BAY, 10 JULY 2025 · U.S. NAVY (DVIDS)
+-  794.4   3.7s  archive/Navy film (moving) | USS COLE AT THE PIER, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)
+-  798.1   6.0s  still photo, slow push + big number 28 (THE COLE MEMORIAL, NORFOLK) landing on its word | THE USS COLE MEMORIAL, NAVAL STATION NORFOLK (U.S. NAVY / DVIDS)
+-  804.1   2.4s  still photo, slow push + big number 17 (ONE FOR EACH SAILOR) landing on its word | A SAILOR AT THE COLE MEMORIAL, NORFOLK, 12 OCT 2018 (U.S. NAVY / DVIDS)
+-  806.5   3.2s  archive/Navy film (moving) + big number 11 (ONE FOR EACH CHILD LEFT BEHIND) landing on its word | A WREATH FOR THE 17 ABOARD USS COLE, 2014 · U.S. NAVY (DVIDS)
+-  809.8   2.6s  archive/Navy film (moving) + kinetic type: WHY 26 YEARS? | USS COLE'S CREW AND THE WREATH AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  812.4   5.6s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  817.9   4.3s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  822.2   4.3s  still photo, slow push | THE SENATE INTELLIGENCE COMMITTEE REPORT, 9 DEC 2014 (S. REPT. 113-288)
+-  826.5   3.7s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  830.2   3.8s  archive/Navy film (moving) | CAMP JUSTICE, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  834.0   4.9s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  838.9   3.6s  archive/Navy film (moving) | THE SHIP'S BELL TOLLS FOR THE 17, USS COLE, 2014 · U.S. NAVY (DVIDS)
+-  842.5   3.3s  archive/Navy film (moving) | SHORING INSIDE USS COLE, ADEN · U.S. NAVY VIDEO, OCT 2000, LOW-RES (DVIDS)
+-  845.8   4.3s  ANIMATION/SCHEMATIC line-art scene 'cole-eras' {"kicker": "SCHEMATIC · USS COLE (DDG-67)"} | 
+-  850.1   5.8s  archive/Navy film (moving) + kinetic type: WILL IT STILL BE / ABOUT THE 17? | THE SHIP'S BELL FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)
+-  855.9   2.1s  archive/Navy film (moving) | A RIFLE SALUTE FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)
+-  858.0   3.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  861.9   2.8s  archive/Navy film (moving) | USS COLE (DDG-67) AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  864.6   5.5s  archive/Navy film (moving) | USS COLE PUTS TO SEA FROM GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)
+-  870.1   4.1s  still photo, slow push | USS COLE, NORFOLK, 23 DEC 2024 (U.S. NAVY / DVIDS)
+-  874.2   4.1s  archive/Navy film (moving) | USS COLE'S ENSIGN, JULY 2025 · U.S. NAVY (DVIDS)
+
+Screen time by type: film 36%, animation 34%, still photo 23%, map 6%
+
+## Sound effects placed (time s, role, note)
+
+-   46.3  hit  26 YEARS? lands
+-   59.3  tick  light table: card 2
+-  102.1  tick  typewriter: THREAT CONDITION BRAVO
+-  106.3  hit  27 lands
+-  129.3  hit  CORRECTED stamp
+-  157.3  tick  pen: 40 x 60 ft
+-  227.4  hit  96+ HOURS lands
+-  240.0  tick  page turn: the NHHC director's words
+-  311.1  tick  pen: the Cape of Good Hope
+-  330.7  hit  14 MONTHS lands
+-  344.2  boom  sub thud: IT WASN'T
+-  359.2  tick  shutter: about half not in place
+-  369.9  tick  shutter: acted reasonably
+-  379.2  tick  typewriter: the CNO's words
+-  394.5  hit  53 lands
+-  430.7  tick  page turn: the 9/11 Commission
+-  515.6  tick  page turn: the Senate report
+-  571.4  hit  15 YEARS AGO lands
+-  601.4  hit  THROWN OUT stamp
+-  610.4  boom  sub thud: GONE
+-  646.4  hit  SUPPRESSED stamp
+-  684.4  tick  shutter: a technicality
+-  705.0  pop  REJECTED lands
+-  750.2  pop  20 lands
+-  809.8  riser  into the answer
+-  813.8  tick  light table: tick 1
+-  820.8  tick  light table: tick 2
+-  837.8  tick  pen: tick 4
+
+Frame sheets: sheet_NN_*.jpg, one frame per second, time stamped top-left (m:ss). The video file itself is uss_cole_full_v2.mp4.
