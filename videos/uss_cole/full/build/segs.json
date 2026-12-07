@@ -5,8 +5,7 @@
   "ss": 42.0,
   "label": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "crop": "720:260:0:146",
-  "fit": "pillar",
+  "crop": "720:300:0:106",
   "file": "c01_s02.mp4",
   "dur": 3.0
  },
@@ -82,7 +81,6 @@
   "ss": 94.4,
   "label": "JUDGE'S CHAIR, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c01_s13.mp4",
   "dur": 2.22
  },
@@ -114,7 +112,6 @@
   "ss": 2.0,
   "label": "SPECTATOR GALLERY, COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c01_s17.mp4",
   "dur": 3.46
  },
@@ -282,12 +279,12 @@
  },
  {
   "kind": "photo",
-  "src": "grab_769201_lakeina_m_francis_c.jpg",
+  "src": "grab_769201_lakeina_m_francis_169.jpg",
   "label": "MSSN LAKEINA M. FRANCIS, 19 · U.S. NAVY PORTRAIT (DVIDS, 2020)",
   "move": "in",
   "focus": [
    0.5,
-   0.3
+   0.4
   ],
   "grade": "ship",
   "file": "c02_s31.mp4",
@@ -295,12 +292,12 @@
  },
  {
   "kind": "photo",
-  "src": "grab_769201_andrew_triplett_c.jpg",
+  "src": "grab_769201_andrew_triplett_169.jpg",
   "label": "LT. (JG) ANDREW TRIPLETT, 31 · U.S. NAVY PORTRAIT (DVIDS, 2020)",
   "move": "in",
   "focus": [
    0.5,
-   0.25
+   0.4
   ],
   "grade": "ship",
   "file": "c02_s32.mp4",
@@ -487,8 +484,8 @@
  },
  {
   "kind": "photo",
-  "src": "nara_6610001.jpg",
-  "label": "COLE'S CREW ESCORT THEIR SHIP, ADEN, 29 OCT 2000 (U.S. NAVY / NARA)",
+  "src": "nara_6612154.jpg",
+  "label": "SAILORS ON USS ABRAHAM LINCOLN PACK SEA BAGS FOR COLE'S CREW, OCT 2000 (U.S. NAVY / NARA)",
   "move": "in",
   "focus": [
    0.5,
@@ -657,7 +654,7 @@
   "move": "in",
   "focus": [
    0.5,
-   0.2
+   0.08
   ],
   "grade": "ship",
   "file": "c05_s01.mp4",
@@ -697,6 +694,15 @@
  {
   "kind": "film",
   "src": "dvids_vid_365981.mp4",
+  "ss": 245.0,
+  "label": "A SAILOR WITH THE FLAG, USS COLE MEMORIAL CEREMONY, 2014 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s06.mp4",
+  "dur": 5.55
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365981.mp4",
   "ss": 117.0,
   "label": "USS COLE'S OFFICERS AND CHIEFS IN RANKS, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
@@ -705,9 +711,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_971211.mp4",
-  "ss": 20.5,
-  "label": "USS COLE'S ENSIGN, 2025 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 33.0,
+  "label": "USS COLE'S COLOUR GUARD, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c05_s10.mp4",
   "dur": 2.01
@@ -819,7 +825,6 @@
   "ss": 45.0,
   "label": "EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c05_s27.mp4",
   "dur": 3.21
  },
@@ -838,12 +843,12 @@
  },
  {
   "kind": "photo",
-  "src": "dvids_img_72577.jpg",
-  "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2008 (DOD / DVIDS)",
+  "src": "cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+  "label": "BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011",
   "move": "in",
   "focus": [
    0.5,
-   0.5
+   0.3
   ],
   "grade": "ship",
   "file": "c06_s02.mp4",
@@ -855,22 +860,8 @@
   "ss": 145.5,
   "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c06_s03.mp4",
   "dur": 2.4
- },
- {
-  "kind": "photo",
-  "src": "ssci_cover.jpg",
-  "label": "THE SENATE INTELLIGENCE COMMITTEE REPORT, 9 DEC 2014 (S. REPT. 113-288, PUBLIC DOMAIN)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.4
-  ],
-  "grade": "ship",
-  "file": "c06_s06.mp4",
-  "dur": 5.61
  },
  {
   "kind": "film",
@@ -887,7 +878,6 @@
   "ss": 110.2,
   "label": "THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c06_s13.mp4",
   "dur": 1.99
  },
@@ -910,7 +900,6 @@
   "ss": 62.0,
   "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c06_s17.mp4",
   "dur": 4.09
  },
@@ -920,7 +909,6 @@
   "ss": 65.0,
   "label": "INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s01.mp4",
   "dur": 3.99
  },
@@ -930,7 +918,6 @@
   "ss": 137.0,
   "label": "CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s02.mp4",
   "dur": 2.57
  },
@@ -940,7 +927,6 @@
   "ss": 120.4,
   "label": "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s03.mp4",
   "dur": 5.42
  },
@@ -963,7 +949,6 @@
   "ss": 28.2,
   "label": "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s05.mp4",
   "dur": 5.7
  },
@@ -973,18 +958,17 @@
   "ss": 74.0,
   "label": "A WATCHTOWER AT CAMP DELTA, GUANTÁNAMO, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s07.mp4",
   "dur": 5.05
  },
  {
   "kind": "photo",
-  "src": "cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
-  "label": "BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011 (U.S. NAVY)",
+  "src": "court_members_2012.jpg",
+  "label": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 (DOD)",
   "move": "in",
   "focus": [
    0.5,
-   0.4
+   0.5
   ],
   "grade": "ship",
   "file": "c07_s11.mp4",
@@ -1005,8 +989,8 @@
   "label": "RICHARD KAMMEN, THEN LEAD DEFENCE COUNSEL FOR AL-NASHIRI, GUANTÁNAMO, NOV 2014 (DOD)",
   "move": "in",
   "focus": [
-   0.5,
-   0.4
+   0.35,
+   0.1
   ],
   "grade": "ship",
   "file": "c07_s15.mp4",
@@ -1018,7 +1002,6 @@
   "ss": 3.0,
   "label": "THE SPECTATOR GALLERY, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s16.mp4",
   "dur": 3.14
  },
@@ -1028,7 +1011,6 @@
   "ss": 10.0,
   "label": "A FENCED WALKWAY, EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s17.mp4",
   "dur": 5.27
  },
@@ -1038,7 +1020,6 @@
   "ss": 89.0,
   "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s18.mp4",
   "dur": 3.39
  },
@@ -1048,7 +1029,6 @@
   "ss": 106.2,
   "label": "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s19.mp4",
   "dur": 3.85
  },
@@ -1058,17 +1038,19 @@
   "ss": 45.0,
   "label": "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s20.mp4",
   "dur": 4.64
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_152596.mp4",
-  "ss": 113.0,
-  "label": "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
+  "kind": "photo",
+  "src": "cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+  "label": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c07_s22.mp4",
   "dur": 6.02
  },
@@ -1078,7 +1060,6 @@
   "ss": 99.0,
   "label": "ROWS OF DEFENCE TABLES, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s23.mp4",
   "dur": 2.42
  },
@@ -1116,7 +1097,6 @@
   "ss": 52.0,
   "label": "EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c07_s29.mp4",
   "dur": 3.51
  },
@@ -1126,7 +1106,6 @@
   "ss": 5.0,
   "label": "THE JUDGE'S BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c08_s01.mp4",
   "dur": 2.31
  },
@@ -1136,17 +1115,19 @@
   "ss": 110.6,
   "label": "COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c08_s03.mp4",
   "dur": 6.07
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 66.0,
-  "label": "ILLUSTRATIVE · INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
+  "kind": "photo",
+  "src": "dvids_img_6883774.jpg",
+  "label": "USS COLE SURVIVORS, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
   "file": "c08_s07.mp4",
   "dur": 3.09
  },
@@ -1169,7 +1150,6 @@
   "ss": 76.0,
   "label": "COURTROOM TABLES, GUANTÁNAMO COMMISSIONS, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c08_s09.mp4",
   "dur": 5.37
  },
@@ -1189,8 +1169,8 @@
  {
   "kind": "film",
   "src": "dvids_vid_365981.mp4",
-  "ss": 246.0,
-  "label": "A SAILOR WITH THE FLAG, USS COLE MEMORIAL CEREMONY, 2014 · U.S. NAVY (DVIDS)",
+  "ss": 262.0,
+  "label": "THE COLOUR GUARD, USS COLE MEMORIAL CEREMONY, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s13.mp4",
   "dur": 4.7
@@ -1219,12 +1199,11 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_283025.mp4",
-  "ss": 30.0,
-  "label": "THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)",
+  "src": "dvids_vid_769201.mp4",
+  "ss": 82.0,
+  "label": "FAMILIES AND SAILORS AT THE COLE'S 20TH ANNIVERSARY, NORFOLK, 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
-  "crop": "680:480:40:0",
-  "fit": "pillar",
+  "crop": "1728:972:0:0",
   "file": "c08_s18.mp4",
   "dur": 4.71
  },
@@ -1279,7 +1258,6 @@
   "ss": 137.0,
   "label": "CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c08_s24.mp4",
   "dur": 2.82
  },
@@ -1289,17 +1267,19 @@
   "ss": 26.0,
   "label": "THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c08_s28.mp4",
   "dur": 3.99
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_152596.mp4",
-  "ss": 125.0,
-  "label": "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
+  "kind": "photo",
+  "src": "court_members_2012.jpg",
+  "label": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c08_s29.mp4",
   "dur": 3.36
  },
@@ -1309,8 +1289,6 @@
   "ss": 12.0,
   "label": "THE SPECTATOR GALLERY, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
   "grade": "none",
-  "crop": "680:480:40:0",
-  "fit": "pillar",
   "file": "c09_s02.mp4",
   "dur": 4.31
  },
@@ -1320,7 +1298,6 @@
   "ss": 146.0,
   "label": "THE BENCH, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c09_s03.mp4",
   "dur": 2.95
  },
@@ -1338,15 +1315,11 @@
   "dur": 2.37
  },
  {
-  "kind": "photo",
-  "src": "dvids_img_64536.jpg",
-  "label": "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "grade": "ship",
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 105.0,
+  "label": "THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "grade": "none",
   "file": "c09_s07.mp4",
   "dur": 5.02
  },
@@ -1356,7 +1329,6 @@
   "ss": 34.3,
   "label": "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c09_s08.mp4",
   "dur": 4.47
  },
@@ -1503,11 +1475,10 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_152596.mp4",
-  "ss": 130.0,
-  "label": "CAMP JUSTICE, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 405.0,
+  "label": "A RIFLE SALUTE AT THE USS COLE MEMORIAL CEREMONY, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c09_s26.mp4",
   "dur": 4.18
  },

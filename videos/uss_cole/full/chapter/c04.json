@@ -17,14 +17,99 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c04_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ADEN, OCTOBER 2000<small>U.S. AND BRITISH SHIPS ARRIVE</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS COLE",
+      "cls": ""
+     },
+     {
+      "text": "U.S. AND ROYAL NAVY SHIPS",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 46.6,
+       "lat": 10.8,
+       "alt": 700,
+       "look": [
+        45.2,
+        12.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": 46.1,
+       "lat": 11.3,
+       "alt": 520,
+       "look": [
+        45.1,
+        12.7
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": 0.2
+      },
+      {
+       "lon": 45.7,
+       "lat": 12.3,
+       "at": "@American"
+      }
+     ],
+     "rings": [
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "color": 14243627,
+       "radius": 5,
+       "at": 0.2
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",
@@ -210,14 +295,99 @@
    "id": "s17",
    "start": "t60.08",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c04_s17.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "PASCAGOULA, MISSISSIPPI<small>13 DECEMBER 2000</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>INGALLS SHIPBUILDING",
+      "cls": ""
+     },
+     {
+      "text": "GULF OF MEXICO",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_south",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -88.2,
+       "lat": 28.6,
+       "alt": 420,
+       "look": [
+        -88.56,
+        30.35
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": -88.4,
+       "lat": 29.4,
+       "alt": 240,
+       "look": [
+        -88.56,
+        30.36
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -88.56,
+       "lat": 30.35,
+       "at": "@Pascagoula"
+      },
+      {
+       "lon": -87.8,
+       "lat": 29.2,
+       "at": 0.5
+      }
+     ],
+     "rings": [
+      {
+       "lon": -88.56,
+       "lat": 30.35,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Pascagoula"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s18",

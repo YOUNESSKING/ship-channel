@@ -4,8 +4,8 @@ ROUTE_OUT = [[-76.3, 36.9], [-60, 37], [-30, 37], [-6, 35.9], [5, 37.5], [15, 35
 TOP = dict(title="ADEN HARBOUR, 12 OCT 2000", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE")
 SHOTS = [
  ("To understand that courtroom", P(ADEN_LIGHT + "_c", "THE HARBOUR ENTRANCE LIGHT, ADEN, YEMEN · PHOTO T3N60, CC BY-SA 3.0 (COMMONS)", "in", [0.5, 0.5])),
- ("In August 2000", mapshot("chesapeake",
-     [{"t": 0, "lon": -76.05, "lat": 36.45, "alt": 300, "look": [-76.33, 36.95], "fov": 40}, {"t": 4.0, "lon": -76.15, "lat": 36.6, "alt": 220, "look": [-76.33, 36.95], "fov": 37}],
+ ("In August 2000", mapshot("us_east_gulf",
+     [{"t": 0, "lon": -75.4, "lat": 35.4, "alt": 420, "look": [-76.33, 36.95], "fov": 40}, {"t": 4.0, "lon": -75.8, "lat": 36.0, "alt": 300, "look": [-76.33, 36.95], "fov": 37}],
      [banner("NORFOLK, VIRGINIA", "8 AUGUST 2000"), pin("NAVAL STATION NORFOLK", True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": NORFOLK[0], "lat": NORFOLK[1], "at": 0.3}],
      rings=[{"lon": NORFOLK[0], "lat": NORFOLK[1], "color": 0xD9572B, "radius": 5, "at": 0.3}])),
@@ -15,7 +15,7 @@ SHOTS = [
  ("She was a guided-missile destroyer", L("cole-plan", draw=1.4, scale=dict(at="@five", text="ABOUT 500 FEET (505 FT)"), title="USS COLE (DDG-67)", kicker="SCHEMATIC · ARLEIGH BURKE-CLASS DESTROYER · PORT SIDE")),
  ("with a crew of about three hundred", N(P(COLE96, "THE NEW USS COLE, 1996 (U.S. NAVY / NARA)", "in", [0.5, 0.5]), "HER CREW", "≈300", "@three", "SAILORS")),
 
- ("Her captain was Commander", K(F(PHOTOEX25, 20.5, "USS COLE'S ENSIGN, 2025 · U.S. NAVY (DVIDS)"), [{"text": "CDR. KIRK LIPPOLD", "at": "@Lippold", "size": 100}], kicker="HER CAPTAIN, 2000", dim=0.5)),
+ ("Her captain was Commander", K(F(PHOTOEX25, 20.5, "USS COLE'S ENSIGN, 2025 · U.S. NAVY (DVIDS)"), [{"text": "CDR. KIRK LIPPOLD", "at": 0.1, "size": 100}], kicker="HER CAPTAIN, 2000", dim=0.5)),
  ("Her orders took her through", L("cole-route", route=ROUTE_OUT[7:] + [[45.5, 12.2], [52, 14], [56.5, 24], [52, 26.5]], draw=[0.1, 4.0], view0={"lon": 42, "lat": 22, "ppd": 34},
      title="THROUGH SUEZ, TOWARD THE GULF", kicker="ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
      pins=[dict(lon=32.55, lat=29.95, text="SUEZ CANAL", at="@Suez", align="right"), dict(lon=38.5, lat=19.5, text="RED SEA", at="@Red", align="right"), dict(lon=51, lat=27, text="PERSIAN GULF", at="@Persian", red=True)])),
@@ -49,8 +49,8 @@ SHOTS = [
      labels=[dict(id="mer1", at=0.6, text="WATER POURS IN")], title="BEHIND THE HOLE", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
  ("Seventeen sailors were killed", N(F(CEREMONY14, 298.0, "THE SHIP'S BELL TOLLS FOR THE 17, USS COLE MEMORIAL, 2014 · U.S. NAVY (DVIDS)"), "KILLED, 12 OCT 2000", "17", "@Seventeen", "SAILORS")),
  ("Thirty-seven were wounded", N(P(WOUNDED_ARR, "WOUNDED COLE SAILORS ARRIVE HOME FROM GERMANY, OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.5]), "WOUNDED · NAVY'S OFFICIAL COUNT", "37", "@Thirty", None)),
- ("Among the dead were", [P(FRANCIS + "_c", "MSSN LAKEINA M. FRANCIS, 19 · U.S. NAVY PORTRAIT (DVIDS, 2020)", "in", [0.5, 0.3]),
-     P(TRIPLETT + "_c", "LT. (JG) ANDREW TRIPLETT, 31 · U.S. NAVY PORTRAIT (DVIDS, 2020)", "in", [0.5, 0.25])]),
+ ("Among the dead were", [P("grab_769201_lakeina_m_francis_169", "MSSN LAKEINA M. FRANCIS, 19 · U.S. NAVY PORTRAIT (DVIDS, 2020)", "in", [0.5, 0.4]),
+     P("grab_769201_andrew_triplett_169", "LT. (JG) ANDREW TRIPLETT, 31 · U.S. NAVY PORTRAIT (DVIDS, 2020)", "in", [0.5, 0.4])]),
  ("Five of the dead were nineteen", K(F(ANNIV20, 2754.0, "THE SHIP'S BELL, 20TH ANNIVERSARY, NORFOLK, 2020 · U.S. NAVY (DVIDS)", crop="1728:972:0:0"), [{"text": "FIVE OF THEM", "at": 0.1, "size": 96}, {"text": "WERE 19", "at": "@nineteen", "size": 120, "color": "#D9572B"}], dim=0.5)),
  ("Think about that", F(ARLINGTONV, 6.0, "COLE REMEMBRANCE CEREMONY, ARLINGTON NATIONAL CEMETERY · U.S. NAVY (DVIDS)")),
  ("They had not even left", F(WREATH20, 586.2, "A WREATH FOR THE 17 BESIDE USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)")),

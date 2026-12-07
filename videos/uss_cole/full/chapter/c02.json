@@ -29,14 +29,90 @@
    "id": "s02",
    "start": "t3.93",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s02.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NORFOLK, VIRGINIA<small>8 AUGUST 2000</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>NAVAL STATION NORFOLK",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -75.4,
+       "lat": 35.4,
+       "alt": 420,
+       "look": [
+        -76.33,
+        36.95
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": -75.8,
+       "lat": 36.0,
+       "alt": 300,
+       "look": [
+        -76.33,
+        36.95
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.33,
+       "lat": 36.95,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -76.33,
+       "lat": 36.95,
+       "color": 14243627,
+       "radius": 5,
+       "at": 0.3
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s03",
@@ -93,7 +169,7 @@
     "lines": [
      {
       "text": "CDR. KIRK LIPPOLD",
-      "at": "@Lippold",
+      "at": 0.1,
       "size": 100
      }
     ],
@@ -129,14 +205,90 @@
    "id": "s09",
    "start": "t29.45",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s09.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ADEN, YEMEN<small>12 OCT 2000 · A FUEL STOP OF A FEW HOURS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>ADEN HARBOUR",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 44.6,
+       "lat": 11.9,
+       "alt": 420,
+       "look": [
+        44.98,
+        12.79
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": 44.85,
+       "lat": 12.3,
+       "alt": 220,
+       "look": [
+        44.98,
+        12.8
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": "@Aden"
+      }
+     ],
+     "rings": [
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Aden"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s10",

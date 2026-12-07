@@ -989,49 +989,6 @@
   }
  },
  {
-  "file": "l_c05_s06.mp4",
-  "scene": "cole-board",
-  "p": {
-   "cards": [
-    {
-     "tag": "REQUIRED IN PORT",
-     "kind": "number",
-     "lines": [
-      "62 SECURITY",
-      "MEASURES"
-     ],
-     "at": -1
-    },
-    {
-     "tag": "NAVY INVESTIGATING OFFICER",
-     "kind": "number",
-     "lines": [
-      "ABOUT HALF:",
-      "NOT IN PLACE"
-     ],
-     "at": -1
-    },
-    {
-     "tag": "ADMIRALS WHO REVIEWED IT",
-     "kind": "number",
-     "lines": [
-      "CAPTAIN ACTED",
-      "REASONABLY"
-     ],
-     "at": 4.26
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "head": "NAVY INQUIRY, 2001 ",
-   "head_red": "",
-   "dur": 5.55
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
-  }
- },
- {
   "file": "l_c05_s07.mp4",
   "scene": "cole-board",
   "p": {
@@ -1181,8 +1138,8 @@
    "items": [
     {
      "year": 2000.0,
-     "text": "JAN 2000",
-     "label": "BOAT FOUNDERED",
+     "text": "FOUNDERED",
+     "label": "JAN 2000 · THE SULLIVANS PLOT",
      "at": -1,
      "red": true
     },
@@ -1372,6 +1329,31 @@
   }
  },
  {
+  "file": "l_c06_s06.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "THE GOVERNMENT'S OWN RECORDS",
+     "at": 2.16,
+     "kind": "number",
+     "lines": [
+      "NOT A",
+      "RUMOUR"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "SENATE REPORT, 2014 ",
+   "head_red": "",
+   "dur": 5.61
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
+  }
+ },
+ {
   "file": "l_c06_s07.mp4",
   "scene": "cole-tele",
   "p": {
@@ -1402,7 +1384,7 @@
    "dur": 4.54
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
+   "bg.jpg": "footage/src/photos/nara_6612109.jpg"
   }
  },
  {
@@ -1473,12 +1455,11 @@
      ]
     },
     {
-     "tag": "SSCI, CITING THE CIA IG",
+     "tag": "SSCI, CITING CIA IG",
      "at": 2.42,
      "kind": "number",
      "lines": [
-      "A GUN AND",
-      "A POWER DRILL"
+      "A GUN, A DRILL"
      ]
     }
    ],
@@ -1550,7 +1531,7 @@
    "dur": 3.93
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
+   "bg.jpg": "footage/src/photos/nara_6612109.jpg"
   }
  },
  {
@@ -1860,7 +1841,7 @@
       "STATEMENTS",
       "SUPPRESSED"
      ],
-     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
+     "cap": "CAMP JUSTICE, GUANTÁNAMO, 2008 (DOD / DVIDS)"
     },
     {
      "date": "2025",
@@ -1894,7 +1875,7 @@
    "dur": 5.92
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
+   "img0.jpg": "footage/src/photos/dvids_img_72577.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/court_members_2012.jpg"
@@ -1976,7 +1957,7 @@
       "STATEMENTS",
       "SUPPRESSED"
      ],
-     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
+     "cap": "CAMP JUSTICE, GUANTÁNAMO, 2008 (DOD / DVIDS)"
     },
     {
      "date": "2025",
@@ -2010,7 +1991,7 @@
    "dur": 4.44
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
+   "img0.jpg": "footage/src/photos/dvids_img_72577.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/court_members_2012.jpg"
@@ -2216,7 +2197,7 @@
       "STATEMENTS",
       "SUPPRESSED"
      ],
-     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
+     "cap": "CAMP JUSTICE, GUANTÁNAMO, 2008 (DOD / DVIDS)"
     },
     {
      "date": "2025",
@@ -2250,7 +2231,7 @@
    "dur": 5.66
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
+   "img0.jpg": "footage/src/photos/dvids_img_72577.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/court_members_2012.jpg"
@@ -2273,7 +2254,7 @@
       "STATEMENTS",
       "SUPPRESSED"
      ],
-     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
+     "cap": "CAMP JUSTICE, GUANTÁNAMO, 2008 (DOD / DVIDS)"
     },
     {
      "date": "2025",
@@ -2307,7 +2288,7 @@
    "dur": 4.43
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
+   "img0.jpg": "footage/src/photos/dvids_img_72577.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/court_members_2012.jpg"

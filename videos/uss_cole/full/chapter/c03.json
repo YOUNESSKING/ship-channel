@@ -93,14 +93,108 @@
    "id": "s06",
    "start": "t18.92",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c03_s06.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ADEN, OCTOBER 2000<small>NO NAVY SHIPYARD OR DRY DOCK NEARBY</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS COLE",
+      "cls": ""
+     },
+     {
+      "text": "YEMEN",
+      "cls": "place"
+     },
+     {
+      "text": "GULF OF ADEN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 45.2,
+       "lat": 11.3,
+       "alt": 850,
+       "look": [
+        45.3,
+        13.4
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.5,
+       "lon": 45.2,
+       "lat": 11.5,
+       "alt": 760,
+       "look": [
+        45.2,
+        13.3
+       ],
+       "fov": 40
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": 0.3
+      },
+      {
+       "lon": 45.6,
+       "lat": 15.2,
+       "at": 0.6
+      },
+      {
+       "lon": 47.5,
+       "lat": 12.3,
+       "at": 0.8
+      }
+     ],
+     "rings": [
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "color": 14243627,
+       "radius": 8,
+       "at": 0.3
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s07",

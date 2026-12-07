@@ -9,7 +9,7 @@ SHOTS = [
      [{"fixed": [36, 78], "at": 0}, {"lon": ADEN[0], "lat": ADEN[1], "at": 0.2}, {"lon": 45.7, "lat": 12.3, "at": "@American"}],
      rings=[{"lon": ADEN[0], "lat": ADEN[1], "color": 0xD9572B, "radius": 5, "at": 0.2}])),
  ("The dead were flown home", P(DOVER_SALUTE, "A NAVY HONOR GUARD SALUTES A FALLEN COLE SAILOR, DOVER AIR FORCE BASE, OCT 2000 (DOD / NARA)", "in", [0.5, 0.5])),
- ("Then came the next problem", [P("nara_6610001", "COLE'S CREW ESCORT THEIR SHIP, ADEN, 29 OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.5]),
+ ("Then came the next problem", [P("nara_6612154", "SAILORS ON USS ABRAHAM LINCOLN PACK SEA BAGS FOR COLE'S CREW, OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.5]),
      L("cole-route", route=[[44.98, 12.79], [20, 20], [-76.3, 36.9]], draw=[9, 1], view0={"lon": -15, "lat": 22, "ppd": 12}, title="ACROSS AN OCEAN?", kicker="ANIMATION · MAP: NATURAL EARTH",
        pins=[dict(lon=44.98, lat=12.79, text="ADEN", at=0.1, red=True), dict(lon=-76.3, lat=36.9, text="HOME", at=0.4)])]),
  ("You carry her", P(TOW2, "USS COLE BEING TOWED FROM ADEN HARBOUR, 29 OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.5])),
