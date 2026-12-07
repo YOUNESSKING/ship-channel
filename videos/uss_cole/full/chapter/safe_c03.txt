@@ -1,0 +1,9 @@
+safe_area.js adjusted:
+  size 25->25.4: THE CO-CHAIRS, 2 NOV 2000
+  size 25->25.4: THE FIGHT TO KEEP HER AFLOAT
+  size 25->25.4: NHHC DIRECTOR S. J. COX, IN HI
+  wrap: THE FIGHT TO KEEP HER AFLOAT
+  fit x0.87: 96+ HOURS
+  fit x0.95: “WOULD HAVE SUNK ANY OTHER
+  lift 24px: THE FIGHT TO KEEP HER AFLOAT96
+PASS: no text breaks the size / safe-area / font rules (54.6 s checked every 0.5 s)

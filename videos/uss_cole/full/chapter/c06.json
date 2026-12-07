@@ -209,90 +209,14 @@
    "id": "s12",
    "start": "t43.15",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "GUANTÁNAMO BAY, CUBA<small>SEPTEMBER 2006</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>U.S. NAVAL STATION",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "caribbean",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -74.2,
-       "lat": 18.7,
-       "alt": 650,
-       "look": [
-        -75.15,
-        19.92
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.0,
-       "lon": -74.6,
-       "lat": 19.2,
-       "alt": 400,
-       "look": [
-        -75.15,
-        19.93
-       ],
-       "fov": 37
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -75.15,
-       "lat": 19.98,
-       "at": "@Guantánamo"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -75.15,
-       "lat": 19.98,
-       "color": 14243627,
-       "radius": 5,
-       "at": "@Guantánamo"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c06_s12.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s13",

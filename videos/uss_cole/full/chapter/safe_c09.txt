@@ -1,0 +1,6 @@
+safe_area.js adjusted:
+  size 25->25.4: THE TRIAL IS EXPECTED TO RUN I
+  wrap: THE TRIAL IS EXPECTED TO RUN I
+  lift 10px: THE TRIAL IS EXPECTED TO RUN I
+  lift 28px: THE TRIAL IS EXPECTED TO RUN I
+PASS: no text breaks the size / safe-area / font rules (139.2 s checked every 0.5 s)

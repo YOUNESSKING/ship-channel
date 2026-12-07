@@ -1,0 +1,15 @@
+safe_area.js adjusted:
+  size 25->25.4: HELD BY THE U.S. GOVERNMENT
+  size 25->25.4: PRESS REPORT, 5 FEB 2026
+  size 25->25.4: THE NEW YORK TIMES, 5 FEB 2026
+  size 25->25.4: A DEPUTY DEFENSE SECRETARY · N
+  size 25->25.4: THE DEFENCE ARGUMENT
+  size 25->25.4: AT THE GUANTÁNAMO COMMISSIONS
+  wrap: HELD BY THE U.S. GOVERNMENT
+  fit x0.90: 20+ YEARS
+  fit x0.87: ITS STRONGEST EVIDENCE
+  fit x0.93: THE SUPREME COURT, 2019:
+  fit x0.92: JUDGMENT THROWN OUT
+  fit x0.97: UNFIT TO STAND TRIAL?
+  lift 27px: HELD BY THE U.S. GOVERNMENT20+
+PASS: no text breaks the size / safe-area / font rules (103.4 s checked every 0.5 s)

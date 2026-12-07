@@ -1,0 +1,14 @@
+safe_area.js adjusted:
+  size 25->25.4: THE NAVY’S INVESTIGATING OFFIC
+  size 25->25.4: THE USS COLE COMMISSION, 9 JAN
+  size 25->25.4: ITS ORDERS FROM THE DEFENSE SE
+  size 25->25.4: INDICTED IN NEW YORK, MAY 2003
+  size 25->25.4: AN INDICTMENT IS AN ACCUSATION
+  wrap: THE USS COLE COMMISSION, 9 JAN
+  fit x0.45: 53 RECOMMENDATIONS
+  fit x0.91: NOBODY IN AMERICA KNEW
+  fit x0.97: LESS THAN A YEAR LATER:
+  wrap: INDICTED IN NEW YORK, MAY 2003
+  fit x0.75: 2 YEMENI MEN
+  lift 10px: INDICTED IN NEW YORK, MAY 2003
+PASS: no text breaks the size / safe-area / font rules (110.5 s checked every 0.5 s)

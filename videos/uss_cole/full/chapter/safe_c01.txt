@@ -1,0 +1,6 @@
+safe_area.js adjusted:
+  size 25->25.4: THE HOLE
+  size 25->25.4: COLE COMMISSION CO-CHAIRS, NOV
+  size 25->25.4: HIS PLEA · 2 NOV 2026
+  fit x0.74: ≈40 FT WIDE
+PASS: no text breaks the size / safe-area / font rules (49.3 s checked every 0.5 s)

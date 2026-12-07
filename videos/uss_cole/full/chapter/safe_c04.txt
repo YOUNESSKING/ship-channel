@@ -1,0 +1,8 @@
+safe_area.js adjusted:
+  size 25->25.4: THE REPAIR
+  size 25->25.4: 550+ TONS OF NEW STEEL · COST
+  fit x0.89: 14 MONTHS
+  wrap: 550+ TONS OF NEW STEEL · COST
+  lift 10px: 550+ TONS OF NEW STEEL · COST≈
+  lift 28px: 550+ TONS OF NEW STEEL · COST≈
+PASS: no text breaks the size / safe-area / font rules (87.9 s checked every 0.5 s)
