@@ -1,0 +1,1737 @@
+{
+ "voice": "archive (bm_fable 0.40 + am_michael 0.40 + bm_lewis 0.20)",
+ "style_md5": "c9ce4988",
+ "speed": 0.92,
+ "question_speed": 0.8522,
+ "duration": 819.729,
+ "chunks": [
+  {
+   "text": "Right now, on the seafront in Havana, two tall stone columns hold up nothing.",
+   "start": 0.35,
+   "end": 5.151,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "ad6bc9fa7d6c.wav"
+  },
+  {
+   "text": "An American eagle stood on top of them until 1961, when it was pulled down.",
+   "start": 5.451,
+   "end": 11.088,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "0ab8db987886.wav"
+  },
+  {
+   "text": "The columns were built for one ship.",
+   "start": 11.388,
+   "end": 13.458,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "836b27f87dfb.wav"
+  },
+  {
+   "text": "She blew up in this harbour in 1898, and two hundred and sixty-six men died.",
+   "start": 13.758,
+   "end": 19.789,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "a6b396390bae.wav"
+  },
+  {
+   "text": "America went to war over her.",
+   "start": 20.089,
+   "end": 22.024,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "3ca725733eef.wav"
+  },
+  {
+   "text": "Thirteen years later, Army engineers built a wall of steel around the wreck and pumped the water out, so the world could see what had really happened.",
+   "start": 22.324,
+   "end": 30.958,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "b99be08dc7d1.wav"
+  },
+  {
+   "text": "Then they flooded the wall, towed her out to sea, and sank her again, on purpose.",
+   "start": 31.258,
+   "end": 35.787,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "dba499e65608.wav"
+  },
+  {
+   "text": "Two Navy boards blamed a mine, in two different places.",
+   "start": 36.087,
+   "end": 39.522,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "277abcd942ac.wav"
+  },
+  {
+   "text": "A third study, from the admiral who built the nuclear Navy, found no evidence of a mine at all.",
+   "start": 39.822,
+   "end": 45.638,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "5cfef939a816.wav"
+  },
+  {
+   "text": "And today she lies more than three thousand feet down, a few miles off Cuba, where America cannot simply go and look.",
+   "start": 45.938,
+   "end": 53.3,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "c23acf9741d4.wav"
+  },
+  {
+   "text": "So why is the USS Maine still at the bottom off Cuba?",
+   "start": 54.0,
+   "end": 58.007,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.8522,
+   "file": "86a87ebd66d3.wav"
+  },
+  {
+   "text": "Most people know the slogan: Remember the Maine.",
+   "start": 58.307,
+   "end": 61.29,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "e954b22280ee.wav"
+  },
+  {
+   "text": "Almost nobody knows that America got her back, and then let her go.",
+   "start": 61.59,
+   "end": 65.765,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "b66b35e2c8fd.wav"
+  },
+  {
+   "text": "The answer is in a coal bunker, a wall of steel, and a funeral at sea.",
+   "start": 66.065,
+   "end": 70.647,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "69fe2c2c33c2.wav"
+  },
+  {
+   "text": "To understand that funeral, you have to see why she was in Havana at all.",
+   "start": 71.647,
+   "end": 76.001,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "5452bfd863d9.wav"
+  },
+  {
+   "text": "In January 1898, Cuba was fighting a war of independence against Spain, ninety nautical miles from Key West.",
+   "start": 76.301,
+   "end": 85.304,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "fab6f5dcd42e.wav"
+  },
+  {
+   "text": "Americans lived and traded in Havana, and riots had broken out in the city.",
+   "start": 85.604,
+   "end": 90.451,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "d12842059865.wav"
+  },
+  {
+   "text": "So Washington sent a warship to protect American interests.",
+   "start": 90.751,
+   "end": 94.645,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "c13a739063aa.wav"
+  },
+  {
+   "text": "On the twenty-fifth of January, the Maine steamed past the old Morro Castle and into the harbour.",
+   "start": 94.945,
+   "end": 100.62,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "512681212680.wav"
+  },
+  {
+   "text": "A Spanish pilot took her to a mooring buoy in the middle of the bay.",
+   "start": 100.92,
+   "end": 104.718,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "c75ab576bb57.wav"
+  },
+  {
+   "text": "She was a strange ship.",
+   "start": 105.418,
+   "end": 106.802,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "d8ddc7e78071.wav"
+  },
+  {
+   "text": "Congress had ordered her in 1886, but she took almost seven years to build, and by the time she sailed, the world's navies had already moved on.",
+   "start": 107.102,
+   "end": 117.329,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "60ab1a2b0927.wav"
+  },
+  {
+   "text": "About three hundred and twenty feet long, with four ten-inch guns in two turrets, set diagonally, one to starboard and one to port.",
+   "start": 117.629,
+   "end": 126.03,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "0d9f994f1192.wav"
+  },
+  {
+   "text": "Two tall funnels.",
+   "start": 126.33,
+   "end": 127.608,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "7d43bd01a4a5.wav"
+  },
+  {
+   "text": "Two masts with fighting tops.",
+   "start": 127.908,
+   "end": 129.818,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "c0639f778ce4.wav"
+  },
+  {
+   "text": "And under her decks, she burned coal.",
+   "start": 130.118,
+   "end": 132.199,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "96efeb19e820.wav"
+  },
+  {
+   "text": "Tons of it, stored in bunkers all along her sides.",
+   "start": 132.499,
+   "end": 135.698,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "45aaa50d00fa.wav"
+  },
+  {
+   "text": "Some of those bunkers sat right against her magazines, where the powder for the guns was kept.",
+   "start": 135.998,
+   "end": 141.643,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "7265507839f2.wav"
+  },
+  {
+   "text": "Between the coal and the powder, in places, there was a single steel wall.",
+   "start": 141.944,
+   "end": 146.05,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "9fa949c78f8f.wav"
+  },
+  {
+   "text": "Remember that wall.",
+   "start": 146.35,
+   "end": 147.571,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "6ecafa1d203c.wav"
+  },
+  {
+   "text": "For three weeks, nothing happened.",
+   "start": 148.271,
+   "end": 150.264,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "dead37af020f.wav"
+  },
+  {
+   "text": "Spanish officers came aboard.",
+   "start": 150.564,
+   "end": 152.416,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "b6a39c840c00.wav"
+  },
+  {
+   "text": "The crew stayed on the ship.",
+   "start": 152.716,
+   "end": 154.346,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "0fdc1893a016.wav"
+  },
+  {
+   "text": "Her captain, Charles Sigsbee, kept his men from going ashore, to avoid any trouble.",
+   "start": 154.646,
+   "end": 159.616,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "de86dbdd8196.wav"
+  },
+  {
+   "text": "It looked like a quiet visit.",
+   "start": 159.916,
+   "end": 161.541,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "a50a13af041e.wav"
+  },
+  {
+   "text": "On the night of the fifteenth of February, at nine-forty, Captain Sigsbee was at his desk, writing a letter.",
+   "start": 162.541,
+   "end": 168.775,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "8e87bfbd7cd6.wav"
+  },
+  {
+   "text": "Then the front of his ship exploded.",
+   "start": 169.075,
+   "end": 171.111,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "6b7d7c5ba69c.wav"
+  },
+  {
+   "text": "The forward magazines went up, with a blast that lit the whole harbour.",
+   "start": 171.411,
+   "end": 175.484,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "52c8ab1942a7.wav"
+  },
+  {
+   "text": "The bow lifted out of the water, and the ship settled into the mud, burning.",
+   "start": 175.784,
+   "end": 179.964,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "7da6e0d21c28.wav"
+  },
+  {
+   "text": "The crew had slept forward, in the bow, right above the blast.",
+   "start": 180.664,
+   "end": 184.252,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "24d65e46ced8.wav"
+  },
+  {
+   "text": "The officers lived aft.",
+   "start": 184.552,
+   "end": 186.216,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "8446b8dc6e6a.wav"
+  },
+  {
+   "text": "Of about three hundred and fifty men on board, two hundred and sixty-six died, nearly all of them sailors.",
+   "start": 186.516,
+   "end": 193.139,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "8d88ba8f2683.wav"
+  },
+  {
+   "text": "Only two officers were among the dead.",
+   "start": 193.439,
+   "end": 195.793,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "0dcc94865b56.wav"
+  },
+  {
+   "text": "Spanish boats rowed out into the burning wreckage to pull men from the water.",
+   "start": 196.093,
+   "end": 200.409,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "6e1ab797d3c2.wav"
+  },
+  {
+   "text": "The next morning, the masts and the twisted front of the ship stood out of the harbour like a grave marker.",
+   "start": 200.709,
+   "end": 206.471,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "d0e9da81e5af.wav"
+  },
+  {
+   "text": "That night, Sigsbee wrote a telegram to Washington.",
+   "start": 207.171,
+   "end": 210.045,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "e6a3f2024ef9.wav"
+  },
+  {
+   "text": "It said the Maine had blown up and was destroyed.",
+   "start": 210.345,
+   "end": 213.039,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "17ee95f521de.wav"
+  },
+  {
+   "text": "And then it said this: Public opinion should be suspended until further report.",
+   "start": 213.339,
+   "end": 218.223,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "af426c7050ac.wav"
+  },
+  {
+   "text": "In the same telegram, he wrote that Spanish officers were already with him, to express their sympathy.",
+   "start": 218.523,
+   "end": 224.677,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "d947856914c4.wav"
+  },
+  {
+   "text": "Think about that.",
+   "start": 224.977,
+   "end": 226.138,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "68b81e82de84.wav"
+  },
+  {
+   "text": "The captain whose ship had just been destroyed asked his country to wait.",
+   "start": 226.438,
+   "end": 230.608,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "69e0580ac472.wav"
+  },
+  {
+   "text": "His country did not wait.",
+   "start": 231.608,
+   "end": 233.328,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "1e3378ac6575.wav"
+  },
+  {
+   "text": "Spain held its own inquiry, almost at once, and decided the explosion came from inside the ship.",
+   "start": 234.028,
+   "end": 240.175,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "840003b357d4.wav"
+  },
+  {
+   "text": "The United States refused to take part, and set up a Navy court of inquiry, led by Captain William Sampson.",
+   "start": 240.475,
+   "end": 247.273,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "99c3dabb43fd.wav"
+  },
+  {
+   "text": "Divers went down into the wreck.",
+   "start": 247.573,
+   "end": 249.432,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "75a87ffc17ab.wav"
+  },
+  {
+   "text": "They found the keel, the backbone of the ship, bent upward near the bow.",
+   "start": 249.732,
+   "end": 253.802,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "27172fcc3a98.wav"
+  },
+  {
+   "text": "On the twenty-first of March, the court signed its finding: the Maine was destroyed by a mine, under the bottom of the ship, at about frame eighteen.",
+   "start": 254.102,
+   "end": 263.145,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "e90f3da47b3c.wav"
+  },
+  {
+   "text": "Then came the sentence most people never heard.",
+   "start": 263.845,
+   "end": 266.622,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "b4d340d85d46.wav"
+  },
+  {
+   "text": "The court was unable to obtain evidence fixing the responsibility on any person or persons.",
+   "start": 266.922,
+   "end": 272.859,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "14d3812b91e5.wav"
+  },
+  {
+   "text": "A mine, but nobody to blame for it.",
+   "start": 273.159,
+   "end": 275.584,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "f8c814e6e7b4.wav"
+  },
+  {
+   "text": "Spain had found an accident.",
+   "start": 275.884,
+   "end": 277.721,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "3fffc26940d8.wav"
+  },
+  {
+   "text": "America had found a mine.",
+   "start": 278.021,
+   "end": 279.746,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "cde0baa0b3f0.wav"
+  },
+  {
+   "text": "Neither side had found a culprit.",
+   "start": 280.046,
+   "end": 282.18,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "a515bae50121.wav"
+  },
+  {
+   "text": "It did not matter.",
+   "start": 282.88,
+   "end": 284.086,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "5f13fa2e9850.wav"
+  },
+  {
+   "text": "In New York, the newspapers of William Randolph Hearst and Joseph Pulitzer had been printing rumours of plots to sink the ship for weeks.",
+   "start": 284.386,
+   "end": 292.382,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "1afa4e871954.wav"
+  },
+  {
+   "text": "State Department historians say the press did not cause the war on its own.",
+   "start": 292.682,
+   "end": 297.37,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "4edbe18bd738.wav"
+  },
+  {
+   "text": "But the slogan was everywhere: Remember the Maine.",
+   "start": 297.67,
+   "end": 300.691,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "5bae51a1bd16.wav"
+  },
+  {
+   "text": "Congress even promised, in writing, that it would not take Cuba for itself.",
+   "start": 300.991,
+   "end": 305.672,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "73a47af2a2e7.wav"
+  },
+  {
+   "text": "On the twenty-fifth of April, it declared war on Spain.",
+   "start": 305.972,
+   "end": 309.329,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "64cb343854fb.wav"
+  },
+  {
+   "text": "The war lasted less than four months.",
+   "start": 309.629,
+   "end": 311.892,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "f35dea987dd5.wav"
+  },
+  {
+   "text": "By the end of the year, Spain had lost Cuba, and the United States had taken Puerto Rico, Guam, and the Philippines.",
+   "start": 312.192,
+   "end": 319.406,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "f70bb2b2b9c6.wav"
+  },
+  {
+   "text": "Cuba got its independence, on paper.",
+   "start": 319.706,
+   "end": 322.189,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "6f50f454a792.wav"
+  },
+  {
+   "text": "Five years later, America leased a naval base on Cuba's southern coast, at Guant\u00e1namo Bay.",
+   "start": 322.489,
+   "end": 328.647,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "12908e426dc8.wav"
+  },
+  {
+   "text": "It still has it.",
+   "start": 328.947,
+   "end": 330.14,
+   "chapter": "c04",
+   "para": 11,
+   "speed": 0.92,
+   "file": "b9d53a32f1db.wav"
+  },
+  {
+   "text": "The Maine had started an empire.",
+   "start": 330.84,
+   "end": 332.792,
+   "chapter": "c04",
+   "para": 12,
+   "speed": 0.92,
+   "file": "fafaa9e6ee2b.wav"
+  },
+  {
+   "text": "And she was still sitting in Havana harbour, with her masts sticking out of the water.",
+   "start": 333.092,
+   "end": 337.471,
+   "chapter": "c04",
+   "para": 12,
+   "speed": 0.92,
+   "file": "d3241d62481c.wav"
+  },
+  {
+   "text": "She sat there for twelve years.",
+   "start": 338.471,
+   "end": 340.242,
+   "chapter": "c05",
+   "para": 13,
+   "speed": 0.92,
+   "file": "8110c8b47f8a.wav"
+  },
+  {
+   "text": "A rusting hazard in the middle of a busy port.",
+   "start": 340.542,
+   "end": 343.512,
+   "chapter": "c05",
+   "para": 13,
+   "speed": 0.92,
+   "file": "8f24285a079d.wav"
+  },
+  {
+   "text": "Inside her were the bodies of men who had never been recovered.",
+   "start": 343.812,
+   "end": 347.513,
+   "chapter": "c05",
+   "para": 13,
+   "speed": 0.92,
+   "file": "5e61daa7a355.wav"
+  },
+  {
+   "text": "So in May 1910, Congress passed a law: the Army would raise the wreck, or remove it, and bring her dead and her mainmast home to Arlington.",
+   "start": 347.813,
+   "end": 357.276,
+   "chapter": "c05",
+   "para": 13,
+   "speed": 0.92,
+   "file": "d6757ef79dc4.wav"
+  },
+  {
+   "text": "What the Army engineers did next had never been tried on a battleship.",
+   "start": 357.976,
+   "end": 362.241,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "ada138db06a7.wav"
+  },
+  {
+   "text": "They drove steel piling deep into the harbour floor, in a great ring around the wreck.",
+   "start": 362.541,
+   "end": 367.119,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "df8e52439372.wav"
+  },
+  {
+   "text": "Twenty steel cylinders, each fifty feet across, filled with clay and gravel.",
+   "start": 367.419,
+   "end": 372.202,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "2da379ba1b11.wav"
+  },
+  {
+   "text": "A wall of steel, standing in the sea.",
+   "start": 372.502,
+   "end": 374.788,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "de9e0476f4f3.wav"
+  },
+  {
+   "text": "Then, in the summer of 1911, the pumps started.",
+   "start": 375.088,
+   "end": 378.792,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "b76a11d5b144.wav"
+  },
+  {
+   "text": "About a foot of water every four hours.",
+   "start": 379.092,
+   "end": 381.661,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "f86aa601b0cd.wav"
+  },
+  {
+   "text": "The walls leaked.",
+   "start": 381.961,
+   "end": 383.214,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "368994920da7.wav"
+  },
+  {
+   "text": "They shifted.",
+   "start": 383.514,
+   "end": 384.502,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "41a54079c94b.wav"
+  },
+  {
+   "text": "The engineers braced them with timber, and kept pumping.",
+   "start": 384.802,
+   "end": 388.037,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "e4ea18720a6a.wav"
+  },
+  {
+   "text": "Even the Army's own Chief of Engineers doubted that the cause of the explosion could ever be found.",
+   "start": 388.337,
+   "end": 394.108,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "098f297e0f2c.wav"
+  },
+  {
+   "text": "Congress spent six hundred and fifty thousand dollars to find out.",
+   "start": 394.408,
+   "end": 398.359,
+   "chapter": "c05",
+   "para": 14,
+   "speed": 0.92,
+   "file": "ce160181bd68.wav"
+  },
+  {
+   "text": "And slowly, for the first time in thirteen years, the Maine came out of the water.",
+   "start": 399.059,
+   "end": 403.696,
+   "chapter": "c05",
+   "para": 15,
+   "speed": 0.92,
+   "file": "9c541f0799fb.wav"
+  },
+  {
+   "text": "What they saw was a ship torn in half.",
+   "start": 404.396,
+   "end": 406.494,
+   "chapter": "c05",
+   "para": 16,
+   "speed": 0.92,
+   "file": "26304b26f161.wav"
+  },
+  {
+   "text": "The stern was almost whole.",
+   "start": 406.794,
+   "end": 408.436,
+   "chapter": "c05",
+   "para": 16,
+   "speed": 0.92,
+   "file": "b110f989c3fe.wav"
+  },
+  {
+   "text": "The bow was a tangle of steel.",
+   "start": 408.736,
+   "end": 410.559,
+   "chapter": "c05",
+   "para": 16,
+   "speed": 0.92,
+   "file": "67ab662c44bb.wav"
+  },
+  {
+   "text": "A Navy constructor painted frame numbers on the wreck, so every piece could be photographed and placed.",
+   "start": 410.859,
+   "end": 416.8,
+   "chapter": "c05",
+   "para": 16,
+   "speed": 0.92,
+   "file": "d29a197e8a55.wav"
+  },
+  {
+   "text": "And a new Navy board came down from Washington to look, led by Rear Admiral Charles Vreeland.",
+   "start": 417.1,
+   "end": 422.871,
+   "chapter": "c05",
+   "para": 16,
+   "speed": 0.92,
+   "file": "0c2df545e655.wav"
+  },
+  {
+   "text": "It looked like the mystery would finally be solved.",
+   "start": 423.571,
+   "end": 426.217,
+   "chapter": "c05",
+   "para": 17,
+   "speed": 0.92,
+   "file": "899fa7baa766.wav"
+  },
+  {
+   "text": "It wasn't.",
+   "start": 426.517,
+   "end": 427.402,
+   "chapter": "c05",
+   "para": 17,
+   "speed": 0.92,
+   "file": "62b46da24ac0.wav"
+  },
+  {
+   "text": "The Vreeland board agreed that a mine had done it.",
+   "start": 428.102,
+   "end": 431.139,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "4903485451a1.wav"
+  },
+  {
+   "text": "But not where the first court had said.",
+   "start": 431.439,
+   "end": 433.295,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "c84aa86766c7.wav"
+  },
+  {
+   "text": "The external explosion, it wrote, was not in the vicinity of frame eighteen.",
+   "start": 433.595,
+   "end": 438.22,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "34a08de8392b.wav"
+  },
+  {
+   "text": "It put the charge farther aft, between frames twenty-eight and thirty-one, where it said the blast had set off a six-inch reserve magazine.",
+   "start": 438.52,
+   "end": 446.48,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "23af6a1d4ba8.wav"
+  },
+  {
+   "text": "Two official boards.",
+   "start": 446.78,
+   "end": 448.116,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "4c32ce8bb984.wav"
+  },
+  {
+   "text": "Two mines.",
+   "start": 448.416,
+   "end": 449.318,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "ecba7d643b4a.wav"
+  },
+  {
+   "text": "In two different places.",
+   "start": 449.618,
+   "end": 451.078,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "633867c87a71.wav"
+  },
+  {
+   "text": "And still, nobody named.",
+   "start": 451.378,
+   "end": 452.993,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "a704409c5058.wav"
+  },
+  {
+   "text": "Inside the cofferdam, the engineers found more than sixty of the missing men.",
+   "start": 453.693,
+   "end": 458.239,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "f1658738a4c5.wav"
+  },
+  {
+   "text": "Only one of them could be identified.",
+   "start": 458.539,
+   "end": 460.908,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "0e3c35c0929f.wav"
+  },
+  {
+   "text": "In March 1912, they were carried through Washington in thirty-four caissons and buried at Arlington, next to the shipmates who had been brought home from Havana thirteen years before.",
+   "start": 461.208,
+   "end": 472.675,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "b814a6e67702.wav"
+  },
+  {
+   "text": "Now the Army had a problem.",
+   "start": 473.675,
+   "end": 475.494,
+   "chapter": "c06",
+   "para": 20,
+   "speed": 0.92,
+   "file": "ef18ce50650a.wav"
+  },
+  {
+   "text": "The law said raise the wreck, or remove it.",
+   "start": 475.794,
+   "end": 478.393,
+   "chapter": "c06",
+   "para": 20,
+   "speed": 0.92,
+   "file": "d7ffdc66f744.wav"
+  },
+  {
+   "text": "But the bow was destroyed, and Havana wanted its harbour back.",
+   "start": 478.693,
+   "end": 482.335,
+   "chapter": "c06",
+   "para": 20,
+   "speed": 0.92,
+   "file": "a0b9330a02cc.wav"
+  },
+  {
+   "text": "So the engineers did something remarkable.",
+   "start": 482.635,
+   "end": 485.288,
+   "chapter": "c06",
+   "para": 20,
+   "speed": 0.92,
+   "file": "6dc5ae29f4a4.wav"
+  },
+  {
+   "text": "They cut away the wrecked front of the ship, closed the stern section with a wooden bulkhead, and let water back into the cofferdam.",
+   "start": 485.588,
+   "end": 492.778,
+   "chapter": "c06",
+   "para": 20,
+   "speed": 0.92,
+   "file": "534d415467aa.wav"
+  },
+  {
+   "text": "On the thirteenth of February 1912, the Maine floated again.",
+   "start": 493.078,
+   "end": 497.598,
+   "chapter": "c06",
+   "para": 20,
+   "speed": 0.92,
+   "file": "474af1667d5e.wav"
+  },
+  {
+   "text": "A month later, on the sixteenth of March, she was towed out of Havana for the last time.",
+   "start": 498.298,
+   "end": 503.071,
+   "chapter": "c06",
+   "para": 21,
+   "speed": 0.92,
+   "file": "215471b4147a.wav"
+  },
+  {
+   "text": "Navy ships and Cuban gunboats went with her.",
+   "start": 503.371,
+   "end": 506.157,
+   "chapter": "c06",
+   "para": 21,
+   "speed": 0.92,
+   "file": "9f41f35b85ef.wav"
+  },
+  {
+   "text": "Her deck was covered in flowers.",
+   "start": 506.457,
+   "end": 508.441,
+   "chapter": "c06",
+   "para": 21,
+   "speed": 0.92,
+   "file": "5134fe9fc3e6.wav"
+  },
+  {
+   "text": "A huge American flag flew from a jury mast.",
+   "start": 508.741,
+   "end": 511.79,
+   "chapter": "c06",
+   "para": 21,
+   "speed": 0.92,
+   "file": "954f22c816e1.wav"
+  },
+  {
+   "text": "Tens of thousands of people lined the seafront to watch.",
+   "start": 512.09,
+   "end": 515.304,
+   "chapter": "c06",
+   "para": 21,
+   "speed": 0.92,
+   "file": "3b102c570cbc.wav"
+  },
+  {
+   "text": "About four miles out, in about six hundred fathoms of water, the sea cocks were opened.",
+   "start": 516.004,
+   "end": 521.41,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "8b39b2fd9256.wav"
+  },
+  {
+   "text": "The guns fired a salute.",
+   "start": 521.71,
+   "end": 523.372,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "4ab016cd9c60.wav"
+  },
+  {
+   "text": "Taps was played.",
+   "start": 523.672,
+   "end": 524.819,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "298bd9e6fa66.wav"
+  },
+  {
+   "text": "And late that afternoon, the Maine went down, flag still flying.",
+   "start": 525.119,
+   "end": 528.923,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "8f5d577545ed.wav"
+  },
+  {
+   "text": "She had been raised from the harbour, examined, and buried at sea.",
+   "start": 529.623,
+   "end": 533.257,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "9f1591908f57.wav"
+  },
+  {
+   "text": "The evidence went down with her.",
+   "start": 533.557,
+   "end": 535.386,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "fba469a13adb.wav"
+  },
+  {
+   "text": "That same year, Sigsbee, now a retired admiral, wrote that he had suspected from the very first that the explosion came from outside the ship.",
+   "start": 535.686,
+   "end": 544.251,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "9791ca8f6287.wav"
+  },
+  {
+   "text": "The captain who had asked his country to wait had made up his mind.",
+   "start": 544.551,
+   "end": 548.369,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "37f8ab0b3b48.wav"
+  },
+  {
+   "text": "Her pieces were scattered.",
+   "start": 549.069,
+   "end": 550.672,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "f0a9e3014cc2.wav"
+  },
+  {
+   "text": "Cuba was given her after turret, with its guns, as a relic.",
+   "start": 550.972,
+   "end": 554.88,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "97e8c176c2bc.wav"
+  },
+  {
+   "text": "Her foremast went to the Naval Academy in Annapolis.",
+   "start": 555.18,
+   "end": 558.629,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "2a2d6d83b952.wav"
+  },
+  {
+   "text": "Her mainmast went to Arlington, set on a granite base shaped like a turret, with the names of her dead around it.",
+   "start": 558.929,
+   "end": 565.609,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "e30d8e587915.wav"
+  },
+  {
+   "text": "Half of her bell is set into its door.",
+   "start": 565.909,
+   "end": 568.161,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "7a408bb12f42.wav"
+  },
+  {
+   "text": "President Wilson dedicated it in 1915.",
+   "start": 568.461,
+   "end": 572.163,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "ef0129bc3d3c.wav"
+  },
+  {
+   "text": "In Havana, Cuba built the monument on the seafront, with an eagle on top, in 1925.",
+   "start": 572.463,
+   "end": 579.12,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "28e97f7d97f2.wav"
+  },
+  {
+   "text": "And for sixty years, that was the end of the story.",
+   "start": 580.12,
+   "end": 583.099,
+   "chapter": "c07",
+   "para": 25,
+   "speed": 0.92,
+   "file": "452994984b7d.wav"
+  },
+  {
+   "text": "Then an admiral reopened it.",
+   "start": 583.399,
+   "end": 585.282,
+   "chapter": "c07",
+   "para": 25,
+   "speed": 0.92,
+   "file": "2d0b0146a6a3.wav"
+  },
+  {
+   "text": "In 1974, Admiral Hyman Rickover, the father of the nuclear Navy, read a newspaper article about the Maine and asked two Navy experts to study the evidence again.",
+   "start": 585.982,
+   "end": 597.335,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "8cc1ef705f2a.wav"
+  },
+  {
+   "text": "Ib Hansen and Robert Price went through the 1898 testimony and the 1911 photographs, frame by frame.",
+   "start": 597.635,
+   "end": 606.844,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "241b5eccd04a.wav"
+  },
+  {
+   "text": "In 1976, the Navy's history division published their study in Rickover's book: How the Battleship Maine Was Destroyed.",
+   "start": 607.144,
+   "end": 615.559,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "4d14914bb634.wav"
+  },
+  {
+   "text": "Its answer was blunt.",
+   "start": 616.259,
+   "end": 617.753,
+   "chapter": "c07",
+   "para": 27,
+   "speed": 0.92,
+   "file": "aaa4322f684c.wav"
+  },
+  {
+   "text": "There is no evidence that a mine destroyed the Maine.",
+   "start": 618.053,
+   "end": 621.047,
+   "chapter": "c07",
+   "para": 27,
+   "speed": 0.92,
+   "file": "ea6de41a0f40.wav"
+  },
+  {
+   "text": "Remember that steel wall between the coal and the powder?",
+   "start": 621.747,
+   "end": 625.081,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.8522,
+   "file": "2e8d95277220.wav"
+  },
+  {
+   "text": "Rickover's team pointed straight at it.",
+   "start": 625.381,
+   "end": 627.646,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "b914cf747a0b.wav"
+  },
+  {
+   "text": "Coal bunker A-16 sat against the six-inch reserve magazine.",
+   "start": 627.946,
+   "end": 632.428,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "2a389320f31a.wav"
+  },
+  {
+   "text": "Between them, a steel plate probably a quarter of an inch thick.",
+   "start": 632.728,
+   "end": 636.34,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "93b2eb5eb22a.wav"
+  },
+  {
+   "text": "On the other side of that plate, powder for the guns.",
+   "start": 636.64,
+   "end": 639.55,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "0f7f6308d4f0.wav"
+  },
+  {
+   "text": "In the bunker, coal that had been on board for about three months.",
+   "start": 639.85,
+   "end": 643.356,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "1cfbb120294d.wav"
+  },
+  {
+   "text": "Old coal can heat up on its own, slowly, until it starts to burn.",
+   "start": 643.656,
+   "end": 647.759,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "3a26bc87fbd8.wav"
+  },
+  {
+   "text": "The bunker had not been checked for about twelve hours.",
+   "start": 648.059,
+   "end": 650.997,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "10b50c608da5.wav"
+  },
+  {
+   "text": "And between 1894 and 1908, the study counted more than twenty coal bunker fires on American warships.",
+   "start": 651.297,
+   "end": 660.517,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "f6ee784b75c9.wav"
+  },
+  {
+   "text": "The most likely cause, it said, was a fire in that bunker, heating the wall until the powder on the other side went off.",
+   "start": 660.817,
+   "end": 667.94,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "bdd8525d6ee5.wav"
+  },
+  {
+   "text": "Not a Spanish mine.",
+   "start": 668.64,
+   "end": 669.94,
+   "chapter": "c07",
+   "para": 29,
+   "speed": 0.92,
+   "file": "1494721cddb5.wav"
+  },
+  {
+   "text": "Not sabotage.",
+   "start": 670.24,
+   "end": 671.471,
+   "chapter": "c07",
+   "para": 29,
+   "speed": 0.92,
+   "file": "91a21ee95814.wav"
+  },
+  {
+   "text": "Her own fuel.",
+   "start": 671.771,
+   "end": 672.932,
+   "chapter": "c07",
+   "para": 29,
+   "speed": 0.92,
+   "file": "6a47aaad4444.wav"
+  },
+  {
+   "text": "That was Rickover's answer.",
+   "start": 673.232,
+   "end": 674.999,
+   "chapter": "c07",
+   "para": 29,
+   "speed": 0.92,
+   "file": "22b5d025e9ac.wav"
+  },
+  {
+   "text": "But it was not the last word either.",
+   "start": 675.699,
+   "end": 677.551,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "39978af6d0b0.wav"
+  },
+  {
+   "text": "In 1998, National Geographic paid for a new computer study.",
+   "start": 677.851,
+   "end": 682.612,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "39ad6315d2a6.wav"
+  },
+  {
+   "text": "It found that a bunker fire could have set off the magazine.",
+   "start": 682.912,
+   "end": 685.97,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "ecb1a92d1134.wav"
+  },
+  {
+   "text": "It also found that a small mine could have done it.",
+   "start": 686.27,
+   "end": 689.08,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "2791c0aa6b88.wav"
+  },
+  {
+   "text": "Its verdict: inconclusive.",
+   "start": 689.38,
+   "end": 691.248,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "82a972beb9a6.wav"
+  },
+  {
+   "text": "Four investigations.",
+   "start": 692.248,
+   "end": 693.855,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "e8c97e3870af.wav"
+  },
+  {
+   "text": "Two said mine.",
+   "start": 694.155,
+   "end": 695.22,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "8b6d79d9ac68.wav"
+  },
+  {
+   "text": "One said fire.",
+   "start": 695.52,
+   "end": 696.751,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "d1fb558b0165.wav"
+  },
+  {
+   "text": "One said it could be either.",
+   "start": 697.051,
+   "end": 698.689,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "dc7c06585331.wav"
+  },
+  {
+   "text": "And the one piece of evidence that could settle it, the bottom of the ship, was lying more than three thousand feet down.",
+   "start": 698.989,
+   "end": 705.692,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "ee6c6003a9be.wav"
+  },
+  {
+   "text": "For almost ninety years, nobody even knew exactly where.",
+   "start": 706.392,
+   "end": 709.915,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "8616f1077547.wav"
+  },
+  {
+   "text": "Then, in the year 2000, an expedition working with Cuba went looking.",
+   "start": 710.215,
+   "end": 714.733,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "4a3348a98608.wav"
+  },
+  {
+   "text": "It was led by a Canadian team, on a Cuban research ship.",
+   "start": 715.033,
+   "end": 718.722,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "fc7af1ad073c.wav"
+  },
+  {
+   "text": "About three miles off Havana, more than a kilometre down, it found her.",
+   "start": 719.022,
+   "end": 723.177,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "cb28c3dfd7cd.wav"
+  },
+  {
+   "text": "Broken up, but still there.",
+   "start": 723.477,
+   "end": 725.031,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "76d2c7733670.wav"
+  },
+  {
+   "text": "The team said it took nothing.",
+   "start": 725.331,
+   "end": 727.068,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "4015089a8247.wav"
+  },
+  {
+   "text": "Nobody has brought up a single piece of her bottom, the one part of the ship that could show whether the blast came from outside or in.",
+   "start": 727.368,
+   "end": 735.07,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "10984cb2d580.wav"
+  },
+  {
+   "text": "That was more than twenty-five years ago.",
+   "start": 735.77,
+   "end": 737.946,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "13cd78f0f340.wav"
+  },
+  {
+   "text": "As far as the public record shows, no American government survey has ever been made of the wreck.",
+   "start": 738.246,
+   "end": 743.92,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "22853c412eb9.wav"
+  },
+  {
+   "text": "Because the Maine lies inside Cuban waters.",
+   "start": 744.22,
+   "end": 747.001,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "12cca62da113.wav"
+  },
+  {
+   "text": "Under American law, a sunken American warship stays American property unless Washington formally gives it up.",
+   "start": 747.301,
+   "end": 754.578,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "37a20a620907.wav"
+  },
+  {
+   "text": "But the water above her belongs to Cuba.",
+   "start": 754.878,
+   "end": 757.367,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "ab2ad3e9f4a2.wav"
+  },
+  {
+   "text": "Any American ship that wanted to dive on her would need Cuba's permission.",
+   "start": 757.667,
+   "end": 761.886,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "404922139ddf.wav"
+  },
+  {
+   "text": "And right now, that is harder to imagine than at any time since the Cold War.",
+   "start": 762.186,
+   "end": 766.786,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "b134c4f5906b.wav"
+  },
+  {
+   "text": "America has kept an oil blockade on Cuba since January.",
+   "start": 767.086,
+   "end": 770.961,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "ee7e813cc1fe.wav"
+  },
+  {
+   "text": "In November, President Trump told reporters he wanted to \"get Cuba done\" before he leaves office.",
+   "start": 771.261,
+   "end": 777.131,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "5b8347a1b2de.wav"
+  },
+  {
+   "text": "So why is the USS Maine still at the bottom off Cuba?",
+   "start": 777.831,
+   "end": 781.838,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.8522,
+   "file": "86a87ebd66d3.wav"
+  },
+  {
+   "text": "Because America brought her back from the harbour, and then chose to bury her at sea, with the evidence inside.",
+   "start": 782.138,
+   "end": 788.351,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "e3ad8a7f0700.wav"
+  },
+  {
+   "text": "Because every investigation that followed found a different answer.",
+   "start": 788.651,
+   "end": 792.445,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "ca0bb1927841.wav"
+  },
+  {
+   "text": "And underneath even that, because the last place the truth could still be found is a few miles off a country America cannot reach.",
+   "start": 792.745,
+   "end": 800.883,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "b834b7af589e.wav"
+  },
+  {
+   "text": "So what do you think?",
+   "start": 801.583,
+   "end": 802.93,
+   "chapter": "c08",
+   "para": 35,
+   "speed": 0.8522,
+   "file": "c6e317b6d65e.wav"
+  },
+  {
+   "text": "Was it a mine, or the coal?",
+   "start": 803.23,
+   "end": 805.027,
+   "chapter": "c08",
+   "para": 35,
+   "speed": 0.8522,
+   "file": "21ad63bfd5c0.wav"
+  },
+  {
+   "text": "Tell me in the comments.",
+   "start": 805.327,
+   "end": 806.729,
+   "chapter": "c08",
+   "para": 35,
+   "speed": 0.92,
+   "file": "34d606d8aa27.wav"
+  },
+  {
+   "text": "Because on the seafront in Havana, two tall columns still hold up nothing.",
+   "start": 807.429,
+   "end": 811.756,
+   "chapter": "c08",
+   "para": 36,
+   "speed": 0.92,
+   "file": "7ed269f2ef84.wav"
+  },
+  {
+   "text": "And four miles out, more than three thousand feet down, the ship they were built for is still waiting for someone to look.",
+   "start": 812.056,
+   "end": 818.729,
+   "chapter": "c08",
+   "para": 36,
+   "speed": 0.92,
+   "file": "a73d9208d7be.wav"
+  }
+ ]
+}
