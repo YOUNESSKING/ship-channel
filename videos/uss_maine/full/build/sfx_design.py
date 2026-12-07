@@ -1,7 +1,7 @@
-"""USS Iowa sound design (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
+"""USS Maine sound design (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
 its own recording; no recording more than 3 times; no drone, no waves (beds: projector under B&W archive film only, chosen in sfx.py).
-Iowa: NO sound over the 1989 photos of the explosion and its dead (brief: let it be quiet); 16-inch guns only on film that shows a gun
-firing, synced to the measured muzzle flash of the cut segment (flash()).
+Maine: NO sound over the photos or film of the dead, the burials, or the 1912 sinking (owner: no sinking SFX); a gun only on the 1899
+film that shows a salute being fired, synced to the measured flash of the cut segment (flash()).
 Cues are anchored to words: (phrase, word, role, note, extra). The cue lands on `word` (first occurrence at/after `phrase`), in the
 shot that is on screen then. "file": "ov:<name>" = credited Openverse recording (assets/sfx/OPENVERSE_SFX.md), else an Epidemic file.
 Writes build/sfx_cNN.json for sfx.py. Music silences (music_plan.json) are keyed to cue notes."""
@@ -32,51 +32,49 @@ def flash(seg, lo=0.15):
     return round(i / 30, 3)
 def G(seg, file, note, pan=0.0, at=None):
     return {"abs_seg": seg, "file": file, "note": note, "pan": pan, "at_fix": at}
+SEGJ = json.load(open(os.path.join(HERE, "segs.json")))
+def seg_of(src, ss): return next(j["file"] for j in SEGJ if j["src"].startswith(src) and abs(j["ss"] - ss) < 0.01)
 CUES = [
  # c01 hook
- ("Right now, in Los Angeles", "Right", "whoosh", "first map: down to Los Angeles", {"at_shot": 0.25}),
- ("The cans it came in carried a warning", "warning", "tick", "the warning card typed", E("ov:typewriter")),
- ("The shell in the gun weighed", "hundred", "hit", "2,700 LB lands", {}),
- ("and on the eighteenth try", "blew", "hit", "drop 18: tally mark 18 lands", {}),
- ("the official cause is still one word", "undetermined", "hit", "UNDETERMINED stamp", E("ov:stamp")),
- ("Congress ordered the Navy to keep", "Congress", "tick", "pen: Congress keeps her", E("ov:pen")),
- # c02
- # c03 (the explosion and the dead: no sound)
- ("the Iowa was some two hundred", "Iowa", "whoosh", "map: northeast of Puerto Rico", {"at_shot": 0.25, "file": "whoosh_b__8d9712d2.wav"}),
- ("in a fleet exercise", "fleet", "boom", "turret fires (film)", G("c03_s03.mp4", "ov:gun_mid", "16-inch turret fires on film", at=0.07)),
- ("do not use these powder bags", "use", "tick", "typewriter: the warning", E("ov:typewriter")),
- ("to make the old guns shoot farther", "farther", "boom", "broadside (film)", G("c03_s20.mp4", "ov:gun_small", "broadside on film", pan=0.2)),
- ("The government's auditors later called it", "improperly", "tick", "page turn: GAO", E("ov:page_turn")),
+ ("Right now, on the seafront", "Right", "whoosh", "first map: down to Havana", {"at_shot": 0.25}),
+ ("She blew up in this harbour", "blew", "boom", "sub thud: she blew up (wreck photo)", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("Two Navy boards blamed a mine", "boards", "tick", "pen: the two boards' marks", E("ov:pen")),
+ ("A third study found", "evidence", "tick", "typewriter: Rickover's words", E("ov:typewriter")),
+ ("Today she lies", "Today", "pop", "sonar: depth of the wreck", E("ov:sonar")),
+ ("Most people know the slogan", "Remember", "hit", "REMEMBER THE MAINE stamp", E("ov:stamp")),
+ # c03 (the explosion: one deep thud over the artist's print, then quiet; no sound over the dead or the burial film)
+ ("Then the front of his ship exploded", "exploded", "boom", "sub thud: the explosion (lithograph)", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("And then it said this", "Public", "tick", "typewriter: the telegram", E("ov:typewriter")),
+ ("In the same telegram", "Spanish", "tick", "typewriter: the telegram", E("ov:typewriter")),
  # c04
- ("about fourteen feet a second", "fourteen", "pop", "14 FT/S", {}),
- ("it had gone in about two feet", "two", "hit", "ABOUT 2 FT TOO FAR", E("charges_b__0ecb5c38.wav")),
- ("Within weeks, the Washington Post", "Post", "tick", "page turn: the headline", E("ov:page_turn")),
+ ("the Maine was destroyed by a mine", "mine", "tick", "shutter: the court's finding", E("ov:shutter")),
+ ("at about frame eighteen", "eighteen", "tick", "pen: frame 18", E("ov:pen")),
+ ("The court was unable", "unable", "tick", "shutter: nobody named", E("ov:shutter")),
+ ("A mine, but nobody", "nobody", "hit", "NOBODY NAMED stamp", E("ov:stamp")),
+ ("On the twenty-fifth of April", "war", "hit", "WAR lands", {}),
  # c05
- ("A wrongful, intentional act", "wrongful", "tick", "typewriter: the Navy's finding", E("ov:typewriter")),
- ("It said that act was most probably", "probably", "tick", "shutter: the claim card", E("ov:shutter")),
- ("FBI analysts wrote", "FBI", "tick", "page turn: GAO on the FBI", E("ov:page_turn")),
- ("Its title", "investigative", "hit", "AN INVESTIGATIVE FAILURE stamp", E("ov:stamp")),
+ ("Twenty steel cylinders", "Twenty", "pop", "20 cylinders", {}),
+ ("Congress spent six hundred", "fifty", "hit", "$650,000", {}),
+ ("The external explosion, it wrote", "vicinity", "tick", "page turn: the 1911 report", E("ov:page_turn")),
+ ("Two official boards", "places", "hit", "TWO PLACES", {}),
  # c06
- ("Sandia National Laboratories", "Sandia", "whoosh", "map: New Mexico", {"at_shot": 0.25}),
- ("But according to the Navy's own history", "wooden", "tick", "pen: wooden pellets", E("ov:pen")),
- ("The danger was in what happened", "danger", "boom", "turrets fire (film)", G("c06_s12.mp4", "ov:gun_big", "16-inch turrets fire on film", at=0.17)),
- ("Real bags. A heavy weight dropped", "dropped", "impact", "drop: thud", E("splash_a__1d6949d6.wav") | {"lowpass": 300}),
- ("On the eighteenth", "exploded", "explosion", "drop 18: the bags ignite (test rig)", E("charges_c__f6f10ea4.wav")),
- ("and stopped all firing", "stopped", "hit", "STOPPED stamp", E("ov:stamp")),
+ ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 46.0), "file": "ov:gun_distant"}),
+ ("That same year, Sigsbee", "suspected", "tick", "page turn: Sigsbee's words", E("ov:page_turn")),
  # c07
- ("neither an intentional act", "neither", "tick", "shutter: Kelso's words", E("ov:shutter")),
- ("There was no clear and convincing proof", "proof", "tick", "shutter: no clear proof", E("ov:shutter")),
- ("Nobody ever did", "Nobody", "boom", "NOBODY EVER DID", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("Its answer was blunt", "evidence", "tick", "shutter: no evidence of a mine", E("ov:shutter")),
+ ("Between them, a steel plate", "plate", "tick", "pen: the 1/4-inch plate", E("ov:pen")),
+ ("And between 1894 and 1908", "twenty", "pop", "20+ bunker fires", {}),
+ ("heating the wall until", "powder", "boom", "the powder goes off (drawing)", E("boom_a__2f0a40ab.wav")),
+ ("Its verdict", "proved", "hit", "NOT PROVEN stamp", E("ov:stamp")),
  # c08
- ("A law said the Navy had to keep", "two", "tick", "pen: 2 battleships", E("ov:pen")),
- ("Then, in the defence law for 1999", "name", "hit", "CONGRESS: KEEP HER", {}),
- ("The Navy kept twenty-six spare", "twenty", "pop", "26 barrels", {}),
- ("and about fifteen thousand rounds", "fifteen", "pop", "15,000 rounds", {}),
- ("So why was Turret Two never fixed", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
- ("Because by the time", "retiring", "tick", "tick 1", {}),
- ("Because when she was needed again", "cost", "tick", "tick 2", {}),
- ("And because, underneath even that", "certain", "tick", "tick 3", {}),
- ("is still one word: undetermined", "undetermined", "boom", "last word: UNDETERMINED", E("ov:sub_thunder") | {"lowpass": 140, "after": 780.0}),
+ ("was lying more than three", "three", "pop", "sonar: the depth", E("ov:sonar")),
+ ("About three miles off Havana", "found", "pop", "sonar: found, 2000", E("ov:sonar")),
+ ("said in an interview", "Cuba", "tick", "page turn: the quote", E("ov:page_turn")),
+ ("So why is the USS Maine still at the bottom off Cuba? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
+ ("Because America brought her back", "back", "tick", "tick 1", {}),
+ ("and then chose to bury her", "evidence", "tick", "tick 2", {}),
+ ("Because every investigation", "different", "tick", "tick 3", {}),
+ ("still waiting for someone to look", "look", "boom", "last word: the ship still waiting", E("ov:sub_thunder") | {"lowpass": 140}),
 ]
 
 if __name__ == "__main__":
@@ -87,6 +85,8 @@ if __name__ == "__main__":
     out = {k: [] for k in chs}
     for phrase, word, role, note, ex in CUES:
         ex = dict(ex); t = t_of(phrase, word, ex.pop("after", 0.0)) if phrase else ex["abs"]
+        if "gun" in ex:   # a gun on film: the segment that cuts this film window, landed on its measured flash
+            src_, ss_ = ex.pop("gun"); ex["abs_seg"] = seg_of(src_, ss_); ex["note"] = note; ex.setdefault("pan", 0.0)
         if "abs_seg" in ex:   # a gun on film: land on the measured muzzle flash of that segment
             ex = dict(ex); seg = ex.pop("abs_seg"); ck_, sid_ = seg[:3], seg[4:7]; c_ = chs[ck_]; sh_ = next(s for s in c_["shots"] if s["id"] == sid_)
             out[ck_].append(dict(shot=sid_, at=ex.get("at_fix") if ex.get("at_fix") is not None else flash(seg), role=role, note=ex.pop("note"), file=ex["file"], pan=ex.get("pan", 0.0))); continue

@@ -40,7 +40,7 @@ window.render = (t) => {
     g.save(); g.shadowBlur = 0; g.fillStyle = th.bg; g.globalAlpha *= 0.85; g.font = '700 44px IB'; const tw = g.measureText(c.text).width; g.fillRect(tx - tw / 2 - 12, ty - up - 62, tw + 24, 60); g.restore(); T(g, c.text, tx, ty - up - 14, '700 44px IB', c.red === false ? th.text : C.red, 'center', z === 1 ? TX : null); if (c.sub) T(g, c.sub, tx, ty - up + 24, '500 28px JM', th.sub, 'center', z === 1 ? TX : null); g.restore(); }
   g.restore();
   T(g, P.title, 120, 130, '700 56px IB', th.text, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', th.sub, 'left', TX);
-  if (P.big) { const a = eo(seg(t, P.big_at, P.big_at + 0.4)); if (a > 0) { g.globalAlpha = a; T(g, P.big, W - 120, 960, '700 110px IB', C.red, 'right', TX); g.globalAlpha = 1; } }
+  if (P.big) { const a = eo(seg(t, P.big_at, P.big_at + 0.4)); if (a > 0) { g.globalAlpha = a; T(g, P.big, W - 120, 880, '700 110px IB', C.red, 'right', TX); g.globalAlpha = 1; } }
 };
 window.TEXTS = (t) => { window.render(t); return TX; };
 window.render(0); window.READY = true;

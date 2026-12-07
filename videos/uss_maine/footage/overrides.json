@@ -471,8 +471,8 @@
  },
  "nara_300266": {
   "group": "I",
-  "shows": "Captain Sigsbee's telegram to the Secretary of the Navy, night of 15/16 Feb 1898, reporting the Maine 'blown up in Havana harbor' and asking that public opinion be suspended until further report (quote the exact words from the scan, not from memory)",
-  "not": "A document"
+  "shows": "Sigsbee's handwritten draft of his telegram to 'Secnav, Washington DC', on New York and Cuba Mail Steamship Co. (Ward Line) letterhead, night of 15 Feb 1898: 'Maine blown up in Havana harbor at nine forty tonight and destroyed. Many wounded and doubtless more killed or drowned... Public opinion should be suspended until further report...' with crossings-out; signed Sigsbee (RG 45). Page 1 (the 001 scan; the larger 002 scan is the blank verso)",
+  "not": "A document; crossings-out legible - transcribe from the scan before quoting"
  },
  "nara_6039420": {
   "shows": "RG 19 plan: outboard profile and deck plan of the Maine (1894) - ideal for line-art"
@@ -494,5 +494,19 @@
  },
  "nara_86752208": {
   "shows": "RG 19 plan 1895: midship 6-inch magazine"
+ },
+ "news_sn85066387_1898-02-16_p1": {
+  "shows": "San Francisco Call front page, 16 Feb 1898: 'MAINE DESTROYED IN HAVANA HARBOR. The ship is blown up at anchor', drawing of the Maine, portrait of Sigsbee"
+ },
+ "news_sn85066387_1898-02-17_p1": {
+  "shows": "San Francisco Call front page, 17 Feb 1898: 'DID AN AGENT OF SPAIN DESTROY THE BATTLE-SHIP?', harbour map, list of the dead",
+  "not": "Lower third of this download came back grey (IIIF transfer cut short): re-run tools/ca_page.py for this page before use"
+ },
+ "news_sn85054468_1898-02-17_p1": {
+  "shows": "The Times (Washington DC) front page, 17 Feb 1898: 'The loss of the Maine' columns (text-heavy, no big headline)"
+ },
+ "news_sn83030272_1898-02-17_p1": {
+  "shows": "The Sun (New York) front page, 17 Feb 1898 (Maine coverage)",
+  "not": "Not inspected closely"
  }
 }

@@ -6,18 +6,18 @@
    "items": [],
    "span": null,
    "circle": {
-    "cx": 960,
-    "cy": 300,
-    "rx": 260,
-    "ry": 170,
+    "cx": 1000,
+    "cy": 190,
+    "rx": 230,
+    "ry": 150,
     "at": 0.7
    },
    "title": "THE EAGLE, PULLED DOWN IN 1961",
-   "ph": "USS MAINE MONUMENT, HAVANA",
+   "ph": "USS MAINE MONUMENT, HAVANA · PHOTO ESCLA, CC BY-SA 3.0 (COMMONS)",
    "dur": 6.29
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/loc_2014692356.jpg"
+   "bg.jpg": "footage/src/photos/cm_Monumento_a_las_v_ctimas_del_Maine_La_Habana_c.jpg"
   }
  },
  {
@@ -445,7 +445,7 @@
    "dur": 5.53
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_512947.jpg"
+   "bg.jpg": "footage/src/photos/nara_300266.jpg"
   }
  },
  {
@@ -490,7 +490,7 @@
    "dur": 4.75
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_512947.jpg"
+   "bg.jpg": "footage/src/photos/nara_300266.jpg"
   }
  },
  {
@@ -1064,8 +1064,8 @@
   "file": "l_c06_s24.mp4",
   "scene": "maine-tele",
   "p": {
-   "y0": 1910,
-   "y1": 1928,
+   "y0": 1908,
+   "y1": 1918,
    "items": [
     {
      "year": 1912,
@@ -1086,8 +1086,8 @@
   "file": "l_c06_s25.mp4",
   "scene": "maine-tele",
   "p": {
-   "y0": 1910,
-   "y1": 1928,
+   "y0": 1908,
+   "y1": 1918,
    "items": [
     {
      "year": 1912,
@@ -1117,18 +1117,18 @@
    "items": [],
    "span": null,
    "circle": {
-    "cx": 960,
-    "cy": 300,
-    "rx": 260,
-    "ry": 170,
+    "cx": 1000,
+    "cy": 190,
+    "rx": 230,
+    "ry": 150,
     "at": 0.08
    },
    "title": "AN EAGLE ON TOP, 1925",
-   "ph": "USS MAINE MONUMENT, HAVANA",
+   "ph": "USS MAINE MONUMENT, HAVANA · PHOTO ESCLA, CC BY-SA 3.0 (COMMONS)",
    "dur": 4.0
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/loc_2014692356.jpg"
+   "bg.jpg": "footage/src/photos/cm_Monumento_a_las_v_ctimas_del_Maine_La_Habana_c.jpg"
   }
  },
  {

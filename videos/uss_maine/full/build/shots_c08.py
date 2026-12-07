@@ -57,7 +57,7 @@ SHOTS = [
      [{"fixed": [36, 78], "at": 0}, {"lon": SCUTTLE[0], "lat": SCUTTLE[1], "at": 0.2}],
      rings=[{"lon": SCUTTLE[0], "lat": SCUTTLE[1], "color": 0xD9572B, "radius": 6, "at": 0.2}])),
  ("So what do you think", L("maine-cut", mines=[dict(x=252, at=0.1, text="A MINE?", sub="1898 AND 1911 BOARDS", dx=110)], fire=dict(at="@coal", dur=0.8, text="THE COAL?"), title="A MINE, OR THE COAL?", kicker="ANIMATION · SCHEMATIC · TELL US IN THE COMMENTS")),
- ("Because on the seafront", P(MONUMENT, "THE USS MAINE MONUMENT, HAVANA", "in", [0.5, 0.3])),
+ ("Because on the seafront", P(MONUMENT, "THE USS MAINE MONUMENT, HAVANA · PHOTO ESCLA, CC BY-SA 3.0 (COMMONS)", "in", [0.5, 0.3])),
  ("And a few miles out", [F(FOLYMPIA, 150.0, f"ILLUSTRATIVE · {ED} · U.S. WARSHIPS, NEW YORK, 1899 {LOCS}"),
      F(FCOLORS, 30.0, f"ILLUSTRATIVE · {ED} · THE FLAG ON A U.S. CRUISER, 1899 {LOCS}"),
      F(FW, 48.0, f"{ED} · THE WRECK OF THE MAINE, HAVANA, 1898 {LOCS}"), F(FMORRO, 30.0, f"{ED} · MORRO CASTLE, HAVANA HARBOUR, 1898 {LOCS}"), F(FBURIAL, 80.0, f"{ED} · SAILORS AT THE BURIAL OF THE MAINE VICTIMS, KEY WEST, 1898 {LOCS}")]),

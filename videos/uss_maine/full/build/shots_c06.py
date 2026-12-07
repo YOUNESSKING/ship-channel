@@ -36,8 +36,8 @@ SHOTS = [
      rings=[{"lon": ANNAPOLIS[0], "lat": ANNAPOLIS[1], "color": 0xD9572B, "radius": 5, "at": "@Annapolis"}])),
  ("set on a granite base|-0.2", [P(ARLMAST, "THE USS MAINE MAST MEMORIAL, ARLINGTON NATIONAL CEMETERY (LIBRARY OF CONGRESS)", "in", [0.5, 0.45]),
      L("maine-tele", items=[], span=None, circle={"cx": 960, "cy": 640, "rx": 320, "ry": 150, "at": "@names"}, title="THE NAMES OF HER DEAD", ph="USS MAINE MAST MEMORIAL, ARLINGTON (LIBRARY OF CONGRESS)", assets={"bg.jpg": PH(ARLMAST)})]),
- ("Half of her bell", L("maine-tele", y0=1910, y1=1928, items=[dict(year=1912, label="MAST TO ARLINGTON", at=0.1)], span=None, title="", ph="", assets={"bg.jpg": PH(ARL1899)})),
- ("President Wilson dedicated", L("maine-tele", y0=1910, y1=1928, items=[dict(year=1912, label="MAST TO ARLINGTON", at=0), dict(year=1915, label="WILSON DEDICATES IT", at="@Wilson", red=True)], span=None, title="", ph="", assets={"bg.jpg": PH(ARL1899)})),
- ("In Havana, Cuba built", [P(MONUMENT, "THE USS MAINE MONUMENT, HAVANA (1925)", "in", [0.5, 0.35]),
-     L("maine-tele", items=[], span=None, circle={"cx": 960, "cy": 300, "rx": 260, "ry": 170, "at": "@eagle"}, title="AN EAGLE ON TOP, 1925", ph="USS MAINE MONUMENT, HAVANA", assets={"bg.jpg": PH(MONUMENT)})]),
+ ("Half of her bell", L("maine-tele", y0=1908, y1=1918, items=[dict(year=1912, label="MAST TO ARLINGTON", at=0.1)], span=None, title="", ph="", assets={"bg.jpg": PH(ARL1899)})),
+ ("President Wilson dedicated", L("maine-tele", y0=1908, y1=1918, items=[dict(year=1912, label="MAST TO ARLINGTON", at=0), dict(year=1915, label="WILSON DEDICATES IT", at="@Wilson", red=True)], span=None, title="", ph="", assets={"bg.jpg": PH(ARL1899)})),
+ ("In Havana, Cuba built", [P(MONUMENT, "THE USS MAINE MONUMENT, HAVANA (1925) · PHOTO ESCLA, CC BY-SA 3.0 (COMMONS)", "in", [0.5, 0.35]),
+     L("maine-tele", items=[], span=None, circle={"cx": 1000, "cy": 190, "rx": 230, "ry": 150, "at": "@eagle"}, title="AN EAGLE ON TOP, 1925", ph="USS MAINE MONUMENT, HAVANA · PHOTO ESCLA, CC BY-SA 3.0 (COMMONS)", assets={"bg.jpg": PH(MONUMENT)})]),
 ]

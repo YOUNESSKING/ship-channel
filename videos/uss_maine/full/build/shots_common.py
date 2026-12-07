@@ -26,7 +26,8 @@ def mapshot(m, keys, pins, pinpos, dashed=None, rings=None, **extra):
 PH = lambda stem: f"footage/src/photos/{stem}.jpg"
 
 # ---- photo / film stems (footage/footage.json; "_c" = clean crop by footage/crop.py)
-MONUMENT = "loc_2014692356"   # TODO: the Havana Malecon monument today (Commons CC) when the footage list has it; NOT the New York monument
+MONUMENT = "cm_Monumento_a_las_v_ctimas_del_Maine_La_Habana_c"   # Havana, Commons CC BY-SA 3.0 (Escla); top crop: the two columns with nothing on top
+TELEGRAM = "nara_300266"; NEWS_SUN = "news_sn83030272_1898-02-17_p1"
 ENTER = "nara_531001"; ENTER2 = "nara_405228537"; WRECK98 = "nara_512929"; WRECK98B = "nara_512947"; SUNRISE = "nara_405228070_c"
 WRECK1910 = "nara_405228078_c"; LEVEL22 = "nara_405228094_c"; LEVEL15 = "nara_405228092_c"; CYL = "nara_405228082_c"; BOWWRECK = "nara_405228084_c"
 INCOFFER = "nara_405223295_c"; RAISED11 = "nara_405227743_c"; AFLOAT = "nara_405227745_c"; LASTVIEW = "nara_405228086_c"; CROWD12 = "nara_405228090_c"

@@ -19,7 +19,7 @@ SHOTS = [
  ("Neither side had found", F(FCORR, 18.0, f"{ED} · WAR CORRESPONDENTS, KEY WEST, 1898 {LOCS}")),
  ("It did not matter", F(FBUCC, 26.0, f"{ED} · THE NEW YORK JOURNAL'S DESPATCH YACHT “BUCCANEER”, 1898 {LOCS}")),
  ("In New York, the newspapers", [F(FCORR, 26.0, f"{ED} · WAR CORRESPONDENTS, KEY WEST, 1898 {LOCS}"),
-     P("nara_505633237", "ARTIST'S IMPRESSION · THE DESTRUCTION OF THE MAINE, PRINT, 1898 (NARA)", "in", [0.5, 0.45])]),
+     P(NEWS_SUN, "THE SUN, NEW YORK, 17 FEBRUARY 1898, FRONT PAGE (LIBRARY OF CONGRESS, CHRONICLING AMERICA)", "in", [0.5, 0.2])]),
  ("State Department historians", K(F(FTEXAS, 50.0, f"ILLUSTRATIVE · {ED} · USS TEXAS, NEW YORK, 1898 {LOCS}"), [{"text": "THE PRESS DID NOT", "at": "@press", "size": 90}, {"text": "CAUSE THE WAR ON ITS OWN", "at": "@cause", "size": 90}],
      kicker="U.S. STATE DEPARTMENT, OFFICE OF THE HISTORIAN", dim=.5)),
  ("But the slogan was everywhere", F(FMARINES, 30.0, f"ILLUSTRATIVE · {ED} · MARINES OF THE CRUISER BROOKLYN ON PARADE, 1898 {LOCS}")),
