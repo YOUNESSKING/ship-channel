@@ -518,99 +518,14 @@
    "id": "s32",
    "start": "t127.48",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "WASHINGTON, 23 MARCH 1912<small>THE FUNERAL</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>ARLINGTON",
-      "cls": ""
-     },
-     {
-      "text": "WASHINGTON",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "us_east_gulf",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -77.9,
-       "lat": 37.7,
-       "alt": 520,
-       "look": [
-        -77.05,
-        38.89
-       ],
-       "fov": 37
-      },
-      {
-       "t": 5.0,
-       "lon": -77.6,
-       "lat": 38.1,
-       "alt": 380,
-       "look": [
-        -77.05,
-        38.89
-       ],
-       "fov": 35
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -77.07,
-       "lat": 38.876,
-       "at": "@coffins"
-      },
-      {
-       "lon": -76.886,
-       "lat": 39.016999999999996,
-       "at": "@Washington"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -77.07,
-       "lat": 38.876,
-       "color": 14243627,
-       "radius": 6,
-       "at": "@coffins"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c05_s32.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s33",

@@ -3,18 +3,18 @@
  "cues": [
   {
    "shot": "s08",
-   "at": 0.118,
+   "at": 0.121,
    "role": "pop",
    "note": "20 cylinders"
   },
   {
    "shot": "s15",
-   "at": 1.804,
+   "at": 1.807,
    "role": "hit",
    "note": "$650,000"
   },
   {
-   "shot": "s24",
+   "shot": "s25",
    "at": 3.044,
    "role": "tick",
    "note": "page turn: the 1911 report",

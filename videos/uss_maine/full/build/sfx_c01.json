@@ -17,28 +17,28 @@
   },
   {
    "shot": "s10",
-   "at": 0.604,
+   "at": 0.599,
    "role": "tick",
    "note": "pen: the two boards' marks",
    "file": "ov:pen"
   },
   {
    "shot": "s11",
-   "at": 1.538,
+   "at": 1.544,
    "role": "tick",
    "note": "typewriter: Rickover's words",
    "file": "ov:typewriter"
   },
   {
    "shot": "s12",
-   "at": 0.117,
+   "at": 0.123,
    "role": "pop",
    "note": "sonar: depth of the wreck",
    "file": "ov:sonar"
   },
   {
    "shot": "s15",
-   "at": 2.084,
+   "at": 2.079,
    "role": "hit",
    "note": "REMEMBER THE MAINE stamp",
    "file": "ov:stamp"

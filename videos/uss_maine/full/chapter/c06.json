@@ -209,90 +209,14 @@
    "id": "s13",
    "start": "t47.23",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "ABOUT 4 MILES OFF HAVANA<small>ABOUT 600 FATHOMS (RICKOVER, 1976)</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>WHERE SHE WAS SUNK",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "caribbean",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -82.6,
-       "lat": 22.6,
-       "alt": 460,
-       "look": [
-        -82.36,
-        23.2
-       ],
-       "fov": 36
-      },
-      {
-       "t": 5.0,
-       "lon": -82.5,
-       "lat": 22.8,
-       "alt": 380,
-       "look": [
-        -82.36,
-        23.21
-       ],
-       "fov": 35
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -82.36,
-       "lat": 23.21,
-       "at": "@four"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -82.36,
-       "lat": 23.21,
-       "color": 14243627,
-       "radius": 6,
-       "at": "@cocks"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c06_s13.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s14",
@@ -425,99 +349,14 @@
    "id": "s23",
    "start": "t91.68",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "HER MASTS<small>ANNAPOLIS AND ARLINGTON</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>NAVAL ACADEMY, ANNAPOLIS",
-      "cls": ""
-     },
-     {
-      "text": "<i></i>ARLINGTON",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "us_east_gulf",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -77.6,
-       "lat": 37.6,
-       "alt": 520,
-       "look": [
-        -76.8,
-        38.9
-       ],
-       "fov": 37
-      },
-      {
-       "t": 3.5,
-       "lon": -77.4,
-       "lat": 37.95,
-       "alt": 420,
-       "look": [
-        -76.8,
-        38.92
-       ],
-       "fov": 35
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -76.48,
-       "lat": 38.98,
-       "at": "@Annapolis"
-      },
-      {
-       "lon": -77.07,
-       "lat": 38.876,
-       "at": "@mainmast"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -76.48,
-       "lat": 38.98,
-       "color": 14243627,
-       "radius": 5,
-       "at": "@Annapolis"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c06_s23.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s24",

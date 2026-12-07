@@ -2,16 +2,8 @@
  "chapter": "c06",
  "cues": [
   {
-   "shot": "s13",
-   "at": 0.3,
-   "role": "boom",
-   "note": "a salute fired (1899 film)",
-   "file": "charges_c__f6f10ea4.wav",
-   "pan": 0.0
-  },
-  {
-   "shot": "s18",
-   "at": 0.079,
+   "shot": "s20",
+   "at": 0.08,
    "role": "tick",
    "note": "page turn: Sigsbee's words",
    "file": "ov:page_turn"

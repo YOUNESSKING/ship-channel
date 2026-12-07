@@ -10,14 +10,14 @@
   },
   {
    "shot": "s10",
-   "at": 3.675,
+   "at": 3.684,
    "role": "pop",
    "note": "sonar: found, 2000",
    "file": "ov:sonar"
   },
   {
    "shot": "s23",
-   "at": 2.319,
+   "at": 2.318,
    "role": "tick",
    "note": "page turn: the quote",
    "file": "ov:page_turn"
@@ -31,19 +31,19 @@
   },
   {
    "shot": "s25",
-   "at": 1.302,
+   "at": 0.741,
    "role": "tick",
    "note": "tick 1"
   },
   {
    "shot": "s26",
-   "at": 3.162,
+   "at": 2.581,
    "role": "tick",
    "note": "tick 2"
   },
   {
    "shot": "s27",
-   "at": 3.165,
+   "at": 2.86,
    "role": "tick",
    "note": "tick 3"
   }
