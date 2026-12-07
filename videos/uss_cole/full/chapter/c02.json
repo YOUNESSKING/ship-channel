@@ -313,12 +313,17 @@
    "start": "t42.86",
    "sfx": false,
    "clip": {
-    "file": "l_c02_s12.mp4",
+    "file": "c02_s12.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THREAT CONDITION",
+    "number": "BRAVO",
+    "number_at": "@Bravo",
+    "subline": "A RAISED STATE OF ALERT"
+   }
   },
   {
    "id": "s13",
@@ -378,12 +383,17 @@
    "start": "t61.51",
    "sfx": false,
    "clip": {
-    "file": "l_c02_s17.mp4",
+    "file": "c02_s17.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "MOORED IN ADEN BY",
+    "number": "9:30",
+    "number_at": "@nine",
+    "unit": "AM"
+   }
   },
   {
    "id": "s18",
@@ -414,12 +424,17 @@
    "start": "t72.35",
    "sfx": false,
    "clip": {
-    "file": "l_c02_s20.mp4",
+    "file": "c02_s20.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "TIED UP BEFORE THE ATTACK",
+    "number": "≈2",
+    "number_at": "@two",
+    "unit": "HOURS"
+   }
   },
   {
    "id": "s21",

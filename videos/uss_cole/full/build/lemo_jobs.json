@@ -325,32 +325,6 @@
   }
  },
  {
-  "file": "l_c02_s12.mp4",
-  "scene": "cole-board",
-  "p": {
-   "head": "THAT MORNING ",
-   "head_red": "",
-   "cards": [
-    {
-     "tag": "NAVY INVESTIGATION / CRS",
-     "at": 1.56,
-     "kind": "number",
-     "lines": [
-      "THREAT CONDITION",
-      "BRAVO"
-     ],
-     "small": "A RAISED STATE OF ALERT"
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 5.97
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/nara_6610460.jpg"
-  }
- },
- {
   "file": "l_c02_s15.mp4",
   "scene": "cole-top",
   "p": {
@@ -386,21 +360,6 @@
    "title": "ADEN HARBOUR, 12 OCT 2000",
    "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
    "dur": 4.54
-  }
- },
- {
-  "file": "l_c02_s17.mp4",
-  "scene": "cole-top",
-  "p": {
-   "moor_at": -2,
-   "clock": {
-    "text": "9:30",
-    "sub": "MOORED",
-    "at": 0.1
-   },
-   "title": "ADEN HARBOUR, 12 OCT 2000",
-   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
-   "dur": 2.69
   }
  },
  {
@@ -441,21 +400,6 @@
   },
   "assets": {
    "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg"
-  }
- },
- {
-  "file": "l_c02_s20.mp4",
-  "scene": "cole-top",
-  "p": {
-   "moor_at": -2,
-   "clock": {
-    "text": "≈2 HOURS",
-    "sub": "TIED UP BEFORE THE ATTACK",
-    "at": 0.1
-   },
-   "title": "ADEN HARBOUR, 12 OCT 2000",
-   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
-   "dur": 3.26
   }
  },
  {
@@ -645,32 +589,6 @@
   }
  },
  {
-  "file": "l_c03_s03.mp4",
-  "scene": "cole-board",
-  "p": {
-   "head": "THE PENTAGON'S REVIEW ",
-   "head_red": "",
-   "cards": [
-    {
-     "tag": "COLE COMMISSION CO-CHAIRS, 2 NOV 2000",
-     "at": 4.14,
-     "kind": "number",
-     "lines": [
-      "SHE HAD BEEN",
-      "IN DANGER",
-      "OF SINKING"
-     ]
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 5.76
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/cm_Crouch_and_Gehman.jpg"
-  }
- },
- {
   "file": "l_c03_s05.mp4",
   "scene": "cole-cut",
   "p": {
@@ -705,53 +623,78 @@
   }
  },
  {
-  "file": "l_c03_s14.mp4",
-  "scene": "cole-board",
+  "file": "l_c03_s08.mp4",
+  "scene": "cole-cut",
   "p": {
-   "head": "THE NAVY'S HISTORIANS ",
-   "head_red": "",
-   "cards": [
+   "lit": [
     {
-     "tag": "DIRECTOR, NAVAL HISTORY AND HERITAGE COMMAND",
-     "at": 1.12,
-     "kind": "number",
-     "lines": [
-      "IN HIS VIEW"
-     ]
+     "id": "mer1",
+     "at": -1,
+     "v": 0.3
+    },
+    {
+     "id": "amr2",
+     "at": -1,
+     "v": 0.3
     }
    ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 3.99
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg"
+   "labels": [
+    {
+     "id": "amr2",
+     "at": 0.3,
+     "text": "DAMAGED WIRING ISOLATED"
+    }
+   ],
+   "title": "BEFORE IT COULD SPARK",
+   "zoom_at": -2,
+   "hole": {
+    "at": -1,
+    "dur": 0.1
+   },
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 4.59
   }
  },
  {
-  "file": "l_c03_s15.mp4",
-  "scene": "cole-board",
+  "file": "l_c03_s09.mp4",
+  "scene": "cole-cut",
   "p": {
-   "head": "THE NAVY'S HISTORIANS ",
-   "head_red": "",
-   "cards": [
+   "lit": [
     {
-     "tag": "NHHC DIRECTOR S. J. COX, H-GRAM 055",
-     "at": 1.94,
-     "kind": "quote",
-     "lines": [
-      "“would have sunk any",
-      "other warship of that",
-      "size in any other navy”"
-     ]
+     "id": "mer1",
+     "at": -1,
+     "v": 0.3
     }
    ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 6.0
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg"
+   "flood": [
+    {
+     "id": "mer1",
+     "at": -1,
+     "dur": 0.1,
+     "to": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "id": "mer1",
+     "at": 1.12,
+     "text": "SPILLED FUEL CONTAINED"
+    },
+    {
+     "id": "galley",
+     "at": 2.3,
+     "text": "NO FIRE",
+     "red": true
+    }
+   ],
+   "title": "NO FIRE BROKE OUT",
+   "zoom_at": -2,
+   "hole": {
+    "at": -1,
+    "dur": 0.1
+   },
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 3.98
   }
  },
  {
@@ -1000,95 +943,6 @@
   }
  },
  {
-  "file": "l_c04_s20.mp4",
-  "scene": "cole-board",
-  "p": {
-   "head": "THE REPAIR ",
-   "head_red": "",
-   "cards": [
-    {
-     "tag": "U.S. NAVY",
-     "at": 0.38,
-     "kind": "number",
-     "lines": [
-      "14 MONTHS"
-     ]
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 2.07
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001224_N_3580W_540.jpg"
-  }
- },
- {
-  "file": "l_c04_s21.mp4",
-  "scene": "cole-board",
-  "p": {
-   "head": "THE REPAIR ",
-   "head_red": "",
-   "cards": [
-    {
-     "tag": "U.S. NAVY",
-     "at": -1,
-     "kind": "number",
-     "lines": [
-      "14 MONTHS"
-     ]
-    },
-    {
-     "tag": "NEW STEEL",
-     "at": 1.14,
-     "kind": "number",
-     "lines": [
-      "550+ TONS"
-     ]
-    },
-    {
-     "tag": "COST",
-     "at": 3.58,
-     "kind": "number",
-     "lines": [
-      "≈ $250 MILLION"
-     ]
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 5.86
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/cm_010914_N_0000X_002_USS_Cole_Refloat.jpg"
-  }
- },
- {
-  "file": "l_c05_s03.mp4",
-  "scene": "cole-board",
-  "p": {
-   "cards": [
-    {
-     "tag": "REQUIRED IN PORT",
-     "kind": "number",
-     "lines": [
-      "62 SECURITY",
-      "MEASURES"
-     ],
-     "at": 0.2
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
-   "head_red": "",
-   "dur": 2.8
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
-  }
- },
- {
   "file": "l_c05_s04.mp4",
   "scene": "cole-board",
   "p": {
@@ -1100,7 +954,7 @@
       "62 SECURITY",
       "MEASURES"
      ],
-     "at": -1
+     "at": 0.1
     },
     {
      "tag": "NAVY INVESTIGATING OFFICER",
@@ -1117,40 +971,6 @@
    "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
    "head_red": "",
    "dur": 5.19
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/nara_6517391.jpg"
-  }
- },
- {
-  "file": "l_c05_s05.mp4",
-  "scene": "cole-board",
-  "p": {
-   "cards": [
-    {
-     "tag": "REQUIRED IN PORT",
-     "kind": "number",
-     "lines": [
-      "62 SECURITY",
-      "MEASURES"
-     ],
-     "at": -1
-    },
-    {
-     "tag": "NAVY INVESTIGATING OFFICER",
-     "kind": "number",
-     "lines": [
-      "ABOUT HALF:",
-      "NOT IN PLACE"
-     ],
-     "at": -1
-    }
-   ],
-   "verdict": "NOT IN PLACE",
-   "verdict_at": 2.98,
-   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
-   "head_red": "",
-   "dur": 4.46
   },
   "assets": {
    "bg.jpg": "footage/src/photos/nara_6517391.jpg"
@@ -1266,23 +1086,6 @@
   },
   "assets": {
    "bg.jpg": "footage/src/photos/nara_6517391.jpg"
-  }
- },
- {
-  "file": "l_c05_s13.mp4",
-  "scene": "cole-count",
-  "p": {
-   "n": 53,
-   "at": 0.05,
-   "rate": 30,
-   "big": "53",
-   "big_at": 0.44,
-   "sub": "RECOMMENDATIONS · USS COLE COMMISSION, 9 JAN 2001",
-   "kicker": "ANIMATION · ONE MARK PER RECOMMENDATION",
-   "dur": 2.9
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/cm_Crouch_and_Gehman.jpg"
   }
  },
  {
@@ -1440,95 +1243,6 @@
   }
  },
  {
-  "file": "l_c05_s24.mp4",
-  "scene": "cole-tele",
-  "p": {
-   "y0": 1999.6,
-   "y1": 2002.2,
-   "items": [
-    {
-     "year": 2000.78,
-     "text": "OCT 2000",
-     "label": "THE COLE",
-     "at": 0.1
-    },
-    {
-     "year": 2001.7,
-     "text": "SEPT 2001",
-     "label": "9/11",
-     "at": 1.88,
-     "red": true
-    }
-   ],
-   "span": null,
-   "title": "LESS THAN A YEAR LATER",
-   "ph": "",
-   "dur": 3.78
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/nara_6612057.jpg"
-  }
- },
- {
-  "file": "l_c05_s25.mp4",
-  "scene": "cole-board",
-  "p": {
-   "head": "NEW YORK, MAY 2003 ",
-   "head_red": "",
-   "cards": [
-    {
-     "tag": "U.S. DEPARTMENT OF JUSTICE",
-     "at": 3.0,
-     "kind": "number",
-     "lines": [
-      "TWO YEMENI MEN",
-      "INDICTED"
-     ]
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 5.65
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/nara_6610793.jpg"
-  }
- },
- {
-  "file": "l_c05_s26.mp4",
-  "scene": "cole-board",
-  "p": {
-   "head": "NEW YORK, MAY 2003 ",
-   "head_red": "",
-   "cards": [
-    {
-     "tag": "U.S. DEPARTMENT OF JUSTICE",
-     "at": -1,
-     "kind": "number",
-     "lines": [
-      "TWO YEMENI MEN",
-      "INDICTED"
-     ]
-    },
-    {
-     "tag": "AN INDICTMENT IS AN ACCUSATION",
-     "at": 0.56,
-     "kind": "number",
-     "lines": [
-      "ALLEGED",
-      "PART IN THE PLOT"
-     ]
-    }
-   ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 2.72
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/nara_6610793.jpg"
-  }
- },
- {
   "file": "l_c05_s28.mp4",
   "scene": "cole-board",
   "p": {
@@ -1551,6 +1265,1335 @@
   },
   "assets": {
    "bg.jpg": "footage/src/photos/nara_6640521.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s01.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE ACCUSED ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "SAUDI · ACCUSED BY U.S. PROSECUTORS",
+     "at": 0.57,
+     "kind": "number",
+     "lines": [
+      "ABD AL-RAHIM",
+      "AL-NASHIRI"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.17
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s04.mp4",
+  "scene": "cole-route",
+  "p": {
+   "route": [],
+   "view0": {
+    "lon": 50,
+    "lat": 22,
+    "ppd": 30
+   },
+   "title": "DUBAI, UNITED ARAB EMIRATES",
+   "kicker": "ANIMATION · MAP: NATURAL EARTH",
+   "pins": [
+    {
+     "lon": 55.27,
+     "lat": 25.2,
+     "text": "CAPTURED, OCT 2002",
+     "at": 2.28,
+     "red": true
+    },
+    {
+     "lon": 44.98,
+     "lat": 12.79,
+     "text": "ADEN",
+     "at": 0.2
+    }
+   ],
+   "dur": 3.98
+  }
+ },
+ {
+  "file": "l_c06_s07.mp4",
+  "scene": "cole-tele",
+  "p": {
+   "y0": 2001.5,
+   "y1": 2007.5,
+   "items": [
+    {
+     "year": 2002.85,
+     "text": "2002",
+     "label": "TO THE CIA",
+     "at": 0.1
+    },
+    {
+     "year": 2006.7,
+     "text": "2006",
+     "label": "GUANTÁNAMO",
+     "at": 0.88
+    }
+   ],
+   "span": {
+    "from": 2002.85,
+    "to": 2006.7,
+    "at": 3.0,
+    "text": "SECRET CIA PRISONS"
+   },
+   "title": "NEARLY FOUR YEARS",
+   "ph": "",
+   "dur": 4.54
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s08.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "SSCI REPORT, 2014 · NOV 2002",
+     "at": 2.22,
+     "kind": "quote",
+     "lines": [
+      "“subjected to the",
+      "waterboard at least",
+      "three times”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "THE SENATE INTELLIGENCE COMMITTEE, 2014 ",
+   "head_red": "",
+   "dur": 3.21
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s10.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "SSCI REPORT, 2014 · NOV 2002",
+     "at": -1,
+     "kind": "quote",
+     "lines": [
+      "“subjected to the",
+      "waterboard at least",
+      "three times”"
+     ]
+    },
+    {
+     "tag": "SSCI REPORT, CITING THE CIA INSPECTOR GENERAL",
+     "at": 2.42,
+     "kind": "number",
+     "lines": [
+      "THREATENED WITH",
+      "A GUN AND",
+      "A POWER DRILL"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "THE SENATE INTELLIGENCE COMMITTEE, 2014 ",
+   "head_red": "",
+   "dur": 4.74
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s15.mp4",
+  "scene": "cole-tele",
+  "p": {
+   "y0": 2007,
+   "y1": 2015.5,
+   "items": [
+    {
+     "year": 2008.1,
+     "text": "2008",
+     "label": "WATERBOARDING CONFIRMED",
+     "at": 0.05
+    },
+    {
+     "year": 2009.6,
+     "text": "2009",
+     "label": "CIA IG REPORT OUT",
+     "at": 0.3
+    },
+    {
+     "year": 2014.9,
+     "text": "2014",
+     "label": "SENATE REPORT",
+     "at": 2.34,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "IT CAME OUT IN PIECES",
+   "ph": "",
+   "dur": 4.21
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s16.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "SSCI, 9 DEC 2014",
+     "at": 1.24,
+     "kind": "number",
+     "lines": [
+      "THE SUMMARY",
+      "MADE PUBLIC"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "THE SENATE INTELLIGENCE COMMITTEE, 2014 ",
+   "head_red": "",
+   "dur": 3.94
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s06.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "AT GUANTÁNAMO, ALL NEW ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "QUESTION 1",
+     "at": 0.05,
+     "kind": "number",
+     "lines": [
+      "WHAT EVIDENCE",
+      "COUNTS"
+     ]
+    },
+    {
+     "tag": "QUESTION 2",
+     "at": 2.182,
+     "kind": "number",
+     "lines": [
+      "WHAT A DEFENDANT",
+      "MAY SEE"
+     ]
+    },
+    {
+     "tag": "QUESTION 3",
+     "at": 4.06,
+     "kind": "number",
+     "lines": [
+      "WHAT A JUDGE",
+      "MAY KEEP SECRET"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 6.11
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s08.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 0,
+   "at": 0.1,
+   "title": "THE CASE, 2008-2011",
+   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
+   "cards": [
+    {
+     "date": "JUNE 2008",
+     "tag": "FIRST CHARGES",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT"
+     ]
+    },
+    {
+     "date": "FEB 2009",
+     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
+     "lines": [
+      "CHARGES",
+      "WITHDRAWN"
+     ]
+    },
+    {
+     "date": "2011",
+     "tag": "CHARGED AGAIN",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT AGAIN"
+     ],
+     "red": true
+    },
+    {
+     "date": "9 NOV 2011",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "ARRAIGNED"
+     ]
+    }
+   ],
+   "dur": 3.26
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s09.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 1,
+   "from": 0,
+   "slide": 0.5,
+   "title": "THE CASE, 2008-2011",
+   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
+   "cards": [
+    {
+     "date": "JUNE 2008",
+     "tag": "FIRST CHARGES",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT"
+     ]
+    },
+    {
+     "date": "FEB 2009",
+     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
+     "lines": [
+      "CHARGES",
+      "WITHDRAWN"
+     ]
+    },
+    {
+     "date": "2011",
+     "tag": "CHARGED AGAIN",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT AGAIN"
+     ],
+     "red": true
+    },
+    {
+     "date": "9 NOV 2011",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "ARRAIGNED"
+     ]
+    }
+   ],
+   "dur": 4.98
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s10.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 2,
+   "from": 1,
+   "slide": 0.5,
+   "title": "THE CASE, 2008-2011",
+   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
+   "cards": [
+    {
+     "date": "JUNE 2008",
+     "tag": "FIRST CHARGES",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT"
+     ]
+    },
+    {
+     "date": "FEB 2009",
+     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
+     "lines": [
+      "CHARGES",
+      "WITHDRAWN"
+     ]
+    },
+    {
+     "date": "2011",
+     "tag": "CHARGED AGAIN",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT AGAIN"
+     ],
+     "red": true
+    },
+    {
+     "date": "9 NOV 2011",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "ARRAIGNED"
+     ]
+    }
+   ],
+   "dur": 3.59
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s11.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 2,
+   "at": -1,
+   "stamp": "DEATH PENALTY",
+   "stamp_at": 2.36,
+   "title": "THE CASE, 2008-2011",
+   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
+   "cards": [
+    {
+     "date": "JUNE 2008",
+     "tag": "FIRST CHARGES",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT"
+     ]
+    },
+    {
+     "date": "FEB 2009",
+     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
+     "lines": [
+      "CHARGES",
+      "WITHDRAWN"
+     ]
+    },
+    {
+     "date": "2011",
+     "tag": "CHARGED AGAIN",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT AGAIN"
+     ],
+     "red": true
+    },
+    {
+     "date": "9 NOV 2011",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "ARRAIGNED"
+     ]
+    }
+   ],
+   "dur": 3.72
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s12.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 3,
+   "from": 2,
+   "slide": 0.5,
+   "title": "THE CASE, 2008-2011",
+   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
+   "cards": [
+    {
+     "date": "JUNE 2008",
+     "tag": "FIRST CHARGES",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT"
+     ]
+    },
+    {
+     "date": "FEB 2009",
+     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
+     "lines": [
+      "CHARGES",
+      "WITHDRAWN"
+     ]
+    },
+    {
+     "date": "2011",
+     "tag": "CHARGED AGAIN",
+     "lines": [
+      "DEATH PENALTY",
+      "SOUGHT AGAIN"
+     ],
+     "red": true
+    },
+    {
+     "date": "9 NOV 2011",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "ARRAIGNED"
+     ]
+    }
+   ],
+   "dur": 4.19
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s18.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "2017-2018 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "THE CHIEF DEFENCE COUNSEL, A MARINE GENERAL",
+     "at": -1,
+     "kind": "number",
+     "lines": [
+      "HELD IN",
+      "CONTEMPT"
+     ]
+    },
+    {
+     "tag": "A FEDERAL JUDGE, JUNE 2018",
+     "at": 2.04,
+     "kind": "number",
+     "lines": [
+      "CONVICTION",
+      "THROWN OUT"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.39
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s21.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "2019 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "U.S. COURT OF APPEALS, D.C. CIRCUIT",
+     "at": 3.54,
+     "kind": "number",
+     "lines": [
+      "2+ YEARS OF RULINGS",
+      "THROWN OUT"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 6.32
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s24.mp4",
+  "scene": "cole-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "2002",
+     "text": "CAPTURED",
+     "at": 0.1
+    }
+   ],
+   "kicker": "SCHEMATIC · USS COLE (DDG-67)",
+   "dur": 2.44
+  }
+ },
+ {
+  "file": "l_c07_s25.mp4",
+  "scene": "cole-tele",
+  "p": {
+   "y0": 2000.5,
+   "y1": 2027.5,
+   "items": [
+    {
+     "year": 2002,
+     "label": "BUSH",
+     "at": 0.1
+    },
+    {
+     "year": 2009,
+     "label": "OBAMA",
+     "at": 0.9
+    },
+    {
+     "year": 2017,
+     "label": "TRUMP",
+     "at": 1.7
+    },
+    {
+     "year": 2021,
+     "label": "BIDEN",
+     "at": 2.5
+    },
+    {
+     "year": 2025,
+     "label": "TRUMP",
+     "at": 3.3,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "FIVE ADMINISTRATIONS",
+   "ph": "",
+   "dur": 5.96
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6640521.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s28.mp4",
+  "scene": "cole-eras",
+  "p": {
+   "mode": "gap",
+   "eras": [],
+   "gap": {
+    "from": "19 IN 2000",
+    "to": "MID-40s IN 2026",
+    "at": 1.02,
+    "text": "STILL NO JURY"
+   },
+   "kicker": "SCHEMATIC · USS COLE (DDG-67)",
+   "dur": 4.85
+  }
+ },
+ {
+  "file": "l_c08_s02.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 0,
+   "at": 0.36,
+   "title": "THE CASE, 2023-2026",
+   "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP",
+   "cards": [
+    {
+     "date": "AUG 2023",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "STATEMENTS",
+      "SUPPRESSED"
+     ]
+    },
+    {
+     "date": "2025",
+     "tag": "APPEALS COURT (CMCR)",
+     "lines": [
+      "SUPPRESSION",
+      "UPHELD"
+     ]
+    },
+    {
+     "date": "30 OCT 2026",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "FOUND",
+      "COMPETENT"
+     ]
+    },
+    {
+     "date": "2 NOV 2026",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "JURY SELECTION",
+      "BEGINS"
+     ],
+     "red": true
+    }
+   ],
+   "dur": 5.92
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s04.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "AUGUST 2023 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "STATEMENTS TO FBI-LED INTERVIEWERS, 2007",
+     "at": 0.05,
+     "kind": "number",
+     "lines": [
+      "CANNOT",
+      "BE USED"
+     ]
+    }
+   ],
+   "verdict": "SUPPRESSED",
+   "verdict_at": 1.26,
+   "dur": 2.36
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s05.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "AUGUST 2023 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "STATEMENTS TO FBI-LED INTERVIEWERS, 2007",
+     "at": -1,
+     "kind": "number",
+     "lines": [
+      "CANNOT",
+      "BE USED"
+     ]
+    },
+    {
+     "tag": "THE MILITARY JUDGE'S RULING",
+     "at": 1.22,
+     "kind": "number",
+     "lines": [
+      "TAINTED BY THE",
+      "TORTURE BEFORE"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.43
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s06.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 1,
+   "from": 0,
+   "slide": 0.5,
+   "title": "THE CASE, 2023-2026",
+   "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP",
+   "cards": [
+    {
+     "date": "AUG 2023",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "STATEMENTS",
+      "SUPPRESSED"
+     ]
+    },
+    {
+     "date": "2025",
+     "tag": "APPEALS COURT (CMCR)",
+     "lines": [
+      "SUPPRESSION",
+      "UPHELD"
+     ]
+    },
+    {
+     "date": "30 OCT 2026",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "FOUND",
+      "COMPETENT"
+     ]
+    },
+    {
+     "date": "2 NOV 2026",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "JURY SELECTION",
+      "BEGINS"
+     ],
+     "red": true
+    }
+   ],
+   "dur": 4.44
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s11.mp4",
+  "scene": "cole-route",
+  "p": {
+   "route": [],
+   "view0": {
+    "lon": 34,
+    "lat": 16,
+    "ppd": 30
+   },
+   "title": "SUDAN",
+   "kicker": "ANIMATION · MAP: NATURAL EARTH",
+   "pins": [
+    {
+     "lon": 32.53,
+     "lat": 15.6,
+     "text": "SUDAN",
+     "sub": "ACCUSED OF HELPING AL-QAEDA",
+     "at": 1.94,
+     "red": true
+    },
+    {
+     "lon": 44.98,
+     "lat": 12.79,
+     "text": "ADEN",
+     "at": 0.2
+    }
+   ],
+   "dur": 5.29
+  }
+ },
+ {
+  "file": "l_c08_s12.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 0,
+   "at": 0.84,
+   "title": "THE FAMILIES v. SUDAN",
+   "kicker": "SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP",
+   "cards": [
+    {
+     "date": "2012",
+     "tag": "U.S. FEDERAL COURT (DEFAULT JUDGMENT)",
+     "lines": [
+      "FAMILIES WIN",
+      "$300M+"
+     ]
+    },
+    {
+     "date": "MAR 2019",
+     "tag": "U.S. SUPREME COURT, 8-1",
+     "lines": [
+      "JUDGMENT",
+      "THROWN OUT"
+     ]
+    },
+    {
+     "date": "FEB 2020",
+     "tag": "SUDAN SETTLES",
+     "lines": [
+      "NO ADMISSION",
+      "OF WRONGDOING"
+     ],
+     "red": true
+    }
+   ],
+   "dur": 4.1
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/nara_6612078.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_6883774.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s14.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 1,
+   "from": 0,
+   "slide": 0.5,
+   "stamp": "A TECHNICALITY",
+   "stamp_at": 0.57,
+   "title": "THE FAMILIES v. SUDAN",
+   "kicker": "SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP",
+   "cards": [
+    {
+     "date": "2012",
+     "tag": "U.S. FEDERAL COURT (DEFAULT JUDGMENT)",
+     "lines": [
+      "FAMILIES WIN",
+      "$300M+"
+     ]
+    },
+    {
+     "date": "MAR 2019",
+     "tag": "U.S. SUPREME COURT, 8-1",
+     "lines": [
+      "JUDGMENT",
+      "THROWN OUT"
+     ]
+    },
+    {
+     "date": "FEB 2020",
+     "tag": "SUDAN SETTLES",
+     "lines": [
+      "NO ADMISSION",
+      "OF WRONGDOING"
+     ],
+     "red": true
+    }
+   ],
+   "dur": 3.59
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/nara_6612078.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_6883774.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s15.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 2,
+   "from": 1,
+   "slide": 0.5,
+   "title": "THE FAMILIES v. SUDAN",
+   "kicker": "SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP",
+   "cards": [
+    {
+     "date": "2012",
+     "tag": "U.S. FEDERAL COURT (DEFAULT JUDGMENT)",
+     "lines": [
+      "FAMILIES WIN",
+      "$300M+"
+     ]
+    },
+    {
+     "date": "MAR 2019",
+     "tag": "U.S. SUPREME COURT, 8-1",
+     "lines": [
+      "JUDGMENT",
+      "THROWN OUT"
+     ]
+    },
+    {
+     "date": "FEB 2020",
+     "tag": "SUDAN SETTLES",
+     "lines": [
+      "NO ADMISSION",
+      "OF WRONGDOING"
+     ],
+     "red": true
+    }
+   ],
+   "dur": 4.97
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/nara_6612078.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_6883774.jpg",
+   "img2.jpg": "footage/src/photos/cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s20.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "EARLY 2026 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "THE NEW YORK TIMES, 5 FEB 2026 (PRESS REPORT)",
+     "at": -1,
+     "kind": "number",
+     "lines": [
+      "A PLEA DEAL,",
+      "AGREED IN 2025"
+     ]
+    },
+    {
+     "tag": "THE DEAL",
+     "at": 0.96,
+     "kind": "number",
+     "lines": [
+      "NO DEATH",
+      "PENALTY"
+     ]
+    }
+   ],
+   "verdict": "REJECTED",
+   "verdict_at": 2.52,
+   "dur": 3.79
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s26.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 2,
+   "from": 1,
+   "slide": 0.5,
+   "title": "THE CASE, 2023-2026",
+   "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP",
+   "cards": [
+    {
+     "date": "AUG 2023",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "STATEMENTS",
+      "SUPPRESSED"
+     ]
+    },
+    {
+     "date": "2025",
+     "tag": "APPEALS COURT (CMCR)",
+     "lines": [
+      "SUPPRESSION",
+      "UPHELD"
+     ]
+    },
+    {
+     "date": "30 OCT 2026",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "FOUND",
+      "COMPETENT"
+     ]
+    },
+    {
+     "date": "2 NOV 2026",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "JURY SELECTION",
+      "BEGINS"
+     ],
+     "red": true
+    }
+   ],
+   "dur": 5.66
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s27.mp4",
+  "scene": "cole-case",
+  "p": {
+   "focus": 3,
+   "from": 2,
+   "slide": 0.5,
+   "title": "THE CASE, 2023-2026",
+   "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP",
+   "cards": [
+    {
+     "date": "AUG 2023",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "STATEMENTS",
+      "SUPPRESSED"
+     ]
+    },
+    {
+     "date": "2025",
+     "tag": "APPEALS COURT (CMCR)",
+     "lines": [
+      "SUPPRESSION",
+      "UPHELD"
+     ]
+    },
+    {
+     "date": "30 OCT 2026",
+     "tag": "MILITARY JUDGE",
+     "lines": [
+      "FOUND",
+      "COMPETENT"
+     ]
+    },
+    {
+     "date": "2 NOV 2026",
+     "tag": "GUANTÁNAMO",
+     "lines": [
+      "JURY SELECTION",
+      "BEGINS"
+     ],
+     "red": true
+    }
+   ],
+   "dur": 4.43
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s05.mp4",
+  "scene": "cole-count",
+  "p": {
+   "n": 20,
+   "at": 0.05,
+   "rate": 8,
+   "big": "20",
+   "big_at": 0.12,
+   "sub": "12 MEMBERS · 6 ALTERNATES · 1 STRIKE EACH SIDE",
+   "kicker": "ANIMATION · ONE MARK PER OFFICER · JUST SECURITY",
+   "dur": 5.85
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s06.mp4",
+  "scene": "cole-count",
+  "p": {
+   "n": 8,
+   "at": -1,
+   "rate": 40,
+   "big": "8",
+   "big_at": 1.32,
+   "sub": "CHOSEN BY 18 NOV 2026",
+   "n2": 12,
+   "n2_at": 0.4,
+   "n2_text": "STILL TO BE CHOSEN (LAST PRESS REPORT)",
+   "kicker": "ANIMATION · ONE MARK PER OFFICER · JUST SECURITY",
+   "dur": 2.98
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s22.mp4",
+  "scene": "cole-light",
+  "p": {
+   "ticks": [
+    1.42,
+    99,
+    99,
+    99
+   ],
+   "focus": 0,
+   "title": "WHY IT TOOK 26 YEARS",
+   "kicker": "THE EVIDENCE, ONE MORE TIME",
+   "cards": [
+    {
+     "label": "A HARBOUR",
+     "cap": "ADEN, 12 OCT 2000"
+    },
+    {
+     "label": "SECRET PRISONS",
+     "cap": "CIA, 2002-2006"
+    },
+    {
+     "label": "NEW RULES",
+     "cap": "THE COMMISSIONS, 2008-2026"
+    },
+    {
+     "label": "JUSTICE OR SECRECY",
+     "cap": "BOTH, NOT EASILY"
+    }
+   ],
+   "dur": 5.9
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s23.mp4",
+  "scene": "cole-light",
+  "p": {
+   "ticks": [
+    -1,
+    2.94,
+    99,
+    99
+   ],
+   "focus": 1,
+   "title": "WHY IT TOOK 26 YEARS",
+   "kicker": "THE EVIDENCE, ONE MORE TIME",
+   "cards": [
+    {
+     "label": "A HARBOUR",
+     "cap": "ADEN, 12 OCT 2000"
+    },
+    {
+     "label": "SECRET PRISONS",
+     "cap": "CIA, 2002-2006"
+    },
+    {
+     "label": "NEW RULES",
+     "cap": "THE COMMISSIONS, 2008-2026"
+    },
+    {
+     "label": "JUSTICE OR SECRECY",
+     "cap": "BOTH, NOT EASILY"
+    }
+   ],
+   "dur": 4.67
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s25.mp4",
+  "scene": "cole-light",
+  "p": {
+   "ticks": [
+    -1,
+    -1,
+    2.9,
+    99
+   ],
+   "focus": 2,
+   "title": "WHY IT TOOK 26 YEARS",
+   "kicker": "THE EVIDENCE, ONE MORE TIME",
+   "cards": [
+    {
+     "label": "A HARBOUR",
+     "cap": "ADEN, 12 OCT 2000"
+    },
+    {
+     "label": "SECRET PRISONS",
+     "cap": "CIA, 2002-2006"
+    },
+    {
+     "label": "NEW RULES",
+     "cap": "THE COMMISSIONS, 2008-2026"
+    },
+    {
+     "label": "JUSTICE OR SECRECY",
+     "cap": "BOTH, NOT EASILY"
+    }
+   ],
+   "dur": 4.03
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s27.mp4",
+  "scene": "cole-light",
+  "p": {
+   "ticks": [
+    -1,
+    -1,
+    -1,
+    3.78
+   ],
+   "focus": 3,
+   "title": "WHY IT TOOK 26 YEARS",
+   "kicker": "THE EVIDENCE, ONE MORE TIME",
+   "cards": [
+    {
+     "label": "A HARBOUR",
+     "cap": "ADEN, 12 OCT 2000"
+    },
+    {
+     "label": "SECRET PRISONS",
+     "cap": "CIA, 2002-2006"
+    },
+    {
+     "label": "NEW RULES",
+     "cap": "THE COMMISSIONS, 2008-2026"
+    },
+    {
+     "label": "JUSTICE OR SECRECY",
+     "cap": "BOTH, NOT EASILY"
+    }
+   ],
+   "dur": 5.27
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
+   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s30.mp4",
+  "scene": "cole-eras",
+  "p": {
+   "mode": "gap",
+   "eras": [],
+   "gap": {
+    "from": "2000",
+    "to": "2026",
+    "at": 1.22,
+    "text": "TO START THE TRIAL"
+   },
+   "kicker": "SCHEMATIC · USS COLE (DDG-67)",
+   "dur": 4.61
   }
  }
 ]

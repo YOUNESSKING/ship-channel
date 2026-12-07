@@ -1,0 +1,33 @@
+"""c06 The Secret Prison (7:45-8:49): the accused (no face shown), capture, CIA custody per the Senate report, Guantánamo 2006, 2014."""
+from shots_common import *
+SSCI = dict(head="THE SENATE INTELLIGENCE COMMITTEE, 2014 ", head_red="")
+SHOTS = [
+ ("His name is Abd al-Rahim", L("cole-board", head="THE ACCUSED ", head_red="", cards=[dict(tag="SAUDI · ACCUSED BY U.S. PROSECUTORS", at="@name", kind="number", lines=["ABD AL-RAHIM", "AL-NASHIRI"])],
+     verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ)})),
+ ("American prosecutors say", P(MARTINS, "BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011 (U.S. NAVY)", "in", [0.5, 0.4])),
+ ("He has pleaded not guilty", K(F(ELC14, 147.0, "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "PLEADED NOT GUILTY", "at": "@not", "size": 100}], dim=0.55)),
+ ("In October 2002, he was captured", L("cole-route", route=[], view0={"lon": 50, "lat": 22, "ppd": 30}, title="DUBAI, UNITED ARAB EMIRATES", kicker="ANIMATION · MAP: NATURAL EARTH",
+     pins=[dict(lon=55.27, lat=25.2, text="CAPTURED, OCT 2002", at="@captured", red=True), dict(lon=44.98, lat=12.79, text="ADEN", at=0.2)])),
+ ("Weeks later, he was handed", K(F(ELC14, 6.0, f"{ILL}A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "HANDED TO THE CIA", "at": "@CIA", "size": 100}], kicker="NOV 2002 · SENATE INTELLIGENCE COMMITTEE", dim=0.55)),
+ ("What happened to him next", K(F(ELC14, 50.0, f"{ILL}A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "NOT A RUMOUR", "at": "@rumour", "size": 100}, {"text": "THE GOVERNMENT'S OWN RECORDS", "at": "@records", "size": 80, "color": "#D9572B"}], dim=0.55)),
+ ("For nearly four years", L("cole-tele", y0=2001.5, y1=2007.5, items=[dict(year=2002.85, text="2002", label="TO THE CIA", at=0.1), dict(year=2006.7, text="2006", label="GUANTÁNAMO", at="@years")],
+     span={"from": 2002.85, "to": 2006.7, "at": "@secret", "text": "SECRET CIA PRISONS"}, title="NEARLY FOUR YEARS", ph="", assets={"bg.jpg": PH(CAMPJ2)})),
+ ("The Senate Intelligence Committee says", L("cole-board", cards=[dict(tag="SSCI REPORT, 2014 · NOV 2002", at="@waterboarded", kind="quote", lines=["“subjected to the", "waterboard at least", "three times”"])],
+     verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ2)}, **SSCI)),
+ ("at least three times", K(F(ELC14, 42.0, f"{ILL}A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "WATERBOARDED", "at": 0.1, "size": 110, "color": "#D9572B"}], kicker="SENATE INTELLIGENCE COMMITTEE, 2014", dim=0.55)),
+ ("Later, it says", L("cole-board", cards=[dict(tag="SSCI REPORT, 2014 · NOV 2002", at=-1, kind="quote", lines=["“subjected to the", "waterboard at least", "three times”"]),
+     dict(tag="SSCI REPORT, CITING THE CIA INSPECTOR GENERAL", at="@gun", kind="number", lines=["THREATENED WITH", "A GUN AND", "A POWER DRILL"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ2)}, **SSCI)),
+ ("Remember that", K(F(COURTV, 114.0, "THE OLD AIR TERMINAL USED FOR THE COMMISSIONS, GUANTÁNAMO, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "REMEMBER THAT", "at": 0.1, "size": 96}, {"text": "A BIG PART", "at": "@big", "size": 96}, {"text": "OF THE 26 YEARS", "at": "@twenty", "size": 100, "color": "#D9572B"}], dim=0.5)),
+ ("In 2006, he was moved|-0.1", mapshot("caribbean",
+     [{"t": 0, "lon": -74.2, "lat": 18.7, "alt": 650, "look": [-75.15, 19.92], "fov": 40}, {"t": 4.0, "lon": -74.6, "lat": 19.2, "alt": 400, "look": [-75.15, 19.93], "fov": 37}],
+     [banner("GUANTÁNAMO BAY, CUBA", "SEPTEMBER 2006"), pin("U.S. NAVAL STATION", True)],
+     [{"fixed": [36, 78], "at": 0}, {"lon": GTMO[0], "lat": GTMO[1], "at": "@Guantánamo"}],
+     rings=[{"lon": GTMO[0], "lat": GTMO[1], "color": 0xD9572B, "radius": 5, "at": "@Guantánamo"}])),
+ ("And the waiting began", F(COURTV, 111.0, "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
+ ("Pieces of what was done", K(P(CAMPJ, "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)", "in", [0.5, 0.5]), [{"text": "2008 · 2009", "at": 0.1, "size": 96}, {"text": "IT CAME OUT IN PIECES", "at": "@Pieces", "size": 86, "color": "#D9572B"}], kicker="CIA DIRECTOR'S TESTIMONY · CIA INSPECTOR GENERAL REPORT", dim=0.55)),
+ ("The fullest account", L("cole-tele", y0=2007, y1=2015.5, items=[dict(year=2008.1, text="2008", label="WATERBOARDING CONFIRMED", at=0.05), dict(year=2009.6, text="2009", label="CIA IG REPORT OUT", at=0.3),
+     dict(year=2014.9, text="2014", label="SENATE REPORT", at="@2014", red=True)], span=None, title="IT CAME OUT IN PIECES", ph="", assets={"bg.jpg": PH(COURT_TERM)})),
+ ("when the Senate committee published", L("cole-board", cards=[dict(tag="SSCI, 9 DEC 2014", at="@published", kind="number", lines=["THE SUMMARY", "MADE PUBLIC"])],
+     verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ2)}, **SSCI)),
+ ("By then, his case", F(ELC11, 62.0, "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)", fit="pillar")),
+]

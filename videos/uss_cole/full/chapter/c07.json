@@ -1,0 +1,519 @@
+{
+ "key": "c07",
+ "title": "USS Cole · Starting Over",
+ "words": "../build/words.json",
+ "audio_offset": 529.45,
+ "clips_dir": "../segments",
+ "duration": 110.13,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.64",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t5.86",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s03.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A MILITARY COMMISSION",
+      "at": "@commission",
+      "size": 90
+     },
+     {
+      "text": "ITS OWN RULES",
+      "at": "@rules",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "CREATED AFTER 9/11"
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t10.93",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s04.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ARGUED OVER",
+      "at": "@argued",
+      "size": 110
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t15.43",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A FEDERAL COURT:",
+      "at": "@federal",
+      "size": 90
+     },
+     {
+      "text": "SETTLED FOR DECADES",
+      "at": "@settled",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t20.78",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t26.54",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s07.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "EVERY ANSWER",
+      "at": "@answer",
+      "size": 96
+     },
+     {
+      "text": "COULD BE APPEALED",
+      "at": "@appealed",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t31.23",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t34.15",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t38.77",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t42.01",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t45.38",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t49.22",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s13.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "ARRAIGNED NOV 2011",
+    "number": "15",
+    "number_at": "@fifteen",
+    "unit": "YEARS AGO"
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t51.51",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s14.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "IN CIRCLES",
+      "at": "@circles",
+      "size": 120
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t54.01",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s15.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "LEAD DEFENCE LAWYERS QUIT",
+    "number": "2017",
+    "number_at": "@2017"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t57.63",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A SUSPECTED",
+      "at": "@suspected",
+      "size": 96
+     },
+     {
+      "text": "LISTENING DEVICE",
+      "at": "@listening",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t60.42",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s17.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HELD IN CONTEMPT",
+      "at": "@contempt",
+      "size": 100
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE CHIEF DEFENCE COUNSEL, A MARINE GENERAL"
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t65.34",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t68.37",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AND THE JUDGE?",
+      "at": "@judge",
+      "size": 110
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t71.87",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "APPLYING FOR A JOB",
+      "at": "@Justice",
+      "size": 90
+     },
+     {
+      "text": "AT THE JUSTICE DEPT.",
+      "at": "@ruling",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "WHILE HE WAS RULING ON THE CASE"
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t76.17",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t82.14",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s22.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“AN INTOLERABLE CLOUD",
+      "at": "@intolerable",
+      "size": 80
+     },
+     {
+      "text": "OF PARTIALITY”",
+      "at": "@partiality",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "D.C. CIRCUIT, 16 APR 2019"
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t87.81",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s23.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "YEARS OF WORK,",
+      "at": "@Years",
+      "size": 96
+     },
+     {
+      "text": "GONE",
+      "at": "@gone",
+      "size": 130,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t89.88",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t91.97",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t97.58",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t100.04",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t102.47",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t106.97",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

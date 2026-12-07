@@ -201,6 +201,15 @@
   "dur": 4.71
  },
  {
+  "kind": "film",
+  "src": "dvids_vid_939943.mp4",
+  "ss": 113.0,
+  "label": "A GUNNER'S MATE AT USS COLE'S LAUNCHER, 2024 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s12.mp4",
+  "dur": 5.97
+ },
+ {
   "kind": "photo",
   "src": "nara_6610461.jpg",
   "label": "USS COLE IN THE PERSIAN GULF, 1998 (U.S. NAVY / NARA)",
@@ -225,6 +234,24 @@
   "grade": "ship",
   "file": "c02_s14.mp4",
   "dur": 3.13
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_856784.mp4",
+  "ss": 183.0,
+  "label": "USS COLE'S BOW, NORFOLK, 2022 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s17.mp4",
+  "dur": 2.69
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_856784.mp4",
+  "ss": 232.0,
+  "label": "SAILORS AT USS COLE'S RAIL, 2022 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c02_s20.mp4",
+  "dur": 3.26
  },
  {
   "kind": "photo",
@@ -333,6 +360,19 @@
   "dur": 4.89
  },
  {
+  "kind": "photo",
+  "src": "cm_Crouch_and_Gehman.jpg",
+  "label": "GEN. WILLIAM CROUCH AND ADM. HAROLD GEHMAN, WHO LED THE PENTAGON'S USS COLE REVIEW (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c03_s03.mp4",
+  "dur": 5.76
+ },
+ {
   "kind": "film",
   "src": "dvids_vid_365987.mp4",
   "ss": 66.0,
@@ -349,24 +389,6 @@
   "grade": "none",
   "file": "c03_s07.mp4",
   "dur": 2.2
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_729296.mp4",
-  "ss": 21.0,
-  "label": "ILLUSTRATIVE · A DAMAGE-CONTROL DRILL ON ANOTHER DESTROYER, USS KIDD · U.S. NAVY (DVIDS)",
-  "grade": "none",
-  "file": "c03_s08.mp4",
-  "dur": 4.59
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_365987.mp4",
-  "ss": 30.5,
-  "label": "HOSES AND A FIREFIGHTER'S HELMET ON A FLOODED DECK, COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
-  "grade": "none",
-  "file": "c03_s09.mp4",
-  "dur": 3.98
  },
  {
   "kind": "film",
@@ -407,6 +429,28 @@
   "grade": "ship",
   "file": "c03_s13.mp4",
   "dur": 4.95
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 2.0,
+  "label": "A PASSAGEWAY INSIDE THE DAMAGED COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c03_s14.mp4",
+  "dur": 3.99
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg",
+  "label": "THE DAMAGED COLE, ADEN, 12 OCT 2000 (DOD PHOTO)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c03_s15.mp4",
+  "dur": 6.0
  },
  {
   "kind": "film",
@@ -568,6 +612,24 @@
   "dur": 4.34
  },
  {
+  "kind": "film",
+  "src": "dvids_vid_769201.mp4",
+  "ss": 1115.0,
+  "label": "USS COLE UNDER WAY AFTER HER REPAIR · ARCHIVE FOOTAGE IN A U.S. NAVY VIDEO (DVIDS)",
+  "grade": "none",
+  "file": "c04_s20.mp4",
+  "dur": 2.07
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365984.mp4",
+  "ss": 131.0,
+  "label": "COLE ON THE BLOCKS AT PASCAGOULA, DEC 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "grade": "none",
+  "file": "c04_s21.mp4",
+  "dur": 5.86
+ },
+ {
   "kind": "photo",
   "src": "cm_US_Navy_020425_N_1110A_506_USS_Cole_returns_to_h.jpg",
   "label": "USS COLE RETURNS TO NORFOLK AFTER REPAIRS, 25 APR 2002 (U.S. NAVY)",
@@ -618,6 +680,28 @@
  {
   "kind": "film",
   "src": "dvids_vid_365981.mp4",
+  "ss": 6.0,
+  "label": "USS COLE'S CREW IN RANKS, 2014 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s03.mp4",
+  "dur": 2.8
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6517391.jpg",
+  "label": "USS COLE, NORFOLK, 1990s (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s05.mp4",
+  "dur": 4.46
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365981.mp4",
   "ss": 117.0,
   "label": "USS COLE'S OFFICERS AND CHIEFS IN RANKS, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
@@ -645,6 +729,15 @@
   "grade": "ship",
   "file": "c05_s11.mp4",
   "dur": 5.29
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 98.0,
+  "label": "USS COLE'S COLOUR GUARD, 2014 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s13.mp4",
+  "dur": 2.9
  },
  {
   "kind": "film",
@@ -692,6 +785,37 @@
  },
  {
   "kind": "film",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 250.0,
+  "label": "THE FLAG ABOARD USS COLE, 2014 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s24.mp4",
+  "dur": 3.78
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_428101.mp4",
+  "ss": 77.0,
+  "label": "YOUNG SAILORS AT A COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s25.mp4",
+  "dur": 5.65
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6610793.jpg",
+  "label": "USS COLE AT SEA, 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s26.mp4",
+  "dur": 2.72
+ },
+ {
+  "kind": "film",
   "src": "dvids_vid_152596.mp4",
   "ss": 45.0,
   "label": "EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
@@ -712,5 +836,754 @@
   "grade": "ship",
   "file": "c05_s30.mp4",
   "dur": 2.84
+ },
+ {
+  "kind": "photo",
+  "src": "cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+  "label": "BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c06_s02.mp4",
+  "dur": 4.2
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 147.0,
+  "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c06_s03.mp4",
+  "dur": 2.4
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 6.0,
+  "label": "ILLUSTRATIVE · A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c06_s05.mp4",
+  "dur": 3.67
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 50.0,
+  "label": "ILLUSTRATIVE · A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c06_s06.mp4",
+  "dur": 5.61
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 42.0,
+  "label": "ILLUSTRATIVE · A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c06_s09.mp4",
+  "dur": 4.2
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 114.0,
+  "label": "THE OLD AIR TERMINAL USED FOR THE COMMISSIONS, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c06_s11.mp4",
+  "dur": 6.29
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 111.0,
+  "label": "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c06_s13.mp4",
+  "dur": 1.99
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_64536.jpg",
+  "label": "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c06_s14.mp4",
+  "dur": 3.89
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 62.0,
+  "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c06_s17.mp4",
+  "dur": 4.09
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 105.0,
+  "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s01.mp4",
+  "dur": 3.99
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+  "label": "A FORMER AIRFIELD TERMINAL USED AS THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s02.mp4",
+  "dur": 2.57
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 120.0,
+  "label": "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s03.mp4",
+  "dur": 5.42
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 131.0,
+  "label": "“PUSH TO TALK”: A MICROPHONE IN THE COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s04.mp4",
+  "dur": 4.85
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 30.0,
+  "label": "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s05.mp4",
+  "dur": 5.7
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_970910.mp4",
+  "ss": 55.0,
+  "label": "GUANTÁNAMO BAY NAVAL STATION FROM USS COLE, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c07_s07.mp4",
+  "dur": 5.05
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 125.0,
+  "label": "CAMP JUSTICE, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s13.mp4",
+  "dur": 2.64
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_969811.mp4",
+  "ss": 100.0,
+  "label": "USS COLE ENTERS GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c07_s14.mp4",
+  "dur": 2.85
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Defense_for_USS_Cole_bombing_no_death_penalty_14.jpg",
+  "label": "RICHARD KAMMEN, THEN LEAD DEFENCE COUNSEL FOR AL-NASHIRI, GUANTÁNAMO, NOV 2014 (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c07_s15.mp4",
+  "dur": 3.97
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 3.0,
+  "label": "THE SPECTATOR GALLERY, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s16.mp4",
+  "dur": 3.14
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 112.0,
+  "label": "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s17.mp4",
+  "dur": 5.27
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 90.0,
+  "label": "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s19.mp4",
+  "dur": 3.85
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+  "label": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s20.mp4",
+  "dur": 4.64
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_969811.mp4",
+  "ss": 50.0,
+  "label": "A TUG AT USS COLE'S BOW, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c07_s22.mp4",
+  "dur": 6.02
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 148.0,
+  "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s23.mp4",
+  "dur": 2.42
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_856784.mp4",
+  "ss": 201.0,
+  "label": "USS COLE RETURNS TO NORFOLK FROM DEPLOYMENT, 2022 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c07_s26.mp4",
+  "dur": 2.81
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 600.0,
+  "label": "USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c07_s27.mp4",
+  "dur": 2.78
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 52.0,
+  "label": "EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s29.mp4",
+  "dur": 3.51
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 41.0,
+  "label": "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c08_s01.mp4",
+  "dur": 2.31
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 106.0,
+  "label": "COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c08_s03.mp4",
+  "dur": 6.07
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 66.0,
+  "label": "ILLUSTRATIVE · INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c08_s07.mp4",
+  "dur": 3.09
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_970910.mp4",
+  "ss": 22.0,
+  "label": "GUANTÁNAMO BAY NAVAL STATION, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s08.mp4",
+  "dur": 4.73
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 72.0,
+  "label": "ILLUSTRATIVE · INSIDE THE EXPEDITIONARY LEGAL COMPLEX, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c08_s09.mp4",
+  "dur": 5.37
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6612078.jpg",
+  "label": "FAMILIES AT THE MEMORIAL SERVICE FOR THE COLE'S DEAD, NORFOLK, 18 OCT 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c08_s10.mp4",
+  "dur": 3.73
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_428101.mp4",
+  "ss": 49.0,
+  "label": "A SAILOR WITH THE FLAG, COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s13.mp4",
+  "dur": 4.7
+ },
+ {
+  "kind": "photo",
+  "src": "cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at.jpg",
+  "label": "A WREATH AT THE USS COLE MEMORIAL, NORFOLK, 12 OCT 2011 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s16.mp4",
+  "dur": 2.43
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_970910.mp4",
+  "ss": 75.0,
+  "label": "USS COLE SAILS OUT OF GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s17.mp4",
+  "dur": 2.25
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_969811.mp4",
+  "ss": 60.0,
+  "label": "GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s18.mp4",
+  "dur": 4.71
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_969811.mp4",
+  "ss": 66.0,
+  "label": "GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s19.mp4",
+  "dur": 2.75
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_6883775.jpg",
+  "label": "RETIRED MASTER CHIEF PAUL ABNEY, A COLE SURVIVOR, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c08_s21.mp4",
+  "dur": 3.91
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_6883774.jpg",
+  "label": "USS COLE SURVIVORS, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c08_s22.mp4",
+  "dur": 3.15
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
+  "label": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s23.mp4",
+  "dur": 3.78
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 90.0,
+  "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c08_s24.mp4",
+  "dur": 2.82
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 26.0,
+  "label": "ILLUSTRATIVE · A WALKWAY IN THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c08_s25.mp4",
+  "dur": 5.26
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 26.0,
+  "label": "THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c08_s28.mp4",
+  "dur": 3.99
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_969811.mp4",
+  "ss": 118.0,
+  "label": "GUANTÁNAMO BAY FROM USS COLE'S BRIDGE, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s29.mp4",
+  "dur": 3.36
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 6.0,
+  "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c09_s02.mp4",
+  "dur": 4.31
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 120.0,
+  "label": "COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c09_s03.mp4",
+  "dur": 2.95
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_64538.jpg",
+  "label": "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s04.mp4",
+  "dur": 2.37
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_969811.mp4",
+  "ss": 141.0,
+  "label": "A TUG AT USS COLE'S BOW, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s07.mp4",
+  "dur": 5.02
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 32.0,
+  "label": "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c09_s08.mp4",
+  "dur": 4.47
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 635.0,
+  "label": "USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s09.mp4",
+  "dur": 3.45
+ },
+ {
+  "kind": "photo",
+  "src": "cm_US_Navy_031203_N_0000S_002_The_guided_missile_de.jpg",
+  "label": "USS COLE ON HER FIRST DEPLOYMENT SINCE THE ATTACK, DEC 2003 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s10.mp4",
+  "dur": 2.41
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_7389226.jpg",
+  "label": "USS COLE IN THE MEDITERRANEAN, 2022 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s11.mp4",
+  "dur": 2.31
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_578152.mp4",
+  "ss": 33.0,
+  "label": "USS COLE'S CREW ON THE BRIDGE, 2017 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s12.mp4",
+  "dur": 5.28
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_8761229.jpg",
+  "label": "USS COLE IN THE U.S. CENTRAL COMMAND AREA, NOV 2024 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s14.mp4",
+  "dur": 4.43
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_8814397.jpg",
+  "label": "USS COLE RETURNS TO NORFOLK, 23 DEC 2024 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s15.mp4",
+  "dur": 2.81
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_969811.mp4",
+  "ss": 104.0,
+  "label": "USS COLE ENTERS GUANTÁNAMO BAY, 10 JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s16.mp4",
+  "dur": 3.97
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_970910.mp4",
+  "ss": 10.0,
+  "label": "USS COLE AT THE PIER, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s17.mp4",
+  "dur": 4.08
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Cole_Memorial_at_Naval_Station_Norfolk_DVIDS.jpg",
+  "label": "THE USS COLE MEMORIAL, NAVAL STATION NORFOLK (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s18.mp4",
+  "dur": 6.33
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_4814887.jpg",
+  "label": "A SAILOR AT THE COLE MEMORIAL, NORFOLK, 12 OCT 2018 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s19.mp4",
+  "dur": 2.8
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 342.0,
+  "label": "A WREATH FOR THE 17 ABOARD USS COLE, 2014 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s20.mp4",
+  "dur": 3.57
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 594.0,
+  "label": "USS COLE'S CREW AND THE WREATH AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s21.mp4",
+  "dur": 2.94
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 8.0,
+  "label": "ILLUSTRATIVE · A WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c09_s24.mp4",
+  "dur": 4.61
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 130.0,
+  "label": "CAMP JUSTICE, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c09_s26.mp4",
+  "dur": 4.18
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_428101.mp4",
+  "ss": 29.0,
+  "label": "THE SHIP'S BELL AMONG THE HEADSTONES, ARLINGTON · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s28.mp4",
+  "dur": 3.97
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_578152.mp4",
+  "ss": 17.0,
+  "label": "SHORING INSIDE USS COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s29.mp4",
+  "dur": 3.63
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_769201.mp4",
+  "ss": 2756.0,
+  "label": "THE SHIP'S BELL FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s31.mp4",
+  "dur": 6.19
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_769201.mp4",
+  "ss": 3126.0,
+  "label": "A RIFLE SALUTE FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s32.mp4",
+  "dur": 2.45
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 614.0,
+  "label": "USS COLE (DDG-67) AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s34.mp4",
+  "dur": 3.11
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_768853.mp4",
+  "ss": 626.0,
+  "label": "USS COLE (DDG-67) AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s35.mp4",
+  "dur": 5.81
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_8815040.jpg",
+  "label": "USS COLE, NORFOLK, 23 DEC 2024 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s36.mp4",
+  "dur": 4.46
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_971211.mp4",
+  "ss": 21.0,
+  "label": "USS COLE'S ENSIGN, JULY 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s37.mp4",
+  "dur": 4.46
  }
 ]

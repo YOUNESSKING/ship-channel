@@ -1,0 +1,379 @@
+{
+ "key": "c06",
+ "title": "USS Cole · The Secret Prison",
+ "words": "../build/words.json",
+ "audio_offset": 465.337,
+ "clips_dir": "../segments",
+ "duration": 64.113,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.82",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.67",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s03.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "PLEADED NOT GUILTY",
+      "at": "@not",
+      "size": 100
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t9.72",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t13.35",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HANDED TO THE CIA",
+      "at": "@CIA",
+      "size": 100
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "NOV 2002 · SENATE INTELLIGENCE COMMITTEE"
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t16.67",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NOT A RUMOUR",
+      "at": "@rumour",
+      "size": 100
+     },
+     {
+      "text": "THE GOVERNMENT'S OWN RECORDS",
+      "at": "@records",
+      "size": 80,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t21.93",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t26.11",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t28.97",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WATERBOARDED",
+      "at": 0.1,
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "SENATE INTELLIGENCE COMMITTEE, 2014"
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t32.82",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t37.21",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s11.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REMEMBER THAT",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "A BIG PART",
+      "at": "@big",
+      "size": 96
+     },
+     {
+      "text": "OF THE 26 YEARS",
+      "at": "@twenty",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t43.15",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "GUANTÁNAMO BAY, CUBA<small>SEPTEMBER 2006</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>U.S. NAVAL STATION",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -74.2,
+       "lat": 18.7,
+       "alt": 650,
+       "look": [
+        -75.15,
+        19.92
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": -74.6,
+       "lat": 19.2,
+       "alt": 400,
+       "look": [
+        -75.15,
+        19.93
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -75.15,
+       "lat": 19.92,
+       "at": "@Guantánamo"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -75.15,
+       "lat": 19.92,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Guantánamo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t47.76",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t49.39",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s14.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "2008 · 2009",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "IT CAME OUT IN PIECES",
+      "at": "@Pieces",
+      "size": 86,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "CIA DIRECTOR'S TESTIMONY · CIA INSPECTOR GENERAL REPORT"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t52.93",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t56.79",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t60.38",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

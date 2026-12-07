@@ -57,7 +57,7 @@
    "start": "t8.74",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s03.mp4",
+    "file": "c05_s03.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -81,12 +81,28 @@
    "start": "t16.03",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s05.mp4",
+    "file": "c05_s05.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ABOUT HALF",
+      "at": 0.1,
+      "size": 100
+     },
+     {
+      "text": "NOT IN PLACE",
+      "at": "@not",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "THE NAVY'S INVESTIGATING OFFICER"
+   }
   },
   {
    "id": "s06",
@@ -292,12 +308,17 @@
    "start": "t48.63",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s13.mp4",
+    "file": "c05_s13.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THE USS COLE COMMISSION, 9 JAN 2001",
+    "number": "53",
+    "number_at": "@fifty",
+    "unit": "RECOMMENDATIONS"
+   }
   },
   {
    "id": "s14",
@@ -458,36 +479,72 @@
    "start": "t89.07",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s24.mp4",
+    "file": "c05_s24.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "LESS THAN A YEAR LATER:",
+      "at": "@year",
+      "size": 86
+     },
+     {
+      "text": "SEPTEMBER 11, 2001",
+      "at": "@September",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
   },
   {
    "id": "s25",
    "start": "t92.50",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s25.mp4",
+    "file": "c05_s25.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "INDICTED IN NEW YORK, MAY 2003",
+    "number": "2",
+    "number_at": "@two",
+    "unit": "YEMENI MEN"
+   }
   },
   {
    "id": "s26",
    "start": "t97.80",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s26.mp4",
+    "file": "c05_s26.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AN ALLEGED PART",
+      "at": "@alleged",
+      "size": 100
+     },
+     {
+      "text": "IN THE PLOT",
+      "at": "@plot",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "AN INDICTMENT IS AN ACCUSATION"
+   }
   },
   {
    "id": "s27",

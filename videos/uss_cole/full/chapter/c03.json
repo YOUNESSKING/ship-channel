@@ -42,12 +42,28 @@
    "start": "t6.25",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s03.mp4",
+    "file": "c03_s03.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "IN DANGER",
+      "at": "@danger",
+      "size": 100
+     },
+     {
+      "text": "OF SINKING",
+      "at": "@sinking",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "THE CO-CHAIRS, 2 NOV 2000"
+   }
   },
   {
    "id": "s04",
@@ -197,7 +213,7 @@
    "start": "t25.47",
    "sfx": false,
    "clip": {
-    "file": "c03_s08.mp4",
+    "file": "l_c03_s08.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -209,7 +225,7 @@
    "start": "t29.71",
    "sfx": false,
    "clip": {
-    "file": "c03_s09.mp4",
+    "file": "l_c03_s09.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -289,7 +305,7 @@
    "start": "t47.36",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s14.mp4",
+    "file": "c03_s14.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -301,12 +317,28 @@
    "start": "t51.00",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s15.mp4",
+    "file": "c03_s15.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“WOULD HAVE SUNK ANY OTHER",
+      "at": "@sunk",
+      "size": 72
+     },
+     {
+      "text": "WARSHIP OF THAT SIZE”",
+      "at": "@size",
+      "size": 80,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "NHHC DIRECTOR S. J. COX, IN HIS VIEW"
+   }
   },
   {
    "id": "s16",

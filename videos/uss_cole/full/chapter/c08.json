@@ -1,0 +1,490 @@
+{
+ "key": "c08",
+ "title": "USS Cole · The Evidence",
+ "words": "../build/words.json",
+ "audio_offset": 639.58,
+ "clips_dir": "../segments",
+ "duration": 107.26,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s01.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NEW JUDGES",
+      "at": "@judges",
+      "size": 120
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t1.96",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.53",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t13.25",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.26",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t19.34",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t23.43",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s07.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THINK ABOUT THAT",
+      "at": 0.1,
+      "size": 100
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t26.17",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s08.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "HELD BY THE U.S. GOVERNMENT",
+    "number": "20+",
+    "number_at": "@twenty",
+    "unit": "YEARS"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t30.55",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHAT MAY HAVE BEEN",
+      "at": "@may",
+      "size": 86
+     },
+     {
+      "text": "ITS STRONGEST EVIDENCE",
+      "at": "@strongest",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t35.57",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t38.96",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t43.90",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t47.65",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s13.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE SUPREME COURT, 2019:",
+      "at": "@Supreme",
+      "size": 86
+     },
+     {
+      "text": "JUDGMENT THROWN OUT",
+      "at": "@threw",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t52.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t55.24",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t59.86",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t61.95",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s17.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ONE MORE TURN",
+      "at": "@turn",
+      "size": 110
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t63.84",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE NEW YORK TIMES",
+      "at": "@Times",
+      "size": 96
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "PRESS REPORT, 5 FEB 2026"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t68.20",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A PLEA DEAL,",
+      "at": "@plea",
+      "size": 100
+     },
+     {
+      "text": "AGREED IN 2025",
+      "at": "@year",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE NEW YORK TIMES, 5 FEB 2026 (PRESS REPORT)"
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t70.60",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t74.05",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t77.61",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t80.40",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s23.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "TURNED DOWN",
+      "at": "@turned",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "A DEPUTY DEFENSE SECRETARY · NYT, PRESS REPORT"
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t83.83",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t86.30",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s25.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "UNFIT TO STAND TRIAL?",
+      "at": "@unfit",
+      "size": 96
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "THE DEFENCE ARGUMENT"
+   }
+  },
+  {
+   "id": "s26",
+   "start": "t91.22",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t96.53",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t100.61",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s28.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE FIRST",
+      "at": "@first",
+      "size": 96
+     },
+     {
+      "text": "DEATH-PENALTY TRIAL",
+      "at": "@death",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "AT THE GUANTÁNAMO COMMISSIONS"
+   }
+  },
+  {
+   "id": "s29",
+   "start": "t104.25",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

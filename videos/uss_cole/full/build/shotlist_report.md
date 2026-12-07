@@ -1,6 +1,6 @@
 # Shot list report (make_chapters.py)
 
-126 shots; 66 film/photo segments; 51 Lemo scenes
+238 shots; 150 film/photo segments; 75 Lemo scenes
 
 | ch | shot | start | dur | template | clip |
 |---|---|---|---|---|---|
@@ -34,15 +34,15 @@
 | c02 | s09 | 97.34 | 2.59 | clip_plain | c02_s09.mp4 |
 | c02 | s10 | 99.93 | 3.96 | three_scene |  |
 | c02 | s11 | 103.89 | 4.37 | clip_plain | c02_s11.mp4 |
-| c02 | s12 | 108.26 | 5.61 | clip_plain | l_c02_s12.mp4 |
+| c02 | s12 | 108.26 | 5.61 | number_clip | c02_s12.mp4 |
 | c02 | s13 | 113.87 | 4.06 | number_clip | c02_s13.mp4 |
 | c02 | s14 | 117.93 | 2.79 | clip_plain | c02_s14.mp4 |
 | c02 | s15 | 120.72 | 1.99 | clip_plain | l_c02_s15.mp4 |
 | c02 | s16 | 122.71 | 4.2 | clip_plain | l_c02_s16.mp4 |
-| c02 | s17 | 126.91 | 2.34 | clip_plain | l_c02_s17.mp4 |
+| c02 | s17 | 126.91 | 2.34 | number_clip | c02_s17.mp4 |
 | c02 | s18 | 129.25 | 2.83 | clip_plain | l_c02_s18.mp4 |
 | c02 | s19 | 132.08 | 5.67 | clip_plain | l_c02_s19.mp4 |
-| c02 | s20 | 137.75 | 2.91 | clip_plain | l_c02_s20.mp4 |
+| c02 | s20 | 137.75 | 2.91 | number_clip | c02_s20.mp4 |
 | c02 | s21 | 140.66 | 5.04 | clip_plain | l_c02_s21.mp4 |
 | c02 | s22 | 145.7 | 1.52 | clip_plain | l_c02_s22.mp4 |
 | c02 | s23 | 147.22 | 5.25 | clip_plain | l_c02_s23.mp4 |
@@ -61,19 +61,19 @@
 | c02 | s36 | 192.41 | 2.35 | clip_plain | c02_s36.mp4 |
 | c03 | s01 | 194.76 | 4.54 | clip_plain | c03_s01.mp4 |
 | c03 | s02 | 199.3 | 1.71 | clip_plain | l_c03_s02.mp4 |
-| c03 | s03 | 201.01 | 5.41 | clip_plain | l_c03_s03.mp4 |
+| c03 | s03 | 201.01 | 5.41 | kinetic | c03_s03.mp4 |
 | c03 | s04 | 206.42 | 3.7 | clip_plain | c03_s04.mp4 |
 | c03 | s05 | 210.12 | 3.56 | clip_plain | l_c03_s05.mp4 |
 | c03 | s06 | 213.68 | 4.7 | three_scene |  |
 | c03 | s07 | 218.38 | 1.85 | clip_plain | c03_s07.mp4 |
-| c03 | s08 | 220.23 | 4.24 | clip_plain | c03_s08.mp4 |
-| c03 | s09 | 224.47 | 3.63 | clip_plain | c03_s09.mp4 |
+| c03 | s08 | 220.23 | 4.24 | clip_plain | l_c03_s08.mp4 |
+| c03 | s09 | 224.47 | 3.63 | clip_plain | l_c03_s09.mp4 |
 | c03 | s10 | 228.1 | 3.22 | clip_plain | c03_s10.mp4 |
 | c03 | s11 | 231.32 | 3.17 | clip_plain | c03_s11.mp4 |
 | c03 | s12 | 234.49 | 3.02 | number_clip | c03_s12.mp4 |
 | c03 | s13 | 237.51 | 4.61 | kinetic | c03_s13.mp4 |
-| c03 | s14 | 242.12 | 3.64 | clip_plain | l_c03_s14.mp4 |
-| c03 | s15 | 245.76 | 5.65 | clip_plain | l_c03_s15.mp4 |
+| c03 | s14 | 242.12 | 3.64 | clip_plain | c03_s14.mp4 |
+| c03 | s15 | 245.76 | 5.65 | kinetic | c03_s15.mp4 |
 | c03 | s16 | 251.41 | 3.18 | clip_plain | c03_s16.mp4 |
 | c03 | s17 | 254.59 | 4.96 | clip_plain | c03_s17.mp4 |
 | c03 | s18 | 259.55 | 4.89 | clip_plain | c03_s18.mp4 |
@@ -96,15 +96,15 @@
 | c04 | s17 | 324.52 | 5.59 | three_scene |  |
 | c04 | s18 | 330.11 | 3.94 | clip_plain | c04_s18.mp4 |
 | c04 | s19 | 334.05 | 3.98 | clip_plain | c04_s19.mp4 |
-| c04 | s20 | 338.03 | 1.72 | clip_plain | l_c04_s20.mp4 |
-| c04 | s21 | 339.75 | 5.51 | clip_plain | l_c04_s21.mp4 |
+| c04 | s20 | 338.03 | 1.72 | number_clip | c04_s20.mp4 |
+| c04 | s21 | 339.75 | 5.51 | number_clip | c04_s21.mp4 |
 | c04 | s22 | 345.26 | 4.49 | clip_plain | c04_s22.mp4 |
 | c04 | s23 | 349.75 | 3.43 | kinetic | c04_s23.mp4 |
 | c05 | s01 | 353.18 | 4.74 | clip_plain | c05_s01.mp4 |
 | c05 | s02 | 357.92 | 4.0 | kinetic | c05_s02.mp4 |
-| c05 | s03 | 361.92 | 2.45 | clip_plain | l_c05_s03.mp4 |
+| c05 | s03 | 361.92 | 2.45 | clip_plain | c05_s03.mp4 |
 | c05 | s04 | 364.37 | 4.84 | clip_plain | l_c05_s04.mp4 |
-| c05 | s05 | 369.21 | 4.11 | clip_plain | l_c05_s05.mp4 |
+| c05 | s05 | 369.21 | 4.11 | kinetic | c05_s05.mp4 |
 | c05 | s06 | 373.32 | 5.2 | clip_plain | l_c05_s06.mp4 |
 | c05 | s07 | 378.52 | 5.54 | clip_plain | l_c05_s07.mp4 |
 | c05 | s08 | 384.06 | 2.58 | clip_plain | c05_s08.mp4 |
@@ -112,7 +112,7 @@
 | c05 | s10 | 390.65 | 1.66 | kinetic | c05_s10.mp4 |
 | c05 | s11 | 392.31 | 4.94 | clip_plain | c05_s11.mp4 |
 | c05 | s12 | 397.25 | 4.56 | three_scene |  |
-| c05 | s13 | 401.81 | 2.55 | clip_plain | l_c05_s13.mp4 |
+| c05 | s13 | 401.81 | 2.55 | number_clip | c05_s13.mp4 |
 | c05 | s14 | 404.36 | 4.7 | kinetic | c05_s14.mp4 |
 | c05 | s15 | 409.06 | 2.76 | clip_plain | c05_s15.mp4 |
 | c05 | s16 | 411.82 | 3.92 | clip_plain | l_c05_s16.mp4 |
@@ -123,13 +123,125 @@
 | c05 | s21 | 431.08 | 4.89 | kinetic | c05_s21.mp4 |
 | c05 | s22 | 435.97 | 3.82 | clip_plain | l_c05_s22.mp4 |
 | c05 | s23 | 439.79 | 2.46 | clip_plain | l_c05_s23.mp4 |
-| c05 | s24 | 442.25 | 3.43 | clip_plain | l_c05_s24.mp4 |
-| c05 | s25 | 445.68 | 5.3 | clip_plain | l_c05_s25.mp4 |
-| c05 | s26 | 450.98 | 2.37 | clip_plain | l_c05_s26.mp4 |
+| c05 | s24 | 442.25 | 3.43 | kinetic | c05_s24.mp4 |
+| c05 | s25 | 445.68 | 5.3 | number_clip | c05_s25.mp4 |
+| c05 | s26 | 450.98 | 2.37 | kinetic | c05_s26.mp4 |
 | c05 | s27 | 453.35 | 2.86 | kinetic | c05_s27.mp4 |
 | c05 | s28 | 456.21 | 2.14 | clip_plain | l_c05_s28.mp4 |
 | c05 | s29 | 458.35 | 4.5 | three_scene |  |
 | c05 | s30 | 462.85 | 2.49 | kinetic | c05_s30.mp4 |
+| c06 | s01 | 465.34 | 3.82 | clip_plain | l_c06_s01.mp4 |
+| c06 | s02 | 469.16 | 3.85 | clip_plain | c06_s02.mp4 |
+| c06 | s03 | 473.01 | 2.05 | kinetic | c06_s03.mp4 |
+| c06 | s04 | 475.06 | 3.63 | clip_plain | l_c06_s04.mp4 |
+| c06 | s05 | 478.69 | 3.32 | kinetic | c06_s05.mp4 |
+| c06 | s06 | 482.01 | 5.26 | kinetic | c06_s06.mp4 |
+| c06 | s07 | 487.27 | 4.18 | clip_plain | l_c06_s07.mp4 |
+| c06 | s08 | 491.45 | 2.86 | clip_plain | l_c06_s08.mp4 |
+| c06 | s09 | 494.31 | 3.85 | kinetic | c06_s09.mp4 |
+| c06 | s10 | 498.16 | 4.39 | clip_plain | l_c06_s10.mp4 |
+| c06 | s11 | 502.55 | 5.94 | kinetic | c06_s11.mp4 |
+| c06 | s12 | 508.49 | 4.61 | three_scene |  |
+| c06 | s13 | 513.1 | 1.63 | clip_plain | c06_s13.mp4 |
+| c06 | s14 | 514.73 | 3.54 | kinetic | c06_s14.mp4 |
+| c06 | s15 | 518.27 | 3.86 | clip_plain | l_c06_s15.mp4 |
+| c06 | s16 | 522.13 | 3.59 | clip_plain | l_c06_s16.mp4 |
+| c06 | s17 | 525.72 | 3.73 | clip_plain | c06_s17.mp4 |
+| c07 | s01 | 529.45 | 3.64 | clip_plain | c07_s01.mp4 |
+| c07 | s02 | 533.09 | 2.22 | clip_plain | c07_s02.mp4 |
+| c07 | s03 | 535.31 | 5.07 | kinetic | c07_s03.mp4 |
+| c07 | s04 | 540.38 | 4.5 | kinetic | c07_s04.mp4 |
+| c07 | s05 | 544.88 | 5.35 | kinetic | c07_s05.mp4 |
+| c07 | s06 | 550.23 | 5.76 | clip_plain | l_c07_s06.mp4 |
+| c07 | s07 | 555.99 | 4.69 | kinetic | c07_s07.mp4 |
+| c07 | s08 | 560.68 | 2.92 | clip_plain | l_c07_s08.mp4 |
+| c07 | s09 | 563.6 | 4.62 | clip_plain | l_c07_s09.mp4 |
+| c07 | s10 | 568.22 | 3.24 | clip_plain | l_c07_s10.mp4 |
+| c07 | s11 | 571.46 | 3.37 | clip_plain | l_c07_s11.mp4 |
+| c07 | s12 | 574.83 | 3.84 | clip_plain | l_c07_s12.mp4 |
+| c07 | s13 | 578.67 | 2.29 | number_clip | c07_s13.mp4 |
+| c07 | s14 | 580.96 | 2.5 | kinetic | c07_s14.mp4 |
+| c07 | s15 | 583.46 | 3.62 | number_clip | c07_s15.mp4 |
+| c07 | s16 | 587.08 | 2.79 | kinetic | c07_s16.mp4 |
+| c07 | s17 | 589.87 | 4.92 | kinetic | c07_s17.mp4 |
+| c07 | s18 | 594.79 | 3.03 | clip_plain | l_c07_s18.mp4 |
+| c07 | s19 | 597.82 | 3.5 | kinetic | c07_s19.mp4 |
+| c07 | s20 | 601.32 | 4.3 | kinetic | c07_s20.mp4 |
+| c07 | s21 | 605.62 | 5.97 | clip_plain | l_c07_s21.mp4 |
+| c07 | s22 | 611.59 | 5.67 | kinetic | c07_s22.mp4 |
+| c07 | s23 | 617.26 | 2.07 | kinetic | c07_s23.mp4 |
+| c07 | s24 | 619.33 | 2.09 | clip_plain | l_c07_s24.mp4 |
+| c07 | s25 | 621.42 | 5.61 | clip_plain | l_c07_s25.mp4 |
+| c07 | s26 | 627.03 | 2.46 | clip_plain | c07_s26.mp4 |
+| c07 | s27 | 629.49 | 2.43 | clip_plain | c07_s27.mp4 |
+| c07 | s28 | 631.92 | 4.5 | clip_plain | l_c07_s28.mp4 |
+| c07 | s29 | 636.42 | 3.16 | clip_plain | c07_s29.mp4 |
+| c08 | s01 | 639.58 | 1.96 | kinetic | c08_s01.mp4 |
+| c08 | s02 | 641.54 | 5.57 | clip_plain | l_c08_s02.mp4 |
+| c08 | s03 | 647.11 | 5.72 | clip_plain | c08_s03.mp4 |
+| c08 | s04 | 652.83 | 2.01 | clip_plain | l_c08_s04.mp4 |
+| c08 | s05 | 654.84 | 4.08 | clip_plain | l_c08_s05.mp4 |
+| c08 | s06 | 658.92 | 4.09 | clip_plain | l_c08_s06.mp4 |
+| c08 | s07 | 663.01 | 2.74 | kinetic | c08_s07.mp4 |
+| c08 | s08 | 665.75 | 4.38 | number_clip | c08_s08.mp4 |
+| c08 | s09 | 670.13 | 5.02 | kinetic | c08_s09.mp4 |
+| c08 | s10 | 675.15 | 3.39 | clip_plain | c08_s10.mp4 |
+| c08 | s11 | 678.54 | 4.94 | clip_plain | l_c08_s11.mp4 |
+| c08 | s12 | 683.48 | 3.75 | clip_plain | l_c08_s12.mp4 |
+| c08 | s13 | 687.23 | 4.35 | kinetic | c08_s13.mp4 |
+| c08 | s14 | 691.58 | 3.24 | clip_plain | l_c08_s14.mp4 |
+| c08 | s15 | 694.82 | 4.62 | clip_plain | l_c08_s15.mp4 |
+| c08 | s16 | 699.44 | 2.09 | clip_plain | c08_s16.mp4 |
+| c08 | s17 | 701.53 | 1.89 | kinetic | c08_s17.mp4 |
+| c08 | s18 | 703.42 | 4.36 | kinetic | c08_s18.mp4 |
+| c08 | s19 | 707.78 | 2.4 | kinetic | c08_s19.mp4 |
+| c08 | s20 | 710.18 | 3.45 | clip_plain | l_c08_s20.mp4 |
+| c08 | s21 | 713.63 | 3.56 | clip_plain | c08_s21.mp4 |
+| c08 | s22 | 717.19 | 2.79 | clip_plain | c08_s22.mp4 |
+| c08 | s23 | 719.98 | 3.43 | kinetic | c08_s23.mp4 |
+| c08 | s24 | 723.41 | 2.47 | clip_plain | c08_s24.mp4 |
+| c08 | s25 | 725.88 | 4.92 | kinetic | c08_s25.mp4 |
+| c08 | s26 | 730.8 | 5.31 | clip_plain | l_c08_s26.mp4 |
+| c08 | s27 | 736.11 | 4.08 | clip_plain | l_c08_s27.mp4 |
+| c08 | s28 | 740.19 | 3.64 | kinetic | c08_s28.mp4 |
+| c08 | s29 | 743.83 | 3.01 | clip_plain | c08_s29.mp4 |
+| c09 | s01 | 746.84 | 2.32 | three_scene |  |
+| c09 | s02 | 749.16 | 3.96 | clip_plain | c09_s02.mp4 |
+| c09 | s03 | 753.12 | 2.6 | clip_plain | c09_s03.mp4 |
+| c09 | s04 | 755.72 | 2.02 | kinetic | c09_s04.mp4 |
+| c09 | s05 | 757.74 | 5.51 | clip_plain | l_c09_s05.mp4 |
+| c09 | s06 | 763.25 | 2.62 | clip_plain | l_c09_s06.mp4 |
+| c09 | s07 | 765.87 | 4.67 | number_clip | c09_s07.mp4 |
+| c09 | s08 | 770.54 | 4.12 | kinetic | c09_s08.mp4 |
+| c09 | s09 | 774.66 | 3.1 | clip_plain | c09_s09.mp4 |
+| c09 | s10 | 777.76 | 2.06 | clip_plain | c09_s10.mp4 |
+| c09 | s11 | 779.82 | 1.96 | clip_plain | c09_s11.mp4 |
+| c09 | s12 | 781.78 | 4.94 | clip_plain | c09_s12.mp4 |
+| c09 | s13 | 786.72 | 5.24 | three_scene |  |
+| c09 | s14 | 791.96 | 4.07 | clip_plain | c09_s14.mp4 |
+| c09 | s15 | 796.03 | 2.46 | clip_plain | c09_s15.mp4 |
+| c09 | s16 | 798.49 | 3.62 | clip_plain | c09_s16.mp4 |
+| c09 | s17 | 802.11 | 3.73 | clip_plain | c09_s17.mp4 |
+| c09 | s18 | 805.84 | 5.98 | clip_plain | c09_s18.mp4 |
+| c09 | s19 | 811.82 | 2.44 | clip_plain | c09_s19.mp4 |
+| c09 | s20 | 814.26 | 3.23 | clip_plain | c09_s20.mp4 |
+| c09 | s21 | 817.49 | 2.59 | kinetic | c09_s21.mp4 |
+| c09 | s22 | 820.08 | 5.55 | clip_plain | l_c09_s22.mp4 |
+| c09 | s23 | 825.63 | 4.32 | clip_plain | l_c09_s23.mp4 |
+| c09 | s24 | 829.95 | 4.26 | clip_plain | c09_s24.mp4 |
+| c09 | s25 | 834.21 | 3.68 | clip_plain | l_c09_s25.mp4 |
+| c09 | s26 | 837.89 | 3.83 | clip_plain | c09_s26.mp4 |
+| c09 | s27 | 841.72 | 4.92 | clip_plain | l_c09_s27.mp4 |
+| c09 | s28 | 846.64 | 3.62 | clip_plain | c09_s28.mp4 |
+| c09 | s29 | 850.26 | 3.27 | clip_plain | c09_s29.mp4 |
+| c09 | s30 | 853.53 | 4.27 | clip_plain | l_c09_s30.mp4 |
+| c09 | s31 | 857.8 | 5.84 | kinetic | c09_s31.mp4 |
+| c09 | s32 | 863.64 | 2.1 | clip_plain | c09_s32.mp4 |
+| c09 | s33 | 865.74 | 3.87 | three_scene |  |
+| c09 | s34 | 869.61 | 2.76 | clip_plain | c09_s34.mp4 |
+| c09 | s35 | 872.37 | 5.46 | clip_plain | c09_s35.mp4 |
+| c09 | s36 | 877.83 | 4.11 | clip_plain | c09_s36.mp4 |
+| c09 | s37 | 881.94 | 4.11 | clip_plain | c09_s37.mp4 |
 
 ## Pacing flags (> 6 s or < 1.2 s)
 
