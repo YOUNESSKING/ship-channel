@@ -1,5 +1,8 @@
 safe_area.js adjusted:
   size 25->25.4: AP, NOV 2000 · EXPEDITION ACCO
+  size 25->25.4: THE 2000 EXPEDITION, AS REPORT
   size 25->25.4: AS FAR AS THE PUBLIC RECORD SH
   size 25->25.4: SINCE EARLY 2026 · AL JAZEERA
-PASS: no text breaks the size / safe-area / font rules (138.6 s checked every 0.5 s)
+  fit x0.98: AN EXPEDITION WITH CUBA
+  fit x0.98: STILL DOWN THERE?
+PASS: no text breaks the size / safe-area / font rules (138.0 s checked every 0.5 s)
