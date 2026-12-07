@@ -60,6 +60,8 @@ if os.path.exists(sp):
     from collections import Counter
     n = Counter(os.path.basename(c["file"]) for c in json.load(open(sp))["cues"])
     C += ["", "Recordings used (count): " + ", ".join(f"{k} x{v}" for k, v in sorted(n.items()))]
+C += ["", "## Attribution for the description (CC BY / CC BY-SA)", "- \"Green Lighthouse\" (Aden harbour entrance light) by T3n60, CC BY-SA 3.0, via Wikimedia Commons.",
+      "- \"Aden. Steamer Point. Aug 2013\" by Brian Harrington Spier, CC BY-SA 2.0, via Wikimedia Commons.", "- Music: Chris Zabriskie, Neptune Flux, CC BY 4.0. Sound: shutter.wav by InspectorJ (CC BY 4.0, Freesound)."]
 C += ["", "## Voice", "", "AI narration (Kokoro, designed voice \"Archive\"). YouTube \"altered or synthetic content\": Yes."]
 open(os.path.join(FULL, "CREDITS.md"), "w").write("\n".join(C) + "\n")
 open(os.path.join(FULL, "MANIFEST.md"), "w").write("\n".join(M) + "\n")

@@ -112,6 +112,11 @@ Only public domain (U.S. government works: U.S. Navy, DoD, DVIDS, NARA, NASA, U.
 - Epidemic Sound (owner's subscription licence): files `assets/sfx/epidemic/*` (IDs in `assets/sfx/EPIDEMIC_SFX.md`).
 - Openverse / Freesound (CC0 / CC BY), see `assets/sfx/OPENVERSE_SFX.md`. CC BY credits for the description: shutter.wav (InspectorJ, CC BY 4.0); sonar.wav (marb7e, CC BY 4.0).
 
+## Attribution for the description (CC BY / CC BY-SA)
+- "Green Lighthouse" (Aden harbour entrance light) by T3n60, CC BY-SA 3.0, via Wikimedia Commons.
+- "Aden. Steamer Point. Aug 2013" by Brian Harrington Spier, CC BY-SA 2.0, via Wikimedia Commons.
+- Music: Chris Zabriskie, Neptune Flux, CC BY 4.0. Sound: shutter.wav by InspectorJ (CC BY 4.0, Freesound).
+
 ## Voice
 
 AI narration (Kokoro, designed voice "Archive"). YouTube "altered or synthetic content": Yes.

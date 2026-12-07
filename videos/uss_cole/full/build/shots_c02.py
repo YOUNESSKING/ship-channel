@@ -3,7 +3,7 @@ from shots_common import *
 ROUTE_OUT = [[-76.3, 36.9], [-60, 37], [-30, 37], [-6, 35.9], [5, 37.5], [15, 35], [28, 33], [32.3, 31.3], [32.55, 29.9], [34.5, 27], [38, 21.5], [41.5, 15.5], [43.4, 12.6], [44.98, 12.79]]
 TOP = dict(title="ADEN HARBOUR, 12 OCT 2000", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE")
 SHOTS = [
- ("To understand that courtroom", P(ADEN_LIGHT, "THE HARBOUR ENTRANCE, ADEN, YEMEN · PHOTO: WIKIMEDIA COMMONS (SEE CREDITS)", "in", [0.5, 0.5])),
+ ("To understand that courtroom", P(ADEN_LIGHT, "THE HARBOUR ENTRANCE LIGHT, ADEN, YEMEN · PHOTO T3N60, CC BY-SA 3.0 (COMMONS)", "in", [0.5, 0.5])),
  ("In August 2000", mapshot("chesapeake",
      [{"t": 0, "lon": -75.6, "lat": 35.6, "alt": 520, "look": [-76.33, 36.95], "fov": 40}, {"t": 4.0, "lon": -75.9, "lat": 36.0, "alt": 380, "look": [-76.33, 36.95], "fov": 37}],
      [banner("NORFOLK, VIRGINIA", "8 AUGUST 2000"), pin("NAVAL STATION NORFOLK", True)],
@@ -25,7 +25,7 @@ SHOTS = [
      [banner("ADEN, YEMEN", "12 OCT 2000 · A FUEL STOP OF A FEW HOURS"), pin("ADEN HARBOUR", True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": ADEN[0], "lat": ADEN[1], "at": "@Aden"}],
      rings=[{"lon": ADEN[0], "lat": ADEN[1], "color": 0xD9572B, "radius": 5, "at": "@Aden"}])),
- ("a port on the southern coast", P(ADEN_TANKS, "FUEL TANKS AT STEAMER POINT, ADEN, 2013 · PHOTO: WIKIMEDIA COMMONS (SEE CREDITS)", "in", [0.5, 0.5])),
+ ("a port on the southern coast", P(ADEN_TANKS, "FUEL TANKS AT STEAMER POINT, ADEN, 2013 · PHOTO BRIAN HARRINGTON SPIER, CC BY-SA 2.0 (COMMONS)", "in", [0.5, 0.5])),
  ("The ship was at Threat Condition", N(F(MEMVID24, 114.55, "A SAILOR ON WATCH ABOARD USS COLE, 2024 · U.S. NAVY (DVIDS)"), "THREAT CONDITION", "BRAVO", "@Bravo", None, "A RAISED STATE OF ALERT")),
  ("Twenty-seven times before", N(P(COLE_PG2, "USS COLE IN THE PERSIAN GULF, 1998 (U.S. NAVY / NARA)", "in", [0.5, 0.5]), "U.S. NAVY FUEL STOPS AT ADEN BEFORE HER", "27", "@Twenty", "NO ATTACK")),
  ("for fuel without being attacked", P(COLE_SEA, "USS COLE AT SEA, 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.5])),
