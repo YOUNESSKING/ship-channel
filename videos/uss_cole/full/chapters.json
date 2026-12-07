@@ -1,87 +1,87 @@
 {
- "duration": 828.837,
+ "duration": 867.843,
  "fps": 30,
  "chapters": [
   {
    "key": "c01",
    "title": "Hook",
    "start": 0.0,
-   "voice_end": 61.865,
-   "words": 168,
-   "end": 62.415,
-   "duration": 62.415
+   "voice_end": 64.851,
+   "words": 173,
+   "end": 65.401,
+   "duration": 65.401
   },
   {
    "key": "c02",
    "title": "A Refuelling Stop",
-   "start": 62.415,
-   "voice_end": 183.738,
-   "words": 322,
-   "end": 184.288,
-   "duration": 121.873
+   "start": 65.401,
+   "voice_end": 194.176,
+   "words": 346,
+   "end": 194.726,
+   "duration": 129.325
   },
   {
    "key": "c03",
    "title": "Ninety-Six Hours",
-   "start": 184.288,
-   "voice_end": 252.545,
-   "words": 193,
-   "end": 253.095,
-   "duration": 68.807
+   "start": 194.726,
+   "voice_end": 263.861,
+   "words": 198,
+   "end": 264.411,
+   "duration": 69.685
   },
   {
    "key": "c04",
    "title": "Carried Home",
-   "start": 253.095,
-   "voice_end": 336.182,
-   "words": 227,
-   "end": 336.732,
-   "duration": 83.637
+   "start": 264.411,
+   "voice_end": 352.596,
+   "words": 243,
+   "end": 353.147,
+   "duration": 88.736
   },
   {
    "key": "c05",
    "title": "Who Did This",
-   "start": 336.732,
-   "voice_end": 445.805,
-   "words": 280,
-   "end": 446.355,
-   "duration": 109.623
+   "start": 353.147,
+   "voice_end": 464.757,
+   "words": 286,
+   "end": 465.307,
+   "duration": 112.16
   },
   {
    "key": "c06",
    "title": "The Secret Prison",
-   "start": 446.355,
-   "voice_end": 503.601,
-   "words": 147,
-   "end": 504.151,
-   "duration": 57.796
+   "start": 465.307,
+   "voice_end": 528.87,
+   "words": 164,
+   "end": 529.42,
+   "duration": 64.113
   },
   {
    "key": "c07",
    "title": "Starting Over",
-   "start": 504.151,
-   "voice_end": 609.468,
-   "words": 270,
-   "end": 610.018,
-   "duration": 105.867
+   "start": 529.42,
+   "voice_end": 638.999,
+   "words": 280,
+   "end": 639.549,
+   "duration": 110.129
   },
   {
    "key": "c08",
    "title": "The Evidence",
-   "start": 610.018,
-   "voice_end": 711.607,
-   "words": 246,
-   "end": 712.157,
-   "duration": 102.139
+   "start": 639.549,
+   "voice_end": 746.26,
+   "words": 261,
+   "end": 746.81,
+   "duration": 107.261
   },
   {
    "key": "c09",
    "title": "The Jury",
-   "start": 712.157,
-   "voice_end": 827.837,
-   "words": 311,
-   "end": 828.837,
-   "duration": 116.68
+   "start": 746.81,
+   "voice_end": 866.843,
+   "words": 328,
+   "end": 867.843,
+   "duration": 121.033
   }
  ]
 }

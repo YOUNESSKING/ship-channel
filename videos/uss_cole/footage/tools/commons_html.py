@@ -94,7 +94,7 @@ if __name__ == "__main__":
                 if not u: break
                 tmp = f + ".part"
                 rc = subprocess.run(["curl", "-sS", "-L", "--retry", "2", "--retry-delay", "20", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
-                time.sleep(2.5)
+                time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
                 if rc.stdout.strip() == "200" and os.path.getsize(tmp) > 3000:
                     try:
                         im = Image.open(tmp); im.load(); im = im.convert("RGB"); im.save(f, "JPEG", quality=90); os.remove(tmp)
