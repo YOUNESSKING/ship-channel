@@ -47,3 +47,12 @@ Looks used: line-art cutaway (maine-cut, maine-plan incl. a top view, maine-dept
 
 ## Footage handling
 - Stereo cards and mounted NARA prints: `footage/crop.py` + `crops.json` write clean single frames `<stem>_c.jpg` (one stereo half, no mount, caption or colour bar); the shot lists use the `_c` stems.
+
+## Shot list and pre-render check (brief step 6)
+- 222 shots in 8 chapters (`full/build/shots_c01.py`-`shots_c08.py`); voice length about 14.5 min.
+- First screen mix: animation 44%, film 12%, photos 28%. Rebalanced: text boards became kinetic text over film, some photos and animations became 1898 film marked ILLUSTRATIVE, and 6 Library of Congress paper-print films were added. Now: animation 35%, film 20%, photos 23%, text 16%, maps 7%.
+- Critic pass over the shot list (`full/prerender_check/CRITIC.md`): 38 MUST fixes, all applied. Main items:
+  - the resolver accepted anchor words after a shot ended, so 5 cards would never have shown. Fixed in `make_chapters.word_t` (it now checks the shot end and reports misses as BAD) and re-checked: 0 bad;
+  - sensitive wording attributed: "NOT SABOTAGE" removed, the telegram quote uses ellipses, NatGeo 1998 "more likely than Rickover thought", Trump's interview outlet named, "de facto oil blockade · Al Jazeera";
+  - no photo reused within 3 min; sharper film picked for several shots.
+- Packaging: `PACKAGING.md` (titles 93/87/86, 20 vidIQ credits).
