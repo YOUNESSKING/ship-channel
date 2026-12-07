@@ -46,14 +46,6 @@
    "at": 3.165,
    "role": "tick",
    "note": "tick 3"
-  },
-  {
-   "shot": "s34",
-   "at": 0.079,
-   "role": "boom",
-   "note": "last word: the ship still waiting",
-   "file": "ov:sub_thunder",
-   "lowpass": 140
   }
  ]
 }

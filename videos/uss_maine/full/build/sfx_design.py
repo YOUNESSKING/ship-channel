@@ -74,7 +74,7 @@ CUES = [
  ("Because America brought her back", "back", "tick", "tick 1", {}),
  ("and then chose to bury her", "evidence", "tick", "tick 2", {}),
  ("Because every investigation", "different", "tick", "tick 3", {}),
- ("still waiting for someone to look", "look", "boom", "last word: the ship still waiting", E("ov:sub_thunder") | {"lowpass": 140}),
+# ("still waiting for someone to look", "look", "boom", "last word: the ship still waiting", E("ov:sub_thunder") | {"lowpass": 140}),
 ]
 
 if __name__ == "__main__":
