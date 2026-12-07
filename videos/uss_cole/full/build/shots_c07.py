@@ -7,7 +7,7 @@ SHOTS = [
  ("There was no ordinary courtroom", F(COURTV, 106.3, "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
  ("So the government used a new one", F(COURTV, 137.0, "CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
  ("a military commission", K(F(COURTV, 120.4, "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "A MILITARY COMMISSION", "at": "@commission", "size": 90}, {"text": "ITS OWN RULES", "at": "@rules", "size": 100, "color": "#D9572B"}], kicker="CREATED AFTER 9/11", dim=0.5)),
- ("Every one of those rules", K(F(ELC14, 155.3, "“PUSH TO TALK”: A MICROPHONE IN THE COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "ARGUED OVER", "at": "@argued", "size": 110}], dim=0.5)),
+ ("Every one of those rules", K(P(CAMPJ2, "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)", "in", [0.5, 0.5]), [{"text": "ARGUED OVER", "at": "@argued", "size": 110}], dim=0.5)),
  ("In an ordinary federal court", K(F(COURTV, 28.2, "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "A FEDERAL COURT:", "at": "@federal", "size": 90}, {"text": "SETTLED FOR DECADES", "at": "@settled", "size": 96, "color": "#D9572B"}], dim=0.55)),
  ("What evidence counts", L("cole-board", head="AT GUANTÁNAMO, ALL NEW ", head_red="", cards=[dict(tag="QUESTION 1", at=0.05, kind="number", lines=["WHAT EVIDENCE", "COUNTS"]),
      dict(tag="QUESTION 2", at="@defendant", kind="number", lines=["WHAT A DEFENDANT", "MAY SEE"]), dict(tag="QUESTION 3", at="@judge", kind="number", lines=["WHAT A JUDGE", "MAY KEEP SECRET"])],

@@ -957,12 +957,15 @@
   "dur": 5.42
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 155.3,
-  "label": "“PUSH TO TALK”: A MICROPHONE IN THE COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
+  "kind": "photo",
+  "src": "dvids_img_64538.jpg",
+  "label": "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c07_s04.mp4",
   "dur": 4.85
  },
