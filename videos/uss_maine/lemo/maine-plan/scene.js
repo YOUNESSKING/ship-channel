@@ -7,6 +7,7 @@ window.DUR = P.dur; const th = theme(P.theme);
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 const S = 1680 / L, X0 = 120, Y0 = 660; let TX = [];
 // top view (view:'top'): bow to the right, starboard below. Turrets en echelon: forward turret to starboard, after turret to port.
+const PRM = P;
 function topView(t) {
   const s = 4.6, x0 = 200, yc = 600, P = (x, y) => [x0 + x * s, yc + y * s], k = eo(seg(t, 0, 1.0));
   const half = (x) => x < 20 ? 18 + x * 0.5 : x > 260 ? 28.5 * Math.max(0, (324 - x) / 64) ** 0.7 : 28.5;
@@ -17,9 +18,12 @@ function topView(t) {
   let left = tot * k; g.beginPath(); g.moveTo(...pts[0]); for (let i = 0; i < Ls.length && left > 0; i++) { const f = Math.min(1, left / Ls[i]); g.lineTo(pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f); left -= Ls[i]; } g.stroke();
   if (k > 0.6) { g.globalAlpha = eo(seg(t, 0.6, 1.0)); g.lineWidth = 2; g.strokeRect(...P(100, -14), 114 * s, 28 * s); for (const fx of [146, 174]) { g.beginPath(); g.ellipse(...P(fx, 0), 6 * s, 5 * s, 0, 0, 7); g.stroke(); } }
   const turrets = [{ n: 1, x: 196, y: 22, dir: 1 }, { n: 2, x: 118, y: -22, dir: -1 }];
-  for (const tu of turrets) { const a = eo(seg(t, 0.7, 1.1)); if (a <= 0) continue; const red = t >= P.hl_at && (P.hl === tu.n || P.hl === 3);
+  for (const tu of turrets) { const a = eo(seg(t, 0.7, 1.1)); if (a <= 0) continue; const red = t >= PRM.hl_at && (PRM.hl === tu.n || PRM.hl === 3);
     g.globalAlpha = a; g.strokeStyle = red ? C.red : th.line; g.shadowColor = g.strokeStyle; g.lineWidth = red ? 3.5 : 2.4; g.beginPath(); g.arc(...P(tu.x, tu.y), 11 * s, 0, 7); g.stroke();
     for (const dy of [-4, 4]) { g.beginPath(); g.moveTo(...P(tu.x + tu.dir * 11, tu.y + dy)); g.lineTo(...P(tu.x + tu.dir * 42, tu.y + dy)); g.stroke(); } }
+  if (PRM.zone) { const a = eo(seg(t, PRM.zone.at, PRM.zone.at + 0.4)); if (a > 0) { const zt = [], zb = []; for (let x = PRM.zone.x0; x <= PRM.zone.x1; x += 2) { zt.push(P(x, -half(x))); zb.push(P(x, half(x))); }
+    g.globalAlpha = 0.45 * a; g.fillStyle = C.red; g.shadowBlur = 0; g.beginPath(); g.moveTo(...zt[0]); for (const q of zt.concat(zb.reverse())) g.lineTo(...q); g.closePath(); g.fill();
+    g.globalAlpha = a; g.strokeStyle = C.red; g.lineWidth = 3; g.stroke(); } }
   g.restore(); g.globalAlpha = 1;
   T(g, 'BOW', ...P(334, 8), '500 28px JM', th.sub, 'left', TX);
   return P;

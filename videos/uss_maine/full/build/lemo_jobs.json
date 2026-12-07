@@ -1734,13 +1734,17 @@
   "p": {
    "view": "top",
    "hl": 0,
+   "zone": {
+    "x0": 200,
+    "x1": 262,
+    "at": 2.78
+   },
    "callouts": [
     {
      "text": "HER BOTTOM, UNDER THE MAGAZINES",
-     "x": 230,
-     "y": 0,
-     "at": 2.78,
-     "up": 200
+     "x": 231,
+     "y": 26,
+     "at": 2.78
     }
    ],
    "title": "THE ONE PIECE OF EVIDENCE",

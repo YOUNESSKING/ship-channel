@@ -10,7 +10,7 @@ SHOTS = [
  ("Two said mine", L("maine-case", focus=1, **{"from": 0}, slide=0.5, **CK)),
  ("One said fire", L("maine-case", focus=2, **{"from": 1}, slide=0.5, **CK)),
  ("One said it could be either", L("maine-case", focus=3, **{"from": 2}, slide=0.5, **CK)),
- ("And the one piece of evidence", L("maine-plan", view="top", hl=0, callouts=[dict(text="HER BOTTOM, UNDER THE MAGAZINES", x=230, y=0, at="@bottom", up=200)],
+ ("And the one piece of evidence", L("maine-plan", view="top", hl=0, zone=dict(x0=200, x1=262, at="@bottom"), callouts=[dict(text="HER BOTTOM, UNDER THE MAGAZINES", x=231, y=26, at="@bottom")],
      title="THE ONE PIECE OF EVIDENCE", kicker="SCHEMATIC · TOP VIEW · POSITIONS APPROXIMATE")),
  ("was lying more than three", L("maine-depth", sink_at=0.1, sink_dur=2.4, floor=3500, to=3500, unit2="≈ TWO-THIRDS OF A MILE (AP, 2000)", marks=[], kicker="ANIMATION · SCHEMATIC · DEPTH APPROXIMATE")),
  ("For almost ninety years", F(FBUCC, 30.0, f"ILLUSTRATIVE · {ED} · OPEN SEA OFF KEY WEST, 1898 {LOCS}")),
