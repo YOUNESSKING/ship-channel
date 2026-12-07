@@ -6,7 +6,7 @@
 # A chapter is skipped when chapter/render_cNN.mp4 exists with an unchanged stamp; renders go to .part files first. FORCE=1 re-renders.
 set -uo pipefail
 B="$(cd "$(dirname "$0")" && pwd)"; FULL="$B/.."; ROOT="$(cd "$FULL/../../.." && pwd)"
-KEYS="${*:-c01 c02 c03 c04 c05 c06 c07 c08}"
+KEYS="${*:-c01 c02 c03 c04 c05 c06 c07 c08 c09}"
 export NODE_PATH="$(npm root -g)"
 for k in $KEYS; do
   J="$FULL/chapter/$k.json"; OUT="$FULL/chapter/render_$k.mp4"; W="$FULL/chapter/work/$k"

@@ -1,0 +1,36 @@
+{
+  "pick": "A",
+  "scores": {
+    "A": {
+      "accuracy_attribution": 7,
+      "fairness_crew_families": 8,
+      "legal_safety": 8,
+      "trust": 8,
+      "keep_watching": 9,
+      "notes": "Strong present-tense open tied to a checkable fact (panel questioning, Nov-Dec 2026). Weak spots: 'one by one' clashes with the group questioning reported from 2 Dec; 'in danger of sinking' is unattributed (fact sheet row 30 says attribute it to the Pentagon's review panel); the hook never says he pleaded not guilty, so 'never faced a verdict' alone can read as 'got away with it'. 'Her crew would not let her' honours the crew without touching the Lippold question."
+    },
+    "B": {
+      "accuracy_attribution": 5,
+      "fairness_crew_families": 8,
+      "legal_safety": 8,
+      "trust": 6,
+      "keep_watching": 8,
+      "notes": "'By her own Navy's account, should be at the bottom of a harbour' overstates and misattributes: the source is the NHHC director's opinion that the damage 'would have sunk any other warship of that size in any other navy', not an official Navy finding that Cole should have sunk. An ex-Navy viewer catches that in the first 10 seconds. 'Somewhere at sea right now' is unverified (no sourced current deployment status for Dec 2026). The rest (four days, within two years, 'only this November') is accurate and carefully worded, but the opening claim is the one that sets trust."
+    }
+  },
+  "why": "A opens on a true, verifiable present-day fact and keeps every claim inside the fact sheet once three small fixes are made; B's first line puts an opinion in the Navy's mouth and asserts an unverified at-sea status, which is exactly the kind of overreach that makes a naval audience stop trusting the channel. A also lands the stakes (a jury, 26 years, no verdict) harder.",
+  "edits": [
+    {
+      "old": "Right now, at an American naval base in Cuba, military officers are being questioned, one by one, for a jury.",
+      "new": "Right now, at an American naval base in Cuba, military officers are being questioned for a jury."
+    },
+    {
+      "old": "She was in danger of sinking. Her crew would not let her.",
+      "new": "The Pentagon's own review panel said she was in danger of sinking. Her crew would not let her."
+    },
+    {
+      "old": "He has been in American hands ever since. He has never faced a verdict.",
+      "new": "He has been in American hands ever since. He has pleaded not guilty. He has never faced a verdict."
+    }
+  ]
+}
