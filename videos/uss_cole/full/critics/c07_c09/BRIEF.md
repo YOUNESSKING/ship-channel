@@ -1,0 +1,197 @@
+# Material for review: 529-886 s of a YouTube documentary (draft)
+
+Channel: Fleet's End, faceless naval-history documentaries (14-24 min), AI narration, public-domain imagery only. Video: USS Cole (DDG-67), working title “The USS Cole Was Saved in 4 Days. The Trial Took 26 Years.” (14:46). Sensitive topic: 17 sailors killed in Aden, 12 Oct 2000; the accused, Abd al-Rahim al-Nashiri, faces a capital military commission at Guantánamo (jury selection began 2 Nov 2026; he has pleaded not guilty, no verdict). Legal rules: he is always 'accused'/'alleged'; findings attributed; no news footage, no courtroom sketches; no explosion sound over the blast, the damage or the dead; no picture of the explosion exists (the blast is shown only as a schematic animation). Owner sound rules: no sound on every cut (long form); no drone/waves beds.
+House style (owner-locked, do not critique the style itself, only how well it is executed): Oswald type, navy/cyan line art with one red accent, documentary 3D maps pre-rendered, labels on every film/photo (ILLUSTRATIVE when not this ship/event), neutral B&W grade on archive film. Sound rules (owner): NO sound effect on every cut (that is short-form style), effects only on moments that earn one; no drone or waves bed; projector bed under archive film only; one quiet music bed under the whole film with 2-3 planned silences.
+
+## Narration (start s, sentence)
+
+-  529.9  There was no ordinary courtroom for a case like this.
+-  533.2  So the government used a new one: a military commission, with its own rules, created after September the eleventh.
+-  540.5  Every one of those rules could be argued over, and nearly every one was.
+-  545.0  In an ordinary federal court, most of those questions had been settled for decades.
+-  550.4  What evidence counts.
+-  552.1  What a defendant may see.
+-  553.9  What a judge may keep secret.
+-  556.1  At Guantánamo, each one was new, and each answer could be appealed.
+-  560.8  The first charges came in 2008.
+-  563.7  The next year, after a new president halted the commissions, they were withdrawn.
+-  568.3  In 2011, they were filed again, and again the government said it would seek the death penalty.
+-  575.0  In November 2011, al Nashiri was arraigned.
+-  578.8  That was fifteen years ago.
+-  581.1  Then the case started going in circles.
+-  583.6  In 2017, his lead defence lawyers quit, over a suspected listening device.
+-  590.0  The judge held the chief defence counsel, a Marine general, in contempt, a conviction a federal judge later threw out.
+-  597.9  Then it came out that the judge himself had been applying for a job at the Justice Department, while he was ruling on this case.
+-  605.7  In 2019, a federal appeals court threw out more than two years of his rulings.
+-  611.7  It said his job application cast an intolerable cloud of partiality over them.
+-  617.4  Years of work, gone.
+-  619.4  Stop and look at the calendar.
+-  621.5  Since al Nashiri was captured, five presidential administrations have handled this case.
+-  627.2  The Cole has been repaired, sent back to sea, and deployed again and again.
+-  632.0  The sailors who were nineteen on that morning would be in their mid forties now.
+-  636.5  And the case had not yet reached a jury.
+-  640.0  New judges came.
+-  641.7  And in 2023, a military judge made the ruling that changed everything.
+-  647.2  The statements al Nashiri gave to FBI led interviewers at Guantánamo, in 2007, could not be used.
+-  655.0  The judge found they were tainted by the torture that came before.
+-  659.0  In 2025, an appeals court agreed.
+-  663.1  Think about that.
+-  664.6  The government had held, for more than twenty years, the man it accuses of planning the attack.
+-  670.3  And what it had done to him had cost it what may have been its strongest evidence.
+-  675.3  Even the families' fight for money went in circles.
+-  678.7  Survivors and families sued Sudan, accused of helping al Qaeda, and won more than three hundred million dollars in an American court.
+-  687.3  In 2019, the Supreme Court threw out that judgment, on a technicality about how the papers were served.
+-  694.9  In 2020, Sudan settled with the families and the wounded, without admitting wrongdoing.
+-  701.6  And there was one more turn.
+-  703.5  In early 2026, according to The New York Times, a plea deal agreed the year before, one that would have taken death off the table, was rejected.
+-  713.7  One survivor of the attack, a retired master chief, supported the deal, the Times reported.
+-  720.1  It was a senior Pentagon official who turned it down.
+-  723.5  So the case went to trial.
+-  726.0  His lawyers argued that the torture had left him unfit to stand trial at all.
+-  730.9  On the thirtieth of October 2026, the judge found him competent.
+-  736.2  And on the second of November, twenty six years after the attack, jury selection began, in the first death penalty trial the Guantánamo commissions have ever reached.
+-  747.3  So here is where it stands.
+-  749.3  In a courtroom at Guantánamo Bay, officers are being questioned about whether they can judge him fairly, and whether they could vote for death.
+-  757.9  Twenty are needed: twelve members and six alternates, plus one strike for each side.
+-  763.4  By mid November, eight had been chosen.
+-  766.0  The trial itself is expected to run into 2027.
+-  770.7  He is presumed innocent.
+-  772.7  There is no verdict.
+-  774.8  And the Cole?
+-  776.1  She is still in service.
+-  777.9  She deployed again in 2003, and many times since.
+-  781.9  Some of the sailors serving aboard her today were not yet born when she was hit.
+-  786.8  In 2024, she sailed back into the Gulf of Aden and the Red Sea, the same waters where she was hit, guarding the other ships of her group, and the Navy says she saw combat there.
+-  798.6  And in July 2025, the Cole tied up at Guantánamo Bay, the same base where the court sits.
+-  806.0  At Naval Station Norfolk, there is a memorial to her crew: twenty eight black pine trees.
+-  811.9  Seventeen for the sailors who died.
+-  814.4  Eleven for the children they left behind.
+-  817.6  So why did it take twenty six years?
+-  820.2  Because the attack came in a harbour where no one had planned well enough to protect a passing ship.
+-  825.8  Because the man accused of planning it disappeared into secret prisons, and what was done to him there poisoned some of the evidence against him.
+-  834.3  Because the court built to try him had to invent its own rules, and lost years every time one of them was challenged.
+-  841.8  And underneath even that, because a country that wanted both justice and secrecy found out that it could not easily have both.
+-  850.4  The crew of the Cole saved their ship in four days.
+-  853.7  Their country has taken twenty six years to start the trial.
+-  857.9  So what do you think?
+-  859.6  If a verdict ever comes, will it still be about the seventeen?
+-  863.8  Tell me in the comments.
+-  865.9  Because right now, in Cuba, a jury is still being chosen.
+-  869.7  And somewhere at sea, the ship they saved is still sailing.
+
+## Shot list (start s, length s, type, label / what it is)
+
+-  525.7   3.7s  archive/Navy film (moving) | THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2011 · DOD (DVIDS)
+-  529.5   3.6s  archive/Navy film (moving) | CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  533.1   2.2s  archive/Navy film (moving) | CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  535.3   5.1s  archive/Navy film (moving) + kinetic type: A MILITARY COMMISSION / ITS OWN RULES | CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  540.4   4.5s  still photo, slow push + kinetic type: ARGUED OVER | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  544.9   5.4s  archive/Navy film (moving) + kinetic type: A FEDERAL COURT: / SETTLED FOR DECADES | A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)
+-  550.2   5.8s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "AT GUANTÁNAMO, ALL NEW ", "cards": [{"tag": "QUESTION 1", "at": 0.05, "kind": "number", "lines": ["WHAT EVIDENCE", "COUNTS"]}, {"tag": "QUESTION 2", "at": 2.182, "kind": "number", "lines": ["WHAT A DEFENDANT", "MAY SEE"]}, {"tag": "QUESTION 3", "at": 4.06, "kind": "number", "lines": ["WHAT | 
+-  556.0   4.7s  archive/Navy film (moving) + kinetic type: EVERY ANSWER / COULD BE APPEALED | GUANTÁNAMO BAY NAVAL STATION FROM USS COLE, JULY 2025 · U.S. NAVY (DVIDS)
+-  560.7   2.9s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": 1.68}], "title": "THE CASE, 2008-2011"} | 
+-  563.6   4.6s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": -1}, {"year": 2009.1, "text": "2009", "label": "WITHDRAWN", "at": 3.74}], "title": "THE CASE, 2008-2011"} | 
+-  568.2   3.2s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": -1}, {"year": 2009.1, "text": "2009", "label": "WITHDRAWN", "at": -1}, {"year": 2011.3, "text": "2011", "label": "CHARGED AGAIN", "at": 0.26, "red": true}], "title": "THE CASE, 2008-2011"} | 
+-  571.5   3.4s  still photo, slow push + kinetic type: DEATH PENALTY | BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011 (U.S. NAVY)
+-  574.8   3.8s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2008.45, "text": "2008", "label": "CHARGED", "at": -1}, {"year": 2009.1, "text": "2009", "label": "WITHDRAWN", "at": -1}, {"year": 2011.3, "text": "2011", "label": "CHARGED AGAIN", "at": -1, "red": true}], "title": "THE CASE, 2008-2011"} | 
+-  578.7   2.3s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2011.86, "text": "2011", "label": "ARRAIGNED", "at": -1}, {"year": 2026, "text": "2026", "label": "STILL NO VERDICT", "at": 0.2, "red": true}], "title": "THE CASE, 2011-2026"} | 
+-  581.0   2.5s  archive/Navy film (moving) + kinetic type: IN CIRCLES | USS COLE ENTERS GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)
+-  583.5   3.6s  still photo, slow push + big number 2017 (LEAD DEFENCE LAWYERS QUIT) landing on its word | RICHARD KAMMEN, THEN LEAD DEFENCE COUNSEL FOR AL-NASHIRI, GUANTÁNAMO, NOV 2014 (DOD)
+-  587.1   2.8s  archive/Navy film (moving) + kinetic type: A SUSPECTED / LISTENING DEVICE | THE SPECTATOR GALLERY, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  589.9   4.9s  archive/Navy film (moving) + kinetic type: HELD IN CONTEMPT | A FENCED WALKWAY, EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  594.8   3.0s  archive/Navy film (moving) + kinetic type: CONVICTION / THROWN OUT, 2018 | THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  597.8   3.5s  archive/Navy film (moving) + kinetic type: AND THE JUDGE? | THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)
+-  601.3   4.3s  archive/Navy film (moving) + kinetic type: APPLYING FOR A JOB / AT THE JUSTICE DEPT. | THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  605.6   6.0s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "2019 ", "cards": [{"tag": "U.S. COURT OF APPEALS, D.C. CIRCUIT", "at": 3.54, "kind": "number", "lines": ["2+ YEARS OF RULINGS", "THROWN OUT"]}]} | 
+-  611.6   5.7s  archive/Navy film (moving) + kinetic type: “AN INTOLERABLE CLOUD / OF PARTIALITY” | A TUG AT USS COLE'S BOW, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)
+-  617.3   2.1s  archive/Navy film (moving) + kinetic type: YEARS OF WORK, / GONE | ROWS OF DEFENCE TABLES, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  619.3   2.1s  ANIMATION/SCHEMATIC line-art scene 'cole-eras' {"kicker": "SCHEMATIC · USS COLE (DDG-67)"} | 
+-  621.4   5.6s  ANIMATION/SCHEMATIC line-art scene 'cole-tele' {"items": [{"year": 2002, "label": "BUSH", "at": 0.1}, {"year": 2009, "label": "OBAMA", "at": 0.9}, {"year": 2017, "label": "TRUMP", "at": 1.7}, {"year": 2021, "label": "BIDEN", "at": 2.5}, {"year": 2025, "label": "TRUMP", "at": 3.3, "red": true}], "title": "FIVE ADMINISTRATIONS"} | 
+-  627.0   2.5s  archive/Navy film (moving) | USS COLE RETURNS TO NORFOLK FROM DEPLOYMENT, 2022 · U.S. NAVY (DVIDS)
+-  629.5   2.4s  archive/Navy film (moving) | USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  631.9   4.5s  ANIMATION/SCHEMATIC line-art scene 'cole-eras' {"kicker": "SCHEMATIC · USS COLE (DDG-67)"} | 
+-  636.4   3.2s  archive/Navy film (moving) | EMPTY MEMBERS' CHAIRS, COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  639.6   2.0s  archive/Navy film (moving) + kinetic type: NEW JUDGES | THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)
+-  641.5   5.6s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"]}, {"date": "2025", "tag": "APPEALS COURT (CMCR)", "lines": ["SUPPRESSION", "UPHELD"]}, {"date": "3 | 
+-  647.1   5.7s  archive/Navy film (moving) | COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  652.8   2.0s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "AUGUST 2023 ", "cards": [{"tag": "STATEMENTS TO FBI-LED INTERVIEWERS, 2007", "at": 0.05, "kind": "number", "lines": ["CANNOT", "BE USED"]}]} | 
+-  654.8   4.1s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "AUGUST 2023 ", "cards": [{"tag": "STATEMENTS TO FBI-LED INTERVIEWERS, 2007", "at": -1, "kind": "number", "lines": ["CANNOT", "BE USED"]}, {"tag": "THE MILITARY JUDGE'S RULING", "at": 1.22, "kind": "number", "lines": ["TAINTED BY THE", "TORTURE BEFORE"]}]} | 
+-  658.9   4.1s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"]}, {"date": "2025", "tag": "APPEALS COURT (CMCR)", "lines": ["SUPPRESSION", "UPHELD"]}, {"date": "3 | 
+-  663.0   2.7s  archive/Navy film (moving) + kinetic type: THINK ABOUT THAT | ILLUSTRATIVE · INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  665.8   4.4s  archive/Navy film (moving) + big number 20+ (HELD BY THE U.S. GOVERNMENT) landing on its word | GUANTÁNAMO BAY NAVAL STATION, JULY 2025 · U.S. NAVY (DVIDS)
+-  670.1   5.0s  archive/Navy film (moving) + kinetic type: WHAT MAY HAVE BEEN / ITS STRONGEST EVIDENCE | COURTROOM TABLES, GUANTÁNAMO COMMISSIONS, 2011 · DOD (DVIDS)
+-  675.2   3.4s  still photo, slow push | FAMILIES AT THE MEMORIAL SERVICE FOR THE COLE'S DEAD, NORFOLK, 18 OCT 2000 (U.S. NAVY / NARA)
+-  678.5   4.9s  ANIMATION/SCHEMATIC line-art scene 'cole-route' {"title": "SUDAN", "kicker": "ANIMATION · MAP: NATURAL EARTH"} | 
+-  683.5   3.8s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE FAMILIES v. SUDAN ", "cards": [{"tag": "U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)", "at": 0.84, "kind": "number", "lines": ["$300M+", "FOR THE FAMILIES"]}]} | 
+-  687.2   4.4s  archive/Navy film (moving) + kinetic type: THE SUPREME COURT, 2019: / JUDGMENT THROWN OUT | A SAILOR WITH THE FLAG, USS COLE MEMORIAL CEREMONY, 2014 · U.S. NAVY (DVIDS)
+-  691.6   3.2s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE FAMILIES v. SUDAN ", "cards": [{"tag": "U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)", "at": -1, "kind": "number", "lines": ["$300M+", "FOR THE FAMILIES"]}, {"tag": "U.S. SUPREME COURT, MAR 2019, 8-1", "at": 0.05, "kind": "number", "lines": ["JUDGMENT", "THROWN OUT"]}]} | 
+-  694.8   4.6s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "THE FAMILIES v. SUDAN ", "cards": [{"tag": "U.S. SUPREME COURT, MAR 2019, 8-1", "at": -1, "kind": "number", "lines": ["JUDGMENT", "THROWN OUT"]}, {"tag": "FEB 2020", "at": 2.14, "kind": "number", "lines": ["SUDAN SETTLES", "NO ADMISSION"]}]} | 
+-  699.4   2.1s  still photo, slow push | A WREATH AT THE USS COLE MEMORIAL, NORFOLK, 12 OCT 2011 (U.S. NAVY)
+-  701.5   1.9s  archive/Navy film (moving) + kinetic type: ONE MORE TURN | A WREATH AT THE GRAVES, COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)
+-  703.4   4.4s  archive/Navy film (moving) + kinetic type: THE NEW YORK TIMES | USS COLE SAILS OUT OF GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)
+-  707.8   2.4s  archive/Navy film (moving) + kinetic type: A PLEA DEAL, / AGREED IN 2025 | LEAVING GUANTÁNAMO BAY FOR THE OPEN SEA, JULY 2025 · U.S. NAVY (DVIDS)
+-  710.2   3.5s  ANIMATION/SCHEMATIC line-art scene 'cole-board' {"head": "EARLY 2026 ", "cards": [{"tag": "THE NEW YORK TIMES, 5 FEB 2026 (PRESS REPORT)", "at": -1, "kind": "number", "lines": ["A PLEA DEAL,", "AGREED IN 2025"]}, {"tag": "THE DEAL", "at": 0.96, "kind": "number", "lines": ["NO DEATH", "PENALTY"]}]} | 
+-  713.6   3.6s  still photo, slow push | RETIRED MASTER CHIEF PAUL ABNEY, A COLE SURVIVOR, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)
+-  717.2   2.8s  still photo, slow push | USS COLE SURVIVORS, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)
+-  720.0   3.4s  still photo, slow push + kinetic type: TURNED DOWN | THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)
+-  723.4   2.5s  archive/Navy film (moving) | CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)
+-  725.9   4.9s  archive/Navy film (moving) + kinetic type: UNFIT TO STAND TRIAL? | ILLUSTRATIVE · A WALKWAY IN THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  730.8   5.3s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"]}, {"date": "2025", "tag": "APPEALS COURT (CMCR)", "lines": ["SUPPRESSION", "UPHELD"]}, {"date": "3 | 
+-  736.1   4.1s  ANIMATION/SCHEMATIC line-art scene 'cole-case' {"title": "THE CASE, 2023-2026", "kicker": "SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", "cards": [{"date": "AUG 2023", "tag": "MILITARY JUDGE", "lines": ["STATEMENTS", "SUPPRESSED"]}, {"date": "2025", "tag": "APPEALS COURT (CMCR)", "lines": ["SUPPRESSION", "UPHELD"]}, {"date": "3 | 
+-  740.2   3.6s  archive/Navy film (moving) + kinetic type: THE FIRST / DEATH-PENALTY TRIAL | THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)
+-  743.8   3.0s  archive/Navy film (moving) | GUANTÁNAMO BAY FROM USS COLE'S BRIDGE, JULY 2025 · U.S. NAVY (DVIDS)
+-  746.8   2.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  749.2   4.0s  archive/Navy film (moving) | THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  753.1   2.6s  archive/Navy film (moving) | COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)
+-  755.7   2.0s  still photo, slow push + kinetic type: COULD THEY / VOTE FOR DEATH? | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  757.7   5.5s  ANIMATION/SCHEMATIC line-art scene 'cole-count' {"big": "20", "kicker": "ANIMATION · ONE MARK PER OFFICER · JUST SECURITY"} | 
+-  763.2   2.6s  ANIMATION/SCHEMATIC line-art scene 'cole-bars' {"title": "THE JURY: 8 OF 20 CHOSEN", "kicker": "AS OF 18 NOV 2026 · JUST SECURITY (LAST PRESS REPORT)", "items": [{"label": "CHOSEN", "value": 8, "at": 1.32, "hero": true, "text": "8"}, {"label": "NEEDED", "value": 20, "at": 0.1, "text": "20"}], "big": ""} | 
+-  765.9   4.7s  still photo, slow push + big number 2027 (THE TRIAL IS EXPECTED TO RUN INTO) landing on its word | CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)
+-  770.5   4.1s  archive/Navy film (moving) + kinetic type: PRESUMED INNOCENT / NO VERDICT | A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)
+-  774.7   3.1s  archive/Navy film (moving) | USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  777.8   2.1s  still photo, slow push | USS COLE ON HER FIRST DEPLOYMENT SINCE THE ATTACK, DEC 2003 (U.S. NAVY)
+-  779.8   2.0s  still photo, slow push | USS COLE IN THE MEDITERRANEAN, 2022 (U.S. NAVY / DVIDS)
+-  781.8   4.9s  archive/Navy film (moving) | USS COLE'S CREW ON THE BRIDGE, 2017 · U.S. NAVY (DVIDS)
+-  786.7   5.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  792.0   4.1s  still photo, slow push | USS COLE TRANSITS THE U.S. CENTRAL COMMAND AREA, 4 DEC 2024 (U.S. NAVY / DVIDS)
+-  796.0   2.5s  still photo, slow push | USS COLE RETURNS TO NORFOLK, 23 DEC 2024 (U.S. NAVY / DVIDS)
+-  798.5   3.6s  archive/Navy film (moving) | USS COLE ENTERS GUANTÁNAMO BAY, 10 JULY 2025 · U.S. NAVY (DVIDS)
+-  802.1   3.7s  archive/Navy film (moving) | USS COLE AT THE PIER, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)
+-  805.8   6.0s  still photo, slow push | THE USS COLE MEMORIAL, NAVAL STATION NORFOLK (U.S. NAVY / DVIDS)
+-  811.8   2.4s  still photo, slow push | A SAILOR AT THE COLE MEMORIAL, NORFOLK, 12 OCT 2018 (U.S. NAVY / DVIDS)
+-  814.3   3.2s  archive/Navy film (moving) | A WREATH FOR THE 17 ABOARD USS COLE, 2014 · U.S. NAVY (DVIDS)
+-  817.5   2.6s  archive/Navy film (moving) + kinetic type: WHY 26 YEARS? | USS COLE'S CREW AND THE WREATH AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  820.1   5.6s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  825.6   4.3s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  830.0   4.3s  still photo, slow push | THE SENATE INTELLIGENCE COMMITTEE REPORT, 9 DEC 2014 (S. REPT. 113-288)
+-  834.2   3.7s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  837.9   3.8s  archive/Navy film (moving) | CAMP JUSTICE, GUANTÁNAMO, 2012 · DOD (DVIDS)
+-  841.7   4.9s  ANIMATION/SCHEMATIC line-art scene 'cole-light' {"title": "WHY IT TOOK 26 YEARS", "kicker": "THE EVIDENCE, ONE MORE TIME", "cards": [{"label": "A HARBOUR", "cap": "ADEN, 12 OCT 2000"}, {"label": "SECRET PRISONS", "cap": "CIA, 2002-2006"}, {"label": "NEW RULES", "cap": "THE COMMISSIONS, 2008-2026"}, {"label": "JUSTICE OR SECRECY", "cap": "BOTH, NO | 
+-  846.6   3.6s  archive/Navy film (moving) | THE SHIP'S BELL TOLLS FOR THE 17, USS COLE, 2014 · U.S. NAVY (DVIDS)
+-  850.3   3.3s  archive/Navy film (moving) | SHORING INSIDE USS COLE, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)
+-  853.5   4.3s  ANIMATION/SCHEMATIC line-art scene 'cole-eras' {"kicker": "SCHEMATIC · USS COLE (DDG-67)"} | 
+-  857.8   5.8s  archive/Navy film (moving) + kinetic type: WILL IT STILL BE / ABOUT THE 17? | THE SHIP'S BELL FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)
+-  863.6   2.1s  archive/Navy film (moving) | A RIFLE SALUTE FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)
+-  865.7   3.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  869.6   2.8s  archive/Navy film (moving) | USS COLE (DDG-67) AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  872.4   5.5s  archive/Navy film (moving) | USS COLE (DDG-67) AT SEA, OCT 2020 · U.S. NAVY (DVIDS)
+-  877.8   4.1s  still photo, slow push | USS COLE, NORFOLK, 23 DEC 2024 (U.S. NAVY / DVIDS)
+-  881.9   4.1s  archive/Navy film (moving) | USS COLE'S ENSIGN, JULY 2025 · U.S. NAVY (DVIDS)
+
+Screen time by type: film 48%, animation 32%, still photo 17%, map 3%
+
+## Sound effects placed (time s, role, note)
+
+-  579.1  hit  15 YEARS AGO lands
+-  609.2  hit  THROWN OUT stamp
+-  618.2  boom  sub thud: GONE
+-  654.1  hit  SUPPRESSED stamp
+-  692.1  tick  shutter: a technicality
+-  712.7  pop  REJECTED lands
+-  757.9  pop  20 lands
+-  817.5  riser  into the answer
+-  821.5  tick  light table: tick 1
+-  828.6  tick  light table: tick 2
+-  845.5  tick  pen: tick 4
+
+Frame sheets: sheet_NN_*.jpg, one frame per second, time stamped top-left (m:ss). The video file itself is uss_cole_full_v1.mp4.
