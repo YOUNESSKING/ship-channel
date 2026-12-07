@@ -1,0 +1,636 @@
+{
+ "key": "c06",
+ "title": "USS Maine · A Funeral at Sea",
+ "words": "../build/words.json",
+ "audio_offset": 471.986,
+ "clips_dir": "../segments",
+ "duration": 105.884,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.45",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s02.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "RAISE IT,",
+      "at": "@raise",
+      "size": 100
+     },
+     {
+      "text": "OR REMOVE IT",
+      "at": "@remove",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE LAW OF 9 MAY 1910"
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t5.35",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.29",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t12.24",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t17.54",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t19.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t24.95",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "16 MARCH 1912<small>TOWED OUT OF HAVANA</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>HAVANA HARBOUR",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.7,
+       "lat": 22.5,
+       "alt": 520,
+       "look": [
+        -82.36,
+        23.16
+       ],
+       "fov": 37
+      },
+      {
+       "t": 4.5,
+       "lon": -82.55,
+       "lat": 22.75,
+       "alt": 400,
+       "look": [
+        -82.36,
+        23.18
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.355,
+       "lat": 23.145,
+       "at": 0.3
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -82.355,
+         23.145
+        ],
+        [
+         -82.358,
+         23.17
+        ],
+        [
+         -82.36,
+         23.21
+        ]
+       ],
+       "t0": "@towed",
+       "dur": 1.6,
+       "color": 14243627,
+       "dash": 14,
+       "gap": 9,
+       "width": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t30.03",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t33.11",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t38.75",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t42.62",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ABOUT 4 MILES OUT<small>ABOUT 600 FATHOMS (RICKOVER, 1976)</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>WHERE SHE WAS SUNK",
+      "cls": ""
+     },
+     {
+      "text": "HAVANA",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.6,
+       "lat": 22.6,
+       "alt": 460,
+       "look": [
+        -82.36,
+        23.2
+       ],
+       "fov": 36
+      },
+      {
+       "t": 5.0,
+       "lon": -82.5,
+       "lat": 22.8,
+       "alt": 380,
+       "look": [
+        -82.36,
+        23.21
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "at": "@four"
+      },
+      {
+       "lon": -82.355,
+       "lat": 23.105,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@cocks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t48.33",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t51.74",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t55.72",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t59.65",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t61.78",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t66.22",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t70.64",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HE HAD MADE UP",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "HIS MIND",
+      "at": "@mind",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t75.16",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t81.07",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "HER MASTS<small>ANNAPOLIS AND ARLINGTON</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>NAVAL ACADEMY, ANNAPOLIS",
+      "cls": ""
+     },
+     {
+      "text": "<i></i>ARLINGTON",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -77.6,
+       "lat": 37.6,
+       "alt": 520,
+       "look": [
+        -76.8,
+        38.9
+       ],
+       "fov": 37
+      },
+      {
+       "t": 3.5,
+       "lon": -77.4,
+       "lat": 37.95,
+       "alt": 420,
+       "look": [
+        -76.8,
+        38.92
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.48,
+       "lat": 38.98,
+       "at": "@Annapolis"
+      },
+      {
+       "lon": -77.07,
+       "lat": 38.876,
+       "at": "@mainmast"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -76.48,
+       "lat": 38.98,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Annapolis"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t87.12",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t89.52",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t92.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t94.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t98.56",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t102.24",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

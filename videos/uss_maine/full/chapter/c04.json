@@ -1,0 +1,505 @@
+{
+ "key": "c04",
+ "title": "USS Maine · Remember the Maine",
+ "words": "../build/words.json",
+ "audio_offset": 229.265,
+ "clips_dir": "../segments",
+ "duration": 106.863,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.75",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t6.05",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.20",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t14.20",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t16.30",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t18.46",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t22.82",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t26.52",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t30.04",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t32.57",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t35.64",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t41.38",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s13.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A MINE.",
+      "at": 0.1,
+      "size": 100
+     },
+     {
+      "text": "NOBODY NAMED.",
+      "at": "@nobody",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t44.61",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t48.77",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t51.60",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t53.11",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t57.35",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t61.40",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE PRESS DID NOT",
+      "at": "@press",
+      "size": 90
+     },
+     {
+      "text": "CAUSE THE WAR ON ITS OWN",
+      "at": "@cause",
+      "size": 90
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "U.S. STATE DEPARTMENT, OFFICE OF THE HISTORIAN"
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t66.39",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t69.71",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t74.69",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t78.35",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t80.92",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t84.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t88.43",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t91.21",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t94.01",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "GUANTÁNAMO BAY<small>U.S. NAVAL BASE, LEASED 1903</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>GUANTÁNAMO BAY",
+      "cls": ""
+     },
+     {
+      "text": "HAVANA",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -79.5,
+       "lat": 17.6,
+       "alt": 1150,
+       "look": [
+        -77.2,
+        21.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": -77.2,
+       "lat": 18.2,
+       "alt": 820,
+       "look": [
+        -75.6,
+        20.3
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -75.15,
+       "lat": 19.9,
+       "at": "@Guantnamo"
+      },
+      {
+       "lon": -82.355,
+       "lat": 23.145,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -75.15,
+       "lat": 19.9,
+       "color": 14243627,
+       "radius": 7,
+       "at": "@Guantnamo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s29",
+   "start": "t97.67",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t99.56",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t101.81",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

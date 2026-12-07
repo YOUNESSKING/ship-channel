@@ -38,7 +38,10 @@ _FJ = json.load(open(os.path.join(V, "footage", "footage.json")))
 STEM = {x["stem"]: os.path.basename(x["file"]) for x in _FJ["photos"] + _FJ["films"]}
 def _f(stem):
     if stem.endswith("_c") and stem[:-2] in STEM: return stem + ".jpg"   # cropped copy (footage/crop.py): one stereo half, no mount
-    if stem not in STEM: raise SystemExit(f"unknown footage stem {stem}")
+    if stem not in STEM:   # downloaded but not yet in the catalogue (footage list still being written): accept the file itself
+        for ext, sub in ((".mov", "film"), (".mp4", "film"), (".jpg", "photos")):
+            if os.path.exists(os.path.join(V, "footage", "src", sub, stem + ext)): return stem + ext
+        raise SystemExit(f"unknown footage stem {stem}")
     return STEM[stem]
 def F(src, ss, label, grade=None, crop=None, fit=None):
     src = _f(src)

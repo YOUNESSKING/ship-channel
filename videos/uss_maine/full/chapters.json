@@ -1,5 +1,5 @@
 {
- "duration": 832.339,
+ "duration": 830.629,
  "fps": 30,
  "chapters": [
   {
@@ -69,10 +69,10 @@
    "key": "c08",
    "title": "Out of Reach",
    "start": 704.069,
-   "voice_end": 831.339,
-   "words": 355,
-   "end": 832.339,
-   "duration": 128.27
+   "voice_end": 829.629,
+   "words": 350,
+   "end": 830.629,
+   "duration": 126.56
   }
  ]
 }

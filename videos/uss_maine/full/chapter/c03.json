@@ -1,0 +1,272 @@
+{
+ "key": "c03",
+ "title": "USS Maine · Nine-Forty",
+ "words": "../build/words.json",
+ "audio_offset": 154.778,
+ "clips_dir": "../segments",
+ "duration": 74.487,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.77",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t6.86",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.20",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t13.57",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t18.45",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t24.31",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t27.74",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t31.06",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t33.63",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t39.30",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t43.92",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t47.04",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t50.38",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t53.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t56.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t61.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t66.13",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t68.19",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t69.65",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HE ASKED HIS COUNTRY",
+      "at": 0.1,
+      "size": 90
+     },
+     {
+      "text": "TO WAIT",
+      "at": "@wait",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}

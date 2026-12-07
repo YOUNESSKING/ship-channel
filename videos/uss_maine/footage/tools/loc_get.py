@@ -16,6 +16,7 @@ for x in ids:
     if stem in done: print("have", stem); continue
     try:
         d = item(x); it = d.get("item", {}); fs = files(d)
+        bj = None
         if kind == "photo":
             c = [f for f in fs if (f["mime"] or "") in ("image/jpeg", "image/tiff")]
             jp = [f for f in c if f["mime"] == "image/jpeg"]; tf = [f for f in c if f["mime"] == "image/tiff"]
@@ -40,6 +41,8 @@ for x in ids:
             subprocess.run(["curl", "-sS", "-L", "--http1.1", "-C", "-", "--retry", "6", "--retry-all-errors", "-A", UA, "-o", tmp, o["url"]], check=True)
             if kind == "photo":
                 im = Image.open(tmp); im.load()
+                if bj and max(im.size) < (bj.get("w") or 0) and o is not bj:  # some masters are smaller than the 1024 px service jpeg
+                    o = bj; subprocess.run(["curl", "-sS", "-L", "--http1.1", "--retry", "6", "-A", UA, "-o", tmp, o["url"]], check=True); im = Image.open(tmp); im.load()
                 if im.mode in ("I;16", "I;16B", "I;16L", "I"): im = im.convert("I").point(lambda v: v * (1 / 256)).convert("L")  # 16-bit greyscale masters
                 if im.mode not in ("RGB", "L"): im = im.convert("RGB")
                 s = int(os.environ.get("CAP", 3840)) / max(im.size)

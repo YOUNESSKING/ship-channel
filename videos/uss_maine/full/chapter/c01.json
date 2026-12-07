@@ -1,0 +1,429 @@
+{
+ "key": "c01",
+ "title": "USS Maine · Hook",
+ "words": "../build/words.json",
+ "audio_offset": 0.0,
+ "clips_dir": "../segments",
+ "duration": 63.884,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "HAVANA, CUBA<small>TODAY</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>THE USS MAINE MONUMENT",
+      "cls": ""
+     },
+     {
+      "text": "FLORIDA STRAITS",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.9,
+       "lat": 21.6,
+       "alt": 900,
+       "look": [
+        -82.36,
+        23.12
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": -82.55,
+       "lat": 22.35,
+       "alt": 520,
+       "look": [
+        -82.36,
+        23.14
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.355,
+       "lat": 23.145,
+       "at": "@columns"
+      },
+      {
+       "lon": -81.9,
+       "lat": 24.0,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": -82.355,
+       "lat": 23.145,
+       "color": 14243627,
+       "radius": 7,
+       "at": "@columns"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t5.33",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t11.27",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t13.64",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t16.24",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t19.97",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t22.20",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t25.46",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t28.61",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t32.27",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t36.01",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t39.40",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t42.72",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "OFF HAVANA<small>CUBAN WATERS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>WRECK OF THE MAINE (FOUND 2000)",
+      "cls": ""
+     },
+     {
+      "text": "HAVANA",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.5,
+       "lat": 22.2,
+       "alt": 600,
+       "look": [
+        -82.36,
+        23.18
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.5,
+       "lon": -82.42,
+       "lat": 22.6,
+       "alt": 420,
+       "look": [
+        -82.36,
+        23.2
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "at": 0.3
+      },
+      {
+       "lon": -82.355,
+       "lat": 23.095,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "color": 14243627,
+       "radius": 6,
+       "at": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t46.57",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s14.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHY IS SHE",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "STILL DOWN THERE?",
+      "at": "@bottom",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t50.87",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REMEMBER THE MAINE",
+      "at": "@Remember",
+      "size": 110
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t54.16",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t58.63",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t60.71",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

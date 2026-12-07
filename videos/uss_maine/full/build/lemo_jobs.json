@@ -1,0 +1,1374 @@
+[
+ {
+  "file": "l_c01_s02.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "items": [],
+   "span": null,
+   "circle": {
+    "cx": 960,
+    "cy": 300,
+    "rx": 260,
+    "ry": 170,
+    "at": 0.7
+   },
+   "title": "THE EAGLE, PULLED DOWN IN 1961",
+   "ph": "USS MAINE MONUMENT, HAVANA",
+   "dur": 6.29
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2014692356.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s05.mp4",
+  "scene": "maine-count",
+  "p": {
+   "n": 266,
+   "at": 0.05,
+   "rate": 130,
+   "big": "266",
+   "big_at": 1.972,
+   "sub": "DEAD · USS MAINE, 1898",
+   "kicker": "ANIMATION · ONE MARK PER MAN · U.S. NAVY FIGURES",
+   "dur": 4.08
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_91482396_c.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s07.mp4",
+  "scene": "maine-coffer",
+  "p": {
+   "mode": "plan",
+   "drive_at": 0.15,
+   "drive_dur": 2.2,
+   "title": "THE COFFERDAM, 1910-11",
+   "kicker": "ANIMATION · SCHEMATIC · ARMY CORPS OF ENGINEERS",
+   "dur": 3.61
+  }
+ },
+ {
+  "file": "l_c01_s10.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "mines": [
+    {
+     "x": 252,
+     "at": 0.6,
+     "text": "1898: FRAME 18",
+     "sub": "SAMPSON COURT",
+     "dx": 110
+    },
+    {
+     "x": 206,
+     "at": 2.6,
+     "text": "1911: FRAMES 28-31",
+     "sub": "VREELAND BOARD",
+     "dx": -110
+    }
+   ],
+   "title": "TWO BOARDS, TWO MINES",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 4.08
+  }
+ },
+ {
+  "file": "l_c01_s11.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "RICKOVER, 1976 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "HOW THE BATTLESHIP MAINE WAS DESTROYED",
+     "at": 0.24,
+     "kind": "quote",
+     "lines": [
+      "“There is no evidence",
+      "that a mine destroyed",
+      "the Maine.”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.74
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_86752212.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s12.mp4",
+  "scene": "maine-depth",
+  "p": {
+   "sink_at": 0.2,
+   "sink_dur": 2.4,
+   "floor": 3500,
+   "to": 3500,
+   "unit2": "≈ TWO-THIRDS OF A MILE (AP, 2000)",
+   "marks": [
+    {
+     "ft": 37,
+     "label": "HAVANA HARBOUR, 1898: ~37 FT",
+     "at": 0.1
+    }
+   ],
+   "kicker": "ANIMATION · SCHEMATIC · DEPTH APPROXIMATE",
+   "dur": 3.67
+  }
+ },
+ {
+  "file": "l_c01_s17.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "zoom": 1.8,
+   "zoom_at": 0.0,
+   "fx": 200,
+   "lit": [
+    {
+     "id": "a16",
+     "at": 0.2,
+     "v": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "id": "a16",
+     "at": 0.3,
+     "text": "A COAL BUNKER",
+     "dx": -40
+    }
+   ],
+   "title": "THE ANSWER IS IN...",
+   "kicker": "ANIMATION · SCHEMATIC",
+   "dur": 2.43
+  }
+ },
+ {
+  "file": "l_c02_s11.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "y0": 1884,
+   "y1": 1900,
+   "items": [
+    {
+     "year": 1886,
+     "label": "ORDERED",
+     "at": 0.2
+    },
+    {
+     "year": 1889,
+     "label": "LAUNCHED",
+     "at": 0.4
+    },
+    {
+     "year": 1895,
+     "label": "COMMISSIONED",
+     "at": 1.32
+    }
+   ],
+   "span": {
+    "from": 1888,
+    "to": 1895,
+    "at": 0.88,
+    "text": "≈7 YEARS"
+   },
+   "title": "",
+   "ph": "",
+   "dur": 2.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2016807872.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s13.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "hl": 0,
+   "callouts": [],
+   "title": "ABOUT 320 FEET",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "big": "≈ 320 FT",
+   "big_at": 1.16,
+   "dur": 2.35
+  }
+ },
+ {
+  "file": "l_c02_s14.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "view": "top",
+   "hl": 3,
+   "hl_at": 2.26,
+   "callouts": [],
+   "title": "FOUR 10-INCH GUNS, SET DIAGONALLY",
+   "kicker": "SCHEMATIC · SEEN FROM ABOVE",
+   "dur": 4.93
+  }
+ },
+ {
+  "file": "l_c02_s15.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "view": "top",
+   "hl": 3,
+   "hl_at": 0,
+   "callouts": [
+    {
+     "text": "FORWARD TURRET, STARBOARD",
+     "x": 196,
+     "y": 22,
+     "at": 0.4
+    },
+    {
+     "text": "AFTER TURRET, PORT",
+     "x": 118,
+     "y": -22,
+     "at": 1.5
+    }
+   ],
+   "title": "FOUR 10-INCH GUNS, SET DIAGONALLY",
+   "kicker": "SCHEMATIC · SEEN FROM ABOVE",
+   "dur": 2.47
+  }
+ },
+ {
+  "file": "l_c02_s20.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "zoom": 1.9,
+   "zoom_at": 0.4,
+   "fx": 205,
+   "lit": [
+    {
+     "id": "a16",
+     "at": 0.66,
+     "v": 0.25
+    },
+    {
+     "id": "mag6",
+     "at": 2.5,
+     "v": 0.25
+    }
+   ],
+   "labels": [
+    {
+     "id": "a16",
+     "at": 0.66,
+     "text": "COAL",
+     "dx": -30
+    },
+    {
+     "id": "mag6",
+     "at": 4.0,
+     "text": "POWDER",
+     "dx": 30
+    }
+   ],
+   "title": "COAL AGAINST POWDER",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 6.3
+  }
+ },
+ {
+  "file": "l_c02_s21.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "zoom": 1.9,
+   "zoom_at": -2,
+   "fx": 205,
+   "lit": [
+    {
+     "id": "a16",
+     "at": 0,
+     "v": 0.25
+    },
+    {
+     "id": "mag6",
+     "at": 0,
+     "v": 0.25
+    }
+   ],
+   "labels": [
+    {
+     "id": "a16",
+     "at": 0,
+     "text": "COAL",
+     "dx": -30
+    },
+    {
+     "id": "mag6",
+     "at": 0,
+     "text": "POWDER",
+     "dx": 30
+    }
+   ],
+   "wall": {
+    "x": 200,
+    "at": 3.76,
+    "text": "ONE STEEL WALL"
+   },
+   "title": "COAL AGAINST POWDER",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 4.76
+  }
+ },
+ {
+  "file": "l_c02_s23.mp4",
+  "scene": "maine-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "3 WEEKS",
+     "text": "IN HAVANA HARBOUR, 25 JAN - 15 FEB 1898",
+     "at": 0.2
+    }
+   ],
+   "kicker": "SCHEMATIC · USS MAINE",
+   "dur": 4.79
+  }
+ },
+ {
+  "file": "l_c03_s01.mp4",
+  "scene": "maine-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "9:40 PM",
+     "text": "15 FEBRUARY 1898, HAVANA",
+     "at": 0.2,
+     "red": true
+    }
+   ],
+   "kicker": "SCHEMATIC · USS MAINE",
+   "dur": 4.12
+  }
+ },
+ {
+  "file": "l_c03_s04.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "lit": [
+    {
+     "id": "mag10",
+     "at": 0.58
+    },
+    {
+     "id": "mag6",
+     "at": 0.58
+    }
+   ],
+   "labels": [
+    {
+     "id": "mag10",
+     "at": 0.58,
+     "text": "FORWARD MAGAZINES",
+     "dx": -20
+    }
+   ],
+   "title": "9:40 PM, 15 FEBRUARY 1898",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 4.72
+  }
+ },
+ {
+  "file": "l_c03_s06.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "hl": 0,
+   "callouts": [
+    {
+     "text": "THE CREW: FORWARD",
+     "x": 280,
+     "y": 10,
+     "at": 0.84,
+     "up": 200
+    },
+    {
+     "text": "THE OFFICERS: AFT",
+     "x": 40,
+     "y": 10,
+     "at": 5.088,
+     "up": 200,
+     "red": false
+    }
+   ],
+   "title": "WHERE THEY SLEPT",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 6.2
+  }
+ },
+ {
+  "file": "l_c03_s07.mp4",
+  "scene": "maine-bars",
+  "p": {
+   "title": "OF A CREW OF ABOUT 350",
+   "kicker": "U.S. NAVY FIGURES",
+   "items": [
+    {
+     "label": "DIED",
+     "value": 266,
+     "at": 3.184,
+     "hero": true,
+     "text": "266"
+    }
+   ],
+   "big": "",
+   "big_at": 99,
+   "dur": 3.79
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_91482396_c.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s10.mp4",
+  "scene": "maine-bars",
+  "p": {
+   "title": "ONLY TWO OFFICERS",
+   "kicker": "LT. JENKINS · ASST. ENGINEER MERRITT",
+   "items": [
+    {
+     "label": "SAILORS AND MARINES",
+     "value": 264,
+     "at": 0.15,
+     "text": "264"
+    },
+    {
+     "label": "OFFICERS",
+     "value": 2,
+     "at": 0.66,
+     "hero": true,
+     "text": "2"
+    }
+   ],
+   "big": "",
+   "big_at": 99,
+   "dur": 6.03
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_91482396_c.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s15.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "SIGSBEE'S TELEGRAM ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "TO WASHINGTON, 15 FEB 1898",
+     "at": 1.02,
+     "kind": "number",
+     "lines": [
+      "BLOWN UP",
+      "and destroyed"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.35
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_512947.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s16.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "SIGSBEE'S TELEGRAM ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "TO WASHINGTON, 15 FEB 1898",
+     "at": 0,
+     "kind": "number",
+     "lines": [
+      "BLOWN UP",
+      "and destroyed"
+     ]
+    },
+    {
+     "tag": "THE SAME TELEGRAM",
+     "at": 1.62,
+     "kind": "quote",
+     "lines": [
+      "“Public opinion",
+      "should be suspended",
+      "until further report.”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.53
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_512947.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s17.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "SIGSBEE'S TELEGRAM ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "TO WASHINGTON, 15 FEB 1898",
+     "at": 0,
+     "kind": "number",
+     "lines": [
+      "BLOWN UP",
+      "and destroyed"
+     ]
+    },
+    {
+     "tag": "THE SAME TELEGRAM",
+     "at": 0,
+     "kind": "quote",
+     "lines": [
+      "“Public opinion",
+      "should be suspended",
+      "until further report.”"
+     ]
+    },
+    {
+     "tag": "THE SAME TELEGRAM",
+     "at": 2.28,
+     "kind": "quote",
+     "lines": [
+      "“Many Spanish officers",
+      "... now with me to",
+      "express sympathy.”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.75
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_512947.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s02.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "TWO INQUIRIES ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "SPAIN'S INQUIRY, FEB 1898",
+     "at": 1.16,
+     "kind": "number",
+     "lines": [
+      "INSIDE",
+      "the cause was internal"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.65
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2005683187_c.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s09.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "THE NAVY COURT, 1898 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "SAMPSON COURT, 21 MAR 1898",
+     "at": 1.78,
+     "kind": "quote",
+     "lines": [
+      "“a mine situated under",
+      "the bottom of the ship",
+      "at about frame 18”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.87
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2001699984_c.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s10.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "mines": [
+    {
+     "x": 252,
+     "at": 1.28,
+     "text": "“ABOUT FRAME 18”",
+     "sub": "SAMPSON COURT, 21 MAR 1898"
+    }
+   ],
+   "title": "THE NAVY COURT, 1898",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 2.87
+  }
+ },
+ {
+  "file": "l_c04_s12.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "WHO DID IT? ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "SAMPSON COURT, 1898",
+     "at": 0.82,
+     "kind": "quote",
+     "lines": [
+      "“unable to obtain",
+      "evidence fixing the",
+      "responsibility”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 6.09
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2001699985_c.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s14.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "WHAT EACH SIDE FOUND ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "SPAIN, 1898",
+     "at": 1.22,
+     "kind": "number",
+     "lines": [
+      "INSIDE",
+      "an internal cause"
+     ]
+    },
+    {
+     "tag": "UNITED STATES, 1898",
+     "at": 3.536,
+     "kind": "number",
+     "lines": [
+      "A MINE",
+      "nobody named"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.51
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2005683187_c.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s21.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "APRIL 1898 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "JOINT RESOLUTION, 20 APR 1898",
+     "at": 0.88,
+     "kind": "number",
+     "lines": [
+      "CUBA",
+      "not to be taken for itself"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.33
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_98508281.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s22.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "y0": 1898.0,
+   "y1": 1899.1,
+   "items": [
+    {
+     "year": 1898.12,
+     "text": "FEB",
+     "label": "SHE BLOWS UP",
+     "at": 0.1
+    },
+    {
+     "year": 1898.31,
+     "text": "APR",
+     "label": "WAR",
+     "at": 2.28,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "1898",
+   "ph": "",
+   "dur": 4.01
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_91482396_c.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s25.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "TREATY OF PARIS, DEC 1898 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "CEDED BY SPAIN",
+     "at": 0.601,
+     "kind": "number",
+     "lines": [
+      "PUERTO RICO",
+      ""
+     ]
+    },
+    {
+     "tag": "CEDED BY SPAIN",
+     "at": 2.261,
+     "kind": "number",
+     "lines": [
+      "GUAM",
+      ""
+     ]
+    },
+    {
+     "tag": "SOLD FOR $20 MILLION",
+     "at": 2.721,
+     "kind": "number",
+     "lines": [
+      "PHILIPPINES",
+      ""
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.04
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_98508281.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s29.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "y0": 1895,
+   "y1": 2030,
+   "items": [
+    {
+     "year": 1903,
+     "label": "LEASED",
+     "at": 0.1
+    },
+    {
+     "year": 2026,
+     "label": "TODAY",
+     "at": 0.4,
+     "red": true
+    }
+   ],
+   "span": {
+    "from": 1903,
+    "to": 2026,
+    "at": 0.6,
+    "text": "123 YEARS"
+   },
+   "title": "",
+   "ph": "",
+   "dur": 2.24
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_531001.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s01.mp4",
+  "scene": "maine-eras",
+  "p": {
+   "mode": "gap",
+   "eras": [],
+   "gap": {
+    "from": "1898",
+    "to": "1910",
+    "at": 0.15,
+    "text": "12 YEARS IN THE HARBOUR"
+   },
+   "kicker": "SCHEMATIC · USS MAINE",
+   "dur": 2.75
+  }
+ },
+ {
+  "file": "l_c05_s04.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "THE LAW OF 9 MAY 1910 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "ACT OF CONGRESS, 9 MAY 1910",
+     "at": 3.08,
+     "kind": "number",
+     "lines": [
+      "A LAW",
+      "for the wreck"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.23
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_505633229.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s05.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "THE LAW OF 9 MAY 1910 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "ACT OF CONGRESS, 9 MAY 1910",
+     "at": 0,
+     "kind": "number",
+     "lines": [
+      "A LAW",
+      "for the wreck"
+     ]
+    },
+    {
+     "tag": "THE ARMY MUST",
+     "at": 0.78,
+     "kind": "number",
+     "lines": [
+      "RAISE IT",
+      "or remove it"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 2.85
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_505633229.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s09.mp4",
+  "scene": "maine-coffer",
+  "p": {
+   "mode": "plan",
+   "drive_at": 0.1,
+   "drive_dur": 2.6,
+   "title": "TWENTY CYLINDERS, 50 FEET ACROSS",
+   "kicker": "ANIMATION · SCHEMATIC · ARMY CORPS OF ENGINEERS",
+   "dur": 5.43
+  }
+ },
+ {
+  "file": "l_c05_s11.mp4",
+  "scene": "maine-coffer",
+  "p": {
+   "mode": "side",
+   "drive_at": -3,
+   "drive_dur": 0.1,
+   "pump_at": 0.4,
+   "pump_dur": 6.5,
+   "low": 14,
+   "depth": 37,
+   "title": "PUMPING OUT, SUMMER 1911",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 4.35
+  }
+ },
+ {
+  "file": "l_c05_s12.mp4",
+  "scene": "maine-coffer",
+  "p": {
+   "mode": "side",
+   "drive_at": -3,
+   "drive_dur": 0.1,
+   "pump_at": -0.2,
+   "pump_dur": 3.4,
+   "low": 4,
+   "depth": 22,
+   "title": "ABOUT 1 FOOT EVERY 4 HOURS",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 3.22
+  }
+ },
+ {
+  "file": "l_c05_s19.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "hl": 0,
+   "callouts": [
+    {
+     "text": "STERN: ALMOST WHOLE",
+     "x": 50,
+     "y": 10,
+     "at": 0.24,
+     "up": 200,
+     "red": false
+    },
+    {
+     "text": "BOW: A TANGLE",
+     "x": 285,
+     "y": 10,
+     "at": 2.161,
+     "up": 200
+    }
+   ],
+   "title": "A SHIP TORN IN HALF",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 4.41
+  }
+ },
+ {
+  "file": "l_c05_s21.mp4",
+  "scene": "maine-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "1911",
+     "text": "THE VREELAND BOARD, HAVANA, 20 NOV - 2 DEC",
+     "at": 1.12
+    }
+   ],
+   "kicker": "SCHEMATIC · USS MAINE",
+   "dur": 4.13
+  }
+ },
+ {
+  "file": "l_c05_s22.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "THE SECOND BOARD ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "REAR ADM. CHARLES E. VREELAND",
+     "at": 1.9,
+     "kind": "number",
+     "lines": [
+      "1911",
+      "a new Navy board"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.44
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_405228092_c.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s24.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "THE SECOND BOARD, 1911 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "VREELAND BOARD, DEC 1911",
+     "at": 2.1,
+     "kind": "number",
+     "lines": [
+      "A MINE",
+      "an outside explosion"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.84
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_405228092_c.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s25.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "THE SECOND BOARD, 1911 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "VREELAND BOARD, DEC 1911",
+     "at": 0,
+     "kind": "number",
+     "lines": [
+      "A MINE",
+      "an outside explosion"
+     ]
+    },
+    {
+     "tag": "VREELAND BOARD, DEC 1911",
+     "at": 3.04,
+     "kind": "quote",
+     "lines": [
+      "“not in the vicinity",
+      "of frame 18”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.27
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_405228092_c.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s26.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "mines": [
+    {
+     "x": 252,
+     "at": 0,
+     "text": "1898: FRAME 18",
+     "sub": "SAMPSON COURT",
+     "dx": 110
+    },
+    {
+     "x": 206,
+     "at": 2.66,
+     "text": "1911: FRAMES 28-31",
+     "sub": "VREELAND BOARD",
+     "dx": -110
+    }
+   ],
+   "title": "THE SECOND BOARD, 1911",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 4.79
+  }
+ },
+ {
+  "file": "l_c05_s27.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "zoom": 1.8,
+   "zoom_at": 0.0,
+   "fx": 208,
+   "mines": [
+    {
+     "x": 206,
+     "at": 0,
+     "text": "1911: FRAMES 28-31",
+     "sub": "VREELAND BOARD"
+    }
+   ],
+   "lit": [
+    {
+     "id": "mag6",
+     "at": 1.86
+    }
+   ],
+   "labels": [
+    {
+     "id": "mag6",
+     "at": 1.86,
+     "text": "6-INCH RESERVE MAGAZINE",
+     "dx": 60
+    }
+   ],
+   "title": "THE SECOND BOARD, 1911",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 4.17
+  }
+ },
+ {
+  "file": "l_c05_s30.mp4",
+  "scene": "maine-count",
+  "p": {
+   "n": 65,
+   "at": 0.2,
+   "rate": 30,
+   "big": "65",
+   "big_at": 3.62,
+   "sub": "REMAINS FOUND, 1911-12",
+   "kicker": "ANIMATION · ONE MARK PER MAN · ARLINGTON NATIONAL CEMETERY",
+   "dur": 5.97
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_405228094_c.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s31.mp4",
+  "scene": "maine-count",
+  "p": {
+   "n": 65,
+   "at": -5,
+   "rate": 30,
+   "big": "65",
+   "big_at": -5,
+   "sub": "REMAINS FOUND, 1911-12",
+   "hl": 0,
+   "hl_at": 0.42,
+   "hl_text": "ONE NAMED",
+   "kicker": "ANIMATION · ONE MARK PER MAN · ARLINGTON NATIONAL CEMETERY",
+   "dur": 3.02
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_405228094_c.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s05.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "hl": 0,
+   "callouts": [
+    {
+     "text": "CUT AWAY",
+     "x": 255,
+     "y": -5,
+     "at": 0.24,
+     "up": 220
+    },
+    {
+     "text": "WOODEN BULKHEAD",
+     "x": 232,
+     "y": -5,
+     "at": 4.4,
+     "up": 120,
+     "red": false
+    }
+   ],
+   "title": "CUT, SEALED, REFLOATED",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 5.65
+  }
+ },
+ {
+  "file": "l_c06_s06.mp4",
+  "scene": "maine-coffer",
+  "p": {
+   "mode": "side",
+   "refill": true,
+   "drive_at": -3,
+   "drive_dur": 0.1,
+   "pump_at": 0.1,
+   "pump_dur": 2.8,
+   "low": 0,
+   "depth": 37,
+   "title": "FLOODING THE COFFERDAM, 1912",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "dur": 2.54
+  }
+ },
+ {
+  "file": "l_c06_s07.mp4",
+  "scene": "maine-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "13 FEB 1912",
+     "text": "THE MAINE FLOATS AGAIN",
+     "at": 0.38
+    }
+   ],
+   "kicker": "SCHEMATIC · USS MAINE",
+   "dur": 5.57
+  }
+ },
+ {
+  "file": "l_c06_s16.mp4",
+  "scene": "maine-eras",
+  "p": {
+   "eras": [
+    {
+     "year": "1912",
+     "text": "THE EVIDENCE GOES DOWN WITH HER",
+     "at": 0.1,
+     "red": true
+    }
+   ],
+   "kicker": "SCHEMATIC · USS MAINE",
+   "dur": 2.48
+  }
+ },
+ {
+  "file": "l_c06_s18.mp4",
+  "scene": "maine-board",
+  "p": {
+   "head": "SIGSBEE, 1912 ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "CHARLES D. SIGSBEE, 1912",
+     "at": 0.08,
+     "kind": "quote",
+     "lines": [
+      "“I surmised from the first",
+      "that the explosion initiated",
+      "from outside the vessel.”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 4.78
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2018697187.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s20.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "hl": 2,
+   "hl_at": 3.383,
+   "callouts": [
+    {
+     "text": "AFTER TURRET: TO CUBA",
+     "n": 2,
+     "at": 3.383,
+     "up": 200
+    }
+   ],
+   "title": "HER PIECES, SCATTERED",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 6.26
+  }
+ },
+ {
+  "file": "l_c06_s23.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "items": [],
+   "span": null,
+   "circle": {
+    "cx": 960,
+    "cy": 640,
+    "rx": 320,
+    "ry": 150,
+    "at": 0.82
+   },
+   "title": "THE NAMES OF HER DEAD",
+   "ph": "USS MAINE MAST MEMORIAL, ARLINGTON (LIBRARY OF CONGRESS)",
+   "dur": 2.83
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_va1847.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s24.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "y0": 1910,
+   "y1": 1928,
+   "items": [
+    {
+     "year": 1912,
+     "label": "MAST TO ARLINGTON",
+     "at": 0.1
+    }
+   ],
+   "span": null,
+   "title": "",
+   "ph": "",
+   "dur": 2.9
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_329587585_c.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s25.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "y0": 1910,
+   "y1": 1928,
+   "items": [
+    {
+     "year": 1912,
+     "label": "MAST TO ARLINGTON",
+     "at": 0
+    },
+    {
+     "year": 1915,
+     "label": "WILSON DEDICATES IT",
+     "at": 0.5,
+     "red": true
+    }
+   ],
+   "span": null,
+   "title": "",
+   "ph": "",
+   "dur": 4.35
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_329587585_c.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s27.mp4",
+  "scene": "maine-tele",
+  "p": {
+   "items": [],
+   "span": null,
+   "circle": {
+    "cx": 960,
+    "cy": 300,
+    "rx": 260,
+    "ry": 170,
+    "at": 0.08
+   },
+   "title": "AN EAGLE ON TOP, 1925",
+   "ph": "USS MAINE MONUMENT, HAVANA",
+   "dur": 4.0
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/loc_2014692356.jpg"
+  }
+ }
+]

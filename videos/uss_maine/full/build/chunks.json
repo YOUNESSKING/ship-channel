@@ -3,7 +3,7 @@
  "style_md5": "c9ce4988",
  "speed": 0.92,
  "question_speed": 0.8522,
- "duration": 832.339,
+ "duration": 830.629,
  "chunks": [
   {
    "text": "Right now, on the seafront in Havana, two tall stone columns hold up nothing.",
@@ -1653,18 +1653,18 @@
    "file": "404922139ddf.wav"
   },
   {
-   "text": "And right now, that is harder to imagine than at any time since the Cold War.",
+   "text": "And right now, that permission looks a long way off.",
    "start": 774.457,
-   "end": 779.056,
+   "end": 777.398,
    "chapter": "c08",
    "para": 33,
    "speed": 0.92,
-   "file": "b134c4f5906b.wav"
+   "file": "cd2ed66dfc1a.wav"
   },
   {
    "text": "Since early this year, America has blocked oil shipments to Cuba.",
-   "start": 779.356,
-   "end": 783.324,
+   "start": 777.698,
+   "end": 781.667,
    "chapter": "c08",
    "para": 33,
    "speed": 0.92,
@@ -1672,8 +1672,8 @@
   },
   {
    "text": "And in November, President Trump said in an interview that he wanted to get Cuba done before he leaves office.",
-   "start": 783.624,
-   "end": 789.74,
+   "start": 781.967,
+   "end": 788.083,
    "chapter": "c08",
    "para": 33,
    "speed": 0.92,
@@ -1681,8 +1681,8 @@
   },
   {
    "text": "So why is the USS Maine still at the bottom off Cuba?",
-   "start": 790.44,
-   "end": 794.447,
+   "start": 788.783,
+   "end": 792.79,
    "chapter": "c08",
    "para": 34,
    "speed": 0.8522,
@@ -1690,8 +1690,8 @@
   },
   {
    "text": "Because America brought her back from the harbour, and then chose to bury her at sea, with the evidence inside.",
-   "start": 794.747,
-   "end": 800.961,
+   "start": 793.09,
+   "end": 799.303,
    "chapter": "c08",
    "para": 34,
    "speed": 0.92,
@@ -1699,8 +1699,8 @@
   },
   {
    "text": "Because every investigation that followed found a different answer.",
-   "start": 801.261,
-   "end": 805.055,
+   "start": 799.603,
+   "end": 803.397,
    "chapter": "c08",
    "para": 34,
    "speed": 0.92,
@@ -1708,8 +1708,8 @@
   },
   {
    "text": "And underneath even that, because the last place the truth could still be found is a few miles off a country America cannot reach.",
-   "start": 805.355,
-   "end": 813.492,
+   "start": 803.697,
+   "end": 811.835,
    "chapter": "c08",
    "para": 34,
    "speed": 0.92,
@@ -1717,8 +1717,8 @@
   },
   {
    "text": "So what do you think?",
-   "start": 814.192,
-   "end": 815.539,
+   "start": 812.535,
+   "end": 813.882,
    "chapter": "c08",
    "para": 35,
    "speed": 0.8522,
@@ -1726,8 +1726,8 @@
   },
   {
    "text": "Was it a mine, or the coal?",
-   "start": 815.839,
-   "end": 817.636,
+   "start": 814.182,
+   "end": 815.978,
    "chapter": "c08",
    "para": 35,
    "speed": 0.8522,
@@ -1735,8 +1735,8 @@
   },
   {
    "text": "Tell me in the comments.",
-   "start": 817.936,
-   "end": 819.339,
+   "start": 816.278,
+   "end": 817.681,
    "chapter": "c08",
    "para": 35,
    "speed": 0.92,
@@ -1744,21 +1744,21 @@
   },
   {
    "text": "Because on the seafront in Havana, two tall columns still hold up nothing.",
-   "start": 820.039,
-   "end": 824.365,
+   "start": 818.381,
+   "end": 822.708,
    "chapter": "c08",
    "para": 36,
    "speed": 0.92,
    "file": "7ed269f2ef84.wav"
   },
   {
-   "text": "And four miles out, more than three thousand feet down, the ship they were built for is still waiting for someone to look.",
-   "start": 824.665,
-   "end": 831.339,
+   "text": "And a few miles out, more than three thousand feet down, the ship they were built for is still waiting for someone to look.",
+   "start": 823.008,
+   "end": 829.629,
    "chapter": "c08",
    "para": 36,
    "speed": 0.92,
-   "file": "a73d9208d7be.wav"
+   "file": "1981d7ea87f8.wav"
   }
  ]
 }

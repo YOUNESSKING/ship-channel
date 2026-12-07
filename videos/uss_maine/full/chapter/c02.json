@@ -1,0 +1,448 @@
+{
+ "key": "c02",
+ "title": "USS Maine · Into Havana",
+ "words": "../build/words.json",
+ "audio_offset": 63.884,
+ "clips_dir": "../segments",
+ "duration": 90.894,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t4.98",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t10.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "90 NAUTICAL MILES<small>KEY WEST TO HAVANA</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>HAVANA",
+      "cls": ""
+     },
+     {
+      "text": "KEY WEST",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.2,
+       "lat": 21.4,
+       "alt": 1100,
+       "look": [
+        -82.0,
+        23.9
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.5,
+       "lon": -82.1,
+       "lat": 22.0,
+       "alt": 860,
+       "look": [
+        -82.05,
+        23.85
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.355,
+       "lat": 23.145,
+       "at": 0.2
+      },
+      {
+       "lon": -81.78,
+       "lat": 24.555,
+       "at": "@Key"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -81.78,
+         24.555
+        ],
+        [
+         -82.355,
+         23.145
+        ]
+       ],
+       "t0": "@ninety",
+       "dur": 1.4,
+       "color": 13625586,
+       "dash": 12,
+       "gap": 9,
+       "width": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t14.29",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t19.43",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t23.63",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t26.49",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t29.60",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t34.10",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t35.78",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t39.70",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t42.34",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t46.31",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t48.31",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t52.89",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t55.01",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t56.59",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t58.80",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t61.18",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t64.68",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t70.63",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t75.03",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s22.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REMEMBER THAT WALL",
+      "at": 0.1,
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t76.95",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t81.40",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t83.33",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t85.97",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t88.60",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

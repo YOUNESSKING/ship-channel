@@ -39,7 +39,7 @@ window.render = (t) => {
     if (t >= P.drive_at) T(g, String(kk), 1780, 900, '700 120px IB', kk >= P.n ? C.red : INK, 'right', TX), T(g, 'STEEL CYLINDERS', 1780, 950, '500 30px JM', SOFT, 'right', TX);
   } else {
     const SURF = 380, BOT = 820, X0 = 330, s = 4.0, ft = (BOT - SURF) / (P.depth + 8);
-    const lvl = lerp(P.depth, P.low, eio(seg(t, P.pump_at, P.pump_at + P.pump_dur))), wy = BOT - lvl * ft;
+    const kp = eio(seg(t, P.pump_at, P.pump_at + P.pump_dur)), lvl = P.refill ? lerp(P.low, P.depth, kp) : lerp(P.depth, P.low, kp), wy = BOT - lvl * ft;
     // outside water, mud
     g.fillStyle = 'rgba(18,48,74,0.30)'; g.fillRect(0, SURF, 250, BOT - SURF); g.fillRect(W - 250, SURF, 250, BOT - SURF);
     g.fillStyle = 'rgba(11,26,44,0.22)'; g.fillRect(0, BOT, W, H - BOT); g.strokeStyle = INK; g.lineWidth = 2; g.beginPath(); g.moveTo(0, BOT); g.lineTo(W, BOT); g.stroke();
@@ -56,7 +56,7 @@ window.render = (t) => {
     for (const x of [205, W - 255]) { const k = eo(seg(t, P.drive_at, P.drive_at + P.drive_dur)); const top = SURF - 40, bot = lerp(SURF - 160, BOT + 120, k);
       g.fillStyle = 'rgba(11,26,44,0.30)'; g.fillRect(x, top - (BOT + 120 - bot), 50, bot - top + (BOT + 120 - bot) * 0); g.strokeStyle = INK; g.lineWidth = 3; g.strokeRect(x, top, 50, bot - top); }
     // level gauge
-    if (t >= P.pump_at - 0.2) { const v = Math.round(lvl); T(g, v + ' FT', 1600, 300, '700 90px IB', lvl <= P.low + 0.5 ? C.red : INK, 'right', TX); T(g, 'OF WATER OVER THE BOTTOM', 1600, 344, '500 28px JM', SOFT, 'right', TX); }
+    if (t >= P.pump_at - 0.2) { const v = Math.round(lvl); T(g, v + ' FT', 1600, 300, '700 90px IB', (!P.refill && lvl <= P.low + 0.5) ? C.red : INK, 'right', TX); T(g, 'OF WATER OVER THE BOTTOM', 1600, 344, '500 28px JM', SOFT, 'right', TX); }
   }
   if (P.label) { const a = eo(seg(t, P.label_at, P.label_at + 0.35)); if (a > 0) { g.globalAlpha = a; T(g, P.label, 960, 1000 - 40, '700 54px IB', C.red, 'center', TX); g.globalAlpha = 1; } }
   T(g, P.title, 120, 130, '700 56px IB', th.text, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', th.sub, 'left', TX);

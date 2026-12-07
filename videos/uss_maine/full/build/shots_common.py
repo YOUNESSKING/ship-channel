@@ -24,3 +24,18 @@ def mapshot(m, keys, pins, pinpos, dashed=None, rings=None, **extra):
     return M(MAPTAG, pins, **o)
 
 PH = lambda stem: f"footage/src/photos/{stem}.jpg"
+
+# ---- photo / film stems (footage/footage.json; "_c" = clean crop by footage/crop.py)
+MONUMENT = "loc_2014692356"   # TODO: the Havana Malecon monument today (Commons CC) when the footage list has it; NOT the New York monument
+ENTER = "nara_531001"; ENTER2 = "nara_405228537"; WRECK98 = "nara_512929"; WRECK98B = "nara_512947"; SUNRISE = "nara_405228070_c"
+WRECK1910 = "nara_405228078_c"; LEVEL22 = "nara_405228094_c"; LEVEL15 = "nara_405228092_c"; CYL = "nara_405228082_c"; BOWWRECK = "nara_405228084_c"
+INCOFFER = "nara_405223295_c"; RAISED11 = "nara_405227743_c"; AFLOAT = "nara_405227745_c"; LASTVIEW = "nara_405228086_c"; CROWD12 = "nara_405228090_c"
+SIGSBEE = "loc_2018697187"; DIVERS1 = "loc_2001699983_c"; DIVERS2 = "loc_2001699987_c"; DIVERS3 = "loc_2001699985_c"; AIRPUMP = "loc_2001699988_c"
+FWDDECK = "loc_2001699984_c"; WRECKST = "loc_91482396_c"; WRECKST2 = "loc_2005683187_c"; AFTFWD = "loc_2019634950_c"; WRECK1898N = "nara_496080593_c"
+ARL1899 = "nara_329587585_c"; ARLMAST = "loc_va1847"; PRINT98 = "loc_98508281"; LITHO98 = "loc_2003673011"; SHIP95 = "nara_496080585_c"
+PROFILE = "nara_6039420"; BUNKERPLAN = "nara_76605518"; MAGPLAN = "nara_86752212"; BROOKLYN = "loc_2016798838"; LAUNCH = "loc_2016807872"
+# films (Library of Congress paper prints; ~12-13 s of LoC titles at the head of each file)
+FW = "loc_98500970"; FBURIAL = "loc_98500963"; FMORRO = "loc_00694250"; FSIGS = "loc_98500972"; FOREGON = "loc_00694001"; FINDIANA = "loc_98500971"
+FCORR = "loc_98500967"; FBUCC = "loc_98500969"; FDAIQ = "loc_98501058"; FCUBANS = "loc_98501054"; FFLAG = "loc_98501089"; FFLEET = "loc_98501107"
+FTEXAS = "loc_98501110"; FBROOK = "loc_98501112"; FLEE = "loc_00694214"; FEVAC = "loc_00694322"; FRR = "loc_98501035"; FVIZ = "loc_98500519"
+ED = "EDISON FILM"; AMB = "AMERICAN MUTOSCOPE & BIOGRAPH FILM"; LOCS = "(LIBRARY OF CONGRESS)"

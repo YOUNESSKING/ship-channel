@@ -1,0 +1,662 @@
+{
+ "key": "c05",
+ "title": "USS Maine · The Wall of Steel",
+ "words": "../build/words.json",
+ "audio_offset": 336.128,
+ "clips_dir": "../segments",
+ "duration": 135.858,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.40",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t5.67",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t9.67",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t13.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t16.05",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ARLINGTON NATIONAL CEMETERY<small>VIRGINIA</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>ARLINGTON",
+      "cls": ""
+     },
+     {
+      "text": "WASHINGTON",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -78.2,
+       "lat": 36.9,
+       "alt": 640,
+       "look": [
+        -77.07,
+        38.88
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -77.8,
+       "lat": 37.5,
+       "alt": 480,
+       "look": [
+        -77.07,
+        38.88
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -77.07,
+       "lat": 38.876,
+       "at": "@Arlington"
+      },
+      {
+       "lon": -76.886,
+       "lat": 39.016999999999996,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -77.07,
+       "lat": 38.876,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@Arlington"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t19.84",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t24.40",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t29.28",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t34.36",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t36.95",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t40.95",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t43.82",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t46.66",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t50.20",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "COULD THE CAUSE",
+      "at": "@doubted",
+      "size": 96
+     },
+     {
+      "text": "EVER BE FOUND?",
+      "at": "@found",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE ARMY'S CHIEF OF ENGINEERS DOUBTED IT, 1911 (AS RICKOVER, 1976, REPORTS)"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t56.07",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s16.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "CONGRESS PAID, IN ALL",
+    "number": "$650,000",
+    "number_at": "@fifty"
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t60.92",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t66.25",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t68.65",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t72.72",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t78.56",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t82.34",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t85.43",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s23.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SOLVED?",
+      "at": "@solved",
+      "size": 120
+     },
+     {
+      "text": "IT WASN'T.",
+      "at": "@wasnt",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t89.96",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t95.45",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t100.38",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t104.82",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t108.64",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s28.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "TWO BOARDS.",
+      "at": 0.05,
+      "size": 100
+     },
+     {
+      "text": "TWO MINES.",
+      "at": "@mines",
+      "size": 100
+     },
+     {
+      "text": "TWO PLACES.",
+      "at": "@places",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s29",
+   "start": "t113.24",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s29.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NOBODY NAMED.",
+      "at": "@named",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s30",
+   "start": "t115.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t121.17",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t123.84",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "WASHINGTON, 23 MARCH 1912<small>34 COFFINS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>ARLINGTON",
+      "cls": ""
+     },
+     {
+      "text": "WASHINGTON",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -77.9,
+       "lat": 37.7,
+       "alt": 520,
+       "look": [
+        -77.05,
+        38.89
+       ],
+       "fov": 37
+      },
+      {
+       "t": 5.0,
+       "lon": -77.6,
+       "lat": 38.1,
+       "alt": 380,
+       "look": [
+        -77.05,
+        38.89
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -77.07,
+       "lat": 38.876,
+       "at": "@Arlington"
+      },
+      {
+       "lon": -76.886,
+       "lat": 39.016999999999996,
+       "at": "@Washington"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -77.07,
+       "lat": 38.876,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@Arlington"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s33",
+   "start": "t129.52",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s33.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s34",
+   "start": "t131.02",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

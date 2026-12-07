@@ -1,0 +1,31 @@
+"""c03 Nine-Forty (2:35-3:49): the explosion, the dead (quiet: no explosion sound over the dead or the funeral), the telegram."""
+from shots_common import *
+
+SHOTS = [
+ ("On the night of the fifteenth", [L("maine-eras", eras=[dict(year="9:40 PM", text="15 FEBRUARY 1898, HAVANA", at=0.2, red=True)], kicker="SCHEMATIC · USS MAINE"),
+     P("nara_505633233", "THE MAINE AND CAPT. SIGSBEE, 1898 (U.S. NAVY / NARA)", "in", [0.5, 0.4])]),
+ ("Then the front of his ship exploded", P(LITHO98, "ARTIST'S IMPRESSION · “EXPLOSION OF THE MAINE”, LITHOGRAPH, 1898 (LIBRARY OF CONGRESS)", "in", [0.5, 0.45])),
+ ("The forward magazines went up", L("maine-cut", lit=[dict(id="mag10", at="@magazines"), dict(id="mag6", at="@magazines")], labels=[dict(id="mag10", at="@magazines", text="FORWARD MAGAZINES", dx=-20)],
+     title="9:40 PM, 15 FEBRUARY 1898", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
+ ("The bow lifted out of the water", P(SUNRISE, "THE MAINE AT SUNRISE, 16 FEBRUARY 1898 (ARMY CORPS OF ENGINEERS / NARA)", "in", [0.45, 0.5])),
+ ("The crew had slept forward", L("maine-plan", hl=0, callouts=[dict(text="THE CREW: FORWARD", x=280, y=10, at="@forward", up=200), dict(text="THE OFFICERS: AFT", x=40, y=10, at="@aft", up=200, red=False)],
+     title="WHERE THEY SLEPT", kicker="SCHEMATIC · SIDE VIEW")),
+ ("Of a crew of about", [L("maine-bars", title="OF A CREW OF ABOUT 350", kicker="U.S. NAVY FIGURES", items=[dict(label="DIED", value=266, at="@sixty", hero=True, text="266")], big="", big_at=99, assets={"bg.jpg": PH(WRECKST)}),
+     F(FBURIAL, 40.0, f"{ED} · BURIAL OF THE MAINE VICTIMS, KEY WEST, 27 MARCH 1898 {LOCS}")]),
+ ("Fewer than ninety came", F(FBURIAL, 58.0, f"{ED} · BURIAL OF THE MAINE VICTIMS, KEY WEST, 27 MARCH 1898 {LOCS}")),
+ ("Only two officers were among", L("maine-bars", title="ONLY TWO OFFICERS", kicker="LT. JENKINS · ASST. ENGINEER MERRITT", items=[dict(label="SAILORS AND MARINES", value=264, at=0.15, text="264"), dict(label="OFFICERS", value=2, at="@officers", hero=True, text="2")], big="", big_at=99,
+     assets={"bg.jpg": PH(WRECKST)})),
+ ("Spanish boats rowed out", F(FW, 20.0, f"{ED} · HAVANA HARBOUR, WHERE THE MAINE WENT DOWN, 1898 {LOCS}")),
+ ("The next morning", [P(WRECK1898N, "THE WRECK OF THE MAINE, HAVANA HARBOUR, 1898 (U.S. NAVY / NARA)", "in", [0.45, 0.45]),
+     P("nara_155823031", "THE WRECK OF THE MAINE, HAND-COLOURED LANTERN SLIDE, 1898 (NARA)", "in", [0.5, 0.5])]),
+ ("That night, Sigsbee wrote", P("loc_2016798783", "THE WRECK OF THE MAINE, HAVANA, 1898 (DETROIT PUBLISHING CO. / LIBRARY OF CONGRESS)", "in", [0.5, 0.5])),
+ ("It said the Maine had blown up", L("maine-board", head="SIGSBEE'S TELEGRAM ", head_red="", cards=[dict(tag="TO WASHINGTON, 15 FEB 1898", at="@blown", kind="number", lines=["BLOWN UP", "and destroyed"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(WRECK98B)})),
+ ("And then it said this", L("maine-board", head="SIGSBEE'S TELEGRAM ", head_red="", cards=[dict(tag="TO WASHINGTON, 15 FEB 1898", at=0, kind="number", lines=["BLOWN UP", "and destroyed"]),
+     dict(tag="THE SAME TELEGRAM", at="@Public", kind="quote", lines=["“Public opinion", "should be suspended", "until further report.”"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(WRECK98B)})),
+ ("In the same telegram", L("maine-board", head="SIGSBEE'S TELEGRAM ", head_red="", cards=[dict(tag="TO WASHINGTON, 15 FEB 1898", at=0, kind="number", lines=["BLOWN UP", "and destroyed"]),
+     dict(tag="THE SAME TELEGRAM", at=0, kind="quote", lines=["“Public opinion", "should be suspended", "until further report.”"]), dict(tag="THE SAME TELEGRAM", at="@Spanish", kind="quote", lines=["“Many Spanish officers", "... now with me to", "express sympathy.”"])],
+     verdict="", verdict_at=99, assets={"bg.jpg": PH(WRECK98B)})),
+ ("to express their sympathy", P("loc_2016799341", "THE WRECK OF THE MAINE, HAVANA, 1898 (DETROIT PUBLISHING CO. / LIBRARY OF CONGRESS)", "in", [0.5, 0.5])),
+ ("Think about that", F(FBURIAL, 100.0, f"{ED} · SAILORS AT THE BURIAL OF THE MAINE VICTIMS, KEY WEST, 1898 {LOCS}")),
+ ("The captain whose ship", K(P("nara_505633231", "THE WRECK OF THE MAINE, HAVANA HARBOUR (U.S. NAVY / NARA)", "in", [0.5, 0.5]), [{"text": "HE ASKED HIS COUNTRY", "at": 0.1, "size": 90}, {"text": "TO WAIT", "at": "@wait", "size": 120, "color": "#D9572B"}], dim=.5)),
+]
