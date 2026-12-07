@@ -16,7 +16,7 @@ function pen(pts, k, w = 7) { if (k <= 0) return; g.save(); g.strokeStyle = '#D9
 function label(s, x, y, font, col, align = 'center') { g.save(); g.font = font; g.fillStyle = col; g.textAlign = align; g.shadowColor = 'rgba(0,0,0,0.85)'; g.shadowBlur = 14; g.fillText(s, x, y); g.restore(); }
 window.render = (t) => {
   TX = [];
-  if (bgi) { const z = 1.04 + 0.07 * seg(t, 0, P.dur), s = Math.max(W / bgi.width, H / bgi.height) * z; g.filter = 'saturate(0.55) brightness(0.8)'; g.drawImage(bgi, (W - bgi.width * s) / 2, (H - bgi.height * s) / 2, bgi.width * s, bgi.height * s); g.filter = 'none'; }
+  if (bgi) { const z = 1.04 + 0.07 * seg(t, 0, P.dur), s = Math.max(W / bgi.width, H / bgi.height) * z; g.filter = 'grayscale(1) brightness(0.8)'; g.drawImage(bgi, (W - bgi.width * s) / 2, (H - bgi.height * s) / 2, bgi.width * s, bgi.height * s); g.filter = 'none'; }
   else { g.fillStyle = '#0B1A2C'; g.fillRect(0, 0, W, H); }
   const gr = g.createLinearGradient(0, 520, 0, H); gr.addColorStop(0, 'rgba(11,26,44,0)'); gr.addColorStop(1, 'rgba(11,26,44,0.85)'); g.fillStyle = gr; g.fillRect(0, 520, W, H - 520);
   g.fillStyle = 'rgba(11,26,44,0.55)'; g.fillRect(0, 0, W, 210);

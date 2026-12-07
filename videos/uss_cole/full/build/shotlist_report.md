@@ -1,6 +1,6 @@
 # Shot list report (make_chapters.py)
 
-238 shots; 150 film/photo segments; 75 Lemo scenes
+238 shots; 153 film/photo segments; 72 Lemo scenes
 
 | ch | shot | start | dur | template | clip |
 |---|---|---|---|---|---|
@@ -116,8 +116,8 @@
 | c05 | s14 | 404.36 | 4.7 | kinetic | c05_s14.mp4 |
 | c05 | s15 | 409.06 | 2.76 | clip_plain | c05_s15.mp4 |
 | c05 | s16 | 411.82 | 3.92 | clip_plain | l_c05_s16.mp4 |
-| c05 | s17 | 415.74 | 4.12 | clip_plain | l_c05_s17.mp4 |
-| c05 | s18 | 419.86 | 3.03 | clip_plain | l_c05_s18.mp4 |
+| c05 | s17 | 415.74 | 4.12 | kinetic | c05_s17.mp4 |
+| c05 | s18 | 419.86 | 3.03 | kinetic | c05_s18.mp4 |
 | c05 | s19 | 422.89 | 4.18 | clip_plain | l_c05_s19.mp4 |
 | c05 | s20 | 427.07 | 4.01 | kinetic | c05_s20.mp4 |
 | c05 | s21 | 431.08 | 4.89 | kinetic | c05_s21.mp4 |
@@ -157,7 +157,7 @@
 | c07 | s08 | 560.68 | 2.92 | clip_plain | l_c07_s08.mp4 |
 | c07 | s09 | 563.6 | 4.62 | clip_plain | l_c07_s09.mp4 |
 | c07 | s10 | 568.22 | 3.24 | clip_plain | l_c07_s10.mp4 |
-| c07 | s11 | 571.46 | 3.37 | clip_plain | l_c07_s11.mp4 |
+| c07 | s11 | 571.46 | 3.37 | kinetic | c07_s11.mp4 |
 | c07 | s12 | 574.83 | 3.84 | clip_plain | l_c07_s12.mp4 |
 | c07 | s13 | 578.67 | 2.29 | number_clip | c07_s13.mp4 |
 | c07 | s14 | 580.96 | 2.5 | kinetic | c07_s14.mp4 |

@@ -21,3 +21,38 @@ Pronunciation (`full/build/phon_fix.json`): al-Nashiri `ˌælnɐʃˈɪɹi`, Abd 
 - `common/acr1.js`: USS Cole (Arleigh Burke Flight I) schematic line art (side profile, compartments amidships APPROXIMATE, blast hole), same API as the Maine module.
 - `cole-plan` (profile + callouts + hole), `cole-cut` (cutaway, flooding), `cole-top` (paper chart, mooring + boat track), `cole-lift` (Blue Marlin ballast-down / float-on / rise), `cole-route` (paper chart world map, Natural Earth 1:50m land, public domain). Reused from the Maine: board, case, count, tele, bars, eras, light, scale.
 - Map: `assets/maps3d/gulf_of_aden` baked (NASA Blue Marble + AWS terrain).
+
+## Animation looks (QUALITY_SYSTEM 2a point 9): 20 moments x 2 looks, 2 critic subagents
+Critic 1 = retention editor, critic 2 = naval-history viewer (`decision/critic1.json`, `critic2.json`, sheet `decision/sheet.html`). Pre-approved by the owner (V9 brief): the picks stand. Ties (m02, m16, m18): the critic with the higher 'proves the words' score wins.
+
+| moment | words | pick | look | scene | critic 1 | critic 2 | how |
+|---|---|---|---|---|---|---|---|
+| m01 | a small boat, two men, came alongside her port side | B | line | cole-top | B | B | both critics |
+| m02 | the blast tore a hole about forty feet wide, near the waterline, amids | B | line | cole-cut | A | B | critics split: tie rule (higher 'proves the words' score) |
+| m03 | seventeen sailors were killed | A | count | cole-count | A | A | both critics |
+| m04 | captured in 2002; twenty-four years, never faced a verdict | A | tele | cole-tele | A | A | both critics |
+| m05 | a refuelling stop, a secret prison, and a courtroom that kept starting | B | light | cole-light | B | B | both critics |
+| m06 | left Norfolk on a deployment to the Mediterranean and the Middle East | A | paper | cole-route | A | A | both critics |
+| m07 | a guided-missile destroyer, about five hundred feet long | A | line | cole-plan | A | A | both critics |
+| m08 | she moored at a refuelling dolphin; by about ten-thirty the fuel was f | A | paper | cole-top | A | A | both critics |
+| m09 | the Navy first said the attackers hid among the mooring boats. That wa | A | board | cole-board | A | A | both critics |
+| m10 | water poured into the spaces behind the hole; the Cole was flooding | A | line | cole-cut | A | A | both critics |
+| m11 | Blue Marlin flooded her tanks, the Cole was pulled in over the deck, t | B | paper | cole-lift | B | B | both critics |
+| m12 | she took the long way, around the Cape of Good Hope | A | paper | cole-route | A | A | both critics |
+| m13 | about half of 62 measures not in place; the admirals ruled she acted r | A | board | cole-board | A | A | both critics |
+| m14 | nine months before, the same plotters tried against USS The Sullivans; | B | tele | cole-tele | B | B | both critics |
+| m15 | the Senate committee: waterboarded at least three times; a gun and a p | A | board | cole-board | A | A | both critics |
+| m16 | charges 2008, withdrawn 2009, filed again 2011, arraigned November 201 | B | tele | cole-tele | A | B | critics split: tie rule (higher 'proves the words' score) |
+| m17 | five presidential administrations have handled this case | A | tele | cole-tele | A | A | both critics |
+| m18 | families won $300M+; the Supreme Court threw it out; Sudan settled wit | B | board | cole-board | B | A | critics split: tie rule (higher 'proves the words' score) |
+| m19 | twenty are needed; by mid-November, eight had been chosen | B | paper | cole-bars | B | B | both critics |
+| m20 | Because... because... because... and underneath even that (the answer  | A | light | cole-light | A | A | both critics |
+
+Looks used in the shot list: line-art cutaway (cole-cut), side profile (cole-plan), paper chart (cole-top, cole-route, cole-lift paper, cole-bars), evidence board (cole-board), telestrator timeline over a real photo (cole-tele), case file (cole-case), memorial count (cole-count), archive light table (cole-light), dawn silhouette (cole-eras): 9 looks.
+
+### Critic fixes applied before building
+- All ship drawings mirrored: seen from PORT, bow to the left (the hole was on the port side). Dawn silhouette redrawn as an Arleigh Burke (it was still the 1890s Maine).
+- Camp Justice (built 2007+) no longer stands in for the CIA prisons: SSCI cards and the light-table card use the cover of the Senate report (S. Rept. 113-288, public domain).
+- Case file look: a dimmed, blurred moving photo behind it (owner: no plain dark cards). Telestrator photos in neutral B&W.
+- "WITHDRAWN" -> "CORRECTED" (the Navy's first account); "≈10:30"; The Sullivans timeline carries "9/11 COMMISSION REPORT, 2004".
+- Blue Marlin lift: Cole sits on keel blocks; bigger boat marker in the mooring chart; overlapping labels fixed (frame check).

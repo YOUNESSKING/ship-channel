@@ -763,6 +763,28 @@
  },
  {
   "kind": "photo",
+  "src": "nara_6510391.jpg",
+  "label": "ILLUSTRATIVE · AN ARLEIGH BURKE-CLASS DESTROYER LIKE THE SULLIVANS: USS COLE, 1990s (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s17.mp4",
+  "dur": 4.47
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_971211.mp4",
+  "ss": 6.0,
+  "label": "ILLUSTRATIVE · SAILORS ON THE DECK OF AN ARLEIGH BURKE-CLASS DESTROYER (USS COLE), 2025 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c05_s18.mp4",
+  "dur": 3.39
+ },
+ {
+  "kind": "photo",
   "src": "cm_Aden_Steamer_Point_Aug_2013_9727320943.jpg",
   "label": "STEAMER POINT, ADEN, 2013 · PHOTO: WIKIMEDIA COMMONS (SEE CREDITS)",
   "move": "in",
@@ -994,6 +1016,19 @@
   "grade": "none",
   "file": "c07_s07.mp4",
   "dur": 5.05
+ },
+ {
+  "kind": "photo",
+  "src": "cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
+  "label": "BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c07_s11.mp4",
+  "dur": 3.72
  },
  {
   "kind": "film",

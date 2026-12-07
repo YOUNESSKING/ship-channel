@@ -24,7 +24,8 @@ function photo(im, a, t) { if (!im || a <= 0) return; const x = 90, y = 170, w =
   g.save(); g.globalAlpha = a; g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = 'grayscale(1) contrast(1.25) brightness(0.85)'; g.drawImage(im, x + (w - im.width * s) / 2, y + (h - im.height * s) / 2, im.width * s, im.height * s); g.filter = 'none';
   g.globalAlpha = a * 0.35; g.fillStyle = '#0a0f16'; for (let yy = y; yy < y + h; yy += 7) for (let xx = x + ((yy / 7) % 2 ? 3 : 0); xx < x + w; xx += 7) { g.beginPath(); g.arc(xx, yy, 1.6, 0, 7); g.fill(); } g.restore(); }
 window.render = (t) => {
-  TX = []; g.fillStyle = '#0a0f16'; g.fillRect(0, 0, W, H);
+  TX = []; g.fillStyle = '#0B1A2C'; g.fillRect(0, 0, W, H);
+  { const im = IMG[P.focus]; if (im) { const z = 1.12 + 0.06 * clamp(t / P.dur), sc = Math.max(W / im.width, H / im.height) * z; g.save(); g.filter = 'grayscale(1) blur(6px) brightness(0.32)'; g.drawImage(im, (W - im.width * sc) / 2, (H - im.height * sc) / 2, im.width * sc, im.height * sc); g.restore(); } }
   const from = P.from < 0 ? P.focus : P.from, k = eo(seg(t, 0, P.slide)), c = P.cards[P.focus], a = from === P.focus ? clamp((t - P.at) / 0.2 + (P.at <= 0 ? 1 : 0)) : k;
   if (from !== P.focus) photo(IMG[from], 1 - k, t); photo(IMG[P.focus], from === P.focus ? 1 : k, t);
   if (c.ph) txt('ph', c.ph, 90, 830, '22px JM', C.steel, 1);

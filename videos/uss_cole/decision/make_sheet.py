@@ -6,7 +6,7 @@ M = json.load(open(os.path.join(H, "moments.json")))
 C1 = {p["id"]: p for p in json.load(open(os.path.join(H, "critic1.json")))["picks"]}
 C2 = {p["id"]: p for p in json.load(open(os.path.join(H, "critic2.json")))["picks"]}
 LOOK = {"line": "Line-art cutaway (cyan on navy)", "paper": "Paper chart / drafting sheet", "board": "Evidence board over photo", "case": "Case file (dated cards)",
-        "tele": "Telestrator over a real photo", "dawn": "Dawn silhouettes", "light": "Archive light table", "count": "Memorial count over photo"}
+        "tele": "Telestrator over a real photo", "dawn": "Dawn silhouettes", "light": "Archive light table", "count": "Memorial count over photo", "bars": "Paper bar chart"}
 picks, rows, dis = [], [], []
 for m in M:
     a, b = C1.get(m["id"], {}), C2.get(m["id"], {})
@@ -27,7 +27,7 @@ for m in M:
                 f'<details><summary>Critics’ reasons</summary><p>{notes}</p></details></div><div class="pair">{fig("A")}{fig("B")}</div></section>')
 json.dump(picks, open(os.path.join(H, "picks.json"), "w"), indent=1)
 looks = sorted({p["look"] for p in picks})
-page = f"""<title>Maine Animation Picks</title>
+page = f"""<title>Cole Animation Picks</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -62,7 +62,7 @@ figcaption{{padding:8px 10px;font-size:14px;display:flex;flex-wrap:wrap;gap:6px;
 @media(max-width:520px){{.pair{{grid-template-columns:minmax(0,1fr)}}}}
 </style>
 <header class="band"><div class="wrap">
-<h1>USS Maine: animation looks, critics’ picks</h1>
+<h1>USS Cole: animation looks, critics’ picks</h1>
 <p class="lead">{len(M)} animation moments, two looks each. Red frame = the pick. The critics agreed on {len(M) - len(dis)} of {len(M)}; {"rows marked <b>Your call</b> are the only ones that need your answer" if dis else "nothing needs your answer unless you disagree"}.</p>
 <div class="stats"><div class="stat"><b>{len(M)}</b><span>moments</span></div><div class="stat"><b>{len(looks)}</b><span>different looks picked (rule: 4+)</span></div>
 <div class="stat r"><b>{len(dis)}</b><span>split rows ({", ".join(d.upper() for d in dis) or "none"})</span></div></div>

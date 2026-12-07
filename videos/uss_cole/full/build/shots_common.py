@@ -47,7 +47,7 @@ WREATH11 = "cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at"; MOSAIC = "dvid
 COURT_TERM = "cm_Former_air_terminal_repurposed_as_the_site_of_th"; CAMPJ = "dvids_img_64536"; CAMPJ2 = "dvids_img_64538"
 KAMMEN12 = "cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con"; KAMMEN14 = "cm_Defense_for_USS_Cole_bombing_no_death_penalty_14"; MARTINS = "cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti"
 RED24 = "dvids_img_8761229"; RED24B = "dvids_img_8784734"; HOME24 = "dvids_img_8814397"; HOME24B = "dvids_img_8815038"; HOME24C = "dvids_img_8815040"
-MED22 = "dvids_img_7389226"; GULF17 = "dvids_img_3268373"
+SSCI_COVER = "ssci_cover"; MED22 = "dvids_img_7389226"; GULF17 = "dvids_img_3268373"
 FRANCIS = "grab_769201_lakeina_m_francis"; TRIPLETT = "grab_769201_andrew_triplett"
 SEVENTEEN = ["kenneth_e_clodfelter", "richard_d_costelow", "lakeina_m_francis", "timothy_lee_gauna", "cherone_louis_gunn", "james_r_mcdaniels", "marc_ian_nieto",
              "ronald_scott_owens", "lakiba_nicole_palmer", "joshua_l_parlett", "patrick_howard_roy", "kevin_shawn_rux", "ronchester_m_santiago", "timothy_l_saunders",

@@ -3,6 +3,7 @@
   "file": "l_c01_s04.mp4",
   "scene": "cole-top",
   "p": {
+   "theme": "line",
    "moor_at": -2,
    "boat": {
     "at": 0.05,
@@ -17,17 +18,17 @@
  },
  {
   "file": "l_c01_s05.mp4",
-  "scene": "cole-plan",
+  "scene": "cole-cut",
   "p": {
-   "draw": 0.9,
+   "zoom": 1.6,
+   "zoom_at": -2,
    "hole": {
     "at": 2.8,
     "dur": 0.6,
-    "text": "PORT SIDE",
-    "sub": "AT THE WATERLINE, AMIDSHIPS"
+    "text": "PORT SIDE, NEAR THE WATERLINE"
    },
-   "title": "USS COLE (DDG-67)",
-   "kicker": "ANIMATION · SCHEMATIC · ARLEIGH BURKE CLASS",
+   "title": "USS COLE (DDG-67) · AMIDSHIPS",
+   "kicker": "ANIMATION · SCHEMATIC · ARLEIGH BURKE CLASS · POSITIONS APPROXIMATE",
    "dur": 5.36
   }
  },
@@ -83,45 +84,36 @@
  },
  {
   "file": "l_c01_s19.mp4",
-  "scene": "cole-board",
+  "scene": "cole-light",
   "p": {
-   "head": "THE ANSWER RUNS THROUGH ",
-   "head_red": "",
+   "ticks": [
+    -1,
+    0.58,
+    1.66
+   ],
+   "focus": -1,
+   "title": "THE ANSWER RUNS THROUGH",
+   "kicker": "THREE PLACES",
    "cards": [
     {
-     "tag": "ADEN, 2000",
-     "at": -1,
-     "kind": "number",
-     "lines": [
-      "A REFUELLING",
-      "STOP"
-     ]
+     "label": "A REFUELLING STOP",
+     "cap": "ADEN, 12 OCT 2000"
     },
     {
-     "tag": "CIA, 2002-06",
-     "at": 0.58,
-     "kind": "number",
-     "lines": [
-      "A SECRET",
-      "PRISON"
-     ]
+     "label": "A SECRET PRISON",
+     "cap": "CIA, 2002-2006 (SENATE REPORT)"
     },
     {
-     "tag": "GUANTÁNAMO, 2008-26",
-     "at": 1.66,
-     "kind": "number",
-     "lines": [
-      "A COURT THAT",
-      "KEPT STARTING OVER"
-     ]
+     "label": "A COURT STARTING OVER",
+     "cap": "GUANTÁNAMO, 2008-2026"
     }
    ],
-   "verdict": "",
-   "verdict_at": 99,
    "dur": 4.37
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg"
+   "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg",
+   "img1.jpg": "footage/src/photos/ssci_cover.jpg",
+   "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
   }
  },
  {
@@ -368,7 +360,7 @@
   "p": {
    "moor_at": -2,
    "clock": {
-    "text": "10:30",
+    "text": "≈10:30",
     "sub": "FUEL FLOWING",
     "at": 0.1
    },
@@ -394,7 +386,7 @@
      ]
     }
    ],
-   "verdict": "WITHDRAWN",
+   "verdict": "CORRECTED",
    "verdict_at": 4.903,
    "dur": 6.02
   },
@@ -496,17 +488,16 @@
  },
  {
   "file": "l_c02_s25.mp4",
-  "scene": "cole-plan",
+  "scene": "cole-cut",
   "p": {
-   "draw": 0.01,
+   "zoom_at": -2,
    "hole": {
     "at": 0.2,
     "dur": 0.5,
-    "text": "NEAR THE WATERLINE",
-    "sub": "AMIDSHIPS, PORT SIDE"
+    "text": "NEAR THE WATERLINE, AMIDSHIPS"
    },
    "title": "USS COLE · THE BLAST",
-   "kicker": "ANIMATION · SCHEMATIC · POSITION APPROXIMATE",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
    "dur": 4.32
   }
  },
@@ -772,6 +763,7 @@
      "at": 0.64
     }
    ],
+   "theme": "paper",
    "title": "HOW YOU CARRY A DESTROYER",
    "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE",
    "dur": 4.76
@@ -801,6 +793,7 @@
      "at": 0.2
     }
    ],
+   "theme": "paper",
    "title": "HOW YOU CARRY A DESTROYER",
    "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE",
    "dur": 3.13
@@ -830,6 +823,7 @@
      "at": 0.3
     }
    ],
+   "theme": "paper",
    "title": "HOW YOU CARRY A DESTROYER",
    "kicker": "ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE",
    "dur": 3.45
@@ -1102,7 +1096,7 @@
     {
      "year": 2000.0,
      "text": "JAN 2000",
-     "label": "THE SULLIVANS: FAILED",
+     "label": "THE SULLIVANS",
      "at": 2.24,
      "red": true
     },
@@ -1115,7 +1109,7 @@
    ],
    "span": null,
    "title": "TWO ATTEMPTS, ONE HARBOUR",
-   "ph": "",
+   "ph": "9/11 COMMISSION REPORT, 2004",
    "dur": 4.27
   },
   "assets": {
@@ -1123,68 +1117,33 @@
   }
  },
  {
-  "file": "l_c05_s17.mp4",
-  "scene": "cole-top",
-  "p": {
-   "moor_at": -2,
-   "boat": {
-    "at": 0.3,
-    "dur": 3.0,
-    "stop": 0.55,
-    "text": "THE SAME PLAN",
-    "sub": "9/11 COMMISSION REPORT"
-   },
-   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
-   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
-   "dur": 4.47
-  }
- },
- {
-  "file": "l_c05_s18.mp4",
-  "scene": "cole-top",
-  "p": {
-   "moor_at": -2,
-   "boat": {
-    "at": -6,
-    "dur": 0.1,
-    "stop": 0.55
-   },
-   "labels": [
-    {
-     "text": "USS THE SULLIVANS (DDG-68)",
-     "sub": "THE SAME CLASS AS THE COLE",
-     "x": 960,
-     "y": 900,
-     "at": 0.1
-    }
-   ],
-   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
-   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
-   "dur": 3.39
-  }
- },
- {
   "file": "l_c05_s19.mp4",
-  "scene": "cole-top",
+  "scene": "cole-tele",
   "p": {
-   "moor_at": -2,
-   "boat": {
-    "at": -6,
-    "dur": 0.1,
-    "stop": 0.55
-   },
-   "labels": [
+   "y0": 1999.6,
+   "y1": 2001.2,
+   "items": [
     {
-     "text": "OVERLOADED: IT FOUNDERED",
-     "x": 1250,
-     "y": 260,
-     "at": 1.1,
+     "year": 2000.0,
+     "text": "JAN 2000",
+     "label": "FOUNDERED",
+     "at": 3.4,
      "red": true
+    },
+    {
+     "year": 2000.78,
+     "text": "OCT 2000",
+     "label": "COLE",
+     "at": -1
     }
    ],
-   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
-   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
+   "span": null,
+   "title": "TWO ATTEMPTS, ONE HARBOUR",
+   "ph": "9/11 COMMISSION REPORT, 2004",
    "dur": 4.52
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg"
   }
  },
  {
@@ -1357,7 +1316,7 @@
    "dur": 4.54
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
   }
  },
  {
@@ -1383,7 +1342,7 @@
    "dur": 3.21
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
   }
  },
  {
@@ -1419,7 +1378,7 @@
    "dur": 4.74
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
   }
  },
  {
@@ -1480,7 +1439,7 @@
    "dur": 3.94
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
   }
  },
  {
@@ -1528,262 +1487,131 @@
  },
  {
   "file": "l_c07_s08.mp4",
-  "scene": "cole-case",
+  "scene": "cole-tele",
   "p": {
-   "focus": 0,
-   "at": 0.1,
-   "title": "THE CASE, 2008-2011",
-   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
-   "cards": [
+   "y0": 2007.5,
+   "y1": 2012.5,
+   "items": [
     {
-     "date": "JUNE 2008",
-     "tag": "FIRST CHARGES",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT"
-     ]
-    },
-    {
-     "date": "FEB 2009",
-     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
-     "lines": [
-      "CHARGES",
-      "WITHDRAWN"
-     ]
-    },
-    {
-     "date": "2011",
-     "tag": "CHARGED AGAIN",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT AGAIN"
-     ],
-     "red": true
-    },
-    {
-     "date": "9 NOV 2011",
-     "tag": "GUANTÁNAMO",
-     "lines": [
-      "ARRAIGNED"
-     ]
+     "year": 2008.45,
+     "text": "2008",
+     "label": "CHARGED",
+     "at": 1.68
     }
    ],
+   "span": null,
+   "title": "THE CASE, 2008-2011",
+   "ph": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
    "dur": 3.26
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
-   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
   }
  },
  {
   "file": "l_c07_s09.mp4",
-  "scene": "cole-case",
+  "scene": "cole-tele",
   "p": {
-   "focus": 1,
-   "from": 0,
-   "slide": 0.5,
-   "title": "THE CASE, 2008-2011",
-   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
-   "cards": [
+   "y0": 2007.5,
+   "y1": 2012.5,
+   "items": [
     {
-     "date": "JUNE 2008",
-     "tag": "FIRST CHARGES",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT"
-     ]
+     "year": 2008.45,
+     "text": "2008",
+     "label": "CHARGED",
+     "at": -1
     },
     {
-     "date": "FEB 2009",
-     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
-     "lines": [
-      "CHARGES",
-      "WITHDRAWN"
-     ]
-    },
-    {
-     "date": "2011",
-     "tag": "CHARGED AGAIN",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT AGAIN"
-     ],
-     "red": true
-    },
-    {
-     "date": "9 NOV 2011",
-     "tag": "GUANTÁNAMO",
-     "lines": [
-      "ARRAIGNED"
-     ]
+     "year": 2009.1,
+     "text": "2009",
+     "label": "WITHDRAWN",
+     "at": 3.74
     }
    ],
+   "span": null,
+   "title": "THE CASE, 2008-2011",
+   "ph": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
    "dur": 4.98
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
-   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
   }
  },
  {
   "file": "l_c07_s10.mp4",
-  "scene": "cole-case",
+  "scene": "cole-tele",
   "p": {
-   "focus": 2,
-   "from": 1,
-   "slide": 0.5,
-   "title": "THE CASE, 2008-2011",
-   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
-   "cards": [
+   "y0": 2007.5,
+   "y1": 2012.5,
+   "items": [
     {
-     "date": "JUNE 2008",
-     "tag": "FIRST CHARGES",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT"
-     ]
+     "year": 2008.45,
+     "text": "2008",
+     "label": "CHARGED",
+     "at": -1
     },
     {
-     "date": "FEB 2009",
-     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
-     "lines": [
-      "CHARGES",
-      "WITHDRAWN"
-     ]
+     "year": 2009.1,
+     "text": "2009",
+     "label": "WITHDRAWN",
+     "at": -1
     },
     {
-     "date": "2011",
-     "tag": "CHARGED AGAIN",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT AGAIN"
-     ],
+     "year": 2011.3,
+     "text": "2011",
+     "label": "CHARGED AGAIN",
+     "at": 0.26,
      "red": true
-    },
-    {
-     "date": "9 NOV 2011",
-     "tag": "GUANTÁNAMO",
-     "lines": [
-      "ARRAIGNED"
-     ]
     }
    ],
+   "span": null,
+   "title": "THE CASE, 2008-2011",
+   "ph": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
    "dur": 3.59
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
-   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
-  }
- },
- {
-  "file": "l_c07_s11.mp4",
-  "scene": "cole-case",
-  "p": {
-   "focus": 2,
-   "at": -1,
-   "stamp": "DEATH PENALTY",
-   "stamp_at": 2.36,
-   "title": "THE CASE, 2008-2011",
-   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
-   "cards": [
-    {
-     "date": "JUNE 2008",
-     "tag": "FIRST CHARGES",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT"
-     ]
-    },
-    {
-     "date": "FEB 2009",
-     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
-     "lines": [
-      "CHARGES",
-      "WITHDRAWN"
-     ]
-    },
-    {
-     "date": "2011",
-     "tag": "CHARGED AGAIN",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT AGAIN"
-     ],
-     "red": true
-    },
-    {
-     "date": "9 NOV 2011",
-     "tag": "GUANTÁNAMO",
-     "lines": [
-      "ARRAIGNED"
-     ]
-    }
-   ],
-   "dur": 3.72
-  },
-  "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
-   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
   }
  },
  {
   "file": "l_c07_s12.mp4",
-  "scene": "cole-case",
+  "scene": "cole-tele",
   "p": {
-   "focus": 3,
-   "from": 2,
-   "slide": 0.5,
-   "title": "THE CASE, 2008-2011",
-   "kicker": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
-   "cards": [
+   "y0": 2007.5,
+   "y1": 2012.5,
+   "items": [
     {
-     "date": "JUNE 2008",
-     "tag": "FIRST CHARGES",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT"
-     ]
+     "year": 2008.45,
+     "text": "2008",
+     "label": "CHARGED",
+     "at": -1
     },
     {
-     "date": "FEB 2009",
-     "tag": "A NEW PRESIDENT HALTS THE COMMISSIONS",
-     "lines": [
-      "CHARGES",
-      "WITHDRAWN"
-     ]
+     "year": 2009.1,
+     "text": "2009",
+     "label": "WITHDRAWN",
+     "at": -1
     },
     {
-     "date": "2011",
-     "tag": "CHARGED AGAIN",
-     "lines": [
-      "DEATH PENALTY",
-      "SOUGHT AGAIN"
-     ],
+     "year": 2011.3,
+     "text": "2011",
+     "label": "CHARGED AGAIN",
+     "at": -1,
      "red": true
-    },
-    {
-     "date": "9 NOV 2011",
-     "tag": "GUANTÁNAMO",
-     "lines": [
-      "ARRAIGNED"
-     ]
     }
    ],
+   "span": {
+    "from": 2011.3,
+    "to": 2011.86,
+    "at": 3.06,
+    "text": "ARRAIGNED NOV 2011"
+   },
+   "title": "THE CASE, 2008-2011",
+   "ph": "SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS",
    "dur": 4.19
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
-   "img3.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
   }
  },
  {
@@ -1965,7 +1793,7 @@
    "dur": 5.92
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
@@ -1993,7 +1821,7 @@
    "dur": 2.36
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
   }
  },
  {
@@ -2027,7 +1855,7 @@
    "dur": 4.43
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/dvids_img_64538.jpg"
+   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
   }
  },
  {
@@ -2077,7 +1905,7 @@
    "dur": 4.44
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
@@ -2116,135 +1944,95 @@
  },
  {
   "file": "l_c08_s12.mp4",
-  "scene": "cole-case",
+  "scene": "cole-board",
   "p": {
-   "focus": 0,
-   "at": 0.84,
-   "title": "THE FAMILIES v. SUDAN",
-   "kicker": "SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP",
+   "head": "THE FAMILIES v. SUDAN ",
+   "head_red": "",
    "cards": [
     {
-     "date": "2012",
-     "tag": "U.S. FEDERAL COURT (DEFAULT JUDGMENT)",
+     "tag": "U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)",
+     "at": 0.84,
+     "kind": "number",
      "lines": [
-      "FAMILIES WIN",
-      "$300M+"
+      "$300M+",
+      "FOR THE FAMILIES"
      ]
-    },
-    {
-     "date": "MAR 2019",
-     "tag": "U.S. SUPREME COURT, 8-1",
-     "lines": [
-      "JUDGMENT",
-      "THROWN OUT"
-     ]
-    },
-    {
-     "date": "FEB 2020",
-     "tag": "SUDAN SETTLES",
-     "lines": [
-      "NO ADMISSION",
-      "OF WRONGDOING"
-     ],
-     "red": true
     }
    ],
+   "verdict": "",
+   "verdict_at": 99,
    "dur": 4.1
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/nara_6612078.jpg",
-   "img1.jpg": "footage/src/photos/dvids_img_6883774.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_6387523.jpg"
   }
  },
  {
   "file": "l_c08_s14.mp4",
-  "scene": "cole-case",
+  "scene": "cole-board",
   "p": {
-   "focus": 1,
-   "from": 0,
-   "slide": 0.5,
-   "stamp": "A TECHNICALITY",
-   "stamp_at": 0.57,
-   "title": "THE FAMILIES v. SUDAN",
-   "kicker": "SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP",
+   "head": "THE FAMILIES v. SUDAN ",
+   "head_red": "",
    "cards": [
     {
-     "date": "2012",
-     "tag": "U.S. FEDERAL COURT (DEFAULT JUDGMENT)",
+     "tag": "U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)",
+     "at": -1,
+     "kind": "number",
      "lines": [
-      "FAMILIES WIN",
-      "$300M+"
+      "$300M+",
+      "FOR THE FAMILIES"
      ]
     },
     {
-     "date": "MAR 2019",
-     "tag": "U.S. SUPREME COURT, 8-1",
+     "tag": "U.S. SUPREME COURT, MAR 2019, 8-1",
+     "at": 0.05,
+     "kind": "number",
      "lines": [
       "JUDGMENT",
       "THROWN OUT"
      ]
-    },
-    {
-     "date": "FEB 2020",
-     "tag": "SUDAN SETTLES",
-     "lines": [
-      "NO ADMISSION",
-      "OF WRONGDOING"
-     ],
-     "red": true
     }
    ],
+   "verdict": "A TECHNICALITY",
+   "verdict_at": 0.57,
    "dur": 3.59
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/nara_6612078.jpg",
-   "img1.jpg": "footage/src/photos/dvids_img_6883774.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_6387523.jpg"
   }
  },
  {
   "file": "l_c08_s15.mp4",
-  "scene": "cole-case",
+  "scene": "cole-board",
   "p": {
-   "focus": 2,
-   "from": 1,
-   "slide": 0.5,
-   "title": "THE FAMILIES v. SUDAN",
-   "kicker": "SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP",
+   "head": "THE FAMILIES v. SUDAN ",
+   "head_red": "",
    "cards": [
     {
-     "date": "2012",
-     "tag": "U.S. FEDERAL COURT (DEFAULT JUDGMENT)",
-     "lines": [
-      "FAMILIES WIN",
-      "$300M+"
-     ]
-    },
-    {
-     "date": "MAR 2019",
-     "tag": "U.S. SUPREME COURT, 8-1",
+     "tag": "U.S. SUPREME COURT, MAR 2019, 8-1",
+     "at": -1,
+     "kind": "number",
      "lines": [
       "JUDGMENT",
       "THROWN OUT"
      ]
     },
     {
-     "date": "FEB 2020",
-     "tag": "SUDAN SETTLES",
+     "tag": "FEB 2020",
+     "at": 2.14,
+     "kind": "number",
      "lines": [
-      "NO ADMISSION",
-      "OF WRONGDOING"
-     ],
-     "red": true
+      "SUDAN SETTLES",
+      "NO ADMISSION"
+     ]
     }
    ],
+   "verdict": "",
+   "verdict_at": 99,
    "dur": 4.97
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/nara_6612078.jpg",
-   "img1.jpg": "footage/src/photos/dvids_img_6883774.jpg",
-   "img2.jpg": "footage/src/photos/cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_6387523.jpg"
   }
  },
  {
@@ -2328,7 +2116,7 @@
    "dur": 5.66
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
@@ -2381,7 +2169,7 @@
    "dur": 4.43
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
@@ -2406,22 +2194,29 @@
  },
  {
   "file": "l_c09_s06.mp4",
-  "scene": "cole-count",
+  "scene": "cole-bars",
   "p": {
-   "n": 8,
-   "at": -1,
-   "rate": 40,
-   "big": "8",
-   "big_at": 1.32,
-   "sub": "CHOSEN",
-   "n2": 12,
-   "n2_at": 0.4,
-   "n2_text": "STILL TO BE CHOSEN",
-   "kicker": "ANIMATION · ONE MARK PER OFFICER · AS OF 18 NOV 2026 (JUST SECURITY, LAST REPORT)",
+   "title": "THE JURY: 8 OF 20 CHOSEN",
+   "kicker": "AS OF 18 NOV 2026 · JUST SECURITY (LAST PRESS REPORT)",
+   "items": [
+    {
+     "label": "CHOSEN",
+     "value": 8,
+     "at": 1.32,
+     "hero": true,
+     "text": "8"
+    },
+    {
+     "label": "NEEDED",
+     "value": 20,
+     "at": 0.1,
+     "text": "20"
+    }
+   ],
+   "big": "",
+   "big_at": 99,
+   "bg": "none.jpg",
    "dur": 2.98
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
   }
  },
  {
@@ -2459,7 +2254,7 @@
   },
   "assets": {
    "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
-   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/ssci_cover.jpg",
    "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
   }
@@ -2499,7 +2294,7 @@
   },
   "assets": {
    "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
-   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/ssci_cover.jpg",
    "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
   }
@@ -2539,7 +2334,7 @@
   },
   "assets": {
    "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
-   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/ssci_cover.jpg",
    "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
   }
@@ -2579,7 +2374,7 @@
   },
   "assets": {
    "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
-   "img1.jpg": "footage/src/photos/dvids_img_64538.jpg",
+   "img1.jpg": "footage/src/photos/ssci_cover.jpg",
    "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
   }

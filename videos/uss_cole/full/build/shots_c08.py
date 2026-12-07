@@ -4,7 +4,7 @@ from shots_common import *
 LATE = [dict(date="AUG 2023", tag="MILITARY JUDGE", lines=["STATEMENTS", "SUPPRESSED"]), dict(date="2025", tag="APPEALS COURT (CMCR)", lines=["SUPPRESSION", "UPHELD"]),
         dict(date="30 OCT 2026", tag="MILITARY JUDGE", lines=["FOUND", "COMPETENT"]), dict(date="2 NOV 2026", tag="GUANTÁNAMO", lines=["JURY SELECTION", "BEGINS"], red=True)]
 CK = dict(title="THE CASE, 2023-2026", kicker="SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", cards=LATE,
-          assets={"img0.jpg": PH(CAMPJ2), "img1.jpg": PH(COURT_TERM), "img2.jpg": PH(CAMPJ), "img3.jpg": PH(MEMORIAL15)})
+          assets={"img0.jpg": PH(SSCI_COVER), "img1.jpg": PH(COURT_TERM), "img2.jpg": PH(CAMPJ), "img3.jpg": PH(MEMORIAL15)})
 SUDAN = [dict(date="2012", tag="U.S. FEDERAL COURT (DEFAULT JUDGMENT)", lines=["FAMILIES WIN", "$300M+"]), dict(date="MAR 2019", tag="U.S. SUPREME COURT, 8-1", lines=["JUDGMENT", "THROWN OUT"]),
          dict(date="FEB 2020", tag="SUDAN SETTLES", lines=["NO ADMISSION", "OF WRONGDOING"], red=True)]
 SK = dict(title="THE FAMILIES v. SUDAN", kicker="SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP", cards=SUDAN,
@@ -14,9 +14,9 @@ SHOTS = [
  ("And in 2023, a military judge", L("cole-case", focus=0, at="@2023", **CK)),
  ("The statements al-Nashiri gave", F(ELC14, 106.0, "COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar")),
  ("could not be used", L("cole-board", head="AUGUST 2023 ", head_red="", cards=[dict(tag="STATEMENTS TO FBI-LED INTERVIEWERS, 2007", at=0.05, kind="number", lines=["CANNOT", "BE USED"])],
-     verdict="SUPPRESSED", verdict_at="@used", assets={"bg.jpg": PH(CAMPJ2)})),
+     verdict="SUPPRESSED", verdict_at="@used", assets={"bg.jpg": PH(COURT_TERM)})),
  ("The judge found they were tainted", L("cole-board", head="AUGUST 2023 ", head_red="", cards=[dict(tag="STATEMENTS TO FBI-LED INTERVIEWERS, 2007", at=-1, kind="number", lines=["CANNOT", "BE USED"]),
-     dict(tag="THE MILITARY JUDGE'S RULING", at="@tainted", kind="number", lines=["TAINTED BY THE", "TORTURE BEFORE"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ2)})),
+     dict(tag="THE MILITARY JUDGE'S RULING", at="@tainted", kind="number", lines=["TAINTED BY THE", "TORTURE BEFORE"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(COURT_TERM)})),
  ("In 2025, an appeals court agreed", L("cole-case", focus=1, **{"from": 0}, slide=0.5, **CK)),
  ("Think about that", K(F(ELC14, 66.0, f"{ILL}INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "THINK ABOUT THAT", "at": 0.1, "size": 100}], dim=0.55)),
  ("for more than twenty years", N(F(GTMO_OUT, 22.0, "GUANTÁNAMO BAY NAVAL STATION, JULY 2025 · U.S. NAVY (DVIDS)"), "HELD BY THE U.S. GOVERNMENT", "20+", "@twenty", "YEARS")),
@@ -24,10 +24,10 @@ SHOTS = [
  ("Even the families' fight", P(MEM00_FAM, "FAMILIES AT THE MEMORIAL SERVICE FOR THE COLE'S DEAD, NORFOLK, 18 OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.45])),
  ("Survivors and families sued Sudan", L("cole-route", route=[], view0={"lon": 34, "lat": 16, "ppd": 30}, title="SUDAN", kicker="ANIMATION · MAP: NATURAL EARTH",
      pins=[dict(lon=32.53, lat=15.6, text="SUDAN", sub="ACCUSED OF HELPING AL-QAEDA", at="@Sudan", red=True), dict(lon=44.98, lat=12.79, text="ADEN", at=0.2)])),
- ("and won more than three hundred", L("cole-case", focus=0, at="@three", **SK)),
+ ("and won more than three hundred", L("cole-board", head="THE FAMILIES v. SUDAN ", head_red="", cards=[dict(tag="U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)", at="@three", kind="number", lines=["$300M+", "FOR THE FAMILIES"])], verdict="", verdict_at=99, assets={"bg.jpg": PH("dvids_img_6387523")})),
  ("In 2019, the Supreme Court", K(F(ARLINGTONV, 49.0, "A SAILOR WITH THE FLAG, COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)"), [{"text": "THE SUPREME COURT, 2019:", "at": "@Supreme", "size": 86}, {"text": "JUDGMENT THROWN OUT", "at": "@threw", "size": 96, "color": "#D9572B"}], dim=0.5)),
- ("on a technicality", L("cole-case", focus=1, **{"from": 0}, slide=0.5, stamp="A TECHNICALITY", stamp_at="@technicality", **SK)),
- ("In 2020, Sudan settled", L("cole-case", focus=2, **{"from": 1}, slide=0.5, **SK)),
+ ("on a technicality", L("cole-board", head="THE FAMILIES v. SUDAN ", head_red="", cards=[dict(tag="U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)", at=-1, kind="number", lines=["$300M+", "FOR THE FAMILIES"]), dict(tag="U.S. SUPREME COURT, MAR 2019, 8-1", at=0.05, kind="number", lines=["JUDGMENT", "THROWN OUT"])], verdict="A TECHNICALITY", verdict_at="@technicality", assets={"bg.jpg": PH("dvids_img_6387523")})),
+ ("In 2020, Sudan settled", L("cole-board", head="THE FAMILIES v. SUDAN ", head_red="", cards=[dict(tag="U.S. SUPREME COURT, MAR 2019, 8-1", at=-1, kind="number", lines=["JUDGMENT", "THROWN OUT"]), dict(tag="FEB 2020", at="@settled", kind="number", lines=["SUDAN SETTLES", "NO ADMISSION"])], verdict="", verdict_at=99, assets={"bg.jpg": PH("dvids_img_6387523")})),
  ("without admitting wrongdoing", P(WREATH11, "A WREATH AT THE USS COLE MEMORIAL, NORFOLK, 12 OCT 2011 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("And there was one more turn", K(F(GTMO_OUT, 75.0, "USS COLE SAILS OUT OF GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)"), [{"text": "ONE MORE TURN", "at": "@turn", "size": 110}], dim=0.5)),
  ("In early 2026, according to", K(F(GTMO_IN, 60.0, "GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)"), [{"text": "THE NEW YORK TIMES", "at": "@Times", "size": 96}], kicker="PRESS REPORT, 5 FEB 2026", dim=0.5)),

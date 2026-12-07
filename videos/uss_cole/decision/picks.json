@@ -1,0 +1,182 @@
+[
+ {
+  "id": "m01",
+  "pick": "B",
+  "look": "line",
+  "scene": "cole-top",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m02",
+  "pick": "B",
+  "look": "line",
+  "scene": "cole-cut",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m03",
+  "pick": "A",
+  "look": "count",
+  "scene": "cole-count",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m04",
+  "pick": "A",
+  "look": "tele",
+  "scene": "cole-tele",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m05",
+  "pick": "B",
+  "look": "light",
+  "scene": "cole-light",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m06",
+  "pick": "A",
+  "look": "paper",
+  "scene": "cole-route",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m07",
+  "pick": "A",
+  "look": "line",
+  "scene": "cole-plan",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m08",
+  "pick": "A",
+  "look": "paper",
+  "scene": "cole-top",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m09",
+  "pick": "A",
+  "look": "board",
+  "scene": "cole-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m10",
+  "pick": "A",
+  "look": "line",
+  "scene": "cole-cut",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m11",
+  "pick": "B",
+  "look": "paper",
+  "scene": "cole-lift",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m12",
+  "pick": "A",
+  "look": "paper",
+  "scene": "cole-route",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m13",
+  "pick": "A",
+  "look": "board",
+  "scene": "cole-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m14",
+  "pick": "B",
+  "look": "tele",
+  "scene": "cole-tele",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m15",
+  "pick": "A",
+  "look": "board",
+  "scene": "cole-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m16",
+  "pick": "B",
+  "look": "tele",
+  "scene": "cole-tele",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m17",
+  "pick": "A",
+  "look": "tele",
+  "scene": "cole-tele",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m18",
+  "pick": "B",
+  "look": "board",
+  "scene": "cole-board",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "B",
+  "c2": "A"
+ },
+ {
+  "id": "m19",
+  "pick": "B",
+  "look": "paper",
+  "scene": "cole-bars",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m20",
+  "pick": "A",
+  "look": "light",
+  "scene": "cole-light",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ }
+]

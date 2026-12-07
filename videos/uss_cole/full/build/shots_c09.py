@@ -1,7 +1,7 @@
 """c09 The Jury (12:27-14:46 incl. 12 s end screen): where it stands, the Cole today, the memorial, the answer, the closing question, the hook image."""
 from shots_common import *
 WHY = [dict(label="A HARBOUR", cap="ADEN, 12 OCT 2000"), dict(label="SECRET PRISONS", cap="CIA, 2002-2006"), dict(label="NEW RULES", cap="THE COMMISSIONS, 2008-2026"), dict(label="JUSTICE OR SECRECY", cap="BOTH, NOT EASILY")]
-LK = dict(title="WHY IT TOOK 26 YEARS", kicker="THE EVIDENCE, ONE MORE TIME", cards=WHY, assets={f"img{i}.jpg": PH(k) for i, k in enumerate([HOLE, CAMPJ2, COURT_TERM, MEMORIAL15])})
+LK = dict(title="WHY IT TOOK 26 YEARS", kicker="THE EVIDENCE, ONE MORE TIME", cards=WHY, assets={f"img{i}.jpg": PH(k) for i, k in enumerate([HOLE, SSCI_COVER, COURT_TERM, MEMORIAL15])})
 SHOTS = [
  ("So here is where it stands", mapshot("caribbean",
      [{"t": 0, "lon": -75.4, "lat": 19.4, "alt": 300, "look": [-75.15, 19.92], "fov": 38}, {"t": 3.0, "lon": -75.25, "lat": 19.62, "alt": 200, "look": [-75.15, 19.93], "fov": 36}],
@@ -13,8 +13,7 @@ SHOTS = [
  ("and whether they could vote", K(P(CAMPJ2, "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)", "in", [0.5, 0.5]), [{"text": "COULD THEY", "at": 0.1, "size": 96}, {"text": "VOTE FOR DEATH?", "at": "@death", "size": 110, "color": "#D9572B"}], dim=0.55)),
  ("Twenty are needed", L("cole-count", n=20, at=0.05, rate=8, big="20", big_at="@Twenty", sub="12 MEMBERS · 6 ALTERNATES · 1 STRIKE EACH SIDE", kicker="ANIMATION · ONE MARK PER OFFICER · JUST SECURITY",
      assets={"bg.jpg": PH(COURT_TERM)})),
- ("By mid-November, eight", L("cole-count", n=8, at=-1, rate=40, big="8", big_at="@eight", sub="CHOSEN", n2=12, n2_at=0.4, n2_text="STILL TO BE CHOSEN",
-     kicker="ANIMATION · ONE MARK PER OFFICER · AS OF 18 NOV 2026 (JUST SECURITY, LAST REPORT)", assets={"bg.jpg": PH(COURT_TERM)})),
+ ("By mid-November, eight", L("cole-bars", title="THE JURY: 8 OF 20 CHOSEN", kicker="AS OF 18 NOV 2026 · JUST SECURITY (LAST PRESS REPORT)", items=[dict(label="CHOSEN", value=8, at="@eight", hero=True, text="8"), dict(label="NEEDED", value=20, at=0.1, text="20")], big="", big_at=99, bg="none.jpg")),
  ("The trial itself is expected", N(F(GTMO_IN, 141.0, "A TUG AT USS COLE'S BOW, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)"), "THE TRIAL IS EXPECTED TO RUN INTO", "2027", "@2027", None)),
  ("He is presumed innocent", K(F(COURTV, 32.0, "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "PRESUMED INNOCENT", "at": "@presumed", "size": 100}, {"text": "NO VERDICT", "at": "@verdict", "size": 110, "color": "#D9572B"}], dim=0.5)),
  ("And the Cole", F(WREATH20, 635.0, "USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)")),

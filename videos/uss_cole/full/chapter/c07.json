@@ -193,12 +193,23 @@
    "start": "t42.01",
    "sfx": false,
    "clip": {
-    "file": "l_c07_s11.mp4",
+    "file": "c07_s11.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "DEATH PENALTY",
+      "at": "@death",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "SOUGHT AGAIN, 2011"
+   }
   },
   {
    "id": "s12",

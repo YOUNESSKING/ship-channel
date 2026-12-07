@@ -36,7 +36,7 @@ window.render = (t) => {
     g.restore(); }
   if (P.boat) { const b = P.boat, k = eio(seg(t, b.at, b.at + (b.dur || 2.5))) * (b.stop || 1); if (k > 0) { const [sx, sy] = P_(...(b.from || [430, 150])), [ex, ey] = P_(286, 38); const x = lerp(sx, ex, k), y = lerp(sy, ey, k);
       g.save(); g.strokeStyle = C.red; g.lineWidth = 3; g.setLineDash([12, 10]); g.beginPath(); g.moveTo(sx, sy); g.lineTo(x, y); g.stroke(); g.setLineDash([]);
-      const a = Math.atan2(ey - sy, ex - sx); g.translate(x, y); g.rotate(a); g.fillStyle = C.red; g.beginPath(); g.moveTo(18, 0); g.lineTo(-12, -8); g.lineTo(-16, 0); g.lineTo(-12, 8); g.closePath(); g.fill(); g.restore();
+      const a = Math.atan2(ey - sy, ex - sx); g.translate(x, y); g.rotate(a); g.fillStyle = C.red; g.beginPath(); g.moveTo(30, 0); g.lineTo(-20, -13); g.lineTo(-26, 0); g.lineTo(-20, 13); g.closePath(); g.fill(); g.restore();
       if (b.text) { g.globalAlpha = eo(seg(t, b.at, b.at + 0.4)); T(g, b.text, sx + 20, sy - 30, '700 38px IB', C.red, 'left', TX); if (b.sub) T(g, b.sub, sx + 20, sy + 8, '500 28px JM', th.sub, 'left', TX); g.globalAlpha = 1; } } }
   if (P.blast) { const k = eo(seg(t, P.blast.at, P.blast.at + 0.5)); if (k > 0) { const [x, y] = P_(286, 32); g.save(); g.strokeStyle = C.red; g.lineWidth = 5; g.beginPath(); g.arc(x, y, 20 + 70 * k, 0, 7); g.stroke(); g.fillStyle = 'rgba(217,87,43,0.35)'; g.beginPath(); g.arc(x, y, 20 + 40 * k, 0, 7); g.fill(); g.restore();
       if (P.blast.text) { g.globalAlpha = k; T(g, P.blast.text, x, y - 120, '700 44px IB', C.red, 'center', TX); g.globalAlpha = 1; } } }

@@ -1,7 +1,7 @@
 """c04 Carried Home (4:24-5:53): help arrives, Dover, the tow, Blue Marlin, the Cape route, Pascagoula, the repair, Norfolk 2002."""
 from shots_common import *
 CAPE = [[44.98, 12.79], [50.5, 11.6], [51.5, 5], [44, -6], [41.5, -15], [36.5, -26], [31, -32], [20, -36.2], [12, -30], [0, -15], [-20, 0], [-45, 10], [-60, 14.5], [-75, 15.5], [-85, 20.5], [-86.5, 25], [-88.56, 30.35]]
-LIFT = dict(title="HOW YOU CARRY A DESTROYER", kicker="ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE")
+LIFT = dict(theme="paper", title="HOW YOU CARRY A DESTROYER", kicker="ANIMATION · SCHEMATIC · MV BLUE MARLIN (≈712 FT) AND USS COLE (505 FT) TO ONE SCALE")
 SHOTS = [
  ("Help came", mapshot("gulf_of_aden",
      [{"t": 0, "lon": 46.6, "lat": 10.8, "alt": 700, "look": [45.2, 12.6], "fov": 40}, {"t": 4.0, "lon": 46.1, "lat": 11.3, "alt": 520, "look": [45.1, 12.7], "fov": 38}],

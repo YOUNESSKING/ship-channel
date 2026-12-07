@@ -371,24 +371,45 @@
    "start": "t62.56",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s17.mp4",
+    "file": "c05_s17.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE SAME PLAN",
+      "at": "@same",
+      "size": 96
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "JAN 2000 · 9/11 COMMISSION REPORT"
+   }
   },
   {
    "id": "s18",
    "start": "t66.68",
    "sfx": false,
    "clip": {
-    "file": "l_c05_s18.mp4",
+    "file": "c05_s18.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "USS THE SULLIVANS",
+      "at": "@Sullivans",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "ANOTHER ARLEIGH BURKE-CLASS DESTROYER"
+   }
   },
   {
    "id": "s19",
