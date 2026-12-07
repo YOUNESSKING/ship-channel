@@ -39,3 +39,5 @@ Facts: `../research/FACT_SHEET.md` (80 claims) + 3 independent fact-checks (`FAC
 
 ## Critic pick
 (filled by the 2 hook critics; see BUILD_NOTES.md)
+**Both critics picked A** (critic 1, retention editor: A 43/50 vs B 38/50; critic 2, naval-history viewer: A, accuracy 7 vs 5, trust 8 vs 6). B overstated "by her own Navy's account" (an NHHC director's opinion) and "at sea right now" (unverified).
+Edits taken: "one by one" cut (group questioning from 2 Dec); "The crime they will judge" -> "The attack at the centre of the case"; "By the Pentagon's own account, she was in danger of sinking"; "She still sails today"; "He has pleaded not guilty. Twenty-four years in American hands, and he has never faced a verdict." JSON: `hook_critic1.json`, `hook_critic2.json`.

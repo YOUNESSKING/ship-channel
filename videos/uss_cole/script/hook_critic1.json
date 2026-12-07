@@ -1,0 +1,36 @@
+{
+  "pick": "A",
+  "scores": {
+    "A": {
+      "line1_grip": 9,
+      "shocks_per_sentence_45s": 8,
+      "title_promise_question_by_0_45": 9,
+      "open_loops": 8,
+      "legal_safety": 9,
+      "total": 43
+    },
+    "B": {
+      "line1_grip": 8,
+      "shocks_per_sentence_45s": 8,
+      "title_promise_question_by_0_45": 6,
+      "open_loops": 7,
+      "legal_safety": 9,
+      "total": 38
+    }
+  },
+  "why": "A's line 1 is a present-tense scene that IS the title promise (a jury being picked in Cuba now), so every following shock (26 years, small boat, two men, 17 killed, 40-ft hole, saved by the crew, carried home, captured 2002, never a verdict) builds toward 'why 26 years?' and the question lands as a payoff; the first frame is a natural map (Cuba -> Yemen). B's paradox line is strong but points at the ship surviving, not the trial: the viewer is primed for a 'ship that should have sunk' video, the trial only appears in the last sentence before the question, and the title promise feels bolted on. B also carries fact risk: 'by her own Navy's account, should be at the bottom of a harbour' stretches the NHHC director's opinion quote ('would have sunk any other warship'), 'somewhere at sea right now' is unverified (she may be in port), and 'within two years' is loose. Both are legally clean (al-Nashiri only 'accused', no guilt implied). A's risks: (1) length, about 118 words before the question, i.e. ~44-47 s at 150-165 wpm, so the trims below matter to hit 0:45; (2) 'Right now ... being questioned' must be re-checked against the docket on voice day (last confirmed status 18 Nov, group questioning set for 2 Dec); (3) 'in danger of sinking' is sourced to the Pentagon review panel; fine unattributed in the hook only if the body attributes it.",
+  "edits": [
+    {
+      "old": "The crime they will judge happened twenty-six years ago, in a harbour in Yemen.",
+      "new": "The attack at the centre of the case happened twenty-six years ago, in a harbour in Yemen."
+    },
+    {
+      "old": "She came home riding on the back of another ship, and she is still in service today.",
+      "new": "She came home riding on the back of another ship. She still sails today."
+    },
+    {
+      "old": "He has been in American hands ever since. He has never faced a verdict.",
+      "new": "Twenty-four years in American hands, and he has never faced a verdict."
+    }
+  ]
+}
