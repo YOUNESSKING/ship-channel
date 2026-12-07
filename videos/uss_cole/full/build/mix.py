@@ -3,7 +3,7 @@
 build/sfx_test.py stems, tools/sound/mix_clip.py v2, measure_mix.py, check_sound_lock.py. Out: test3/uss_samuel_b_roberts_test90.mp4"""
 import json, os, re, subprocess, sys, numpy as np, soundfile as sf, pyloudnorm as pyln
 HERE = os.path.dirname(os.path.abspath(__file__)); T3 = os.path.dirname(HERE); ROOT = os.path.abspath(os.path.join(T3, "../../.."))
-SND = os.path.join(ROOT, "tools/sound"); WK = os.path.join(T3, "audio/mix"); A = os.path.join(T3, "audio"); OUT = os.environ.get("OUT") or os.path.join(T3, "uss_maine_full_v2.mp4")
+SND = os.path.join(ROOT, "tools/sound"); WK = os.path.join(T3, "audio/mix"); A = os.path.join(T3, "audio"); OUT = os.environ.get("OUT") or os.path.join(T3, "uss_cole_full_v1.mp4")
 FPS = 30; KEYS = os.environ["KEYS"].split() if os.environ.get("KEYS") else sorted(f[:-5] for f in os.listdir(os.path.join(T3, "chapter")) if re.fullmatch(r"c\d\d\.json", f))
 CH = {k: json.load(open(os.path.join(T3, "chapter", f"{k}.json"))) for k in KEYS}
 TOTAL = CH[KEYS[-1]]["audio_offset"] + CH[KEYS[-1]]["duration"]

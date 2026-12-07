@@ -9,9 +9,11 @@ API = "https://commons.wikimedia.org/w/api.php"
 OK = re.compile(r"^(pd|public domain|cc0|cc[- ]by)", re.I)
 def api(**p):
     p["format"] = "json"; u = API + "?" + urllib.parse.urlencode(p)
-    for i in range(5):
+    for i in range(10):
         try:
-            time.sleep(1.0); return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60))
+            time.sleep(2.0); return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60))
+        except urllib.error.HTTPError as e:
+            err = e; ra = int(e.headers.get("retry-after") or 30); time.sleep(ra + 5 + 10 * i)
         except Exception as e: err = e; time.sleep(5 * (i + 1))
     raise err
 def info(ids=None, titles=None):

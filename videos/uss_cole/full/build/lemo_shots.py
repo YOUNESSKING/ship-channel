@@ -1,4 +1,4 @@
-"""Render the Lemo scene-library shots of the Iowa video (videos/uss_maine/lemo/maine-*): build/lemo_jobs.json
+"""Render the Lemo scene-library shots of the Iowa video (videos/uss_cole/lemo/maine-*): build/lemo_jobs.json
 [{"file": "l_xxx.mp4", "scene": "ent-reactors", "p": {...params...}}] -> ../segments/<file>. A job is re-rendered only when its
 scene page, its params or the shared acr1.js changed (stamp file). Frame-exact (Lemo-Opuscar core/render/video.mjs)."""
 import hashlib, json, os, shutil, subprocess, sys, urllib.parse

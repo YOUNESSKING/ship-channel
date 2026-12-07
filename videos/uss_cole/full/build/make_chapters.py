@@ -3,7 +3,7 @@ extended to a whole film). Each chapter is a list of (anchor phrase, shot) in bu
 anchor's first word. Shot helpers (below) also write the cut jobs:
   F(src, ss, label)          archive / Navy film window -> segs.json (film_shot, label burned in; grade none for colour DVIDS video)
   P(photo, label, move)      photo with a slow push at its subject (focus) -> segs.json
-  L(scene, **params)         Lemo scene-library page (videos/uss_maine/lemo/<scene>) -> lemo_jobs.json; "@word" params resolved
+  L(scene, **params)         Lemo scene-library page (videos/uss_cole/lemo/<scene>) -> lemo_jobs.json; "@word" params resolved
   M(**opts)                  documentary map (three_scene map_flight), pre-rendered frame-exact by build/prerender.sh
   K(clip_shot, lines, kicker, dim)   kinetic type over a dimmed moving clip
   N(clip_shot, kicker, number, at, unit)  big number over a clip (number_clip right)
@@ -126,7 +126,7 @@ def build_chapter(ck, shots):
             s.update(template="clip_plain", variant="push", params={})
         if sp.get("_tag"): s["tag"] = sp["_tag"]
         out.append(s)
-    chj = dict(key=ck, title=f"USS Maine · {ch['title']}", words="../build/words.json", audio_offset=round(c0, 3), clips_dir="../segments",
+    chj = dict(key=ck, title=f"USS Cole · {ch['title']}", words="../build/words.json", audio_offset=round(c0, 3), clips_dir="../segments",
                duration=round(cend - c0, 3), fade_out=0.6 if ck == max(CHS) else 0.0, res=1080, anim_theme={"hue": 205, "sat": 0.85}, font="oswald", shots=out)
     json.dump(chj, open(os.path.join(FULL, "chapter", f"{ck}.json"), "w"), indent=1, ensure_ascii=False)
     return [(ck, s["id"], round(float(s["start"][1:]) + c0, 2), round((float(out[i + 1]["start"][1:]) if i + 1 < len(out) else cend - c0) - float(s["start"][1:]), 2),
