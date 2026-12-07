@@ -1,0 +1,78 @@
+{
+ "duration": 819.729,
+ "fps": 30,
+ "chapters": [
+  {
+   "key": "c01",
+   "title": "Hook",
+   "start": 0.0,
+   "voice_end": 70.647,
+   "words": 200,
+   "end": 71.197,
+   "duration": 71.197
+  },
+  {
+   "key": "c02",
+   "title": "Into Havana",
+   "start": 71.197,
+   "voice_end": 161.541,
+   "words": 237,
+   "end": 162.091,
+   "duration": 90.894
+  },
+  {
+   "key": "c03",
+   "title": "Nine-Forty",
+   "start": 162.091,
+   "voice_end": 230.608,
+   "words": 195,
+   "end": 231.158,
+   "duration": 69.067
+  },
+  {
+   "key": "c04",
+   "title": "Remember the Maine",
+   "start": 231.158,
+   "voice_end": 337.471,
+   "words": 285,
+   "end": 338.021,
+   "duration": 106.863
+  },
+  {
+   "key": "c05",
+   "title": "The Wall of Steel",
+   "start": 338.021,
+   "voice_end": 472.675,
+   "words": 362,
+   "end": 473.225,
+   "duration": 135.204
+  },
+  {
+   "key": "c06",
+   "title": "A Funeral at Sea",
+   "start": 473.225,
+   "voice_end": 579.12,
+   "words": 287,
+   "end": 579.67,
+   "duration": 106.445
+  },
+  {
+   "key": "c07",
+   "title": "The Admiral's Doubt",
+   "start": 579.67,
+   "voice_end": 691.248,
+   "words": 276,
+   "end": 691.798,
+   "duration": 112.128
+  },
+  {
+   "key": "c08",
+   "title": "Out of Reach",
+   "start": 691.798,
+   "voice_end": 818.729,
+   "words": 350,
+   "end": 819.729,
+   "duration": 127.931
+  }
+ ]
+}

@@ -4,17 +4,10 @@
 (A ship Forgotten Fleet never covered. Angle: raised in 1911-12, examined, then sunk again on purpose; four investigations, no settled cause; the wreck lies in Cuban waters.)
 Facts: `../research/FACT_SHEET.md` (63 claims) + 3 independent fact-checks (`FACTCHECK_A/B/C`). Any line a checker corrects is changed before the final voice.
 
-## Hook (0:00 to ~0:55, 208 words)
-> Right now, on the seafront in Havana, two tall stone columns hold up nothing. An American eagle stood on top of them until 1961,
-> when it was pulled down. The columns were built for one ship. She blew up in this harbour in 1898, and two hundred and sixty-six
-> men died. America went to war over her. Thirteen years later, Army engineers built a wall of steel around the wreck and pumped the
-> water out, so the world could see what had really happened. Then they flooded the wall, towed her out to sea, and sank her again,
-> on purpose. Two Navy boards blamed a mine, in two different places. A third study, from the admiral who built the nuclear Navy,
-> found no evidence of a mine at all. And today she lies more than three thousand feet down, a few miles off Cuba, where America
-> cannot simply go and look.
+## Hook (0:00 to ~0:45, ~180 words)
+> Right now, on the seafront in Havana, two tall stone columns hold up nothing. An American eagle stood on top of them until 1961, when it was pulled down. The columns were built for one ship. She blew up in this harbour in 1898, and two hundred and sixty-six men died. America went to war over her. Thirteen years later, Army engineers built a wall of steel around the wreck and pumped the water out. Then they towed her out to sea and sank her again, on purpose. Two Navy boards blamed a mine, in two different places. A third study found no evidence of a mine at all. Today she lies more than three thousand feet down, off Cuba, where America cannot simply go and look.
 >
-> So why is the USS Maine still at the bottom off Cuba? Most people know the slogan: Remember the Maine. Almost nobody knows that
-> America got her back, and then let her go. The answer is in a coal bunker, a wall of steel, and a funeral at sea.
+> So why is the USS Maine still at the bottom off Cuba? Most people know the slogan: Remember the Maine. Almost nobody knows that America got her back, and then let her go. The answer is in a coal bunker, a wall of steel, and a funeral at sea.
 
 ## Gate check (research/SCRIPT_HOOK_STUDY.md §8)
 | rule | how |

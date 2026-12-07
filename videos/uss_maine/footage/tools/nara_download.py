@@ -25,7 +25,7 @@ for nid in ids:
             if kind == "photo":
                 im = Image.open(tmp); im.load()
                 if im.mode not in ("RGB", "L"): im = im.convert("RGB")
-                s = 3840 / max(im.size)
+                s = int(os.environ.get("CAP", 3840)) / max(im.size)
                 if s < 1: im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
                 im.save(f, "JPEG", quality=90); os.remove(tmp)
             else: os.rename(tmp, f)
