@@ -8,7 +8,7 @@ from nara_search import by_id
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 kind, outdir, mf = sys.argv[1:4]; ids = sys.argv[4:] or sys.stdin.read().split(); os.makedirs(outdir, exist_ok=True)
-UA = "ship-channel-research/1.0"
+UA = "FleetsEndResearch/1.0"
 for nid in ids:
     try:
         r = by_id(nid); dos = r.get("digitalObjects") or []

@@ -2,7 +2,7 @@
 """iameta.py ID... : archive.org item metadata: title, licenseurl, creator, date, files (name,size,format,length,w,h)"""
 import sys, json, urllib.request
 for i in sys.argv[1:]:
-    try: d = json.load(urllib.request.urlopen(urllib.request.Request("https://archive.org/metadata/" + i, headers={"User-Agent": "ship-channel-research/1.0"}), timeout=60))
+    try: d = json.load(urllib.request.urlopen(urllib.request.Request("https://archive.org/metadata/" + i, headers={"User-Agent": "FleetsEndResearch/1.0"}), timeout=60))
     except Exception as e: print(i, "ERR", e); continue
     m = d.get("metadata", {})
     if not m: print(i, "NOT FOUND"); continue

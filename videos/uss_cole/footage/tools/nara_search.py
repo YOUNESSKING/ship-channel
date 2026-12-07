@@ -4,7 +4,7 @@ usage: nara_search.py "query" [--type photo|film|all] [--pages N] [--json out.js
 Prints one line per hit: naId | localId | date | useRestriction | #digital | title.
 Do NOT pass a limit param (breaks the proxy). Filter name is typesOfMaterials."""
 import sys, json, urllib.request, urllib.parse, argparse, ssl
-H = {"Content-Type": "application/json", "User-Agent": "ship-channel-research/1.0"}
+H = {"Content-Type": "application/json", "User-Agent": "FleetsEndResearch/1.0"}
 T = {"photo": "Photographs and other Graphic Materials", "film": "Moving Images"}
 def get(params):
     u = "https://catalog.archives.gov/proxy/records/search?" + urllib.parse.urlencode(params)

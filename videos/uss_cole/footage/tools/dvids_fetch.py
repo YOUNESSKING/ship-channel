@@ -4,7 +4,7 @@ usage: dvids_fetch.py OUTDIR META.jsonl URL [URL ...]
 Images: DVIDS CDN serves max 2000w_q95.jpg without a login (the 'Download' button needs an account) - resolution of the original is
 recorded from the page ('Resolution:'). Videos: best progressive mp4 up to 1920x1080 (names taken from the page's m3u8 ladder)."""
 import sys, re, json, os, subprocess, html, urllib.request
-UA = "Mozilla/5.0 (X11; Linux x86_64) ship-channel-research"
+UA = "Mozilla/5.0 (X11; Linux x86_64) FleetsEndResearch/1.0"
 def fetch(u, binary=False):
     for i in range(3):
         try:
