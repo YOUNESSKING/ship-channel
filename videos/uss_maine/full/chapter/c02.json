@@ -126,7 +126,7 @@
    "start": "t34.51",
    "sfx": false,
    "clip": {
-    "file": "c02_s09.mp4",
+    "file": "l_c02_s09.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -198,22 +198,12 @@
    "start": "t58.39",
    "sfx": false,
    "clip": {
-    "file": "c02_s15.mp4",
+    "file": "l_c02_s15.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "REMEMBER THAT WALL",
-      "at": 0.1,
-      "size": 110,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.55
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s16",

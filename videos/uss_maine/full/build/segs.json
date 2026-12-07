@@ -189,27 +189,10 @@
   "dur": 5.26
  },
  {
-  "kind": "photo",
-  "src": "nara_6039420.jpg",
-  "label": "OUTBOARD PROFILE AND DECK PLAN OF THE MAINE (U.S. NAVY / NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.3
-  ],
-  "grade": "ship",
-  "file": "c02_s09.mp4",
-  "dur": 2.04
- },
- {
-  "kind": "photo",
-  "src": "nara_76605518.jpg",
-  "label": "U.S. NAVY PLAN OF THE MAINE'S COAL BUNKERS (NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98501112.mov",
+  "ss": 14.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A COAL-BURNING CRUISER, USS BROOKLYN, 1897 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c02_s11.mp4",
   "dur": 2.73
@@ -222,19 +205,6 @@
   "grade": "ship",
   "file": "c02_s12.mp4",
   "dur": 3.85
- },
- {
-  "kind": "photo",
-  "src": "nara_86752208.jpg",
-  "label": "U.S. NAVY PLAN: THE MAINE'S MIDSHIP 6-INCH MAGAZINE (NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "grade": "ship",
-  "file": "c02_s15.mp4",
-  "dur": 2.27
  },
  {
   "kind": "film",
@@ -299,14 +269,10 @@
   "dur": 2.69
  },
  {
-  "kind": "photo",
-  "src": "nara_496080593_c.jpg",
-  "label": "THE WRECK OF THE MAINE, HAVANA HARBOUR, 1898 (U.S. NAVY / NARA)",
-  "move": "in",
-  "focus": [
-   0.45,
-   0.45
-  ],
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 21.0,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA HARBOUR, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c03_s05.mp4",
   "dur": 5.23
@@ -361,14 +327,10 @@
   "dur": 3.47
  },
  {
-  "kind": "photo",
-  "src": "loc_2016798783.jpg",
-  "label": "THE WRECK OF THE MAINE, HER MAINMAST STILL STANDING, HAVANA, 1898 (DETROIT PUBLISHING CO. / LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.35
-  ],
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 13.3,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA HARBOUR, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c03_s14.mp4",
   "dur": 3.69
@@ -396,14 +358,10 @@
   "dur": 3.34
  },
  {
-  "kind": "photo",
-  "src": "loc_2016799341.jpg",
-  "label": "THE WRECK OF THE MAINE, HAVANA, 1898 (DETROIT PUBLISHING CO. / LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 43.5,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA HARBOUR, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c03_s19.mp4",
   "dur": 3.87
@@ -516,7 +474,7 @@
  {
   "kind": "film",
   "src": "loc_98500970.mov",
-  "ss": 16.0,
+  "ss": 17.0,
   "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c04_s11.mp4",
@@ -545,14 +503,10 @@
   "dur": 4.51
  },
  {
-  "kind": "photo",
-  "src": "loc_2019634950_c.jpg",
-  "label": "THE WRECK, AFT LOOKING FORWARD, 1898 (STEREOGRAPH, STROHMEYER & WYMAN / LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.45
-  ],
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 53.0,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA HARBOUR, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c04_s15.mp4",
   "dur": 3.18
@@ -675,14 +629,10 @@
   "dur": 5.4
  },
  {
-  "kind": "photo",
-  "src": "loc_2013646059.jpg",
-  "label": "THE WRECK, STILL IN HAVANA HARBOUR, AFTER 1898 (LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.45
-  ],
+  "kind": "film",
+  "src": "loc_00694322.mov",
+  "ss": 150.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · THE BUSY PORT OF HAVANA, 1899 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c05_s01.mp4",
   "dur": 6.02
@@ -1183,14 +1133,10 @@
   "dur": 6.05
  },
  {
-  "kind": "photo",
-  "src": "nara_167817746.jpg",
-  "label": "THE MAINE'S LONGITUDINAL ELEVATION, U.S. NAVY PLAN (NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98501110.mov",
+  "ss": 30.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · THE NAVY OF 1898: USS TEXAS (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c07_s04.mp4",
   "dur": 6.3

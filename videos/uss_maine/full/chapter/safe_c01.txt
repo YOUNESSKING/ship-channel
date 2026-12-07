@@ -3,4 +3,4 @@ safe_area.js adjusted:
   fit x0.96: “NO EVIDENCE THAT A MINE
   fit x0.98: STILL DOWN THERE?
   fit x0.88: REMEMBER THE MAINE
-PASS: no text breaks the size / safe-area / font rules (53.4 s checked every 0.5 s)
+PASS: no text breaks the size / safe-area / font rules (54.4 s checked every 0.5 s)

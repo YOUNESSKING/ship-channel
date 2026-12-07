@@ -1,6 +1,6 @@
 # Shot list report (make_chapters.py)
 
-217 shots; 134 film/photo segments; 70 Lemo scenes
+217 shots; 132 film/photo segments; 72 Lemo scenes
 
 | ch | shot | start | dur | template | clip |
 |---|---|---|---|---|---|
@@ -30,13 +30,13 @@
 | c02 | s06 | 88.83 | 2.86 | clip_plain | c02_s06.mp4 |
 | c02 | s07 | 91.69 | 3.11 | clip_plain | c02_s07.mp4 |
 | c02 | s08 | 94.8 | 4.91 | kinetic | c02_s08.mp4 |
-| c02 | s09 | 99.71 | 1.69 | clip_plain | c02_s09.mp4 |
+| c02 | s09 | 99.71 | 1.69 | clip_plain | l_c02_s09.mp4 |
 | c02 | s10 | 101.4 | 5.96 | clip_plain | l_c02_s10.mp4 |
 | c02 | s11 | 107.36 | 2.38 | clip_plain | c02_s11.mp4 |
 | c02 | s12 | 109.74 | 3.5 | clip_plain | c02_s12.mp4 |
 | c02 | s13 | 113.24 | 5.94 | clip_plain | l_c02_s13.mp4 |
 | c02 | s14 | 119.18 | 4.41 | clip_plain | l_c02_s14.mp4 |
-| c02 | s15 | 123.59 | 1.92 | kinetic | c02_s15.mp4 |
+| c02 | s15 | 123.59 | 1.92 | clip_plain | l_c02_s15.mp4 |
 | c02 | s16 | 125.51 | 4.45 | clip_plain | c02_s16.mp4 |
 | c02 | s17 | 129.96 | 1.93 | clip_plain | c02_s17.mp4 |
 | c02 | s18 | 131.89 | 5.27 | clip_plain | c02_s18.mp4 |
@@ -173,7 +173,7 @@
 | c07 | s16 | 642.4 | 4.4 | clip_plain | c07_s16.mp4 |
 | c07 | s17 | 646.8 | 5.52 | clip_plain | l_c07_s17.mp4 |
 | c07 | s18 | 652.32 | 5.79 | clip_plain | l_c07_s18.mp4 |
-| c07 | s19 | 658.11 | 2.01 | kinetic | c07_s19.mp4 |
+| c07 | s19 | 658.11 | 2.01 | clip_plain | c07_s19.mp4 |
 | c07 | s20 | 660.12 | 5.92 | clip_plain | l_c07_s20.mp4 |
 | c07 | s21 | 666.04 | 3.6 | kinetic | c07_s21.mp4 |
 | c07 | s22 | 669.64 | 4.1 | clip_plain | c07_s22.mp4 |

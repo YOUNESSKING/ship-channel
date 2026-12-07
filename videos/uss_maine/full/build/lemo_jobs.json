@@ -122,6 +122,17 @@
   }
  },
  {
+  "file": "l_c02_s09.mp4",
+  "scene": "maine-plan",
+  "p": {
+   "hl": 0,
+   "callouts": [],
+   "title": "USS MAINE, 1895",
+   "kicker": "SCHEMATIC · SIDE VIEW",
+   "dur": 2.04
+  }
+ },
+ {
   "file": "l_c02_s10.mp4",
   "scene": "maine-plan",
   "p": {
@@ -227,6 +238,50 @@
    "title": "COAL AGAINST POWDER",
    "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
    "dur": 4.76
+  }
+ },
+ {
+  "file": "l_c02_s15.mp4",
+  "scene": "maine-cut",
+  "p": {
+   "draw": 0.01,
+   "zoom": 1.9,
+   "zoom_at": -2,
+   "fx": 205,
+   "lit": [
+    {
+     "id": "a16",
+     "at": 0,
+     "v": 0.25
+    },
+    {
+     "id": "mag6",
+     "at": 0,
+     "v": 0.25
+    }
+   ],
+   "labels": [
+    {
+     "id": "a16",
+     "at": 0,
+     "text": "COAL",
+     "dx": -30
+    },
+    {
+     "id": "mag6",
+     "at": 0,
+     "text": "POWDER",
+     "dx": 30
+    }
+   ],
+   "wall": {
+    "x": 200,
+    "at": 0,
+    "text": "REMEMBER THAT WALL"
+   },
+   "title": "COAL AGAINST POWDER",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 2.27
   }
  },
  {

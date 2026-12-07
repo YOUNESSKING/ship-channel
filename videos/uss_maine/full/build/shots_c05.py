@@ -2,7 +2,7 @@
 from shots_common import *
 
 SHOTS = [
- ("She sat there for twelve years", P("loc_2013646059", "THE WRECK, STILL IN HAVANA HARBOUR, AFTER 1898 (LIBRARY OF CONGRESS)", "in", [0.5, 0.45])),
+ ("She sat there for twelve years", F(FEVAC, 150.0, f"ILLUSTRATIVE · {ED} · THE BUSY PORT OF HAVANA, 1899 {LOCS}")),
  ("Inside her were the bodies", P("nara_505633235_c", "THE WRECK DECORATED BY ORDER OF CUBA'S PRESIDENT, 30 MAY 1902 (U.S. NAVY / NARA)", "in", [0.5, 0.4])),
  ("So in May 1910", K(P("nara_505633229_c", "THE WRECK IN HAVANA HARBOUR, ABOUT 1902 (U.S. NAVY / NARA)", "in", [0.5, 0.5]), [{'text': '9 MAY 1910', 'at': '@May', 'size': 90}, {'text': 'A LAW', 'at': '@law', 'size': 120, 'color': '#D9572B'}], kicker='ACT OF CONGRESS', dim=0.5)),
  ("the Army would raise the wreck", K(P("loc_2013646058", "THE WRECK, STILL IN HAVANA HARBOUR, 1906 (LIBRARY OF CONGRESS)", "in", [0.5, 0.5]), [{'text': 'RAISE IT,', 'at': '@raise', 'size': 100}, {'text': 'OR REMOVE IT', 'at': '@remove', 'size': 100, 'color': '#D9572B'}], kicker='THE LAW OF 9 MAY 1910', dim=0.5)),

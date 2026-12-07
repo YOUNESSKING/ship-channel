@@ -308,19 +308,9 @@
     "file": "c07_s19.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "EVEN THE CLUES DISAGREE",
-      "at": "@clues",
-      "size": 96,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.5
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s20",

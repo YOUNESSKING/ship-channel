@@ -1,3 +1,9 @@
 safe_area.js adjusted:
   size 25->25.4: THE LAW OF 9 MAY 1910
-PASS: no text breaks the size / safe-area / font rules (74.4 s checked every 0.5 s)
+  size 25->25.4: A COUNTERWEIGHT · RICKOVER, 19
+  size 25->25.4: THE HARBOUR FLOOR, GRADED TO
+  fit x0.98: LASHED UPSIDE DOWN
+  wrap: THE HARBOUR FLOOR, GRADED TO
+  lift 10px: THE HARBOUR FLOOR, GRADED TO37
+  lift 28px: THE HARBOUR FLOOR, GRADED TO37
+PASS: no text breaks the size / safe-area / font rules (85.0 s checked every 0.5 s)
