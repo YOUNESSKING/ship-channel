@@ -60,7 +60,7 @@ Built 2026-12-07 from `RESEARCH.md` (source keys [R], [SC], [ANC] etc. defined t
 | 53 | Rickover: "There is no evidence that a mine destroyed the Maine." Most likely: fire in coal bunker A-16 next to the 6-inch reserve magazine A-14-M | [R] | confirmed (exact words) |
 | 54 | one steel plate, "probably 1/4-inch thick", between the bunker and the powder; coal aboard ~3 months; bunker not inspected for ~12 hours | [R] App. A | confirmed |
 | 55 | "more than 20 coal bunker fires" on US warships 1894-1908 | [R] App. A | confirmed |
-| 56 | 1998 National Geographic (AME study): bunker fire could heat the nearest powder canister enough to ignite within ~4 hours; a small mine also could have done it; "inconclusive" | [DN98]; [CFR] | secondary: attribute to National Geographic |
+| 56 | 1998 National Geographic (AME study): bunker fire could heat the nearest powder canister enough to ignite within ~4 hours; a small mine also could have done it; "inconclusive" | [DN98]; [CFR] | secondary: attribute to National Geographic | Lean toward a mine ("more likely than Rickover had"): FACTCHECK_C #56, source O. P. Jons 2005 (WIT Press, CSC Advanced Marine Center), "more probable than previously thought".
 | 57 | wreck located Oct 2000 by a US-Cuban-Canadian team (Paulina Zelitsky / Exploramar, Cuban ship Ulises), about 3 miles off Havana, about 1,150 m (two-thirds of a mile) down, announced 21 Nov 2000 | [AP00]; [ABC] | secondary (AP): attribute "an expedition with Cuban permission" |
 | 58 | team said no artefacts removed; well preserved but broken up | [ABC] | secondary |
 | 59 | US law: title to a US sunken military craft is lost only by "express divestiture", "regardless of when the sunken military craft sank" | [SMCA] §1401 | confirmed (official) |

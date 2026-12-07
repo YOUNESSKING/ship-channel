@@ -26,7 +26,7 @@ window.render = (t) => {
   g.fillStyle = 'rgba(8,16,28,0.74)'; g.fillRect(0, 0, W, H);
   g.font = '700 74px IB'; g.fillStyle = COL.text; g.fillText(P.head, 70, 150); const w1 = g.measureText(P.head).width; g.fillStyle = COL.red; g.fillText(P.head_red, 70 + w1, 150); push('h', P.head + P.head_red, 70, 90, 70 + w1 + 500, 160);
   // camera: onto each card while it is read, back out for the verdict
-  const K = []; P.cards.forEach((c, i) => { const nx = P.cards[i + 1] ? P.cards[i + 1].at - 0.3 : (P.verdict ? P.verdict_at - 0.35 : P.dur); const cx = i ? (CX[i - 1] + CX[i] + CW) / 2 : CX[i] + CW / 2, z = i ? 1.42 : 1.55; K.push([c.at, cx, 460, z], [nx, cx, 460, z]); });   // Maine r1: from the 2nd card on, frame the previous card too (no half-cropped card)
+  const K = []; P.cards.forEach((c, i) => { const nx = P.cards[i + 1] ? P.cards[i + 1].at - 0.3 : (P.verdict ? P.verdict_at - 0.35 : P.dur); const cx = i ? (CX[i - 1] + CX[i] + CW) / 2 : CX[i] + CW / 2, z = i ? 1.5 : 1.55; K.push([c.at, cx, 460, z], [nx, cx, 460, z]); });   // Maine r1: from the 2nd card on, frame the previous card too (no half-cropped card)
   K.push([P.verdict ? P.verdict_at : P.dur, 960, 560, 1.0]);
   let cam = [0, K[0] ? K[0][1] : 960, 460, 1.55];
   for (let i = 0; i < K.length - 1; i++) { const [t0, x0, y0, z0] = K[i], [t1, x1, y1, z1] = K[i + 1]; if (t >= t0 && t < t1) { const k = eo(seg(t, t0, t1)); cam = [t, lerp(x0, x1, k), lerp(y0, y1, k), lerp(z0, z1, k)]; break; } if (t >= t1) cam = [t, x1, y1, z1]; }

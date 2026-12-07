@@ -2,7 +2,7 @@
 from shots_common import *
 
 SHOTS = [
- ("She sat there for twelve years", F(FEVAC, 150.0, f"ILLUSTRATIVE · {ED} · THE BUSY PORT OF HAVANA, 1899 {LOCS}")),
+ ("She sat there for twelve years", F(FMORRO, 55.0, f"ILLUSTRATIVE · {ED} · HAVANA HARBOUR, 1898 {LOCS}")),
  ("Inside her were the bodies", P("nara_505633235_c", "THE WRECK DECORATED BY ORDER OF CUBA'S PRESIDENT, 30 MAY 1902 (U.S. NAVY / NARA)", "in", [0.5, 0.4])),
  ("So in May 1910", K(P("nara_505633229_c", "THE WRECK IN HAVANA HARBOUR, ABOUT 1902 (U.S. NAVY / NARA)", "in", [0.5, 0.5]), [{'text': '9 MAY 1910', 'at': '@May', 'size': 90}, {'text': 'A LAW', 'at': '@law', 'size': 120, 'color': '#D9572B'}], kicker='ACT OF CONGRESS', dim=0.5)),
  ("the Army would raise the wreck", K(P("loc_2013646058", "THE WRECK, STILL IN HAVANA HARBOUR, 1906 (LIBRARY OF CONGRESS)", "in", [0.5, 0.5]), [{'text': 'RAISE IT,', 'at': '@raise', 'size': 100}, {'text': 'OR REMOVE IT', 'at': '@remove', 'size': 100, 'color': '#D9572B'}], kicker='THE LAW OF 9 MAY 1910', dim=0.5)),
@@ -38,8 +38,8 @@ SHOTS = [
      title="THE SECOND BOARD, 1911", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
  ("Two official boards", K(P(WRECKST2, "THE WRECK OF THE MAINE, 1898 (STEREOGRAPH, KEYSTONE / LIBRARY OF CONGRESS)", "in", [0.5, 0.5]), [{"text": "TWO BOARDS.", "at": 0.05, "size": 100}, {"text": "TWO MINES.", "at": "@mines", "size": 100}, {"text": "TWO PLACES.", "at": "@places", "size": 100, "color": "#D9572B"}], dim=.5)),
  ("And still, nobody named", K(P(SUNRISE, "THE MAINE AT SUNRISE, 16 FEBRUARY 1898 (ARMY CORPS OF ENGINEERS / NARA)", "in", [0.5, 0.5]), [{"text": "NOBODY NAMED.", "at": "@named", "size": 110, "color": "#D9572B"}], dim=.5)),
- ("Inside the cofferdam, the engineers", L("maine-count", n=65, at=0.2, rate=30, big="65", big_at="@sixty", sub="REMAINS FOUND, 1911-12 · ARLINGTON'S COUNT", kicker="ANIMATION · ONE MARK PER MAN · ARLINGTON NATIONAL CEMETERY", assets={"bg.jpg": PH(LEVEL22)})),
- ("Only one of them", L("maine-count", n=65, at=-5, rate=30, big="65", big_at=-5, sub="REMAINS FOUND, 1911-12", hl=0, hl_at="@one", hl_text="ONE NAMED", kicker="ANIMATION · ONE MARK PER MAN · ARLINGTON NATIONAL CEMETERY", assets={"bg.jpg": PH(LEVEL22)})),
+ ("Inside the cofferdam, the engineers", L("maine-count", n=65, at=0.2, rate=30, big="65", big_at="@sixty", sub="REMAINS FOUND", kicker="ANIMATION · ONE MARK PER MAN · 1911-12 · ARLINGTON NATIONAL CEMETERY'S COUNT", assets={"bg.jpg": PH(LEVEL22)})),
+ ("Only one of them", L("maine-count", n=65, at=-5, rate=30, big="65", big_at=-5, sub="REMAINS FOUND", hl=0, hl_at="@one", hl_text="ONE NAMED", kicker="ANIMATION · ONE MARK PER MAN · 1911-12 · ARLINGTON NATIONAL CEMETERY'S COUNT", assets={"bg.jpg": PH(LEVEL22)})),
  ("In March 1912, they were carried", mapshot("us_east_gulf", [{"t": 0, "lon": -77.9, "lat": 37.7, "alt": 520, "look": [-77.05, 38.89], "fov": 37}, {"t": 5.0, "lon": -77.6, "lat": 38.1, "alt": 380, "look": [-77.05, 38.89], "fov": 35}],
      [banner("WASHINGTON, 23 MARCH 1912", "THE FUNERAL"), pin("ARLINGTON", True), pin("WASHINGTON")],
      [{"fixed": [36, 78], "at": 0}, {"lon": ARLINGTON[0], "lat": ARLINGTON[1], "at": "@coffins"}, {"lon": WASHINGTON[0] + 0.15, "lat": WASHINGTON[1] + 0.12, "at": "@Washington"}],
