@@ -4,11 +4,11 @@ CASE = [dict(date="JUNE 2008", tag="FIRST CHARGES", lines=["DEATH PENALTY", "SOU
         dict(date="2011", tag="CHARGED AGAIN", lines=["DEATH PENALTY", "SOUGHT AGAIN"], red=True), dict(date="9 NOV 2011", tag="GUANTÁNAMO", lines=["ARRAIGNED"])]
 CK = dict(title="THE CASE, 2008-2011", kicker="SOURCES: DOD · OFFICE OF MILITARY COMMISSIONS · PRESS", cards=CASE, assets={"img0.jpg": PH(CAMPJ), "img1.jpg": PH(COURT_TERM), "img2.jpg": PH(MARTINS), "img3.jpg": PH(KAMMEN12)})
 SHOTS = [
- ("There was no ordinary courtroom", F(COURTV, 105.0, "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
+ ("There was no ordinary courtroom", F(COURTV, 106.3, "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
  ("So the government used a new one", F(COURTV, 137.0, "CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
- ("a military commission", K(F(COURTV, 120.0, "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "A MILITARY COMMISSION", "at": "@commission", "size": 90}, {"text": "ITS OWN RULES", "at": "@rules", "size": 100, "color": "#D9572B"}], kicker="CREATED AFTER 9/11", dim=0.5)),
- ("Every one of those rules", K(F(ELC14, 131.0, "“PUSH TO TALK”: A MICROPHONE IN THE COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "ARGUED OVER", "at": "@argued", "size": 110}], dim=0.5)),
- ("In an ordinary federal court", K(F(COURTV, 30.0, "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "A FEDERAL COURT:", "at": "@federal", "size": 90}, {"text": "SETTLED FOR DECADES", "at": "@settled", "size": 96, "color": "#D9572B"}], dim=0.55)),
+ ("a military commission", K(F(COURTV, 120.4, "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "A MILITARY COMMISSION", "at": "@commission", "size": 90}, {"text": "ITS OWN RULES", "at": "@rules", "size": 100, "color": "#D9572B"}], kicker="CREATED AFTER 9/11", dim=0.5)),
+ ("Every one of those rules", K(F(ELC14, 155.3, "“PUSH TO TALK”: A MICROPHONE IN THE COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "ARGUED OVER", "at": "@argued", "size": 110}], dim=0.5)),
+ ("In an ordinary federal court", K(F(COURTV, 28.2, "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "A FEDERAL COURT:", "at": "@federal", "size": 90}, {"text": "SETTLED FOR DECADES", "at": "@settled", "size": 96, "color": "#D9572B"}], dim=0.55)),
  ("What evidence counts", L("cole-board", head="AT GUANTÁNAMO, ALL NEW ", head_red="", cards=[dict(tag="QUESTION 1", at=0.05, kind="number", lines=["WHAT EVIDENCE", "COUNTS"]),
      dict(tag="QUESTION 2", at="@defendant", kind="number", lines=["WHAT A DEFENDANT", "MAY SEE"]), dict(tag="QUESTION 3", at="@judge", kind="number", lines=["WHAT A JUDGE", "MAY KEEP SECRET"])],
      verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ)})),
@@ -23,9 +23,9 @@ SHOTS = [
  ("Then the case started going in circles", K(F(GTMO_IN, 100.0, "USS COLE ENTERS GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)"), [{"text": "IN CIRCLES", "at": "@circles", "size": 120}], dim=0.5)),
  ("In 2017, his lead defence lawyers", N(P(KAMMEN14, "RICHARD KAMMEN, THEN LEAD DEFENCE COUNSEL FOR AL-NASHIRI, GUANTÁNAMO, NOV 2014 (DOD)", "in", [0.5, 0.4]), "LEAD DEFENCE LAWYERS QUIT", "2017", "@2017", None)),
  ("over a suspected listening device", K(F(ELC11, 3.0, "THE SPECTATOR GALLERY, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)", fit="pillar"), [{"text": "A SUSPECTED", "at": "@suspected", "size": 96}, {"text": "LISTENING DEVICE", "at": "@listening", "size": 100, "color": "#D9572B"}], dim=0.5)),
- ("The judge held the chief defence", K(F(COURTV, 112.0, "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "HELD IN CONTEMPT", "at": "@contempt", "size": 100}], kicker="THE CHIEF DEFENCE COUNSEL, A MARINE GENERAL", dim=0.5)),
+ ("The judge held the chief defence", K(F(ELC14, 10.0, "A FENCED WALKWAY, EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "HELD IN CONTEMPT", "at": "@contempt", "size": 100}], kicker="THE CHIEF DEFENCE COUNSEL, A MARINE GENERAL", dim=0.5)),
  ("a conviction a federal judge", K(F(COURTV, 89.0, "THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "CONVICTION", "at": "@conviction", "size": 100}, {"text": "THROWN OUT, 2018", "at": "@threw", "size": 100, "color": "#D9572B"}], kicker="A FEDERAL JUDGE", dim=0.5)),
- ("Then it came out that the judge", K(F(ELC14, 90.0, "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "AND THE JUDGE?", "at": "@judge", "size": 110}], dim=0.5)),
+ ("Then it came out that the judge", K(F(ELC14, 106.2, "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "AND THE JUDGE?", "at": "@judge", "size": 110}], dim=0.5)),
  ("at the Justice Department", K(F(ELC11, 45.0, "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)", fit="pillar"), [{"text": "APPLYING FOR A JOB", "at": "@Justice", "size": 90}, {"text": "AT THE JUSTICE DEPT.", "at": "@ruling", "size": 96, "color": "#D9572B"}], kicker="WHILE HE WAS RULING ON THE CASE", dim=0.55)),
  ("In 2019, a federal appeals court", L("cole-board", head="2019 ", head_red="", cards=[dict(tag="U.S. COURT OF APPEALS, D.C. CIRCUIT", at="@threw", kind="number", lines=["2+ YEARS OF RULINGS", "THROWN OUT"])],
      verdict="", verdict_at=99, assets={"bg.jpg": PH(COURT_TERM)})),

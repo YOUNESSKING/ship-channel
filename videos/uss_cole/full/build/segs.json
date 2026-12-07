@@ -34,7 +34,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_578152.mp4",
-  "ss": 19.6,
+  "ss": 18.3,
   "label": "SHORING TIMBERS INSIDE COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c01_s09.mp4",
@@ -78,7 +78,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_384521.mp4",
-  "ss": 89.0,
+  "ss": 94.4,
   "label": "JUDGE'S CHAIR, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -181,7 +181,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_939943.mp4",
-  "ss": 47.0,
+  "ss": 45.6,
   "label": "A SIGNALMAN AT USS COLE'S FLAG BAG, 2024 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c02_s09.mp4",
@@ -203,7 +203,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_939943.mp4",
-  "ss": 113.0,
+  "ss": 114.55,
   "label": "A SAILOR ON WATCH ABOARD USS COLE, 2024 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c02_s12.mp4",
@@ -251,7 +251,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_856784.mp4",
-  "ss": 232.0,
+  "ss": 233.1,
   "label": "SAILORS AT USS COLE'S RAIL, 2022 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c02_s20.mp4",
@@ -320,13 +320,14 @@
   "ss": 2754.0,
   "label": "THE SHIP'S BELL, 20TH ANNIVERSARY, NORFOLK, 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
+  "crop": "1728:972:0:0",
   "file": "c02_s34.mp4",
   "dur": 2.51
  },
  {
   "kind": "film",
   "src": "dvids_vid_428101.mp4",
-  "ss": 5.0,
+  "ss": 6.0,
   "label": "COLE REMEMBRANCE CEREMONY, ARLINGTON NATIONAL CEMETERY · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c02_s35.mp4",
@@ -335,7 +336,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_768853.mp4",
-  "ss": 586.0,
+  "ss": 586.2,
   "label": "A WREATH FOR THE 17 BESIDE USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c02_s36.mp4",
@@ -343,9 +344,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_768849.mp4",
-  "ss": 61.0,
-  "label": "COLE'S CREW ASLEEP ON DECK, ADEN, OCT 2000 · ARCHIVE FOOTAGE IN A U.S. NAVY VIDEO (DVIDS)",
+  "src": "dvids_vid_578152.mp4",
+  "ss": 20.6,
+  "label": "COLE'S CREW ASLEEP ON DECK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c03_s01.mp4",
   "dur": 4.89
@@ -366,7 +367,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_365987.mp4",
-  "ss": 66.0,
+  "ss": 67.45,
   "label": "WATER AND OIL ON A DECK INSIDE COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
   "grade": "none",
   "file": "c03_s04.mp4",
@@ -374,10 +375,11 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_578152.mp4",
-  "ss": 22.0,
-  "label": "COLE'S CREW ASLEEP ON DECK BETWEEN SHIFTS, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_768849.mp4",
+  "ss": 63.8,
+  "label": "COLE'S CREW ASLEEP ON DECK BETWEEN SHIFTS, ADEN, OCT 2000 · ARCHIVE FOOTAGE IN A U.S. NAVY VIDEO (DVIDS)",
   "grade": "none",
+  "crop": "1632:918:0:162",
   "file": "c03_s07.mp4",
   "dur": 2.2
  },
@@ -393,7 +395,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_725546.mp4",
-  "ss": 13.0,
+  "ss": 21.6,
   "label": "ILLUSTRATIVE · A HOSE TEAM ON ANOTHER DESTROYER, USS PINCKNEY · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c03_s11.mp4",
@@ -402,7 +404,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_578155.mp4",
-  "ss": 34.0,
+  "ss": 30.8,
   "label": "ILLUSTRATIVE · COLE SAILORS IN FIREFIGHTING GEAR, 2017 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c03_s12.mp4",
@@ -586,7 +588,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_365984.mp4",
-  "ss": 48.0,
+  "ss": 48.5,
   "label": "BLUE MARLIN CARRIES USS COLE AT SEA, 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
   "grade": "none",
   "file": "c04_s16.mp4",
@@ -607,6 +609,7 @@
   "ss": 1107.0,
   "label": "INGALLS SHIPBUILDING, PASCAGOULA: “RETURN USS COLE TO FLEET” · ARCHIVE PHOTO IN A U.S. NAVY VIDEO (DVIDS)",
   "grade": "none",
+  "crop": "1728:972:0:0",
   "file": "c04_s19.mp4",
   "dur": 4.34
  },
@@ -616,13 +619,14 @@
   "ss": 1115.0,
   "label": "USS COLE UNDER WAY AFTER HER REPAIR · ARCHIVE FOOTAGE IN A U.S. NAVY VIDEO (DVIDS)",
   "grade": "none",
+  "crop": "1728:972:0:0",
   "file": "c04_s20.mp4",
   "dur": 2.07
  },
  {
   "kind": "film",
   "src": "dvids_vid_365984.mp4",
-  "ss": 131.0,
+  "ss": 135.7,
   "label": "COLE ON THE BLOCKS AT PASCAGOULA, DEC 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
   "grade": "none",
   "file": "c04_s21.mp4",
@@ -745,8 +749,8 @@
  {
   "kind": "film",
   "src": "dvids_vid_768849.mp4",
-  "ss": 291.0,
-  "label": "MEMORIAL FLAGS ABOARD USS COLE · U.S. NAVY (DVIDS)",
+  "ss": 286.0,
+  "label": "A SAILOR POLISHES THE BRASS MEMORIAL STARS IN COLE'S DECK · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c05_s14.mp4",
   "dur": 5.05
@@ -780,8 +784,8 @@
  {
   "kind": "film",
   "src": "dvids_vid_971211.mp4",
-  "ss": 0.5,
-  "label": "USS COLE'S FORECASTLE, 2025 · U.S. NAVY (DVIDS)",
+  "ss": 3.2,
+  "label": "USS COLE'S OFFICERS ON THE BRIDGE WING AT SEA, 2025 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c05_s21.mp4",
   "dur": 5.24
@@ -798,7 +802,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_428101.mp4",
-  "ss": 77.0,
+  "ss": 78.8,
   "label": "YOUNG SAILORS AT A COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c05_s25.mp4",
@@ -856,7 +860,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_384521.mp4",
-  "ss": 147.0,
+  "ss": 145.5,
   "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -878,18 +882,17 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_152596.mp4",
-  "ss": 117.0,
-  "label": "THE OLD AIR TERMINAL USED FOR THE COMMISSIONS, GUANTÁNAMO, 2012 · DOD (DVIDS)",
+  "src": "dvids_vid_428101.mp4",
+  "ss": 6.5,
+  "label": "COLE REMEMBRANCE CEREMONY, ARLINGTON NATIONAL CEMETERY · U.S. NAVY (DVIDS)",
   "grade": "none",
-  "fit": "pillar",
   "file": "c06_s11.mp4",
   "dur": 6.29
  },
  {
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 111.0,
+  "ss": 110.2,
   "label": "THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -922,7 +925,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 105.0,
+  "ss": 106.3,
   "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -942,7 +945,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 120.0,
+  "ss": 120.4,
   "label": "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -952,7 +955,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_384521.mp4",
-  "ss": 131.0,
+  "ss": 155.3,
   "label": "“PUSH TO TALK”: A MICROPHONE IN THE COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -962,7 +965,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 30.0,
+  "ss": 28.2,
   "label": "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1025,9 +1028,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_152596.mp4",
-  "ss": 112.0,
-  "label": "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "src": "dvids_vid_384521.mp4",
+  "ss": 10.0,
+  "label": "A FENCED WALKWAY, EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
   "file": "c07_s17.mp4",
@@ -1046,7 +1049,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_384521.mp4",
-  "ss": 90.0,
+  "ss": 106.2,
   "label": "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1123,7 +1126,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_384521.mp4",
-  "ss": 106.0,
+  "ss": 110.6,
   "label": "COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1174,9 +1177,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_428101.mp4",
-  "ss": 49.0,
-  "label": "A SAILOR WITH THE FLAG, COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 246.0,
+  "label": "A SAILOR WITH THE FLAG, USS COLE MEMORIAL CEREMONY, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s13.mp4",
   "dur": 4.7
@@ -1263,7 +1266,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 105.0,
+  "ss": 96.1,
   "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1273,7 +1276,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_384521.mp4",
-  "ss": 26.0,
+  "ss": 7.0,
   "label": "ILLUSTRATIVE · A WALKWAY IN THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1312,7 +1315,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_384521.mp4",
-  "ss": 120.0,
+  "ss": 175.7,
   "label": "COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1348,7 +1351,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 32.0,
+  "ss": 34.3,
   "label": "A GAVEL ON THE BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1393,7 +1396,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_578152.mp4",
-  "ss": 33.0,
+  "ss": 33.9,
   "label": "USS COLE'S CREW ON THE BRIDGE, 2017 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c09_s12.mp4",
@@ -1472,7 +1475,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_365981.mp4",
-  "ss": 342.0,
+  "ss": 339.0,
   "label": "A WREATH FOR THE 17 ABOARD USS COLE, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c09_s20.mp4",
@@ -1512,18 +1515,18 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_428101.mp4",
-  "ss": 29.0,
-  "label": "THE SHIP'S BELL AMONG THE HEADSTONES, ARLINGTON · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_365981.mp4",
+  "ss": 300.0,
+  "label": "THE SHIP'S BELL TOLLS FOR THE 17, USS COLE, 2014 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c09_s28.mp4",
   "dur": 3.97
  },
  {
   "kind": "film",
-  "src": "dvids_vid_578152.mp4",
-  "ss": 19.6,
-  "label": "SHORING INSIDE USS COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 113.8,
+  "label": "SHORING INSIDE USS COLE, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
   "grade": "none",
   "file": "c09_s29.mp4",
   "dur": 3.63
@@ -1531,25 +1534,27 @@
  {
   "kind": "film",
   "src": "dvids_vid_769201.mp4",
-  "ss": 2756.0,
+  "ss": 2755.4,
   "label": "THE SHIP'S BELL FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
+  "crop": "1728:972:0:0",
   "file": "c09_s31.mp4",
   "dur": 6.19
  },
  {
   "kind": "film",
   "src": "dvids_vid_769201.mp4",
-  "ss": 3126.0,
+  "ss": 3127.1,
   "label": "A RIFLE SALUTE FOR THE 17, NORFOLK, 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
+  "crop": "1728:972:0:0",
   "file": "c09_s32.mp4",
   "dur": 2.45
  },
  {
   "kind": "film",
   "src": "dvids_vid_768853.mp4",
-  "ss": 614.0,
+  "ss": 613.6,
   "label": "USS COLE (DDG-67) AT SEA, OCT 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c09_s34.mp4",
