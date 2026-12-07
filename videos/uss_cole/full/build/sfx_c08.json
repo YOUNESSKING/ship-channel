@@ -1,0 +1,26 @@
+{
+ "chapter": "c08",
+ "cues": [
+  {
+   "shot": "s04",
+   "at": 1.259,
+   "role": "hit",
+   "note": "SUPPRESSED stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s14",
+   "at": 0.569,
+   "role": "tick",
+   "note": "shutter: a technicality",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s20",
+   "at": 2.525,
+   "role": "pop",
+   "note": "REJECTED lands",
+   "file": "pop_b__844f57e0.wav"
+  }
+ ]
+}

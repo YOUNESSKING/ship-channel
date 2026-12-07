@@ -1,0 +1,40 @@
+{
+ "chapter": "c09",
+ "cues": [
+  {
+   "shot": "s05",
+   "at": 0.125,
+   "role": "pop",
+   "note": "20 lands",
+   "file": "pop_b__844f57e0.wav"
+  },
+  {
+   "shot": "s21",
+   "at": 0.0,
+   "role": "riser",
+   "note": "into the answer",
+   "lead": true
+  },
+  {
+   "shot": "s22",
+   "at": 1.422,
+   "role": "tick",
+   "note": "light table: tick 1",
+   "file": "pop_a__9da883ac.wav"
+  },
+  {
+   "shot": "s23",
+   "at": 2.942,
+   "role": "tick",
+   "note": "light table: tick 2",
+   "file": "pop_a__9da883ac.wav"
+  },
+  {
+   "shot": "s27",
+   "at": 3.776,
+   "role": "tick",
+   "note": "pen: tick 4",
+   "file": "ov:pen"
+  }
+ ]
+}

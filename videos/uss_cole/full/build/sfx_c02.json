@@ -1,0 +1,33 @@
+{
+ "chapter": "c02",
+ "cues": [
+  {
+   "shot": "s12",
+   "at": 1.556,
+   "role": "tick",
+   "note": "typewriter: THREAT CONDITION BRAVO",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s13",
+   "at": 0.123,
+   "role": "hit",
+   "note": "27 lands",
+   "file": "boom_a__2f0a40ab.wav"
+  },
+  {
+   "shot": "s19",
+   "at": 4.904,
+   "role": "hit",
+   "note": "CORRECTED stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s27",
+   "at": 3.021,
+   "role": "tick",
+   "note": "pen: 40 x 60 ft",
+   "file": "ov:pen"
+  }
+ ]
+}

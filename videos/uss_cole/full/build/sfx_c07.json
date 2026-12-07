@@ -1,0 +1,27 @@
+{
+ "chapter": "c07",
+ "cues": [
+  {
+   "shot": "s13",
+   "at": 0.42,
+   "role": "hit",
+   "note": "15 YEARS AGO lands",
+   "file": "boom_b__240e5b47.wav"
+  },
+  {
+   "shot": "s21",
+   "at": 3.537,
+   "role": "hit",
+   "note": "THROWN OUT stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s23",
+   "at": 0.901,
+   "role": "boom",
+   "note": "sub thud: GONE",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  }
+ ]
+}

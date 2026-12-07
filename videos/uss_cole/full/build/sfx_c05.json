@@ -1,0 +1,40 @@
+{
+ "chapter": "c05",
+ "cues": [
+  {
+   "shot": "s04",
+   "at": 2.559,
+   "role": "tick",
+   "note": "shutter: about half not in place",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s06",
+   "at": 4.258,
+   "role": "tick",
+   "note": "shutter: acted reasonably",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s09",
+   "at": 0.302,
+   "role": "tick",
+   "note": "typewriter: the CNO's words",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s13",
+   "at": 0.438,
+   "role": "hit",
+   "note": "53 lands",
+   "file": "boom_b__240e5b47.wav"
+  },
+  {
+   "shot": "s22",
+   "at": 2.48,
+   "role": "tick",
+   "note": "page turn: the 9/11 Commission",
+   "file": "ov:page_turn"
+  }
+ ]
+}

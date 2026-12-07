@@ -1,4 +1,4 @@
-"""USS Maine sound design (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
+"""USS Cole sound design (copied from the Maine) (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
 its own recording; no recording more than 3 times; no drone, no waves (beds: projector under B&W archive film only, chosen in sfx.py).
 Maine: NO sound over the photos or film of the dead, the burials, or the 1912 sinking (owner: no sinking SFX); a gun only on the 1899
 film that shows a salute being fired, synced to the measured flash of the cut segment (flash()).
@@ -35,46 +35,45 @@ def G(seg, file, note, pan=0.0, at=None):
 SEGJ = json.load(open(os.path.join(HERE, "segs.json")))
 def seg_of(src, ss): return next(j["file"] for j in SEGJ if j["src"].startswith(src) and abs(j["ss"] - ss) < 0.01)
 CUES = [
+ # Cole (owner rules): effects only on moments that earn one; NO explosion sound over the blast, the damage or the dead (the blast at 11:18
+ # gets a planned music silence instead); no hull-groan / flood / sinking sounds; no gun (no film here shows a gun firing); each recording <= 3 times.
  # c01 hook
- ("Right now, on the seafront", "Right", "whoosh", "first map: down to Havana", {"at_shot": 0.25}),
- ("She blew up in this harbour", "blew", "boom", "sub thud: she blew up (wreck photo)", E("ov:sub_thunder") | {"lowpass": 140}),
- ("Two Navy boards blamed a mine", "boards", "tick", "pen: the two boards' marks", E("ov:pen")),
- ("A third study found", "evidence", "tick", "typewriter: Rickover's words", E("ov:typewriter")),
- ("Today she lies", "Today", "pop", "sonar: depth of the wreck", E("ov:sonar")),
- ("Most people know the slogan", "Remember", "hit", "REMEMBER THE MAINE stamp", E("ov:stamp")),
- # c03 (the explosion: one deep thud over the artist's print, then quiet; no sound over the dead or the burial film)
- ("Then the front of his ship exploded", "exploded", "boom", "sub thud: the explosion (lithograph)", E("ov:sub_thunder") | {"lowpass": 140}),
- ("And then it said this", "Public", "tick", "typewriter: the telegram", E("ov:typewriter")),
- ("In the same telegram", "Spanish", "tick", "typewriter: the telegram", E("ov:typewriter")),
+ ("So why did it take twenty-six years to put", "years", "hit", "26 YEARS? lands", E("boom_a__2f0a40ab.wav")),
+ ("a secret prison, and a courtroom", "prison", "tick", "light table: card 2", E("pop_a__9da883ac.wav")),
+ # c02
+ ("The ship was at Threat Condition", "Bravo", "tick", "typewriter: THREAT CONDITION BRAVO", E("ov:typewriter")),
+ ("Twenty-seven times before", "Twenty", "hit", "27 lands", E("boom_a__2f0a40ab.wav")),
+ ("That was wrong", "wrong", "hit", "CORRECTED stamp", E("ov:stamp")),
+ ("The Navy's history office puts it", "sixty", "tick", "pen: 40 x 60 ft", E("ov:pen")),
+ # c03
+ ("For more than ninety-six hours", "ninety", "hit", "96+ HOURS lands", E("boom_a__2f0a40ab.wav")),
+ ("In his view", "sunk", "tick", "page turn: the NHHC director's words", E("ov:page_turn")),
  # c04
- ("the Maine was destroyed by a mine", "mine", "tick", "shutter: the court's finding", E("ov:shutter")),
- ("at about frame eighteen", "eighteen", "tick", "pen: frame 18", E("ov:pen")),
- ("The court was unable", "unable", "tick", "shutter: nobody named", E("ov:shutter")),
- ("A mine, but nobody", "nobody", "hit", "NOBODY NAMED stamp", E("ov:stamp")),
- ("On the twenty-fifth of April", "war", "hit", "WAR lands", {}),
+ ("She took the long way", "Cape", "tick", "pen: the Cape of Good Hope", E("ov:pen")),
+ ("It took fourteen months", "fourteen", "hit", "14 MONTHS lands", E("boom_b__240e5b47.wav")),
+ ("It looked like a happy ending. It wasn't", "wasn't", "boom", "sub thud: IT WASN'T", E("ov:sub_thunder") | {"lowpass": 140}),
  # c05
- ("Twenty steel cylinders", "Twenty", "pop", "20 cylinders", {}),
- ("Congress spent six hundred", "fifty", "hit", "$650,000", {}),
- ("The external explosion, it wrote", "vicinity", "tick", "page turn: the 1911 report", E("ov:page_turn")),
-# ("Two official boards", "places", "hit", "TWO PLACES", {}),
+ ("Its investigating officer found", "half", "tick", "shutter: about half not in place", E("ov:shutter")),
+ ("But the admirals who reviewed", "reasonably", "tick", "shutter: acted reasonably", E("ov:shutter")),
+ ("the system, all of us", "system", "tick", "typewriter: the CNO's words", E("ov:typewriter")),
+ ("It made fifty-three", "fifty", "hit", "53 lands", E("boom_b__240e5b47.wav")),
+ ("the Cole attack a full", "operation", "tick", "page turn: the 9/11 Commission", E("ov:page_turn")),
  # c06
-# ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 158.0), "file": "charges_c__f6f10ea4.wav"}),
- ("That same year, Sigsbee", "suspected", "tick", "page turn: Sigsbee's words", E("ov:page_turn")),
+ ("when the Senate committee published", "published", "tick", "page turn: the Senate report", E("ov:page_turn")),
  # c07
- ("Its answer was blunt", "evidence", "tick", "shutter: no evidence of a mine", E("ov:shutter")),
- ("Between them, a steel plate", "plate", "tick", "pen: the 1/4-inch plate", E("ov:pen")),
- ("And between 1894 and 1908", "twenty", "pop", "20+ bunker fires", {}),
- ("heating the wall until", "powder", "boom", "the powder goes off (drawing)", E("boom_a__2f0a40ab.wav")),
- ("Its verdict", "proved", "hit", "NOT PROVEN stamp", E("ov:stamp")),
+ ("That was fifteen years ago", "fifteen", "hit", "15 YEARS AGO lands", E("boom_b__240e5b47.wav")),
+ ("In 2019, a federal appeals court", "threw", "hit", "THROWN OUT stamp", E("ov:stamp")),
+ ("Years of work, gone", "gone", "boom", "sub thud: GONE", E("ov:sub_thunder") | {"lowpass": 140}),
  # c08
- ("was lying more than three", "three", "pop", "sonar: the depth", E("ov:sonar")),
- ("About three miles off Havana", "found", "pop", "sonar: found, 2000", E("ov:sonar")),
- ("said in an interview", "Cuba", "tick", "page turn: the quote", E("ov:page_turn")),
- ("So why is the USS Maine still at the bottom off Cuba? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
- ("Because America raised her", "raised", "tick", "tick 1", {}),
- ("and then chose to bury her", "evidence", "tick", "tick 2", {}),
- ("Because the investigations that followed", "agreed", "tick", "tick 3", {}),
-# ("still waiting for someone to look", "look", "boom", "last word: the ship still waiting", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("could not be used", "used", "hit", "SUPPRESSED stamp", E("ov:stamp")),
+ ("on a technicality", "technicality", "tick", "shutter: a technicality", E("ov:shutter")),
+ ("one that would have taken death", "rejected", "pop", "REJECTED lands", E("pop_b__844f57e0.wav")),
+ # c09
+ ("Twenty are needed", "Twenty", "pop", "20 lands", E("pop_b__844f57e0.wav")),
+ ("So why did it take twenty-six years? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
+ ("Because the attack came", "harbour", "tick", "light table: tick 1", E("pop_a__9da883ac.wav")),
+ ("Because the man accused", "secret", "tick", "light table: tick 2", E("pop_a__9da883ac.wav")),
+ ("And underneath even that", "justice", "tick", "pen: tick 4", E("ov:pen")),
 ]
 
 if __name__ == "__main__":

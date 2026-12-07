@@ -1,0 +1,27 @@
+{
+ "chapter": "c04",
+ "cues": [
+  {
+   "shot": "s15",
+   "at": 1.899,
+   "role": "tick",
+   "note": "pen: the Cape of Good Hope",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s20",
+   "at": 0.384,
+   "role": "hit",
+   "note": "14 MONTHS lands",
+   "file": "boom_b__240e5b47.wav"
+  },
+  {
+   "shot": "s23",
+   "at": 2.211,
+   "role": "boom",
+   "note": "sub thud: IT WASN'T",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  }
+ ]
+}

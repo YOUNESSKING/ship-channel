@@ -1,0 +1,12 @@
+{
+ "chapter": "c06",
+ "cues": [
+  {
+   "shot": "s16",
+   "at": 1.24,
+   "role": "tick",
+   "note": "page turn: the Senate report",
+   "file": "ov:page_turn"
+  }
+ ]
+}
