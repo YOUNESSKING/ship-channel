@@ -2,7 +2,7 @@
  "key": "c05",
  "title": "USS Cole · Who Did This",
  "words": "../build/words.json",
- "audio_offset": 353.177,
+ "audio_offset": 345.455,
  "clips_dir": "../segments",
  "duration": 112.16,
  "fade_out": 0.0,
@@ -189,14 +189,119 @@
    "id": "s12",
    "start": "t44.07",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c05_s12.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SHIPS IN TRANSIT<small>THE COMMISSION'S CONCERN</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "RED SEA",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>ADEN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 43.0,
+       "lat": 11.6,
+       "alt": 850,
+       "look": [
+        44.2,
+        13.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": 43.4,
+       "lat": 11.8,
+       "alt": 780,
+       "look": [
+        44.6,
+        13.5
+       ],
+       "fov": 40
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 41.6,
+       "lat": 15.5,
+       "at": 0.3
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": 0.6
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         41.2,
+         16.5
+        ],
+        [
+         43.2,
+         12.7
+        ],
+        [
+         44.98,
+         12.79
+        ],
+        [
+         48,
+         12.5
+        ],
+        [
+         50.5,
+         12.2
+        ]
+       ],
+       "color": 14243627,
+       "at": 0.2,
+       "dur": 2.5
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s13",
@@ -287,7 +392,7 @@
   },
   {
    "id": "s19",
-   "start": "t69.71",
+   "start": "t69.72",
    "sfx": false,
    "clip": {
     "file": "l_c05_s19.mp4",
@@ -484,14 +589,99 @@
    "id": "s29",
    "start": "t105.17",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c05_s29.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MARIB, YEMEN<small>1 JAN 2019 · U.S. STRIKE (CENTCOM)</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>JAMAL AL-BADAWI KILLED",
+      "cls": ""
+     },
+     {
+      "text": "ADEN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 44.9,
+       "lat": 13.3,
+       "alt": 750,
+       "look": [
+        45.3,
+        15.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 6.0,
+       "lon": 45.0,
+       "lat": 13.8,
+       "alt": 600,
+       "look": [
+        45.32,
+        15.2
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 45.32,
+       "lat": 15.46,
+       "at": "@killed"
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": 45.32,
+       "lat": 15.46,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@killed"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s30",

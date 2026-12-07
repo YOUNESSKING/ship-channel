@@ -50,6 +50,7 @@ window.render = (t) => {
     g.save(); g.globalAlpha = sa; g.translate(1440, 760); g.rotate(-0.1); g.scale(sc, sc); g.strokeStyle = C.red; g.lineWidth = 6; g.font = '700 66px IB';
     const w = g.measureText(P.stamp).width; g.strokeRect(-w / 2 - 24, -62, w + 48, 88); g.fillStyle = C.red; g.textAlign = 'center'; g.fillText(P.stamp, 0, 0); g.restore();
     push('st', P.stamp, 1440 - w / 2 - 24, 698, 1440 + w / 2 + 24, 786); }
+  { const cc = P.cards[P.focus]; if (cc && cc.cap) txt('cap', cc.cap, 90, 830, '26px JM', C.steel, 1); }
   txt('t', P.title, 90, 110, '700 40px IB', C.ice); txt('k', P.kicker, 90, 150, '26px JM', C.steel);
 };
 window.EV = [{ t: P.at, type: 'card' }].concat(P.stamp ? [{ t: P.stamp_at, type: 'stamp' }] : []);

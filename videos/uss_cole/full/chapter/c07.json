@@ -2,7 +2,7 @@
  "key": "c07",
  "title": "USS Cole · Starting Over",
  "words": "../build/words.json",
- "audio_offset": 529.45,
+ "audio_offset": 521.728,
  "clips_dir": "../segments",
  "duration": 110.13,
  "fade_out": 0.0,
@@ -88,7 +88,7 @@
   },
   {
    "id": "s05",
-   "start": "t15.43",
+   "start": "t15.44",
    "sfx": false,
    "clip": {
     "file": "c07_s05.mp4",
@@ -154,7 +154,7 @@
   },
   {
    "id": "s08",
-   "start": "t31.23",
+   "start": "t31.24",
    "sfx": false,
    "clip": {
     "file": "l_c07_s08.mp4",
@@ -178,7 +178,7 @@
   },
   {
    "id": "s10",
-   "start": "t38.77",
+   "start": "t38.78",
    "sfx": false,
    "clip": {
     "file": "l_c07_s10.mp4",
@@ -190,7 +190,7 @@
   },
   {
    "id": "s11",
-   "start": "t42.01",
+   "start": "t42.02",
    "sfx": false,
    "clip": {
     "file": "c07_s11.mp4",
@@ -334,9 +334,9 @@
    "params": {
     "lines": [
      {
-      "text": "CONVICTION",
+      "text": "THE GENERAL'S CONVICTION",
       "at": "@conviction",
-      "size": 100
+      "size": 90
      },
      {
       "text": "THROWN OUT, 2018",
@@ -345,8 +345,8 @@
       "color": "#D9572B"
      }
     ],
-    "dim": 0.5,
-    "kicker": "A FEDERAL JUDGE"
+    "dim": 0.6,
+    "kicker": "BY A FEDERAL JUDGE"
    }
   },
   {
@@ -470,7 +470,7 @@
    "start": "t89.88",
    "sfx": false,
    "clip": {
-    "file": "l_c07_s24.mp4",
+    "file": "c07_s24.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -515,7 +515,7 @@
   },
   {
    "id": "s28",
-   "start": "t102.47",
+   "start": "t102.48",
    "sfx": false,
    "clip": {
     "file": "l_c07_s28.mp4",

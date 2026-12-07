@@ -67,6 +67,7 @@ for pi, p in enumerate(paras):
     for si, s in enumerate(sents):
         last = si == len(sents) - 1
         gap = (GAP_C if nxt_ch else GAP_P) if last else GAP_S
+        if cur == "c01" and pi == 0: gap = 0.4 if last else 0.12   # Cole critic r1: the title question by ~0:45 (tighter hook pauses)
         if pi == len(paras) - 1 and last: gap = TAIL
         chunks.append((s, gap, QSPEED if s.endswith("?") else None, cur, pi))
 assert " ".join(c[0] for c in chunks) == " ".join(paras), "chunks do not rebuild the narration"

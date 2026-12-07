@@ -4,7 +4,7 @@
  "words": "../build/words.json",
  "audio_offset": 0.0,
  "clips_dir": "../segments",
- "duration": 65.401,
+ "duration": 62.761,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -17,14 +17,99 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c01_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "GUANTÁNAMO BAY, CUBA<small>TODAY · U.S. NAVAL STATION</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>THE MILITARY COMMISSIONS COURT",
+      "cls": ""
+     },
+     {
+      "text": "CUBA",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -75.6,
+       "lat": 18.6,
+       "alt": 700,
+       "look": [
+        -75.15,
+        19.92
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": -75.35,
+       "lat": 19.2,
+       "alt": 380,
+       "look": [
+        -75.15,
+        19.93
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -75.15,
+       "lat": 19.98,
+       "at": 0.9
+      },
+      {
+       "lon": -76.2,
+       "lat": 20.3,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": -75.15,
+       "lat": 19.98,
+       "color": 14243627,
+       "radius": 6,
+       "at": 0.9
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",
@@ -40,20 +125,105 @@
   },
   {
    "id": "s03",
-   "start": "t6.67",
+   "start": "t6.49",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c01_s03.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ADEN, YEMEN<small>12 OCTOBER 2000</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>ADEN HARBOUR",
+      "cls": ""
+     },
+     {
+      "text": "GULF OF ADEN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "gulf_of_aden",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 45.4,
+       "lat": 11.3,
+       "alt": 900,
+       "look": [
+        44.98,
+        12.79
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": 45.15,
+       "lat": 12.0,
+       "alt": 420,
+       "look": [
+        44.98,
+        12.8
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "at": "@harbour"
+      },
+      {
+       "lon": 46.6,
+       "lat": 12.2,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": 44.98,
+       "lat": 12.79,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@harbour"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s04",
-   "start": "t12.12",
+   "start": "t11.76",
    "sfx": false,
    "clip": {
     "file": "l_c01_s04.mp4",
@@ -65,7 +235,7 @@
   },
   {
    "id": "s05",
-   "start": "t14.52",
+   "start": "t13.80",
    "sfx": false,
    "clip": {
     "file": "l_c01_s05.mp4",
@@ -77,7 +247,7 @@
   },
   {
    "id": "s06",
-   "start": "t19.53",
+   "start": "t18.63",
    "sfx": false,
    "clip": {
     "file": "l_c01_s06.mp4",
@@ -89,7 +259,7 @@
   },
   {
    "id": "s07",
-   "start": "t21.79",
+   "start": "t20.71",
    "sfx": false,
    "clip": {
     "file": "c01_s07.mp4",
@@ -106,7 +276,7 @@
   },
   {
    "id": "s08",
-   "start": "t25.36",
+   "start": "t24.10",
    "sfx": false,
    "clip": {
     "file": "c01_s08.mp4",
@@ -134,7 +304,7 @@
   },
   {
    "id": "s09",
-   "start": "t29.24",
+   "start": "t27.80",
    "sfx": false,
    "clip": {
     "file": "c01_s09.mp4",
@@ -146,7 +316,7 @@
   },
   {
    "id": "s10",
-   "start": "t31.26",
+   "start": "t29.64",
    "sfx": false,
    "clip": {
     "file": "c01_s10.mp4",
@@ -158,7 +328,7 @@
   },
   {
    "id": "s11",
-   "start": "t34.47",
+   "start": "t32.67",
    "sfx": false,
    "clip": {
     "file": "c01_s11.mp4",
@@ -170,7 +340,7 @@
   },
   {
    "id": "s12",
-   "start": "t36.32",
+   "start": "t34.34",
    "sfx": false,
    "clip": {
     "file": "c01_s12.mp4",
@@ -182,7 +352,7 @@
   },
   {
    "id": "s13",
-   "start": "t40.76",
+   "start": "t38.60",
    "sfx": false,
    "clip": {
     "file": "c01_s13.mp4",
@@ -193,18 +363,23 @@
    "params": {
     "lines": [
      {
+      "text": "PLEADED",
+      "at": "@pleaded",
+      "size": 96
+     },
+     {
       "text": "NOT GUILTY",
       "at": "@not",
-      "size": 120
+      "size": 110
      }
     ],
     "dim": 0.55,
-    "kicker": "HIS PLEA · 2 NOV 2026"
+    "kicker": "HIS PLEA, 2 NOV 2026 · NO VERDICT"
    }
   },
   {
    "id": "s14",
-   "start": "t42.80",
+   "start": "t40.47",
    "sfx": false,
    "clip": {
     "file": "l_c01_s14.mp4",
@@ -216,7 +391,7 @@
   },
   {
    "id": "s15",
-   "start": "t47.88",
+   "start": "t45.24",
    "sfx": false,
    "clip": {
     "file": "c01_s15.mp4",
@@ -243,7 +418,7 @@
   },
   {
    "id": "s16",
-   "start": "t53.35",
+   "start": "t50.71",
    "sfx": false,
    "clip": {
     "file": "c01_s16.mp4",
@@ -255,7 +430,7 @@
   },
   {
    "id": "s17",
-   "start": "t55.53",
+   "start": "t52.89",
    "sfx": false,
    "clip": {
     "file": "c01_s17.mp4",
@@ -267,7 +442,7 @@
   },
   {
    "id": "s18",
-   "start": "t58.64",
+   "start": "t56.00",
    "sfx": false,
    "clip": {
     "file": "c01_s18.mp4",
@@ -279,7 +454,7 @@
   },
   {
    "id": "s19",
-   "start": "t61.38",
+   "start": "t58.74",
    "sfx": false,
    "clip": {
     "file": "l_c01_s19.mp4",

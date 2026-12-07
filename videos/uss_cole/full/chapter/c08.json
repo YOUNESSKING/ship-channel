@@ -2,7 +2,7 @@
  "key": "c08",
  "title": "USS Cole · The Evidence",
  "words": "../build/words.json",
- "audio_offset": 639.58,
+ "audio_offset": 631.858,
  "clips_dir": "../segments",
  "duration": 107.26,
  "fade_out": 0.0,
@@ -281,7 +281,7 @@
   },
   {
    "id": "s18",
-   "start": "t63.84",
+   "start": "t63.85",
    "sfx": false,
    "clip": {
     "file": "c08_s18.mp4",
@@ -303,7 +303,7 @@
   },
   {
    "id": "s19",
-   "start": "t68.20",
+   "start": "t68.21",
    "sfx": false,
    "clip": {
     "file": "c08_s19.mp4",
@@ -331,7 +331,7 @@
   },
   {
    "id": "s20",
-   "start": "t70.60",
+   "start": "t70.61",
    "sfx": false,
    "clip": {
     "file": "l_c08_s20.mp4",
@@ -355,7 +355,7 @@
   },
   {
    "id": "s22",
-   "start": "t77.61",
+   "start": "t76.89",
    "sfx": false,
    "clip": {
     "file": "c08_s22.mp4",
@@ -405,22 +405,12 @@
    "start": "t86.30",
    "sfx": false,
    "clip": {
-    "file": "c08_s25.mp4",
+    "file": "l_c08_s25.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "UNFIT TO STAND TRIAL?",
-      "at": "@unfit",
-      "size": 96
-     }
-    ],
-    "dim": 0.55,
-    "kicker": "THE DEFENCE ARGUMENT"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s26",

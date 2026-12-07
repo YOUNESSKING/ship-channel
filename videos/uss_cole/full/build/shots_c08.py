@@ -1,16 +1,16 @@
 """c08 The Evidence (10:40-12:27): the 2023 suppression and 2025 appeal, the Sudan case, the rejected plea deal (NYT, press),
 competency, jury selection."""
 from shots_common import *
-LATE = [dict(date="AUG 2023", tag="MILITARY JUDGE", lines=["STATEMENTS", "SUPPRESSED"]), dict(date="2025", tag="APPEALS COURT (CMCR)", lines=["SUPPRESSION", "UPHELD"]),
-        dict(date="30 OCT 2026", tag="MILITARY JUDGE", lines=["FOUND", "COMPETENT"]), dict(date="2 NOV 2026", tag="GUANTÁNAMO", lines=["JURY SELECTION", "BEGINS"], red=True)]
+LATE = [dict(date="AUG 2023", tag="MILITARY JUDGE", lines=["STATEMENTS", "SUPPRESSED"], cap="THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"), dict(date="2025", tag="APPEALS COURT (CMCR)", lines=["SUPPRESSION", "UPHELD"], cap="THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)"),
+        dict(date="30 OCT 2026", tag="MILITARY JUDGE", lines=["FOUND", "COMPETENT"], cap="CAMP JUSTICE, GUANTÁNAMO (DOD / DVIDS)"), dict(date="2 NOV 2026", tag="GUANTÁNAMO", lines=["JURY SELECTION", "BEGINS"], red=True, cap="MEMBERS' CHAIRS, COMMISSIONS COURTROOM, 2012 (DOD)")]
 CK = dict(title="THE CASE, 2023-2026", kicker="SOURCES: COMMISSION RULINGS AS REPORTED · JUST SECURITY · AFP", cards=LATE,
-          assets={"img0.jpg": PH(SSCI_COVER), "img1.jpg": PH(COURT_TERM), "img2.jpg": PH(CAMPJ), "img3.jpg": PH(MEMORIAL15)})
+          assets={"img0.jpg": PH(SSCI_COVER), "img1.jpg": PH(COURT_TERM), "img2.jpg": PH(CAMPJ), "img3.jpg": PH("court_members_2012")})
 SUDAN = [dict(date="2012", tag="U.S. FEDERAL COURT (DEFAULT JUDGMENT)", lines=["FAMILIES WIN", "$300M+"]), dict(date="MAR 2019", tag="U.S. SUPREME COURT, 8-1", lines=["JUDGMENT", "THROWN OUT"]),
          dict(date="FEB 2020", tag="SUDAN SETTLES", lines=["NO ADMISSION", "OF WRONGDOING"], red=True)]
 SK = dict(title="THE FAMILIES v. SUDAN", kicker="SOURCES: U.S. SUPREME COURT · STATE DEPARTMENT · AP", cards=SUDAN,
           assets={"img0.jpg": PH(MEM00_FAM), "img1.jpg": PH(SURVIVORS21), "img2.jpg": PH(WREATH11)})
 SHOTS = [
- ("New judges came", K(F(ELC11, 41.0, "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)", fit="pillar"), [{"text": "NEW JUDGES", "at": "@judges", "size": 120}], dim=0.5)),
+ ("New judges came", K(F(COURTV, 5.0, "THE JUDGE'S BENCH, COMMISSIONS COURTROOM, 2012 · DOD (DVIDS)", fit="pillar"), [{"text": "NEW JUDGES", "at": "@judges", "size": 120}], dim=0.5)),
  ("And in 2023, a military judge", L("cole-case", focus=0, at="@2023", **CK)),
  ("The statements al-Nashiri gave", F(ELC14, 110.6, "COUNSEL TABLES, COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar")),
  ("could not be used", L("cole-board", head="AUGUST 2023 ", head_red="", cards=[dict(tag="STATEMENTS TO FBI-LED INTERVIEWERS, 2007", at=0.05, kind="number", lines=["CANNOT", "BE USED"])],
@@ -19,9 +19,9 @@ SHOTS = [
      dict(tag="THE MILITARY JUDGE'S RULING", at="@tainted", kind="number", lines=["TAINTED BY THE", "TORTURE BEFORE"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(COURT_TERM)})),
  ("In 2025, an appeals court agreed", L("cole-case", focus=1, **{"from": 0}, slide=0.5, **CK)),
  ("Think about that", K(F(ELC14, 66.0, f"{ILL}INSIDE THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "THINK ABOUT THAT", "at": 0.1, "size": 100}], dim=0.55)),
- ("for more than twenty years", N(F(GTMO_OUT, 22.0, "GUANTÁNAMO BAY NAVAL STATION, JULY 2025 · U.S. NAVY (DVIDS)"), "HELD BY THE U.S. GOVERNMENT", "20+", "@twenty", "YEARS")),
+ ("for more than twenty years", N(P(CAMPJ2, "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)", "in", [0.5, 0.5]), "HELD BY THE U.S. GOVERNMENT", "20+", "@twenty", "YEARS")),
  ("And what it had done to him", K(F(ELC11, 76.0, "COURTROOM TABLES, GUANTÁNAMO COMMISSIONS, 2011 · DOD (DVIDS)", fit="pillar"), [{"text": "WHAT MAY HAVE BEEN", "at": "@may", "size": 86}, {"text": "ITS STRONGEST EVIDENCE", "at": "@strongest", "size": 96, "color": "#D9572B"}], dim=0.55)),
- ("Even the families' fight", P(MEM00_FAM, "FAMILIES AT THE MEMORIAL SERVICE FOR THE COLE'S DEAD, NORFOLK, 18 OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.45])),
+ ("Even the families' fight", P(MEM00_FAM, "FAMILIES AT THE COLE MEMORIAL SERVICE, NORFOLK, 18 OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.45])),
  ("Survivors and families sued Sudan", L("cole-route", route=[], view0={"lon": 34, "lat": 16, "ppd": 30}, title="SUDAN", kicker="ANIMATION · MAP: NATURAL EARTH",
      pins=[dict(lon=32.53, lat=15.6, text="SUDAN", sub="ACCUSED OF HELPING AL-QAEDA", at="@Sudan", red=True), dict(lon=44.98, lat=12.79, text="ADEN", at=0.2)])),
  ("and won more than three hundred", L("cole-board", head="THE FAMILIES v. SUDAN ", head_red="", cards=[dict(tag="U.S. FEDERAL COURT, 2012 (DEFAULT JUDGMENT)", at="@three", kind="number", lines=["$300M+", "FOR THE FAMILIES"])], verdict="", verdict_at=99, assets={"bg.jpg": PH("dvids_img_6387523")})),
@@ -30,18 +30,17 @@ SHOTS = [
  ("In 2020, Sudan settled", L("cole-board", head="THE FAMILIES v. SUDAN ", head_red="", cards=[dict(tag="U.S. SUPREME COURT, MAR 2019, 8-1", at=-1, kind="number", lines=["JUDGMENT", "THROWN OUT"]), dict(tag="FEB 2020", at="@settled", kind="number", lines=["SUDAN SETTLES", "NO ADMISSION"])], verdict="", verdict_at=99, assets={"bg.jpg": PH("dvids_img_6387523")})),
  ("without admitting wrongdoing", P(WREATH11, "A WREATH AT THE USS COLE MEMORIAL, NORFOLK, 12 OCT 2011 (U.S. NAVY)", "in", [0.5, 0.5])),
  ("And there was one more turn", K(F(ARLINGTONV, 101.0, "A WREATH AT THE GRAVES, COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)"), [{"text": "ONE MORE TURN", "at": "@turn", "size": 110}], dim=0.5)),
- ("In early 2026, according to", K(F(GTMO_OUT, 72.0, "USS COLE SAILS OUT OF GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)"), [{"text": "THE NEW YORK TIMES", "at": "@Times", "size": 96}], kicker="PRESS REPORT, 5 FEB 2026", dim=0.5)),
- ("a plea deal agreed the year", K(F(GTMO_OUT, 100.0, "LEAVING GUANTÁNAMO BAY FOR THE OPEN SEA, JULY 2025 · U.S. NAVY (DVIDS)"), [{"text": "A PLEA DEAL,", "at": "@plea", "size": 100}, {"text": "AGREED IN 2025", "at": "@year", "size": 96, "color": "#D9572B"}], kicker="THE NEW YORK TIMES, 5 FEB 2026 (PRESS REPORT)", dim=0.5)),
+ ("In early 2026, according to", K(F(ELC11, 30.0, "THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)", fit="pillar", crop="680:480:40:0"), [{"text": "THE NEW YORK TIMES", "at": "@Times", "size": 96}], kicker="PRESS REPORT, 5 FEB 2026", dim=0.5)),
+ ("a plea deal agreed the year", K(F(HOME22, 255.0, "USS COLE FAMILIES ON THE PIER, NORFOLK, 2022 · U.S. NAVY (DVIDS)"), [{"text": "A PLEA DEAL,", "at": "@plea", "size": 100}, {"text": "AGREED IN 2025", "at": "@year", "size": 96, "color": "#D9572B"}], kicker="THE NEW YORK TIMES, 5 FEB 2026 (PRESS REPORT)", dim=0.5)),
  ("one that would have taken death", L("cole-board", head="EARLY 2026 ", head_red="", cards=[dict(tag="THE NEW YORK TIMES, 5 FEB 2026 (PRESS REPORT)", at=-1, kind="number", lines=["A PLEA DEAL,", "AGREED IN 2025"]),
      dict(tag="THE DEAL", at="@death", kind="number", lines=["NO DEATH", "PENALTY"])], verdict="REJECTED", verdict_at="@rejected", assets={"bg.jpg": PH(COURT_TERM)})),
- ("One survivor of the attack", P("dvids_img_6883775", "RETIRED MASTER CHIEF PAUL ABNEY, A COLE SURVIVOR, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)", "in", [0.5, 0.4])),
- ("supported the deal, the Times", P(SURVIVORS21, "USS COLE SURVIVORS, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)", "in", [0.5, 0.45])),
+ ("One survivor of the attack", [P("dvids_img_6883775", "RETIRED MASTER CHIEF PAUL ABNEY, A COLE SURVIVOR, NORFOLK, 12 OCT 2021 (U.S. NAVY / DVIDS)", "in", [0.5, 0.4]), F(ANNIV20, 10.0, "USS COLE AT THE NORFOLK PIER, 20TH ANNIVERSARY, 2020 · U.S. NAVY (DVIDS)", crop="1728:972:0:0")]),
  ("It was a senior Pentagon official", K(P(COURT_TERM, "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)", "in", [0.5, 0.5]), [{"text": "TURNED DOWN", "at": "@turned", "size": 110, "color": "#D9572B"}], kicker="A DEPUTY DEFENSE SECRETARY · NYT, PRESS REPORT", dim=0.55)),
- ("So the case went to trial", F(COURTV, 96.1, "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
- ("His lawyers argued that the torture", K(F(ELC14, 7.0, f"{ILL}A WALKWAY IN THE EXPEDITIONARY LEGAL COMPLEX, GUANTÁNAMO, 2014 · DOD (DVIDS)", fit="pillar"), [{"text": "UNFIT TO STAND TRIAL?", "at": "@unfit", "size": 96}], kicker="THE DEFENCE ARGUMENT", dim=0.55)),
+ ("So the case went to trial", F(COURTV, 137.0, "CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
+ ("His lawyers argued that the torture", L("cole-board", head="THE DEFENCE ", head_red="", cards=[dict(tag="HIS LAWYERS ARGUED", at="@unfit", kind="number", lines=["UNFIT TO", "STAND TRIAL?"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ)})),
  ("On the thirtieth of October", L("cole-case", focus=2, **{"from": 1}, slide=0.5, **CK)),
  ("And on the second of November", L("cole-case", focus=3, **{"from": 2}, slide=0.5, **CK)),
  ("jury selection began, in the first", K(F(ELC11, 26.0, "THE COMMISSIONS COURTROOM THROUGH THE GALLERY GLASS, 2011 · DOD (DVIDS)", fit="pillar"), [{"text": "THE FIRST", "at": "@first", "size": 96}, {"text": "DEATH-PENALTY TRIAL", "at": "@death", "size": 100, "color": "#D9572B"}],
      kicker="AT THE GUANTÁNAMO COMMISSIONS", dim=0.5)),
- ("the Guantánamo commissions have ever", F(GTMO_IN, 118.0, "GUANTÁNAMO BAY FROM USS COLE'S BRIDGE, JULY 2025 · U.S. NAVY (DVIDS)")),
+ ("the Guantánamo commissions have ever", F(COURTV, 125.0, "CAMP JUSTICE TENTS, GUANTÁNAMO, 2012 · DOD (DVIDS)", fit="pillar")),
 ]

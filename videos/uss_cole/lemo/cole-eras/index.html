@@ -36,9 +36,9 @@ window.render = (t) => {
   let cur = null; for (const e of P.eras || []) if (t >= e.at) cur = e;
   for (const e of P.eras || []) { const a = eo(seg(t, e.at, e.at + 0.35)) * (cur === e ? 1 : 0); if (a <= 0) continue;
     g.globalAlpha = a; const dy = (1 - a) * 20; T(g, e.year, 120, 300 + dy, '700 150px IB', e.red ? C.red : C.ice, 'left', TX); T(g, e.text, 128, 370 + dy, '700 50px IB', e.red ? C.red : C.steel, 'left', TX); g.globalAlpha = 1; }
-  if (P.gap) { const a = eo(seg(t, P.gap.at, P.gap.at + 0.5)); if (a > 0) { g.save(); g.globalAlpha = a; g.strokeStyle = C.red; g.lineWidth = 4; const xa = 1100, xb = lerp(1100, 1780, a), y = 250;
+  if (P.gap) { const a = eo(seg(t, P.gap.at, P.gap.at + 0.5)); if (a > 0) { g.save(); g.globalAlpha = a; g.strokeStyle = C.red; g.lineWidth = 4; const xa = 120, xb = lerp(120, 800, a), y = 330;
       g.beginPath(); g.moveTo(xa, y - 20); g.lineTo(xa, y + 20); g.moveTo(xa, y); g.lineTo(xb, y); g.moveTo(xb, y - 20); g.lineTo(xb, y + 20); g.stroke(); g.restore();
-      g.globalAlpha = a; T(g, P.gap.from, 1100, 210, '700 46px IB', C.ice, 'left', TX); T(g, P.gap.to, 1780, 210, '700 46px IB', C.ice, 'right', TX); T(g, P.gap.text, 1440, 330, '700 64px IB', C.red, 'center', TX); g.globalAlpha = 1; } }
+      g.globalAlpha = a; T(g, P.gap.from, 120, 290, '700 46px IB', C.ice, 'left', TX); T(g, P.gap.to, 800, 290, '700 46px IB', C.ice, 'right', TX); T(g, P.gap.text, 120, 420, '700 64px IB', C.red, 'left', TX); g.globalAlpha = 1; } }
   if (P.title) T(g, P.title, 120, 130, '700 56px IB', C.ice, 'left', TX);
   T(g, P.kicker, 120, P.title ? 178 : 130, '500 28px JM', C.steel, 'left', TX);
 };

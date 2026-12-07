@@ -3,14 +3,14 @@
  "cues": [
   {
    "shot": "s12",
-   "at": 0.682,
+   "at": 0.681,
    "role": "hit",
    "note": "96+ HOURS lands",
    "file": "boom_a__2f0a40ab.wav"
   },
   {
    "shot": "s15",
-   "at": 1.936,
+   "at": 1.935,
    "role": "tick",
    "note": "page turn: the NHHC director's words",
    "file": "ov:page_turn"

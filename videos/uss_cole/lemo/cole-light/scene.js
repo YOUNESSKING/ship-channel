@@ -1,5 +1,5 @@
 // The answer recap on an archive light table (critics 2026-12-04): the real photos behind each reason lie on a backlit table and a
-import { sheet, params, seg, eo, clamp } from './acr1.js';
+import { sheet, params, seg, eo, eio, clamp } from './acr1.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
 const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
@@ -23,14 +23,14 @@ const IMG = await Promise.all([0, 1, 2, 3, 4].map((i) => new Promise((r) => { co
 const CARDS0 = [['THE BLOCK WAS TOO BIG', 'REACTOR COMPARTMENT ON ITS BARGE (DOE)', 170, 250, -0.05], ['TOO WIDE FOR THE CANAL', 'PANAMA (NASA BLUE MARBLE)', 760, 220, 0.04],
   ['TOO BIG FOR THE TRENCH', 'TRENCH 94, HANFORD (DOE)', 1340, 260, -0.03], ['THE ONLY YARD WAS FULL', 'A NAVAL SHIPYARD, 1968 (NAVY)', 470, 610, 0.03], ['A NEW METHOD, TRIED FIRST', 'MOBILE, NOV 2026 (USACE)', 1060, 620, -0.04]];
 const CARDS = P.cards ? P.cards.map((c, i) => [c.label, c.cap, ...CARDS0[i].slice(2)]) : CARDS0;
-const POSG = [[400, 340], [960, 330], [1520, 345], [680, 700], [1240, 705]];
+const POSG = (P.cards && P.cards.length <= 3) ? [[420, 560], [960, 540], [1500, 565]] : [[400, 340], [960, 330], [1520, 345], [680, 700], [1240, 705]];
 function cover(im, x, y, w, h, crop) { if (!im) return; let sx = 0, sy = 0, sw = im.width, sh = im.height; if (crop) { [sx, sy, sw, sh] = crop.map((v, i) => v * (i % 2 ? im.height : im.width)); }
   const s = Math.max(w / sw, h / sh); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = 'grayscale(1) contrast(1.1)'; g.drawImage(im, sx, sy, sw, sh, x + (w - sw * s) / 2, y + (h - sh * s) / 2, sw * s, sh * s); g.restore(); }
 window.render = (t) => {
   TX = []; const f = P.focus >= 0 ? CARDS[P.focus] : null, z = 1 + 0.03 * seg(t, 0, P.dur);
   const gr = g.createRadialGradient(960, 540, 100, 960, 540, 1100); gr.addColorStop(0, '#2a4a66'); gr.addColorStop(1, C.ink); g.fillStyle = gr; g.fillRect(0, 0, W, H);
-  g.save(); const cx = f ? POSG[P.focus][0] : 960, cy = f ? POSG[P.focus][1] : 540, k = seg(t, 0, P.dur) * 0.2; g.translate(960, 540); g.scale(z, z); g.translate(-(960 + (cx - 960) * k), -(540 + (cy - 540) * k));
-  CARDS.forEach(([label, cap, x0_, y0_, r], i) => { const POS = POSG[i]; const x = POS[0] - 230, y = POS[1] - 150; g.save(); g.translate(x + 230, y + 150); g.scale(0.8, 0.8); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 425); g.shadowBlur = 0;
+  g.save(); const cx = f ? POSG[P.focus][0] : 960, cy = f ? POSG[P.focus][1] : 540, k = f ? eio(seg(t, 0, 0.9)) : 0; const zz = z * (f ? 1 + 0.75 * k : 1); g.translate(960, 540); g.scale(zz, zz); g.translate(-(960 + (cx - 960) * k), -(540 + (cy - 540) * k));
+  CARDS.forEach(([label, cap, x0_, y0_, r], i) => { const POS = POSG[i]; const x = POS[0] - 230, y = POS[1] - 150; g.save(); g.translate(x + 230, y + 150); g.scale(CARDS.length <= 3 ? 1.05 : 0.8, CARDS.length <= 3 ? 1.05 : 0.8); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 425); g.shadowBlur = 0;
     cover(IMG[i], -230, -150, 460, 290, null);
     g.font = '700 42px IB'; g.fillStyle = C.ink; g.fillText(label, -225, 186); g.font = '32px JM'; g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 226);
     const tk = eo(seg(t, P.ticks[i], P.ticks[i] + 0.35)); if (tk > 0) { g.strokeStyle = C.red; g.lineWidth = 10; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(150, 120);

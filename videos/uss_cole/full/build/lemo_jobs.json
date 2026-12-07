@@ -13,7 +13,7 @@
    },
    "title": "ADEN HARBOUR, 12 OCT 2000",
    "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
-   "dur": 2.75
+   "dur": 2.39
   }
  },
  {
@@ -29,7 +29,7 @@
    },
    "title": "USS COLE (DDG-67) · AMIDSHIPS",
    "kicker": "ANIMATION · SCHEMATIC · ARLEIGH BURKE CLASS · POSITIONS APPROXIMATE",
-   "dur": 5.36
+   "dur": 5.18
   }
  },
  {
@@ -43,7 +43,7 @@
    "big_at": 0.12,
    "sub": "SAILORS KILLED · 12 OCT 2000",
    "kicker": "ANIMATION · ONE MARK PER SAILOR · U.S. NAVY",
-   "dur": 2.61
+   "dur": 2.43
   },
   "assets": {
    "bg.jpg": "footage/src/photos/cm_USS_Cole_Memorial_at_Naval_Station_Norfolk_DVIDS.jpg"
@@ -72,11 +72,11 @@
     "from": 2002,
     "to": 2026,
     "at": 0.12,
-    "text": "24 YEARS"
+    "text": "24 YEARS, NO VERDICT"
    },
    "title": "IN AMERICAN HANDS",
-   "ph": "",
-   "dur": 5.43
+   "ph": "PHOTO: THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)",
+   "dur": 5.13
   },
   "assets": {
    "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
@@ -87,7 +87,7 @@
   "scene": "cole-light",
   "p": {
    "ticks": [
-    -1,
+    0.1,
     0.58,
     1.66
    ],
@@ -111,9 +111,9 @@
    "dur": 4.37
   },
   "assets": {
-   "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001012_N_0000N_001.jpg",
+   "img0.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg",
    "img1.jpg": "footage/src/photos/ssci_cover.jpg",
-   "img2.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+   "img2.jpg": "footage/src/photos/dvids_img_64538.jpg"
   }
  },
  {
@@ -230,7 +230,7 @@
   }
  },
  {
-  "file": "l_c02_s08.mp4",
+  "file": "l_c02_s07.mp4",
   "scene": "cole-route",
   "p": {
    "route": [
@@ -317,7 +317,7 @@
   }
  },
  {
-  "file": "l_c02_s15.mp4",
+  "file": "l_c02_s14.mp4",
   "scene": "cole-top",
   "p": {
    "moor_at": 9,
@@ -336,7 +336,7 @@
   }
  },
  {
-  "file": "l_c02_s16.mp4",
+  "file": "l_c02_s15.mp4",
   "scene": "cole-top",
   "p": {
    "moor_at": 0.1,
@@ -355,7 +355,7 @@
   }
  },
  {
-  "file": "l_c02_s18.mp4",
+  "file": "l_c02_s17.mp4",
   "scene": "cole-top",
   "p": {
    "moor_at": -2,
@@ -370,7 +370,7 @@
   }
  },
  {
-  "file": "l_c02_s19.mp4",
+  "file": "l_c02_s18.mp4",
   "scene": "cole-board",
   "p": {
    "head": "THE FIRST ACCOUNT ",
@@ -387,7 +387,7 @@
     }
    ],
    "verdict": "CORRECTED",
-   "verdict_at": 4.903,
+   "verdict_at": 4.904,
    "dur": 6.02
   },
   "assets": {
@@ -395,7 +395,7 @@
   }
  },
  {
-  "file": "l_c02_s21.mp4",
+  "file": "l_c02_s20.mp4",
   "scene": "cole-top",
   "p": {
    "moor_at": -2,
@@ -420,7 +420,7 @@
   }
  },
  {
-  "file": "l_c02_s22.mp4",
+  "file": "l_c02_s21.mp4",
   "scene": "cole-top",
   "p": {
    "moor_at": -2,
@@ -439,11 +439,11 @@
    ],
    "title": "ADEN HARBOUR, 12 OCT 2000",
    "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
-   "dur": 1.87
+   "dur": 1.86
   }
  },
  {
-  "file": "l_c02_s23.mp4",
+  "file": "l_c02_s22.mp4",
   "scene": "cole-board",
   "p": {
    "head": "THE 9/11 COMMISSION REPORT ",
@@ -469,7 +469,7 @@
   }
  },
  {
-  "file": "l_c02_s24.mp4",
+  "file": "l_c02_s23.mp4",
   "scene": "cole-top",
   "p": {
    "moor_at": -2,
@@ -487,7 +487,7 @@
   }
  },
  {
-  "file": "l_c02_s25.mp4",
+  "file": "l_c02_s24.mp4",
   "scene": "cole-cut",
   "p": {
    "zoom_at": -2,
@@ -502,7 +502,7 @@
   }
  },
  {
-  "file": "l_c02_s26.mp4",
+  "file": "l_c02_s25.mp4",
   "scene": "cole-cut",
   "p": {
    "zoom_at": -2,
@@ -516,14 +516,13 @@
   }
  },
  {
-  "file": "l_c02_s27.mp4",
+  "file": "l_c02_s26.mp4",
   "scene": "cole-cut",
   "p": {
    "zoom_at": -2,
    "hole": {
     "at": -1,
-    "dur": 0.1,
-    "text": "40 × 60 FT · NAVAL HISTORY AND HERITAGE COMMAND"
+    "dur": 0.1
    },
    "title": "THE HOLE, BY THE NAVY'S HISTORIANS",
    "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
@@ -531,7 +530,7 @@
   }
  },
  {
-  "file": "l_c02_s29.mp4",
+  "file": "l_c02_s28.mp4",
   "scene": "cole-cut",
   "p": {
    "zoom_at": -2,
@@ -690,10 +689,11 @@
      "text": "SPILLED FUEL CONTAINED"
     },
     {
-     "id": "galley",
+     "id": "mer2",
      "at": 2.3,
      "text": "NO FIRE",
-     "red": true
+     "red": true,
+     "dy": 40
     }
    ],
    "title": "NO FIRE BROKE OUT",
@@ -1182,8 +1182,8 @@
     {
      "year": 2000.0,
      "text": "JAN 2000",
-     "label": "FOUNDERED",
-     "at": 3.4,
+     "label": "BOAT FOUNDERED",
+     "at": -1,
      "red": true
     },
     {
@@ -1270,11 +1270,10 @@
    "cards": [
     {
      "tag": "INDICTED 2003, NEVER TRIED",
-     "at": 1.44,
+     "at": 0.05,
      "kind": "number",
      "lines": [
-      "JAMAL",
-      "AL-BADAWI"
+      "JAMAL AL-BADAWI"
      ]
     }
    ],
@@ -1294,11 +1293,10 @@
    "head_red": "",
    "cards": [
     {
-     "tag": "SAUDI · ACCUSED BY U.S. PROSECUTORS",
+     "tag": "ABD AL-RAHIM AL-NASHIRI · SAUDI · ACCUSED",
      "at": 0.57,
      "kind": "number",
      "lines": [
-      "ABD AL-RAHIM",
       "AL-NASHIRI"
      ]
     }
@@ -1475,11 +1473,10 @@
      ]
     },
     {
-     "tag": "SSCI REPORT, CITING THE CIA INSPECTOR GENERAL",
+     "tag": "SSCI, CITING THE CIA IG",
      "at": 2.42,
      "kind": "number",
      "lines": [
-      "THREATENED WITH",
       "A GUN AND",
       "A POWER DRILL"
      ]
@@ -1528,7 +1525,7 @@
    "dur": 4.21
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
+   "bg.jpg": "footage/src/photos/nara_6612115.jpg"
   }
  },
  {
@@ -1550,7 +1547,7 @@
    "verdict_at": 99,
    "head": "SENATE REPORT, 2014 ",
    "head_red": "",
-   "dur": 3.94
+   "dur": 3.93
   },
   "assets": {
    "bg.jpg": "footage/src/photos/ssci_cover.jpg"
@@ -1782,25 +1779,10 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "dur": 6.32
+   "dur": 6.33
   },
   "assets": {
    "bg.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg"
-  }
- },
- {
-  "file": "l_c07_s24.mp4",
-  "scene": "cole-eras",
-  "p": {
-   "eras": [
-    {
-     "year": "2002",
-     "text": "CAPTURED",
-     "at": 0.1
-    }
-   ],
-   "kicker": "SCHEMATIC · USS COLE (DDG-67)",
-   "dur": 2.44
   }
  },
  {
@@ -1877,7 +1859,8 @@
      "lines": [
       "STATEMENTS",
       "SUPPRESSED"
-     ]
+     ],
+     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
     },
     {
      "date": "2025",
@@ -1885,7 +1868,8 @@
      "lines": [
       "SUPPRESSION",
       "UPHELD"
-     ]
+     ],
+     "cap": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)"
     },
     {
      "date": "30 OCT 2026",
@@ -1893,7 +1877,8 @@
      "lines": [
       "FOUND",
       "COMPETENT"
-     ]
+     ],
+     "cap": "CAMP JUSTICE, GUANTÁNAMO (DOD / DVIDS)"
     },
     {
      "date": "2 NOV 2026",
@@ -1902,7 +1887,8 @@
       "JURY SELECTION",
       "BEGINS"
      ],
-     "red": true
+     "red": true,
+     "cap": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, 2012 (DOD)"
     }
    ],
    "dur": 5.92
@@ -1911,7 +1897,7 @@
    "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+   "img3.jpg": "footage/src/photos/court_members_2012.jpg"
   }
  },
  {
@@ -1989,7 +1975,8 @@
      "lines": [
       "STATEMENTS",
       "SUPPRESSED"
-     ]
+     ],
+     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
     },
     {
      "date": "2025",
@@ -1997,7 +1984,8 @@
      "lines": [
       "SUPPRESSION",
       "UPHELD"
-     ]
+     ],
+     "cap": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)"
     },
     {
      "date": "30 OCT 2026",
@@ -2005,7 +1993,8 @@
      "lines": [
       "FOUND",
       "COMPETENT"
-     ]
+     ],
+     "cap": "CAMP JUSTICE, GUANTÁNAMO (DOD / DVIDS)"
     },
     {
      "date": "2 NOV 2026",
@@ -2014,7 +2003,8 @@
       "JURY SELECTION",
       "BEGINS"
      ],
-     "red": true
+     "red": true,
+     "cap": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, 2012 (DOD)"
     }
    ],
    "dur": 4.44
@@ -2023,7 +2013,7 @@
    "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+   "img3.jpg": "footage/src/photos/court_members_2012.jpg"
   }
  },
  {
@@ -2110,7 +2100,7 @@
    ],
    "verdict": "A TECHNICALITY",
    "verdict_at": 0.57,
-   "dur": 3.59
+   "dur": 3.6
   },
   "assets": {
    "bg.jpg": "footage/src/photos/dvids_img_6387523.jpg"
@@ -2185,6 +2175,31 @@
   }
  },
  {
+  "file": "l_c08_s25.mp4",
+  "scene": "cole-board",
+  "p": {
+   "head": "THE DEFENCE ",
+   "head_red": "",
+   "cards": [
+    {
+     "tag": "HIS LAWYERS ARGUED",
+     "at": 2.7,
+     "kind": "number",
+     "lines": [
+      "UNFIT TO",
+      "STAND TRIAL?"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 5.26
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
+  }
+ },
+ {
   "file": "l_c08_s26.mp4",
   "scene": "cole-case",
   "p": {
@@ -2200,7 +2215,8 @@
      "lines": [
       "STATEMENTS",
       "SUPPRESSED"
-     ]
+     ],
+     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
     },
     {
      "date": "2025",
@@ -2208,7 +2224,8 @@
      "lines": [
       "SUPPRESSION",
       "UPHELD"
-     ]
+     ],
+     "cap": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)"
     },
     {
      "date": "30 OCT 2026",
@@ -2216,7 +2233,8 @@
      "lines": [
       "FOUND",
       "COMPETENT"
-     ]
+     ],
+     "cap": "CAMP JUSTICE, GUANTÁNAMO (DOD / DVIDS)"
     },
     {
      "date": "2 NOV 2026",
@@ -2225,7 +2243,8 @@
       "JURY SELECTION",
       "BEGINS"
      ],
-     "red": true
+     "red": true,
+     "cap": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, 2012 (DOD)"
     }
    ],
    "dur": 5.66
@@ -2234,7 +2253,7 @@
    "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+   "img3.jpg": "footage/src/photos/court_members_2012.jpg"
   }
  },
  {
@@ -2253,7 +2272,8 @@
      "lines": [
       "STATEMENTS",
       "SUPPRESSED"
-     ]
+     ],
+     "cap": "THE SENATE REPORT, 2014 (PUBLIC DOMAIN)"
     },
     {
      "date": "2025",
@@ -2261,7 +2281,8 @@
      "lines": [
       "SUPPRESSION",
       "UPHELD"
-     ]
+     ],
+     "cap": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)"
     },
     {
      "date": "30 OCT 2026",
@@ -2269,7 +2290,8 @@
      "lines": [
       "FOUND",
       "COMPETENT"
-     ]
+     ],
+     "cap": "CAMP JUSTICE, GUANTÁNAMO (DOD / DVIDS)"
     },
     {
      "date": "2 NOV 2026",
@@ -2278,7 +2300,8 @@
       "JURY SELECTION",
       "BEGINS"
      ],
-     "red": true
+     "red": true,
+     "cap": "MEMBERS' CHAIRS, COMMISSIONS COURTROOM, 2012 (DOD)"
     }
    ],
    "dur": 4.43
@@ -2287,7 +2310,7 @@
    "img0.jpg": "footage/src/photos/ssci_cover.jpg",
    "img1.jpg": "footage/src/photos/cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
    "img2.jpg": "footage/src/photos/dvids_img_64536.jpg",
-   "img3.jpg": "footage/src/photos/dvids_img_2231535.jpg"
+   "img3.jpg": "footage/src/photos/court_members_2012.jpg"
   }
  },
  {
