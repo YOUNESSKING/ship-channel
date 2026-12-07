@@ -1,0 +1,9 @@
+segments/
+audio/
+chapter/work/
+chapter/*.mp4
+*.mp4
+chapter/join_list.txt
+chapter/*.log
+chapter/*.stamp
+build/*.log
