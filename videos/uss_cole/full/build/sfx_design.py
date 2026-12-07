@@ -38,7 +38,7 @@ CUES = [
  # Cole (owner rules): effects only on moments that earn one; NO explosion sound over the blast, the damage or the dead (the blast at 11:18
  # gets a planned music silence instead); no hull-groan / flood / sinking sounds; no gun (no film here shows a gun firing); each recording <= 3 times.
  # c01 hook
- ("So why did it take twenty-six years to put", "years", "hit", "26 YEARS? lands", E("boom_a__2f0a40ab.wav")),
+ ("So why did it take twenty-six years to put", "twenty", "hit", "26 YEARS? lands", E("boom_a__2f0a40ab.wav")),
  ("a secret prison, and a courtroom", "prison", "tick", "light table: card 2", E("pop_a__9da883ac.wav")),
  # c02
  ("The ship was at Threat Condition", "Bravo", "tick", "typewriter: THREAT CONDITION BRAVO", E("ov:typewriter")),

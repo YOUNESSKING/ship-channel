@@ -38,9 +38,9 @@
   "p": {
    "n": 17,
    "at": 0.05,
-   "rate": 12,
+   "rate": 40,
    "big": "17",
-   "big_at": 1.56,
+   "big_at": 0.12,
    "sub": "SAILORS KILLED · 12 OCT 2000",
    "kicker": "ANIMATION · ONE MARK PER SAILOR · U.S. NAVY",
    "dur": 2.61
@@ -71,7 +71,7 @@
    "span": {
     "from": 2002,
     "to": 2026,
-    "at": 0.64,
+    "at": 0.12,
     "text": "24 YEARS"
    },
    "title": "IN AMERICAN HANDS",
@@ -391,7 +391,7 @@
    "dur": 6.02
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg"
+   "bg.jpg": "footage/src/photos/cm_Defense_gov_News_Photo_001015_N_0000X_001.jpg"
   }
  },
  {
@@ -499,6 +499,20 @@
    "title": "USS COLE · THE BLAST",
    "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
    "dur": 4.32
+  }
+ },
+ {
+  "file": "l_c02_s26.mp4",
+  "scene": "cole-cut",
+  "p": {
+   "zoom_at": -2,
+   "hole": {
+    "at": -1,
+    "dur": 0.1
+   },
+   "title": "THE HOLE",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "dur": 3.6
   }
  },
  {
@@ -1117,6 +1131,48 @@
   }
  },
  {
+  "file": "l_c05_s17.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": 0.3,
+    "dur": 3.0,
+    "stop": 0.55,
+    "text": "THE SAME PLAN",
+    "sub": "9/11 COMMISSION REPORT"
+   },
+   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
+   "dur": 4.47
+  }
+ },
+ {
+  "file": "l_c05_s18.mp4",
+  "scene": "cole-top",
+  "p": {
+   "moor_at": -2,
+   "boat": {
+    "at": -6,
+    "dur": 0.1,
+    "stop": 0.55
+   },
+   "labels": [
+    {
+     "text": "USS THE SULLIVANS (DDG-68)",
+     "sub": "ANOTHER ARLEIGH BURKE-CLASS DESTROYER",
+     "x": 960,
+     "y": 900,
+     "at": 1.0,
+     "red": true
+    }
+   ],
+   "title": "ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · 9/11 COMMISSION REPORT",
+   "dur": 3.39
+  }
+ },
+ {
   "file": "l_c05_s19.mp4",
   "scene": "cole-tele",
   "p": {
@@ -1286,6 +1342,38 @@
   }
  },
  {
+  "file": "l_c06_s05.mp4",
+  "scene": "cole-route",
+  "p": {
+   "route": [],
+   "view0": {
+    "lon": 50,
+    "lat": 22,
+    "ppd": 30
+   },
+   "title": "DUBAI, UNITED ARAB EMIRATES",
+   "kicker": "ANIMATION · MAP: NATURAL EARTH · SENATE INTELLIGENCE COMMITTEE",
+   "pins": [
+    {
+     "lon": 55.27,
+     "lat": 25.2,
+     "text": "CAPTURED, OCT 2002",
+     "at": -1,
+     "red": true
+    },
+    {
+     "lon": 55.27,
+     "lat": 25.2,
+     "text": "HANDED TO THE CIA, NOV 2002",
+     "at": 1.98,
+     "dy": 50,
+     "red": true
+    }
+   ],
+   "dur": 3.67
+  }
+ },
+ {
   "file": "l_c06_s07.mp4",
   "scene": "cole-tele",
   "p": {
@@ -1340,6 +1428,32 @@
    "head": "SENATE REPORT, 2014 ",
    "head_red": "",
    "dur": 3.21
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/ssci_cover.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s09.mp4",
+  "scene": "cole-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "SSCI REPORT, 2014 · NOV 2002",
+     "at": -1,
+     "kind": "quote",
+     "lines": [
+      "“subjected to the",
+      "waterboard at least",
+      "three times”"
+     ]
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "head": "SENATE REPORT, 2014 ",
+   "head_red": "",
+   "dur": 4.2
   },
   "assets": {
    "bg.jpg": "footage/src/photos/ssci_cover.jpg"
@@ -1615,37 +1729,38 @@
   }
  },
  {
-  "file": "l_c07_s18.mp4",
-  "scene": "cole-board",
+  "file": "l_c07_s13.mp4",
+  "scene": "cole-tele",
   "p": {
-   "head": "2017-2018 ",
-   "head_red": "",
-   "cards": [
+   "y0": 2010,
+   "y1": 2027.5,
+   "items": [
     {
-     "tag": "THE CHIEF DEFENCE COUNSEL, A MARINE GENERAL",
-     "at": -1,
-     "kind": "number",
-     "lines": [
-      "HELD IN",
-      "CONTEMPT"
-     ]
+     "year": 2011.86,
+     "text": "2011",
+     "label": "ARRAIGNED",
+     "at": -1
     },
     {
-     "tag": "A FEDERAL JUDGE, JUNE 2018",
-     "at": 2.04,
-     "kind": "number",
-     "lines": [
-      "CONVICTION",
-      "THROWN OUT"
-     ]
+     "year": 2026,
+     "text": "2026",
+     "label": "STILL NO VERDICT",
+     "at": 0.2,
+     "red": true
     }
    ],
-   "verdict": "",
-   "verdict_at": 99,
-   "dur": 3.39
+   "span": {
+    "from": 2011.86,
+    "to": 2026,
+    "at": 0.42,
+    "text": "15 YEARS"
+   },
+   "title": "THE CASE, 2011-2026",
+   "ph": "SOURCES: DOD · PRESS",
+   "dur": 2.64
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_64536.jpg"
   }
  },
  {

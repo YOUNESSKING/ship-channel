@@ -34,8 +34,8 @@
  {
   "kind": "film",
   "src": "dvids_vid_578152.mp4",
-  "ss": 20.0,
-  "label": "COLE'S CREW ASLEEP ON DECK AFTER THE ATTACK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "ss": 19.6,
+  "label": "SHORING TIMBERS INSIDE COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c01_s09.mp4",
   "dur": 2.37
@@ -182,7 +182,7 @@
   "kind": "film",
   "src": "dvids_vid_939943.mp4",
   "ss": 47.0,
-  "label": "USS COLE'S ENGINEERING SPACES, 2024 · U.S. NAVY (DVIDS)",
+  "label": "A SIGNALMAN AT USS COLE'S FLAG BAG, 2024 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c02_s09.mp4",
   "dur": 2.94
@@ -204,7 +204,7 @@
   "kind": "film",
   "src": "dvids_vid_939943.mp4",
   "ss": 113.0,
-  "label": "A GUNNER'S MATE AT USS COLE'S LAUNCHER, 2024 · U.S. NAVY (DVIDS)",
+  "label": "A SAILOR ON WATCH ABOARD USS COLE, 2024 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c02_s12.mp4",
   "dur": 5.97
@@ -236,11 +236,15 @@
   "dur": 3.13
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_856784.mp4",
-  "ss": 183.0,
-  "label": "USS COLE'S BOW, NORFOLK, 2022 · U.S. NAVY (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001015_N_0000X_003.jpg",
+  "label": "USS COLE AT THE FUEL DOLPHIN, ADEN HARBOUR, 15 OCT 2000 (DOD PHOTO)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c02_s17.mp4",
   "dur": 2.69
  },
@@ -252,19 +256,6 @@
   "grade": "none",
   "file": "c02_s20.mp4",
   "dur": 3.26
- },
- {
-  "kind": "photo",
-  "src": "cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
-  "label": "THE HOLE IN USS COLE'S PORT SIDE, ADEN, 12 OCT 2000 (DOD PHOTO)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.55
-  ],
-  "grade": "ship",
-  "file": "c02_s26.mp4",
-  "dur": 3.6
  },
  {
   "kind": "film",
@@ -299,8 +290,8 @@
  },
  {
   "kind": "photo",
-  "src": "grab_769201_lakeina_m_francis.jpg",
-  "label": "MESS MANAGEMENT SPECIALIST SEAMAN LAKEINA M. FRANCIS, 19 · OFFICIAL U.S. NAVY PORTRAIT",
+  "src": "grab_769201_lakeina_m_francis_c.jpg",
+  "label": "MESS MANAGEMENT SPECIALIST SEAMAN LAKEINA M. FRANCIS, 19 · PORTRAIT FROM THE U.S. NAVY 20TH-ANNIVERSARY VIDEO, 2020 (DVIDS)",
   "move": "in",
   "focus": [
    0.5,
@@ -312,8 +303,8 @@
  },
  {
   "kind": "photo",
-  "src": "grab_769201_andrew_triplett.jpg",
-  "label": "LT. (JG) ANDREW TRIPLETT, 31 · OFFICIAL U.S. NAVY PORTRAIT",
+  "src": "grab_769201_andrew_triplett_c.jpg",
+  "label": "LT. (JG) ANDREW TRIPLETT, 31 · PORTRAIT FROM THE U.S. NAVY 20TH-ANNIVERSARY VIDEO, 2020 (DVIDS)",
   "move": "in",
   "focus": [
    0.5,
@@ -352,9 +343,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_578152.mp4",
-  "ss": 16.2,
-  "label": "SHORING TIMBERS BRACED INSIDE COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_768849.mp4",
+  "ss": 61.0,
+  "label": "COLE'S CREW ASLEEP ON DECK, ADEN, OCT 2000 · ARCHIVE FOOTAGE IN A U.S. NAVY VIDEO (DVIDS)",
   "grade": "none",
   "file": "c03_s01.mp4",
   "dur": 4.89
@@ -384,7 +375,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_578152.mp4",
-  "ss": 20.3,
+  "ss": 22.0,
   "label": "COLE'S CREW ASLEEP ON DECK BETWEEN SHIFTS, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c03_s07.mp4",
@@ -410,9 +401,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_365987.mp4",
-  "ss": 116.0,
-  "label": "HOSES RUN DOWN INTO A SPACE INSIDE COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
+  "src": "dvids_vid_578155.mp4",
+  "ss": 34.0,
+  "label": "ILLUSTRATIVE · COLE SAILORS IN FIREFIGHTING GEAR, 2017 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c03_s12.mp4",
   "dur": 3.37
@@ -464,7 +455,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_365987.mp4",
-  "ss": 133.0,
+  "ss": 136.0,
   "label": "COLE'S PORT SIDE, THE HOLE COVERED, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
   "grade": "none",
   "file": "c03_s17.mp4",
@@ -497,11 +488,15 @@
   "dur": 3.82
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_365987.mp4",
-  "ss": 135.0,
-  "label": "COLE'S PORT SIDE, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "nara_6610001.jpg",
+  "label": "COLE'S CREW ESCORT THEIR SHIP, ADEN, 29 OCT 2000 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c04_s03.mp4",
   "dur": 3.57
  },
@@ -576,11 +571,15 @@
   "dur": 3.87
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_365984.mp4",
-  "ss": 143.0,
-  "label": "COLE'S PROPELLERS OUT OF THE WATER ON BLUE MARLIN, 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001030_M_0557M_004.jpg",
+  "label": "COLE LIFTED CLEAR ON MV BLUE MARLIN, 30 OCT 2000 (U.S. MARINE CORPS / DOD)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c04_s14.mp4",
   "dur": 3.89
  },
@@ -710,9 +709,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_768849.mp4",
-  "ss": 3.0,
-  "label": "USS COLE'S ENSIGN · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_971211.mp4",
+  "ss": 20.5,
+  "label": "USS COLE'S ENSIGN, 2025 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c05_s10.mp4",
   "dur": 2.01
@@ -731,11 +730,15 @@
   "dur": 5.29
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_365981.mp4",
-  "ss": 98.0,
-  "label": "USS COLE'S COLOUR GUARD, 2014 · U.S. NAVY (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "dvids_img_6387513.jpg",
+  "label": "THE USS COLE COLOUR GUARD, 20TH ANNIVERSARY, NORFOLK, 2020 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c05_s13.mp4",
   "dur": 2.9
  },
@@ -760,28 +763,6 @@
   "grade": "ship",
   "file": "c05_s15.mp4",
   "dur": 3.11
- },
- {
-  "kind": "photo",
-  "src": "nara_6510391.jpg",
-  "label": "ILLUSTRATIVE · AN ARLEIGH BURKE-CLASS DESTROYER LIKE THE SULLIVANS: USS COLE, 1990s (U.S. NAVY / NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "grade": "ship",
-  "file": "c05_s17.mp4",
-  "dur": 4.47
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_971211.mp4",
-  "ss": 6.0,
-  "label": "ILLUSTRATIVE · SAILORS ON THE DECK OF AN ARLEIGH BURKE-CLASS DESTROYER (USS COLE), 2025 · U.S. NAVY (DVIDS)",
-  "grade": "none",
-  "file": "c05_s18.mp4",
-  "dur": 3.39
  },
  {
   "kind": "photo",
@@ -861,12 +842,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti.jpg",
-  "label": "BRIG. GEN. MARK MARTINS, THEN CHIEF PROSECUTOR, MILITARY COMMISSIONS, NOV 2011 (U.S. NAVY)",
+  "src": "dvids_img_72577.jpg",
+  "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2008 (DOD / DVIDS)",
   "move": "in",
   "focus": [
    0.5,
-   0.4
+   0.5
   ],
   "grade": "ship",
   "file": "c06_s02.mp4",
@@ -883,39 +864,22 @@
   "dur": 2.4
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 6.0,
-  "label": "ILLUSTRATIVE · A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
-  "file": "c06_s05.mp4",
-  "dur": 3.67
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 50.0,
-  "label": "ILLUSTRATIVE · A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
+  "kind": "photo",
+  "src": "ssci_cover.jpg",
+  "label": "THE SENATE INTELLIGENCE COMMITTEE REPORT, 9 DEC 2014 (S. REPT. 113-288, PUBLIC DOMAIN)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
   "file": "c06_s06.mp4",
   "dur": 5.61
  },
  {
   "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 42.0,
-  "label": "ILLUSTRATIVE · A FENCED WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
-  "file": "c06_s09.mp4",
-  "dur": 4.2
- },
- {
-  "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 114.0,
+  "ss": 117.0,
   "label": "THE OLD AIR TERMINAL USED FOR THE COMMISSIONS, GUANTÁNAMO, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -926,7 +890,7 @@
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
   "ss": 111.0,
-  "label": "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "label": "THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
   "file": "c06_s13.mp4",
@@ -966,15 +930,12 @@
   "dur": 3.99
  },
  {
-  "kind": "photo",
-  "src": "cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
-  "label": "A FORMER AIRFIELD TERMINAL USED AS THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "grade": "ship",
+  "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 137.0,
+  "label": "CAMP AMERICA, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
   "file": "c07_s02.mp4",
   "dur": 2.57
  },
@@ -1032,16 +993,6 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_152596.mp4",
-  "ss": 125.0,
-  "label": "CAMP JUSTICE, GUANTÁNAMO, 2012 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
-  "file": "c07_s13.mp4",
-  "dur": 2.64
- },
- {
-  "kind": "film",
   "src": "dvids_vid_969811.mp4",
   "ss": 100.0,
   "label": "USS COLE ENTERS GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
@@ -1084,6 +1035,16 @@
  },
  {
   "kind": "film",
+  "src": "dvids_vid_152596.mp4",
+  "ss": 89.0,
+  "label": "THE CAMP JUSTICE SIGN, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
+  "file": "c07_s18.mp4",
+  "dur": 3.39
+ },
+ {
+  "kind": "film",
   "src": "dvids_vid_384521.mp4",
   "ss": 90.0,
   "label": "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2014 · DOD (DVIDS)",
@@ -1093,15 +1054,12 @@
   "dur": 3.85
  },
  {
-  "kind": "photo",
-  "src": "cm_Former_air_terminal_repurposed_as_the_site_of_th.jpg",
-  "label": "THE COMMISSIONS COURTHOUSE, GUANTÁNAMO (DOD)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "grade": "ship",
+  "kind": "film",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 45.0,
+  "label": "THE JUDGE'S CHAIR, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
+  "grade": "none",
+  "fit": "pillar",
   "file": "c07_s20.mp4",
   "dur": 4.64
  },
@@ -1116,9 +1074,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 148.0,
-  "label": "THE COMMISSIONS COURTROOM, GUANTÁNAMO, 2014 · DOD (DVIDS)",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 99.0,
+  "label": "ROWS OF DEFENCE TABLES, COMMISSIONS COURTROOM, 2011 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
   "file": "c07_s23.mp4",
@@ -1193,9 +1151,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 72.0,
-  "label": "ILLUSTRATIVE · INSIDE THE EXPEDITIONARY LEGAL COMPLEX, 2014 · DOD (DVIDS)",
+  "src": "dvids_vid_283025.mp4",
+  "ss": 76.0,
+  "label": "COURTROOM TABLES, GUANTÁNAMO COMMISSIONS, 2011 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
   "file": "c08_s09.mp4",
@@ -1238,27 +1196,27 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_970910.mp4",
-  "ss": 75.0,
-  "label": "USS COLE SAILS OUT OF GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_428101.mp4",
+  "ss": 101.0,
+  "label": "A WREATH AT THE GRAVES, COLE REMEMBRANCE, ARLINGTON · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s17.mp4",
   "dur": 2.25
  },
  {
   "kind": "film",
-  "src": "dvids_vid_969811.mp4",
-  "ss": 60.0,
-  "label": "GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_970910.mp4",
+  "ss": 72.0,
+  "label": "USS COLE SAILS OUT OF GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s18.mp4",
   "dur": 4.71
  },
  {
   "kind": "film",
-  "src": "dvids_vid_969811.mp4",
-  "ss": 66.0,
-  "label": "GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_970910.mp4",
+  "ss": 100.0,
+  "label": "LEAVING GUANTÁNAMO BAY FOR THE OPEN SEA, JULY 2025 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s19.mp4",
   "dur": 2.75
@@ -1305,7 +1263,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_152596.mp4",
-  "ss": 90.0,
+  "ss": 105.0,
   "label": "CAMP JUSTICE, GUANTÁNAMO BAY, 2012 · DOD (DVIDS)",
   "grade": "none",
   "fit": "pillar",
@@ -1375,11 +1333,15 @@
   "dur": 2.37
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_969811.mp4",
-  "ss": 141.0,
-  "label": "A TUG AT USS COLE'S BOW, GUANTÁNAMO BAY, JULY 2025 · U.S. NAVY (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "dvids_img_64536.jpg",
+  "label": "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
   "file": "c09_s07.mp4",
   "dur": 5.02
  },
@@ -1439,8 +1401,8 @@
  },
  {
   "kind": "photo",
-  "src": "dvids_img_8761229.jpg",
-  "label": "USS COLE IN THE U.S. CENTRAL COMMAND AREA, NOV 2024 (U.S. NAVY / DVIDS)",
+  "src": "dvids_img_8784734.jpg",
+  "label": "USS COLE TRANSITS THE U.S. CENTRAL COMMAND AREA, 4 DEC 2024 (U.S. NAVY / DVIDS)",
   "move": "in",
   "focus": [
    0.5,
@@ -1526,12 +1488,15 @@
   "dur": 2.94
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_384521.mp4",
-  "ss": 8.0,
-  "label": "ILLUSTRATIVE · A WALKWAY AT GUANTÁNAMO, 2014 · DOD (DVIDS)",
-  "grade": "none",
-  "fit": "pillar",
+  "kind": "photo",
+  "src": "ssci_cover.jpg",
+  "label": "THE SENATE INTELLIGENCE COMMITTEE REPORT, 9 DEC 2014 (S. REPT. 113-288)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "grade": "ship",
   "file": "c09_s24.mp4",
   "dur": 4.61
  },
@@ -1557,7 +1522,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_578152.mp4",
-  "ss": 17.0,
+  "ss": 19.6,
   "label": "SHORING INSIDE USS COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c09_s29.mp4",

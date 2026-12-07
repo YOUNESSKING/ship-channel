@@ -33,9 +33,25 @@
     "file": "c06_s02.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "PROSECUTORS SAY:",
+      "at": "@prosecutors",
+      "size": 90
+     },
+     {
+      "text": "HE PLANNED IT",
+      "at": "@planned",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "AN ACCUSATION, NOT A FINDING"
+   }
   },
   {
    "id": "s03",
@@ -75,22 +91,12 @@
    "start": "t13.35",
    "sfx": false,
    "clip": {
-    "file": "c06_s05.mp4",
+    "file": "l_c06_s05.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "HANDED TO THE CIA",
-      "at": "@CIA",
-      "size": 100
-     }
-    ],
-    "dim": 0.55,
-    "kicker": "NOV 2002 · SENATE INTELLIGENCE COMMITTEE"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s06",
@@ -148,23 +154,12 @@
    "start": "t28.97",
    "sfx": false,
    "clip": {
-    "file": "c06_s09.mp4",
+    "file": "l_c06_s09.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "WATERBOARDED",
-      "at": 0.1,
-      "size": 110,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.55,
-    "kicker": "SENATE INTELLIGENCE COMMITTEE, 2014"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s10",

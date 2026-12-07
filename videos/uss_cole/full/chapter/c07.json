@@ -228,17 +228,12 @@
    "start": "t49.22",
    "sfx": false,
    "clip": {
-    "file": "c07_s13.mp4",
+    "file": "l_c07_s13.mp4",
     "push": null
    },
-   "template": "number_clip",
-   "variant": "right",
-   "params": {
-    "kicker": "ARRAIGNED NOV 2011",
-    "number": "15",
-    "number_at": "@fifteen",
-    "unit": "YEARS AGO"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s14",
@@ -331,12 +326,28 @@
    "start": "t65.34",
    "sfx": false,
    "clip": {
-    "file": "l_c07_s18.mp4",
+    "file": "c07_s18.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "CONVICTION",
+      "at": "@conviction",
+      "size": 100
+     },
+     {
+      "text": "THROWN OUT, 2018",
+      "at": "@threw",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "A FEDERAL JUDGE"
+   }
   },
   {
    "id": "s19",
