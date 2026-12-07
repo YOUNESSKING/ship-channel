@@ -26,11 +26,15 @@ def find(phrase, after):
     near = " ".join(x["w"] for x in W if abs(x["start"] - after) < 6)
     raise SystemExit(f'anchor "{phrase}" not found after {after:.2f}: ...{near}...')
 
-def word_t(spec, a):
-    """'@word' or '@word+0.3' -> seconds after the shot start a (first match at/after a)"""
+BAD = []
+def word_t(spec, a, b=None):
+    """'@word' or '@word+0.3' -> seconds after the shot start a (first match at/after a). Maine pre-render critic: the word must be
+    spoken INSIDE the shot [a, b): a match after the shot's end used to resolve silently, so the card never appeared."""
     m = re.match(r"@([^+\-]+)([+\-][\d.]+)?$", spec); w = norm(m.group(1)); off = float(m.group(2) or 0)
     for x in W:
-        if x["start"] >= a - 0.05 and norm(x["w"]) == w: return round(x["start"] - a + off, 3)
+        if x["start"] >= a - 0.05 and norm(x["w"]) == w:
+            if b is not None and x["start"] + off > b - 0.05: BAD.append(f"{spec} at {x['start']:.2f} is after the shot end {b:.2f} (shot from {a:.2f})")
+            return round(x["start"] - a + off, 3)
     raise SystemExit(f"word {spec} not found after {a:.2f}")
 
 # ---------------------------------------------------------------------------------------------- shot helpers
@@ -97,16 +101,16 @@ def build_chapter(ck, shots):
         elif "_lemo" in sp:
             p = dict(sp["_lemo"]["p"]); clipf = f"l_{ck}_{sid}.mp4"
             for k, v in list(p.items()):
-                if isinstance(v, str) and v.startswith("@"): p[k] = word_t(v, a)
+                if isinstance(v, str) and v.startswith("@"): p[k] = word_t(v, a, b)
                 if isinstance(v, list):
                     for i_, it in enumerate(v):
-                        if isinstance(it, str) and it.startswith("@"): v[i_] = word_t(it, a)
+                        if isinstance(it, str) and it.startswith("@"): v[i_] = word_t(it, a, b)
                         if isinstance(it, dict):
                             for k2, v2 in list(it.items()):
-                                if isinstance(v2, str) and v2.startswith("@"): it[k2] = word_t(v2, a)
+                                if isinstance(v2, str) and v2.startswith("@"): it[k2] = word_t(v2, a, b)
                 if isinstance(v, dict):
                     for k2, v2 in list(v.items()):
-                        if isinstance(v2, str) and v2.startswith("@"): v[k2] = word_t(v2, a)
+                        if isinstance(v2, str) and v2.startswith("@"): v[k2] = word_t(v2, a, b)
             p["dur"] = round(dur + 0.35, 2)
             LEMO.append(dict(file=clipf, scene=sp["_lemo"]["scene"], p=p, **({"assets": sp["_lemo"]["assets"]} if sp["_lemo"].get("assets") else {})))
         elif "_map" in sp:
@@ -143,3 +147,4 @@ if __name__ == "__main__":
     L_ += ["", "## Pacing flags (> 6 s or < 1.2 s)", ""] + [f"- {r[0]} {r[1]} {r[3]} s {r[4]} {r[5]}" for r in bad]
     open(os.path.join(HERE, "shotlist_report.md"), "w").write("\n".join(L_) + "\n")
     print(L_[2]); print("\n".join(L_[-len(bad) - 1:]) if bad else "pacing OK")
+    if BAD: print("TIMING: words after their shot end (Lemo params):\n  " + "\n  ".join(BAD))

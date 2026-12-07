@@ -2,7 +2,7 @@
  "key": "c08",
  "title": "USS Maine · Out of Reach",
  "words": "../build/words.json",
- "audio_offset": 704.069,
+ "audio_offset": 702.615,
  "clips_dir": "../segments",
  "duration": 138.56,
  "fade_out": 0.6,
@@ -87,7 +87,7 @@
   },
   {
    "id": "s07",
-   "start": "t14.47",
+   "start": "t14.48",
    "sfx": false,
    "clip": {
     "file": "c08_s07.mp4",
@@ -126,7 +126,7 @@
   },
   {
    "id": "s09",
-   "start": "t23.11",
+   "start": "t23.12",
    "sfx": false,
    "clip": {
     "file": "c08_s09.mp4",
@@ -149,12 +149,12 @@
      }
     ],
     "dim": 0.5,
-    "kicker": "AS REPORTED BY AP, NOVEMBER 2000"
+    "kicker": "AP, NOV 2000 · EXPEDITION ACCOUNT (EXPLORAMAR)"
    }
   },
   {
    "id": "s10",
-   "start": "t27.10",
+   "start": "t27.11",
    "sfx": false,
    "template": "three_scene",
    "variant": "scene",
@@ -507,19 +507,19 @@
    "params": {
     "lines": [
      {
-      "text": "OIL SHIPMENTS TO CUBA",
-      "at": "@oil",
-      "size": 90
+      "text": "A DE FACTO",
+      "at": "@blocked",
+      "size": 96
      },
      {
-      "text": "BLOCKED",
-      "at": "@blocked",
+      "text": "OIL BLOCKADE",
+      "at": "@oil",
       "size": 110,
       "color": "#D9572B"
      }
     ],
     "dim": 0.5,
-    "kicker": "SINCE EARLY 2026 · AL JAZEERA / AP"
+    "kicker": "SINCE EARLY 2026 · AL JAZEERA"
    }
   },
   {
@@ -536,7 +536,7 @@
   },
   {
    "id": "s24",
-   "start": "t84.59",
+   "start": "t84.60",
    "sfx": false,
    "clip": {
     "file": "c08_s24.mp4",

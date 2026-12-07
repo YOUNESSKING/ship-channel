@@ -2,9 +2,9 @@
  "key": "c07",
  "title": "USS Maine · The Admiral's Doubt",
  "words": "../build/words.json",
- "audio_offset": 577.87,
+ "audio_offset": 577.868,
  "clips_dir": "../segments",
- "duration": 126.199,
+ "duration": 124.747,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -94,7 +94,7 @@
   },
   {
    "id": "s05",
-   "start": "t17.85",
+   "start": "t17.84",
    "sfx": false,
    "clip": {
     "file": "c07_s05.mp4",
@@ -383,13 +383,13 @@
    "params": {
     "lines": [
      {
-      "text": "NOT A SPANISH MINE.",
-      "at": 0.05,
-      "size": 84
+      "text": "NOT A MINE.",
+      "at": "@mine",
+      "size": 90
      },
      {
-      "text": "NOT SABOTAGE.",
-      "at": "@sabotage",
+      "text": "PROBABLY:",
+      "at": "@Probably",
       "size": 84
      },
      {
@@ -405,7 +405,7 @@
   },
   {
    "id": "s25",
-   "start": "t103.53",
+   "start": "t102.08",
    "sfx": false,
    "clip": {
     "file": "c07_s25.mp4",
@@ -417,7 +417,7 @@
   },
   {
    "id": "s26",
-   "start": "t106.00",
+   "start": "t104.54",
    "sfx": false,
    "clip": {
     "file": "c07_s26.mp4",
@@ -429,7 +429,7 @@
   },
   {
    "id": "s27",
-   "start": "t108.15",
+   "start": "t106.70",
    "sfx": false,
    "clip": {
     "file": "l_c07_s27.mp4",
@@ -441,7 +441,7 @@
   },
   {
    "id": "s28",
-   "start": "t113.21",
+   "start": "t111.76",
    "sfx": false,
    "clip": {
     "file": "c07_s28.mp4",
@@ -469,7 +469,7 @@
   },
   {
    "id": "s29",
-   "start": "t116.57",
+   "start": "t115.12",
    "sfx": false,
    "clip": {
     "file": "l_c07_s29.mp4",
@@ -481,7 +481,7 @@
   },
   {
    "id": "s30",
-   "start": "t122.46",
+   "start": "t121.01",
    "sfx": false,
    "clip": {
     "file": "l_c07_s30.mp4",

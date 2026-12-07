@@ -233,12 +233,12 @@
     "lines": [
      {
       "text": "“NO EVIDENCE THAT A MINE",
-      "at": "@third",
+      "at": "@no",
       "size": 84
      },
      {
       "text": "DESTROYED THE MAINE”",
-      "at": "@evidence",
+      "at": "@mine",
       "size": 84,
       "color": "#D9572B"
      }

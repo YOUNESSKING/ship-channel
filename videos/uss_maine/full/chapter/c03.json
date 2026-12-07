@@ -147,7 +147,7 @@
   },
   {
    "id": "s12",
-   "start": "t36.63",
+   "start": "t39.30",
    "sfx": false,
    "clip": {
     "file": "c03_s12.mp4",
@@ -159,7 +159,7 @@
   },
   {
    "id": "s13",
-   "start": "t39.30",
+   "start": "t43.92",
    "sfx": false,
    "clip": {
     "file": "c03_s13.mp4",
@@ -171,7 +171,7 @@
   },
   {
    "id": "s14",
-   "start": "t43.92",
+   "start": "t47.04",
    "sfx": false,
    "clip": {
     "file": "c03_s14.mp4",
@@ -183,7 +183,7 @@
   },
   {
    "id": "s15",
-   "start": "t47.04",
+   "start": "t50.38",
    "sfx": false,
    "clip": {
     "file": "c03_s15.mp4",
@@ -195,22 +195,10 @@
   },
   {
    "id": "s16",
-   "start": "t50.38",
-   "sfx": false,
-   "clip": {
-    "file": "c03_s16.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s17",
    "start": "t53.55",
    "sfx": false,
    "clip": {
-    "file": "c03_s17.mp4",
+    "file": "c03_s16.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -218,12 +206,12 @@
    "params": {
     "lines": [
      {
-      "text": "“BLOWN UP",
+      "text": "“BLOWN UP …",
       "at": "@blown",
       "size": 100
      },
      {
-      "text": "AND DESTROYED”",
+      "text": "… AND DESTROYED”",
       "at": "@destroyed",
       "size": 100,
       "color": "#D9572B"
@@ -234,8 +222,20 @@
    }
   },
   {
-   "id": "s18",
+   "id": "s17",
    "start": "t56.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t61.73",
    "sfx": false,
    "clip": {
     "file": "l_c03_s18.mp4",
@@ -247,10 +247,10 @@
   },
   {
    "id": "s19",
-   "start": "t61.73",
+   "start": "t66.13",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s19.mp4",
+    "file": "c03_s19.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -259,7 +259,7 @@
   },
   {
    "id": "s20",
-   "start": "t66.13",
+   "start": "t68.19",
    "sfx": false,
    "clip": {
     "file": "c03_s20.mp4",
@@ -271,22 +271,10 @@
   },
   {
    "id": "s21",
-   "start": "t68.19",
-   "sfx": false,
-   "clip": {
-    "file": "c03_s21.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s22",
    "start": "t69.65",
    "sfx": false,
    "clip": {
-    "file": "c03_s22.mp4",
+    "file": "c03_s21.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -295,7 +283,7 @@
     "lines": [
      {
       "text": "HE ASKED HIS COUNTRY",
-      "at": 0.1,
+      "at": "@asked",
       "size": 90
      },
      {

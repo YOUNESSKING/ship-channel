@@ -2,7 +2,7 @@
  "key": "c06",
  "title": "USS Maine · A Funeral at Sea",
  "words": "../build/words.json",
- "audio_offset": 471.986,
+ "audio_offset": 471.984,
  "clips_dir": "../segments",
  "duration": 105.884,
  "fade_out": 0.0,
@@ -124,7 +124,7 @@
     "scene": "map_flight",
     "pins": [
      {
-      "text": "16 MARCH 1912<small>TOWED OUT OF HAVANA</small>",
+      "text": "A MONTH LATER<small>TOWED OUT OF HAVANA</small>",
       "cls": "banner"
      },
      {
@@ -440,7 +440,7 @@
   },
   {
    "id": "s19",
-   "start": "t70.64",
+   "start": "t70.65",
    "sfx": false,
    "clip": {
     "file": "c06_s19.mp4",
@@ -452,7 +452,7 @@
     "lines": [
      {
       "text": "HE HAD MADE UP",
-      "at": 0.1,
+      "at": "@made",
       "size": 96
      },
      {
@@ -613,7 +613,7 @@
   },
   {
    "id": "s25",
-   "start": "t94.55",
+   "start": "t94.56",
    "sfx": false,
    "clip": {
     "file": "l_c06_s25.mp4",

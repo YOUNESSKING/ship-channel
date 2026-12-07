@@ -1,5 +1,5 @@
 {
- "duration": 830.629,
+ "duration": 829.175,
  "fps": 30,
  "chapters": [
   {
@@ -33,45 +33,45 @@
    "key": "c04",
    "title": "Remember the Maine",
    "start": 229.265,
-   "voice_end": 335.578,
-   "words": 285,
-   "end": 336.128,
-   "duration": 106.863
+   "voice_end": 335.666,
+   "words": 286,
+   "end": 336.216,
+   "duration": 106.951
   },
   {
    "key": "c05",
    "title": "The Wall of Steel",
-   "start": 336.128,
-   "voice_end": 471.436,
+   "start": 336.216,
+   "voice_end": 471.434,
    "words": 363,
-   "end": 471.986,
-   "duration": 135.858
+   "end": 471.984,
+   "duration": 135.768
   },
   {
    "key": "c06",
    "title": "A Funeral at Sea",
-   "start": 471.986,
-   "voice_end": 577.32,
+   "start": 471.984,
+   "voice_end": 577.318,
    "words": 285,
-   "end": 577.87,
+   "end": 577.868,
    "duration": 105.884
   },
   {
    "key": "c07",
    "title": "The Admiral's Doubt",
-   "start": 577.87,
-   "voice_end": 703.519,
-   "words": 314,
-   "end": 704.069,
-   "duration": 126.199
+   "start": 577.868,
+   "voice_end": 702.065,
+   "words": 312,
+   "end": 702.615,
+   "duration": 124.747
   },
   {
    "key": "c08",
    "title": "Out of Reach",
-   "start": 704.069,
-   "voice_end": 829.629,
+   "start": 702.615,
+   "voice_end": 828.175,
    "words": 350,
-   "end": 830.629,
+   "end": 829.175,
    "duration": 126.56
   }
  ]

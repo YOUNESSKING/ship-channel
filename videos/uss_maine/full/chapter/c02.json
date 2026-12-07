@@ -422,22 +422,10 @@
   },
   {
    "id": "s26",
-   "start": "t85.97",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s26.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s27",
    "start": "t88.60",
    "sfx": false,
    "clip": {
-    "file": "c02_s27.mp4",
+    "file": "c02_s26.mp4",
     "push": null
    },
    "template": "clip_plain",
