@@ -30,12 +30,28 @@
    "start": "t2.75",
    "sfx": false,
    "clip": {
-    "file": "l_c04_s02.mp4",
+    "file": "c04_s02.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SPAIN'S INQUIRY:",
+      "at": "@inquiry",
+      "size": 90
+     },
+     {
+      "text": "THE CAUSE WAS INSIDE",
+      "at": "@inside",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "SPANISH COURT OF INQUIRY, FEB 1898"
+   }
   },
   {
    "id": "s03",
@@ -189,12 +205,27 @@
    "start": "t44.61",
    "sfx": false,
    "clip": {
-    "file": "l_c04_s14.mp4",
+    "file": "c04_s14.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SPAIN: INSIDE.",
+      "at": "@accident",
+      "size": 100
+     },
+     {
+      "text": "AMERICA: A MINE.",
+      "at": "@mine",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
   },
   {
    "id": "s15",
@@ -288,12 +319,28 @@
    "start": "t69.71",
    "sfx": false,
    "clip": {
-    "file": "l_c04_s21.mp4",
+    "file": "c04_s21.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "CUBA: NOT TO BE",
+      "at": "@promised",
+      "size": 96
+     },
+     {
+      "text": "TAKEN FOR ITSELF",
+      "at": "@take",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "CONGRESS, JOINT RESOLUTION, 20 APRIL 1898"
+   }
   },
   {
    "id": "s22",

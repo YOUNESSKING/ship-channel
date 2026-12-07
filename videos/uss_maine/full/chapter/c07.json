@@ -1,0 +1,495 @@
+{
+ "key": "c07",
+ "title": "USS Maine · The Admiral's Doubt",
+ "words": "../build/words.json",
+ "audio_offset": 577.87,
+ "clips_dir": "../segments",
+ "duration": 126.199,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.61",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s02.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AN ADMIRAL",
+      "at": "@admiral",
+      "size": 100
+     },
+     {
+      "text": "REOPENED IT",
+      "at": "@reopened",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t6.19",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s03.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "1974",
+      "at": "@1974",
+      "size": 120
+     },
+     {
+      "text": "ADM. HYMAN G. RICKOVER",
+      "at": "@Rickover",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE FATHER OF THE NUCLEAR NAVY"
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t11.89",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t17.85",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "IB S. HANSEN",
+      "at": "@Hansen",
+      "size": 96
+     },
+     {
+      "text": "ROBERT S. PRICE",
+      "at": "@Price",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NAVY ENGINEERS, 1975"
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t22.66",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t27.35",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s07.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "PUBLISHED BY THE NAVY",
+    "number": "1976",
+    "number_at": "@1976"
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t33.21",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s08.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HOW THE BATTLESHIP MAINE",
+      "at": "@How",
+      "size": 84
+     },
+     {
+      "text": "WAS DESTROYED",
+      "at": "@Destroyed",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "H. G. RICKOVER · NAVAL HISTORY DIVISION, 1976"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t36.47",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t41.96",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t45.59",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t48.16",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t52.94",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t56.85",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t60.06",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s15.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "COAL ON BOARD (RICKOVER, 1976)",
+    "number": "≈ 3 MONTHS",
+    "number_at": "@three"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t63.87",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t68.27",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t73.79",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t79.58",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "EVEN THE CLUES DISAGREE",
+      "at": "@clues",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t81.59",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t87.51",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t91.11",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t95.21",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t98.94",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s24.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NOT A SPANISH MINE.",
+      "at": 0.05,
+      "size": 84
+     },
+     {
+      "text": "NOT SABOTAGE.",
+      "at": "@sabotage",
+      "size": 84
+     },
+     {
+      "text": "HER OWN FUEL.",
+      "at": "@fuel",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "RICKOVER, 1976"
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t103.53",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t106.00",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t108.15",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t113.21",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s28.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A BUNKER FIRE",
+      "at": "@bunker",
+      "size": 96
+     },
+     {
+      "text": "COULD HAVE DONE IT",
+      "at": "@magazine",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "NATIONAL GEOGRAPHIC, 1998"
+   }
+  },
+  {
+   "id": "s29",
+   "start": "t116.57",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t122.46",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

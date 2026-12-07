@@ -10,6 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE);
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 J = lambda f: [json.loads(l) for l in open(f) if l.strip()] if os.path.exists(f) else []
+CROPS = json.load(open('tools/crops.json')) if os.path.exists('tools/crops.json') else {}
 OV = json.load(open('overrides.json')) if os.path.exists('overrides.json') else {}
 esc = lambda s: (s or '').replace('|', '/').replace('\n', ' ').replace('\r', ' ')
 rel = lambda f: os.path.relpath(os.path.abspath(f), ROOT)
@@ -45,6 +46,11 @@ def addphoto(**k):
     if o.get('drop'): return
     im = Image.open(f); k['w'], k['h'] = im.size; k['file'] = rel(f)
     k['res_flag'] = '' if max(im.size) >= 1600 else f'UNDER 1600 px (long side {max(im.size)})'
+    if im.size[0] / im.size[1] > 3: k['res_flag'] = (k['res_flag'] + '; ' if k['res_flag'] else '') + f'PANORAMA STRIP {im.size[0]}x{im.size[1]} (native height; pan, do not fill-frame)'
+    cf = f"src/photos/{k['stem']}_c.jpg"
+    if k['stem'] in CROPS: k['crop'] = CROPS[k['stem']]['crop']; k['stereo'] = CROPS[k['stem']].get('stereo', False)
+    if os.path.exists(cf):
+        k['clean_file'] = cf; k['clean_px'] = 'x'.join(map(str, Image.open(cf).size))
     for a, b in (('shows', 'shows'), ('not', 'not_shows'), ('group', 'group'), ('date', 'date'), ('title', 'title')):
         if o.get(a): k[b] = o[a]
     P.append(k)
@@ -123,7 +129,7 @@ for g in sorted(GROUPS):
     it = [p for p in P if p['group'] == g]
     if not it: continue
     o.append(f'### {g}. {GROUPS[g]} ({len(it)})\n'); o.append('| stem | date | px | shows | does NOT show | record | rights |\n|---|---|---|---|---|---|---|')
-    for p in it: o.append(f"| `{p['stem']}` | {esc(p['date'])} | {p['w']}x{p['h']}{' **<1600**' if p['res_flag'] else ''} | {esc(p['shows'])} | {esc(p['not_shows'])} | {p['url']} | {esc(p['rights'])} |")
+    for p in it: o.append(f"| `{p['stem']}`{' (clean crop `' + p['clean_file'].split('/')[-1] + '` ' + p['clean_px'] + ')' if p.get('clean_file') else ''} | {esc(p['date'])} | {p['w']}x{p['h']}{' **' + p['res_flag'] + '**' if p['res_flag'] else ''} | {esc(p['shows'])} | {esc(p['not_shows'])} | {p['url']} | {esc(p['rights'])} |")
     o.append('')
 tl = os.path.join(HERE, 'list_tail.md')
 if os.path.exists(tl): o.append(open(tl).read())

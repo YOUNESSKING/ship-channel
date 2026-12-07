@@ -1,0 +1,786 @@
+{
+ "key": "c08",
+ "title": "USS Maine · Out of Reach",
+ "words": "../build/words.json",
+ "audio_offset": 704.069,
+ "clips_dir": "../segments",
+ "duration": 138.56,
+ "fade_out": 0.6,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.24",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t3.60",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t5.13",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t7.07",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t11.07",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t14.47",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t18.30",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s08.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "2000",
+      "at": "@2000",
+      "size": 130
+     },
+     {
+      "text": "AN EXPEDITION WITH CUBA",
+      "at": "@Cuba",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t23.11",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A CANADIAN-LED TEAM",
+      "at": "@Canadian",
+      "size": 90
+     },
+     {
+      "text": "A CUBAN SHIP",
+      "at": "@Cuban",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "AS REPORTED BY AP, NOVEMBER 2000"
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t27.10",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "FOUND, 2000<small>ABOUT 3 MILES OFF HAVANA · MORE THAN 1 KM DOWN</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>THE WRECK (POSITION APPROXIMATE)",
+      "cls": ""
+     },
+     {
+      "text": "HAVANA",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.55,
+       "lat": 22.55,
+       "alt": 480,
+       "look": [
+        -82.36,
+        23.18
+       ],
+       "fov": 36
+      },
+      {
+       "t": 4.0,
+       "lon": -82.47,
+       "lat": 22.78,
+       "alt": 380,
+       "look": [
+        -82.36,
+        23.2
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "at": "@found"
+      },
+      {
+       "lon": -82.355,
+       "lat": 23.105,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@found"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t31.56",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t35.45",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t38.53",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t43.85",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t46.33",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NO U.S. GOVERNMENT",
+      "at": "@American",
+      "size": 96
+     },
+     {
+      "text": "SURVEY",
+      "at": "@survey",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "AS FAR AS THE PUBLIC RECORD SHOWS"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t52.30",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "CUBAN WATERS<small></small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>THE WRECK",
+      "cls": ""
+     },
+     {
+      "text": "CUBA",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -83.4,
+       "lat": 21.9,
+       "alt": 820,
+       "look": [
+        -82.4,
+        23.2
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.0,
+       "lon": -83.1,
+       "lat": 22.2,
+       "alt": 700,
+       "look": [
+        -82.4,
+        23.22
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "at": 0.2
+      },
+      {
+       "lon": -81.6,
+       "lat": 22.6,
+       "at": "@Cuban"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "color": 14243627,
+       "radius": 20,
+       "at": "@Cuban"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t55.38",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t60.00",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t62.96",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t65.75",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "CUBA'S PERMISSION",
+      "at": "@permission",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t70.27",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t73.51",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s22.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "OIL SHIPMENTS TO CUBA",
+      "at": "@oil",
+      "size": 90
+     },
+     {
+      "text": "BLOCKED",
+      "at": "@blocked",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "SINCE EARLY 2026 · AL JAZEERA / AP"
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t79.38",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t84.59",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s24.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SO WHY IS SHE",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "STILL DOWN THERE?",
+      "at": "@bottom",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t88.90",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t90.86",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t95.41",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t99.51",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t104.41",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "A FEW MILES OFF HAVANA<small>CUBAN WATERS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>THE WRECK OF THE MAINE",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.7,
+       "lat": 22.3,
+       "alt": 620,
+       "look": [
+        -82.36,
+        23.18
+       ],
+       "fov": 37
+      },
+      {
+       "t": 4.0,
+       "lon": -82.55,
+       "lat": 22.6,
+       "alt": 460,
+       "look": [
+        -82.36,
+        23.2
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "color": 14243627,
+       "radius": 6,
+       "at": 0.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s30",
+   "start": "t108.35",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t114.19",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t118.82",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t122.82",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s33.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s34",
+   "start": "t125.14",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t130.66",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s35.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s36",
+   "start": "t134.61",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s36.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

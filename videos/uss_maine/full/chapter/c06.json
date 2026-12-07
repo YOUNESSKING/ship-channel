@@ -237,9 +237,24 @@
     "file": "c06_s10.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "FLOWERS ON HER DECK",
+      "at": "@flowers",
+      "size": 90
+     },
+     {
+      "text": "A FLAG ON A JURY MAST",
+      "at": "@flag",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.4
+   }
   },
   {
    "id": "s11",
@@ -562,7 +577,7 @@
   },
   {
    "id": "s22",
-   "start": "t87.12",
+   "start": "t86.92",
    "sfx": false,
    "clip": {
     "file": "c06_s22.mp4",

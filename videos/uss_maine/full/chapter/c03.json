@@ -87,10 +87,10 @@
   },
   {
    "id": "s07",
-   "start": "t24.31",
+   "start": "t22.34",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s07.mp4",
+    "file": "c03_s07.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -99,10 +99,10 @@
   },
   {
    "id": "s08",
-   "start": "t27.74",
+   "start": "t24.31",
    "sfx": false,
    "clip": {
-    "file": "c03_s08.mp4",
+    "file": "l_c03_s08.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -111,7 +111,7 @@
   },
   {
    "id": "s09",
-   "start": "t31.06",
+   "start": "t27.74",
    "sfx": false,
    "clip": {
     "file": "c03_s09.mp4",
@@ -123,10 +123,10 @@
   },
   {
    "id": "s10",
-   "start": "t33.63",
+   "start": "t31.06",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s10.mp4",
+    "file": "c03_s10.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -135,10 +135,10 @@
   },
   {
    "id": "s11",
-   "start": "t39.30",
+   "start": "t33.63",
    "sfx": false,
    "clip": {
-    "file": "c03_s11.mp4",
+    "file": "l_c03_s11.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -147,7 +147,7 @@
   },
   {
    "id": "s12",
-   "start": "t43.92",
+   "start": "t36.63",
    "sfx": false,
    "clip": {
     "file": "c03_s12.mp4",
@@ -159,7 +159,7 @@
   },
   {
    "id": "s13",
-   "start": "t47.04",
+   "start": "t39.30",
    "sfx": false,
    "clip": {
     "file": "c03_s13.mp4",
@@ -171,7 +171,7 @@
   },
   {
    "id": "s14",
-   "start": "t50.38",
+   "start": "t43.92",
    "sfx": false,
    "clip": {
     "file": "c03_s14.mp4",
@@ -183,10 +183,10 @@
   },
   {
    "id": "s15",
-   "start": "t53.55",
+   "start": "t47.04",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s15.mp4",
+    "file": "c03_s15.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -195,10 +195,10 @@
   },
   {
    "id": "s16",
-   "start": "t56.55",
+   "start": "t50.38",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s16.mp4",
+    "file": "c03_s16.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -207,22 +207,38 @@
   },
   {
    "id": "s17",
-   "start": "t61.73",
+   "start": "t53.55",
    "sfx": false,
    "clip": {
-    "file": "l_c03_s17.mp4",
+    "file": "c03_s17.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“BLOWN UP",
+      "at": "@blown",
+      "size": 100
+     },
+     {
+      "text": "AND DESTROYED”",
+      "at": "@destroyed",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "SIGSBEE TO WASHINGTON, 15 FEB 1898"
+   }
   },
   {
    "id": "s18",
-   "start": "t66.13",
+   "start": "t56.55",
    "sfx": false,
    "clip": {
-    "file": "c03_s18.mp4",
+    "file": "l_c03_s18.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -231,10 +247,10 @@
   },
   {
    "id": "s19",
-   "start": "t68.19",
+   "start": "t61.73",
    "sfx": false,
    "clip": {
-    "file": "c03_s19.mp4",
+    "file": "l_c03_s19.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -243,10 +259,34 @@
   },
   {
    "id": "s20",
-   "start": "t69.65",
+   "start": "t66.13",
    "sfx": false,
    "clip": {
     "file": "c03_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t68.19",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t69.65",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s22.mp4",
     "push": null
    },
    "template": "kinetic",

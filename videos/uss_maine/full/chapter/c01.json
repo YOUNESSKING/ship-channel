@@ -224,12 +224,28 @@
    "start": "t36.01",
    "sfx": false,
    "clip": {
-    "file": "l_c01_s11.mp4",
+    "file": "c01_s11.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“NO EVIDENCE THAT A MINE",
+      "at": "@third",
+      "size": 84
+     },
+     {
+      "text": "DESTROYED THE MAINE”",
+      "at": "@evidence",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "ADM. RICKOVER, 1976"
+   }
   },
   {
    "id": "s12",

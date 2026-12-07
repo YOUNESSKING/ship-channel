@@ -2,11 +2,10 @@
 from shots_common import *
 
 SHOTS = [
- ("She sat there for twelve years", L("maine-eras", mode="gap", eras=[], gap={"from": "1898", "to": "1910", "at": 0.15, "text": "12 YEARS IN THE HARBOUR"}, kicker="SCHEMATIC · USS MAINE")),
- ("A rusting hazard", P("nara_505633231", "THE WRECK IN HAVANA HARBOUR, ABOUT 1902 (U.S. NAVY / NARA)", "in", [0.5, 0.5])),
+ ("She sat there for twelve years", F(FW, 22.0, f"{ED} · THE WRECK OF THE MAINE IN BUSY HAVANA HARBOUR, 1898 {LOCS}")),
  ("Inside her were the bodies", P("nara_505633235", "THE WRECK DECORATED BY ORDER OF CUBA'S PRESIDENT, 30 MAY 1902 (U.S. NAVY / NARA)", "in", [0.5, 0.4])),
- ("So in May 1910", L("maine-board", head="THE LAW OF 9 MAY 1910 ", head_red="", cards=[dict(tag="ACT OF CONGRESS, 9 MAY 1910", at="@law", kind="number", lines=["A LAW", "for the wreck"])], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_505633229")})),
- ("the Army would raise the wreck", L("maine-board", head="THE LAW OF 9 MAY 1910 ", head_red="", cards=[dict(tag="ACT OF CONGRESS, 9 MAY 1910", at=0, kind="number", lines=["A LAW", "for the wreck"]), dict(tag="THE ARMY MUST", at="@raise", kind="number", lines=["RAISE IT", "or remove it"])], verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_505633229")})),
+ ("So in May 1910", K(P("nara_505633229", "THE WRECK IN HAVANA HARBOUR, ABOUT 1902 (U.S. NAVY / NARA)", "in", [0.5, 0.5]), [{'text': 'A LAW', 'at': '@law', 'size': 120}, {'text': '9 MAY 1910', 'at': '@law+0.4', 'size': 90, 'color': '#D9572B'}], kicker='ACT OF CONGRESS', dim=0.5)),
+ ("the Army would raise the wreck", K(P(WRECK1910, "THE WRECK, STILL IN HAVANA HARBOUR, SEPTEMBER 1910 (ARMY CORPS OF ENGINEERS / NARA)", "in", [0.65, 0.5]), [{'text': 'RAISE IT,', 'at': '@raise', 'size': 100}, {'text': 'OR REMOVE IT', 'at': '@remove', 'size': 100, 'color': '#D9572B'}], kicker='THE LAW OF 9 MAY 1910', dim=0.5)),
  ("and bring her dead", mapshot("us_east_gulf", [{"t": 0, "lon": -78.2, "lat": 36.9, "alt": 640, "look": [-77.07, 38.88], "fov": 38}, {"t": 4.0, "lon": -77.8, "lat": 37.5, "alt": 480, "look": [-77.07, 38.88], "fov": 36}],
      [banner("ARLINGTON NATIONAL CEMETERY", "VIRGINIA"), pin("ARLINGTON", True), pin("WASHINGTON")],
      [{"fixed": [36, 78], "at": 0}, {"lon": ARLINGTON[0], "lat": ARLINGTON[1], "at": "@Arlington"}, {"lon": WASHINGTON[0] + 0.15, "lat": WASHINGTON[1] + 0.12, "at": 0.3}],
@@ -27,7 +26,7 @@ SHOTS = [
  ("The stern was almost whole", L("maine-plan", hl=0, callouts=[dict(text="STERN: ALMOST WHOLE", x=50, y=10, at="@stern", up=200, red=False), dict(text="BOW: A TANGLE", x=285, y=10, at="@bow", up=200)],
      title="A SHIP TORN IN HALF", kicker="SCHEMATIC · SIDE VIEW")),
  ("A Navy constructor painted", P(BOWWRECK, "THE BOW WRECKAGE, PHOTOGRAPHED PIECE BY PIECE, 1911 (ARMY CORPS OF ENGINEERS / NARA)", "in", [0.6, 0.55])),
- ("And a new Navy board came|-0.4", L("maine-eras", eras=[dict(year="1911", text="THE VREELAND BOARD, HAVANA, 20 NOV - 2 DEC", at="@board")], kicker="SCHEMATIC · USS MAINE")),
+ ("And a new Navy board came|-0.4", F(FSIGS, 14.0, f"ILLUSTRATIVE · {ED} · NAVY OFFICIALS IN WASHINGTON, 1898 {LOCS}")),
  ("led by Rear Admiral", L("maine-board", head="THE SECOND BOARD ", head_red="", cards=[dict(tag="REAR ADM. CHARLES E. VREELAND", at="@Vreeland", kind="number", lines=["1911", "a new Navy board"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(LEVEL15)})),
  ("It looked like the mystery", K(P(WRECK1898N, "THE WRECK OF THE MAINE (U.S. NAVY / NARA)", "in", [0.5, 0.5]), [{"text": "SOLVED?", "at": "@solved", "size": 120}, {"text": "IT WASN'T.", "at": "@wasnt", "size": 120, "color": "#D9572B"}], dim=.5)),
  ("The Vreeland board agreed", L("maine-board", head="THE SECOND BOARD, 1911 ", head_red="", cards=[dict(tag="VREELAND BOARD, DEC 1911", at="@mine", kind="number", lines=["A MINE", "an outside explosion"])], verdict="", verdict_at=99, assets={"bg.jpg": PH(LEVEL15)})),

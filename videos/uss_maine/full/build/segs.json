@@ -62,6 +62,15 @@
  },
  {
   "kind": "film",
+  "src": "loc_98501222.mp4",
+  "ss": 30.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A U.S. CRUISER, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c01_s11.mp4",
+  "dur": 3.74
+ },
+ {
+  "kind": "film",
   "src": "loc_98500970.mov",
   "ss": 44.0,
   "label": "EDISON FILM · WRECK OF THE BATTLESHIP MAINE, HAVANA, 1898 (LIBRARY OF CONGRESS)",
@@ -140,14 +149,10 @@
   "dur": 5.5
  },
  {
-  "kind": "photo",
-  "src": "nara_496080585_c.jpg",
-  "label": "USS MAINE, ABOUT 1895 (U.S. NAVY / NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.55
-  ],
+  "kind": "film",
+  "src": "loc_00694001.mov",
+  "ss": 20.0,
+  "label": "ILLUSTRATIVE · AMERICAN MUTOSCOPE & BIOGRAPH FILM · AN AMERICAN WARSHIP OF 1898, USS OREGON (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c02_s05.mp4",
   "dur": 4.54
@@ -285,6 +290,15 @@
  },
  {
   "kind": "film",
+  "src": "loc_98501110.mov",
+  "ss": 20.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A U.S. WARSHIP AT ANCHOR, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c02_s23.mp4",
+  "dur": 4.79
+ },
+ {
+  "kind": "film",
   "src": "loc_98501112.mov",
   "ss": 26.0,
   "label": "ILLUSTRATIVE · EDISON FILM · SAILORS AT THE RAIL, USS BROOKLYN, 1897 (LIBRARY OF CONGRESS)",
@@ -315,14 +329,10 @@
   "dur": 2.98
  },
  {
-  "kind": "photo",
-  "src": "loc_2013646054.jpg",
-  "label": "THE MAINE AT HER MOORING IN HAVANA HARBOUR, FEB 1898 (LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98501217.mp4",
+  "ss": 20.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · MORNING COLOURS ON A U.S. CRUISER, 1899 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c02_s27.mp4",
   "dur": 2.64
@@ -368,11 +378,20 @@
  },
  {
   "kind": "film",
+  "src": "loc_00694279.mp4",
+  "ss": 40.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · OFFICERS AND MARINES OF THE CRUISER BROOKLYN, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c03_s07.mp4",
+  "dur": 2.31
+ },
+ {
+  "kind": "film",
   "src": "loc_98500963.mov",
   "ss": 40.0,
   "label": "EDISON FILM · BURIAL OF THE MAINE VICTIMS, KEY WEST, 27 MARCH 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c03_s08.mp4",
+  "file": "c03_s09.mp4",
   "dur": 3.67
  },
  {
@@ -381,8 +400,17 @@
   "ss": 58.0,
   "label": "EDISON FILM · BURIAL OF THE MAINE VICTIMS, KEY WEST, 27 MARCH 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c03_s09.mp4",
+  "file": "c03_s10.mp4",
   "dur": 2.92
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694279.mp4",
+  "ss": 62.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · NAVY OFFICERS ON PARADE, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c03_s12.mp4",
+  "dur": 3.03
  },
  {
   "kind": "film",
@@ -390,7 +418,7 @@
   "ss": 20.0,
   "label": "EDISON FILM · HAVANA HARBOUR, WHERE THE MAINE WENT DOWN, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c03_s11.mp4",
+  "file": "c03_s13.mp4",
   "dur": 4.97
  },
  {
@@ -403,34 +431,35 @@
    0.45
   ],
   "grade": "ship",
-  "file": "c03_s12.mp4",
+  "file": "c03_s14.mp4",
   "dur": 3.47
  },
  {
-  "kind": "photo",
-  "src": "nara_155823031.jpg",
-  "label": "THE WRECK OF THE MAINE, HAND-COLOURED LANTERN SLIDE, 1898 (NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 54.0,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c03_s13.mp4",
+  "file": "c03_s15.mp4",
   "dur": 3.69
  },
  {
-  "kind": "photo",
-  "src": "loc_2016798783.jpg",
-  "label": "THE WRECK OF THE MAINE, HAVANA, 1898 (DETROIT PUBLISHING CO. / LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98500972.mov",
+  "ss": 20.0,
+  "label": "EDISON FILM · CAPTAIN SIGSBEE AND SECRETARY LONG, WASHINGTON, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c03_s14.mp4",
+  "file": "c03_s16.mp4",
   "dur": 3.52
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694250.mov",
+  "ss": 36.0,
+  "label": "EDISON FILM · HAVANA HARBOUR, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c03_s17.mp4",
+  "dur": 3.35
  },
  {
   "kind": "photo",
@@ -442,7 +471,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c03_s18.mp4",
+  "file": "c03_s20.mp4",
   "dur": 2.4
  },
  {
@@ -451,7 +480,7 @@
   "ss": 100.0,
   "label": "EDISON FILM · SAILORS AT THE BURIAL OF THE MAINE VICTIMS, KEY WEST, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c03_s19.mp4",
+  "file": "c03_s21.mp4",
   "dur": 1.81
  },
  {
@@ -464,7 +493,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c03_s20.mp4",
+  "file": "c03_s22.mp4",
   "dur": 5.19
  },
  {
@@ -475,6 +504,15 @@
   "grade": "ship",
   "file": "c04_s01.mp4",
   "dur": 3.1
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694214.mov",
+  "ss": 60.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · HAVANA, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c04_s02.mp4",
+  "dur": 3.65
  },
  {
   "kind": "photo",
@@ -490,14 +528,10 @@
   "dur": 3.5
  },
  {
-  "kind": "photo",
-  "src": "loc_2001699988_c.jpg",
-  "label": "PUMPING AIR TO THE U.S. NAVY DIVERS ON THE WRECK, 1898 (STEREOGRAPH, KEYSTONE / LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98500677.mp4",
+  "ss": 20.0,
+  "label": "ILLUSTRATIVE · AMERICAN MUTOSCOPE & BIOGRAPH FILM · PRESIDENT McKINLEY AND PARTY, 1899 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c04_s04.mp4",
   "dur": 5.35
@@ -573,14 +607,19 @@
   "dur": 3.58
  },
  {
-  "kind": "photo",
-  "src": "loc_2019634950_c.jpg",
-  "label": "THE WRECK, AFT LOOKING FORWARD, 1898 (STEREOGRAPH, STROHMEYER & WYMAN / LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.45
-  ],
+  "kind": "film",
+  "src": "loc_00694322.mov",
+  "ss": 80.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · HAVANA, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c04_s14.mp4",
+  "dur": 4.51
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500967.mov",
+  "ss": 18.0,
+  "label": "EDISON FILM · WAR CORRESPONDENTS, KEY WEST, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c04_s15.mp4",
   "dur": 3.19
@@ -627,12 +666,21 @@
  },
  {
   "kind": "film",
-  "src": "loc_98501107.mov",
-  "ss": 16.0,
-  "label": "ILLUSTRATIVE · EDISON FILM · THE FLEET STEAMING UP THE NORTH RIVER, NEW YORK, 1898 (LIBRARY OF CONGRESS)",
+  "src": "loc_00694279.mp4",
+  "ss": 30.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · MARINES OF THE CRUISER BROOKLYN ON PARADE, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c04_s20.mp4",
   "dur": 3.67
+ },
+ {
+  "kind": "film",
+  "src": "loc_98501107.mov",
+  "ss": 60.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · U.S. WARSHIPS, NEW YORK, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c04_s21.mp4",
+  "dur": 5.33
  },
  {
   "kind": "film",
@@ -672,14 +720,10 @@
   "dur": 3.15
  },
  {
-  "kind": "photo",
-  "src": "loc_91482396_c.jpg",
-  "label": "THE WRECK OF THE MAINE, HAVANA HARBOUR, 1898 (STEREOGRAPH, KEYSTONE / LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.4
-  ],
+  "kind": "film",
+  "src": "loc_98501276.mp4",
+  "ss": 100.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · U.S. WARSHIPS IN A NAVAL PARADE, NEW YORK, 1899 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c04_s30.mp4",
   "dur": 2.6
@@ -698,17 +742,13 @@
   "dur": 5.4
  },
  {
-  "kind": "photo",
-  "src": "nara_505633231.jpg",
-  "label": "THE WRECK IN HAVANA HARBOUR, ABOUT 1902 (U.S. NAVY / NARA)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 22.0,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE IN BUSY HAVANA HARBOUR, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c05_s02.mp4",
-  "dur": 3.62
+  "file": "c05_s01.mp4",
+  "dur": 6.02
  },
  {
   "kind": "photo",
@@ -720,8 +760,34 @@
    0.4
   ],
   "grade": "ship",
-  "file": "c05_s03.mp4",
+  "file": "c05_s02.mp4",
   "dur": 4.35
+ },
+ {
+  "kind": "photo",
+  "src": "nara_505633229.jpg",
+  "label": "THE WRECK IN HAVANA HARBOUR, ABOUT 1902 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s03.mp4",
+  "dur": 4.23
+ },
+ {
+  "kind": "photo",
+  "src": "nara_405228078_c.jpg",
+  "label": "THE WRECK, STILL IN HAVANA HARBOUR, SEPTEMBER 1910 (ARMY CORPS OF ENGINEERS / NARA)",
+  "move": "in",
+  "focus": [
+   0.65,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s04.mp4",
+  "dur": 2.85
  },
  {
   "kind": "photo",
@@ -733,7 +799,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s07.mp4",
+  "file": "c05_s06.mp4",
   "dur": 4.92
  },
  {
@@ -746,7 +812,7 @@
    0.45
   ],
   "grade": "ship",
-  "file": "c05_s08.mp4",
+  "file": "c05_s07.mp4",
   "dur": 5.23
  },
  {
@@ -759,7 +825,7 @@
    0.45
   ],
   "grade": "ship",
-  "file": "c05_s10.mp4",
+  "file": "c05_s09.mp4",
   "dur": 2.94
  },
  {
@@ -772,7 +838,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s13.mp4",
+  "file": "c05_s12.mp4",
   "dur": 3.19
  },
  {
@@ -785,7 +851,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s14.mp4",
+  "file": "c05_s13.mp4",
   "dur": 3.89
  },
  {
@@ -798,7 +864,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s15.mp4",
+  "file": "c05_s14.mp4",
   "dur": 6.22
  },
  {
@@ -811,7 +877,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s16.mp4",
+  "file": "c05_s15.mp4",
   "dur": 5.2
  },
  {
@@ -824,7 +890,7 @@
    0.55
   ],
   "grade": "ship",
-  "file": "c05_s17.mp4",
+  "file": "c05_s16.mp4",
   "dur": 5.69
  },
  {
@@ -837,7 +903,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s18.mp4",
+  "file": "c05_s17.mp4",
   "dur": 2.75
  },
  {
@@ -850,8 +916,17 @@
    0.55
   ],
   "grade": "ship",
-  "file": "c05_s20.mp4",
+  "file": "c05_s19.mp4",
   "dur": 6.19
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500972.mov",
+  "ss": 14.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · NAVY OFFICIALS IN WASHINGTON, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c05_s20.mp4",
+  "dur": 4.13
  },
  {
   "kind": "photo",
@@ -863,7 +938,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s23.mp4",
+  "file": "c05_s22.mp4",
   "dur": 4.88
  },
  {
@@ -876,7 +951,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s28.mp4",
+  "file": "c05_s27.mp4",
   "dur": 4.95
  },
  {
@@ -889,7 +964,7 @@
    0.5
   ],
   "grade": "ship",
-  "file": "c05_s29.mp4",
+  "file": "c05_s28.mp4",
   "dur": 2.66
  },
  {
@@ -898,7 +973,7 @@
   "ss": 120.0,
   "label": "ILLUSTRATIVE · EDISON FILM · AN EARLIER MAINE FUNERAL: KEY WEST, 27 MARCH 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
-  "file": "c05_s33.mp4",
+  "file": "c05_s32.mp4",
   "dur": 1.85
  },
  {
@@ -911,7 +986,7 @@
    0.6
   ],
   "grade": "ship",
-  "file": "c05_s34.mp4",
+  "file": "c05_s33.mp4",
   "dur": 5.19
  },
  {
@@ -1006,14 +1081,10 @@
   "dur": 4.22
  },
  {
-  "kind": "photo",
-  "src": "loc_2002715712.jpg",
-  "label": "THE MAINE AT SEA, FLAG FLYING, 16 MARCH 1912 (LIBRARY OF CONGRESS)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.45
-  ],
+  "kind": "film",
+  "src": "loc_98501276.mp4",
+  "ss": 46.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A U.S. NAVY GUN SALUTE, NEW YORK, 1899 (LIBRARY OF CONGRESS)",
   "grade": "ship",
   "file": "c06_s13.mp4",
   "dur": 3.76
@@ -1077,7 +1148,7 @@
   ],
   "grade": "ship",
   "file": "c06_s22.mp4",
-  "dur": 2.75
+  "dur": 2.95
  },
  {
   "kind": "photo",
@@ -1091,5 +1162,380 @@
   "grade": "ship",
   "file": "c06_s26.mp4",
   "dur": 4.03
+ },
+ {
+  "kind": "photo",
+  "src": "nara_6039420.jpg",
+  "label": "OUTBOARD PROFILE AND DECK PLAN OF THE MAINE (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s02.mp4",
+  "dur": 2.93
+ },
+ {
+  "kind": "photo",
+  "src": "nara_100382239.jpg",
+  "label": "THE MAINE'S PROFILE, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s03.mp4",
+  "dur": 6.05
+ },
+ {
+  "kind": "photo",
+  "src": "nara_167817746.jpg",
+  "label": "THE MAINE'S LONGITUDINAL ELEVATION, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s04.mp4",
+  "dur": 6.3
+ },
+ {
+  "kind": "photo",
+  "src": "nara_167817730.jpg",
+  "label": "THE MAINE'S LONGITUDINALS AND SECTIONS, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s05.mp4",
+  "dur": 5.17
+ },
+ {
+  "kind": "photo",
+  "src": "nara_405227743_c.jpg",
+  "label": "ONE OF THE 1911 PHOTOGRAPHS THEY STUDIED, 16 JUNE 1911 (ARMY SIGNAL CORPS / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c07_s06.mp4",
+  "dur": 5.04
+ },
+ {
+  "kind": "photo",
+  "src": "nara_100382372.jpg",
+  "label": "THE MAINE'S MIDSHIP SECTION, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s07.mp4",
+  "dur": 6.21
+ },
+ {
+  "kind": "photo",
+  "src": "nara_86752212.jpg",
+  "label": "THE MAINE'S FORWARD 6-INCH MAGAZINE, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s08.mp4",
+  "dur": 3.6
+ },
+ {
+  "kind": "photo",
+  "src": "nara_76605518.jpg",
+  "label": "THE MAINE'S COAL BUNKERS, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.6,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s11.mp4",
+  "dur": 2.92
+ },
+ {
+  "kind": "photo",
+  "src": "nara_86752212.jpg",
+  "label": "THE MAINE'S FORWARD 6-INCH MAGAZINE, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s14.mp4",
+  "dur": 3.56
+ },
+ {
+  "kind": "photo",
+  "src": "nara_86752216.jpg",
+  "label": "THE MAINE'S COAL BUNKER CAPACITY, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s15.mp4",
+  "dur": 4.16
+ },
+ {
+  "kind": "film",
+  "src": "loc_98501110.mov",
+  "ss": 60.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A COAL-BURNING WARSHIP, USS TEXAS, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c07_s16.mp4",
+  "dur": 4.75
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 40.0,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c07_s19.mp4",
+  "dur": 2.37
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694001.mov",
+  "ss": 18.0,
+  "label": "ILLUSTRATIVE · AMERICAN MUTOSCOPE & BIOGRAPH FILM · A COAL-BURNING WARSHIP, USS OREGON, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c07_s21.mp4",
+  "dur": 3.95
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500971.mov",
+  "ss": 36.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A COAL-BURNING BATTLESHIP, USS INDIANA, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c07_s22.mp4",
+  "dur": 4.45
+ },
+ {
+  "kind": "photo",
+  "src": "nara_78118019.jpg",
+  "label": "THE MAINE'S PLATFORM DECK, U.S. NAVY PLAN (NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c07_s24.mp4",
+  "dur": 4.94
+ },
+ {
+  "kind": "film",
+  "src": "loc_98501112.mov",
+  "ss": 30.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A COAL-BURNING CRUISER, USS BROOKLYN, 1897 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c07_s25.mp4",
+  "dur": 2.82
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 30.0,
+  "label": "EDISON FILM · HAVANA HARBOUR AND THE WRECK, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c07_s26.mp4",
+  "dur": 2.5
+ },
+ {
+  "kind": "film",
+  "src": "loc_98501222.mp4",
+  "ss": 40.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · A U.S. CRUISER, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c07_s28.mp4",
+  "dur": 3.71
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500969.mov",
+  "ss": 30.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · OPEN SEA OFF KEY WEST, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s07.mp4",
+  "dur": 4.17
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694250.mov",
+  "ss": 50.0,
+  "label": "EDISON FILM · MORRO CASTLE, HAVANA, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s08.mp4",
+  "dur": 5.17
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694214.mov",
+  "ss": 70.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · HAVANA, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s09.mp4",
+  "dur": 4.34
+ },
+ {
+  "kind": "photo",
+  "src": "nara_155823031.jpg",
+  "label": "ILLUSTRATIVE · THE WRECK IN 1898 (NARA); NO FREE IMAGE OF THE WRECK TODAY EXISTS",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s11.mp4",
+  "dur": 4.24
+ },
+ {
+  "kind": "photo",
+  "src": "nara_505633229.jpg",
+  "label": "THE WRECK OF THE MAINE (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s15.mp4",
+  "dur": 6.32
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694001.mov",
+  "ss": 30.0,
+  "label": "ILLUSTRATIVE · AMERICAN MUTOSCOPE & BIOGRAPH FILM · AN AMERICAN WARSHIP, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s18.mp4",
+  "dur": 3.31
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694322.mov",
+  "ss": 120.0,
+  "label": "EDISON FILM · HAVANA, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s19.mp4",
+  "dur": 3.14
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500971.mov",
+  "ss": 28.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · AN AMERICAN WARSHIP, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s20.mp4",
+  "dur": 4.87
+ },
+ {
+  "kind": "film",
+  "src": "loc_98501089.mov",
+  "ss": 40.0,
+  "label": "EDISON FILM · THE U.S. FLAG OVER MORRO CASTLE, HAVANA, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s21.mp4",
+  "dur": 3.59
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694322.mov",
+  "ss": 140.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · HAVANA, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s22.mp4",
+  "dur": 6.22
+ },
+ {
+  "kind": "photo",
+  "src": "nara_405228086_c.jpg",
+  "label": "THE MAINE GOING DOWN, 16 MARCH 1912 (ARMY CORPS OF ENGINEERS / NARA)",
+  "move": "in",
+  "focus": [
+   0.36,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s24.mp4",
+  "dur": 4.66
+ },
+ {
+  "kind": "photo",
+  "src": "loc_2014692356.jpg",
+  "label": "THE USS MAINE MONUMENT, HAVANA",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "grade": "ship",
+  "file": "c08_s31.mp4",
+  "dur": 4.98
+ },
+ {
+  "kind": "film",
+  "src": "loc_98501276.mp4",
+  "ss": 150.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · U.S. WARSHIPS, NEW YORK, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s32.mp4",
+  "dur": 4.35
+ },
+ {
+  "kind": "film",
+  "src": "loc_98501217.mp4",
+  "ss": 30.0,
+  "label": "ILLUSTRATIVE · EDISON FILM · THE FLAG ON A U.S. CRUISER, 1899 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s33.mp4",
+  "dur": 2.67
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500970.mov",
+  "ss": 48.0,
+  "label": "EDISON FILM · THE WRECK OF THE MAINE, HAVANA, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s34.mp4",
+  "dur": 5.88
+ },
+ {
+  "kind": "film",
+  "src": "loc_00694250.mov",
+  "ss": 30.0,
+  "label": "EDISON FILM · MORRO CASTLE, HAVANA HARBOUR, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s35.mp4",
+  "dur": 4.3
+ },
+ {
+  "kind": "film",
+  "src": "loc_98500963.mov",
+  "ss": 80.0,
+  "label": "EDISON FILM · SAILORS AT THE BURIAL OF THE MAINE VICTIMS, KEY WEST, 1898 (LIBRARY OF CONGRESS)",
+  "grade": "ship",
+  "file": "c08_s36.mp4",
+  "dur": 4.3
  }
 ]
