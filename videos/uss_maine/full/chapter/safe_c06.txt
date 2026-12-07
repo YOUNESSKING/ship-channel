@@ -1,0 +1,3 @@
+safe_area.js adjusted:
+  size 25->25.4: THE LAW OF 9 MAY 1910
+PASS: no text breaks the size / safe-area / font rules (74.4 s checked every 0.5 s)

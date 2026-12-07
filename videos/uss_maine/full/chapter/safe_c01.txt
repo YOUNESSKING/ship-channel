@@ -1,0 +1,6 @@
+safe_area.js adjusted:
+  size 25->25.4: ADM. RICKOVER, 1976
+  fit x0.96: “NO EVIDENCE THAT A MINE
+  fit x0.98: STILL DOWN THERE?
+  fit x0.88: REMEMBER THE MAINE
+PASS: no text breaks the size / safe-area / font rules (53.4 s checked every 0.5 s)

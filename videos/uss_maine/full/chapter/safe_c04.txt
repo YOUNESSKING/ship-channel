@@ -1,0 +1,6 @@
+safe_area.js adjusted:
+  size 25->25.4: SPANISH COURT OF INQUIRY, FEB 
+  size 25->25.4: U.S. STATE DEPARTMENT, OFFICE 
+  size 25->25.4: CONGRESS, JOINT RESOLUTION, 20
+  fit x0.85: CAUSE THE WAR ON ITS OWN
+PASS: no text breaks the size / safe-area / font rules (73.5 s checked every 0.5 s)

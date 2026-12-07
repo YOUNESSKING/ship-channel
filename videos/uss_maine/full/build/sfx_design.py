@@ -56,9 +56,9 @@ CUES = [
  ("Twenty steel cylinders", "Twenty", "pop", "20 cylinders", {}),
  ("Congress spent six hundred", "fifty", "hit", "$650,000", {}),
  ("The external explosion, it wrote", "vicinity", "tick", "page turn: the 1911 report", E("ov:page_turn")),
- ("Two official boards", "places", "hit", "TWO PLACES", {}),
+# ("Two official boards", "places", "hit", "TWO PLACES", {}),
  # c06
- ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 158.0), "file": "ov:gun_distant"}),
+ ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 158.0), "file": "charges_c__f6f10ea4.wav"}),
  ("That same year, Sigsbee", "suspected", "tick", "page turn: Sigsbee's words", E("ov:page_turn")),
  # c07
  ("Its answer was blunt", "evidence", "tick", "shutter: no evidence of a mine", E("ov:shutter")),

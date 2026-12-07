@@ -1,0 +1,14 @@
+safe_area.js adjusted:
+  size 25->25.4: THE FATHER OF THE NUCLEAR NAVY
+  size 25->25.4: NAVY ENGINEERS, 1975
+  size 25->25.4: PUBLISHED BY THE NAVY
+  size 25->25.4: H. G. RICKOVER · NAVAL HISTORY
+  size 25->25.4: COAL ON BOARD (RICKOVER, 1976)
+  size 25->25.4: RICKOVER, 1976
+  size 25->25.4: NATIONAL GEOGRAPHIC, 1998
+  fit x0.94: ADM. HYMAN G. RICKOVER
+  fit x0.92: HOW THE BATTLESHIP MAINE
+  wrap: COAL ON BOARD (RICKOVER, 1976)
+  fit x0.64: ≈ 3 MONTHS
+  fit x0.83: EVEN THE CLUES DISAGREE
+PASS: no text breaks the size / safe-area / font rules (114.7 s checked every 0.5 s)

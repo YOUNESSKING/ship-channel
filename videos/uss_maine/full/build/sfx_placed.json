@@ -1,0 +1,2443 @@
+{
+ "cues": [
+  {
+   "event": 0.267,
+   "shot": "c01:s01",
+   "at": 0.2667,
+   "role": "whoosh",
+   "file": "whoosh_a__689b1489.wav",
+   "src": 0.15,
+   "start": 0.027,
+   "end": 1.767,
+   "end_allowed": 1.767,
+   "ring_max": 1.5,
+   "audible_end": 1.697,
+   "event_shot": "c01:s01",
+   "cut": 5.33,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -15.1,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "onset",
+   "punch": false,
+   "measured": 0.267,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "first map: down to Havana"
+  },
+  {
+   "event": 13.907,
+   "shot": "c01:s04",
+   "at": 0.2667,
+   "role": "boom",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/sub_thunder.wav",
+   "src": 0.0,
+   "start": 13.64,
+   "end": 13.962,
+   "end_allowed": 15.407,
+   "ring_max": 1.5,
+   "audible_end": 13.962,
+   "event_shot": "c01:s04",
+   "cut": 16.24,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -13.7,
+   "gain_db": -2.0,
+   "lowpass": 140,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": true,
+   "measured": 13.915,
+   "offset_frames": 0.25,
+   "pan": -0.12,
+   "note": "sub thud: she blew up (wreck photo)"
+  },
+  {
+   "event": 32.87,
+   "shot": "c01:s10",
+   "at": 0.6,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
+   "src": 0.0,
+   "start": 32.27,
+   "end": 32.895,
+   "end_allowed": 34.37,
+   "ring_max": 1.5,
+   "audible_end": 32.893,
+   "event_shot": "c01:s10",
+   "cut": 36.01,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -22.8,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 32.835,
+   "offset_frames": -1.05,
+   "pan": 0.0,
+   "note": "pen: the two boards' marks"
+  },
+  {
+   "event": 37.543,
+   "shot": "c01:s11",
+   "at": 1.5333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/typewriter.wav",
+   "src": 0.0,
+   "start": 36.228,
+   "end": 38.228,
+   "end_allowed": 39.043,
+   "ring_max": 1.5,
+   "audible_end": 38.161,
+   "event_shot": "c01:s11",
+   "cut": 39.4,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.7,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 37.543,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "typewriter: Rickover's words"
+  },
+  {
+   "event": 39.533,
+   "shot": "c01:s12",
+   "at": 0.1333,
+   "role": "pop",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/sonar.wav",
+   "src": 0.0,
+   "start": 39.418,
+   "end": 41.033,
+   "end_allowed": 41.033,
+   "ring_max": 1.5,
+   "audible_end": 40.397,
+   "event_shot": "c01:s12",
+   "cut": 42.72,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.5,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 39.533,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "sonar: depth of the wreck"
+  },
+  {
+   "event": 52.97,
+   "shot": "c01:s15",
+   "at": 2.1,
+   "role": "hit",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/stamp.wav",
+   "src": 0.0,
+   "start": 52.875,
+   "end": 53.457,
+   "end_allowed": 54.16,
+   "ring_max": 1.5,
+   "audible_end": 53.301,
+   "event_shot": "c01:s15",
+   "cut": 54.16,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -10.7,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 52.97,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "REMEMBER THE MAINE stamp"
+  },
+  {
+   "event": 162.905,
+   "shot": "c03:s03",
+   "at": 1.2667,
+   "role": "boom",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/sub_thunder.wav",
+   "src": 0.0,
+   "start": 161.638,
+   "end": 162.96,
+   "end_allowed": 163.978,
+   "ring_max": 1.5,
+   "audible_end": 162.96,
+   "event_shot": "c03:s03",
+   "cut": 163.978,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -15.0,
+   "gain_db": -2.0,
+   "lowpass": 140,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": true,
+   "measured": 162.913,
+   "offset_frames": 0.25,
+   "pan": -0.12,
+   "note": "sub thud: the explosion (lithograph)"
+  },
+  {
+   "event": 212.961,
+   "shot": "c03:s17",
+   "at": 1.6333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/typewriter.wav",
+   "src": 0.0,
+   "start": 211.646,
+   "end": 213.646,
+   "end_allowed": 214.461,
+   "ring_max": 1.5,
+   "audible_end": 213.58,
+   "event_shot": "c03:s17",
+   "cut": 216.508,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -22.8,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 212.961,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "typewriter: the telegram"
+  },
+  {
+   "event": 218.775,
+   "shot": "c03:s18",
+   "at": 2.2667,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/typewriter.wav",
+   "src": 0.0,
+   "start": 217.46,
+   "end": 219.46,
+   "end_allowed": 220.275,
+   "ring_max": 1.5,
+   "audible_end": 219.394,
+   "event_shot": "c03:s18",
+   "cut": 220.908,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -22.8,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 218.775,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "typewriter: the telegram"
+  },
+  {
+   "event": 257.585,
+   "shot": "c04:s09",
+   "at": 1.8,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/shutter.wav",
+   "src": 0.0,
+   "start": 256.98,
+   "end": 258.795,
+   "end_allowed": 259.085,
+   "ring_max": 1.5,
+   "audible_end": 257.614,
+   "event_shot": "c04:s09",
+   "cut": 259.305,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.3,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 257.585,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "shutter: the court's finding"
+  },
+  {
+   "event": 260.605,
+   "shot": "c04:s10",
+   "at": 1.3,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
+   "src": 0.0,
+   "start": 259.305,
+   "end": 260.63,
+   "end_allowed": 261.835,
+   "ring_max": 1.5,
+   "audible_end": 260.628,
+   "event_shot": "c04:s10",
+   "cut": 261.835,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.5,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 260.57,
+   "offset_frames": -1.05,
+   "pan": 0.0,
+   "note": "pen: frame 18"
+  },
+  {
+   "event": 265.738,
+   "shot": "c04:s12",
+   "at": 0.8333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/shutter.wav",
+   "src": 0.0,
+   "start": 265.133,
+   "end": 266.948,
+   "end_allowed": 267.238,
+   "ring_max": 1.5,
+   "audible_end": 265.766,
+   "event_shot": "c04:s12",
+   "cut": 270.645,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.6,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 265.738,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "shutter: nobody named"
+  },
+  {
+   "event": 272.045,
+   "shot": "c04:s13",
+   "at": 1.4,
+   "role": "hit",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/stamp.wav",
+   "src": 0.0,
+   "start": 271.95,
+   "end": 272.532,
+   "end_allowed": 273.545,
+   "ring_max": 1.5,
+   "audible_end": 272.366,
+   "event_shot": "c04:s13",
+   "cut": 273.875,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -11.6,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 272.045,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "NOBODY NAMED stamp"
+  },
+  {
+   "event": 306.255,
+   "shot": "c04:s22",
+   "at": 2.3,
+   "role": "hit",
+   "file": "boom_a__2f0a40ab.wav",
+   "src": 0.0,
+   "start": 306.14,
+   "end": 307.54,
+   "end_allowed": 307.615,
+   "ring_max": 1.5,
+   "audible_end": 307.453,
+   "event_shot": "c04:s22",
+   "cut": 307.615,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -11.3,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 306.255,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "WAR lands"
+  },
+  {
+   "event": 365.629,
+   "shot": "c05:s08",
+   "at": 0.1333,
+   "role": "pop",
+   "file": "pop_b__844f57e0.wav",
+   "src": 0.0,
+   "start": 365.604,
+   "end": 365.854,
+   "end_allowed": 367.129,
+   "ring_max": 1.5,
+   "audible_end": 365.796,
+   "event_shot": "c05:s08",
+   "cut": 370.576,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.2,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 365.629,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "20 cylinders"
+  },
+  {
+   "event": 394.086,
+   "shot": "c05:s15",
+   "at": 1.8,
+   "role": "hit",
+   "file": "boom_a__2f0a40ab.wav",
+   "src": 0.0,
+   "start": 393.971,
+   "end": 395.371,
+   "end_allowed": 395.586,
+   "ring_max": 1.5,
+   "audible_end": 395.284,
+   "event_shot": "c05:s15",
+   "cut": 397.046,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -11.2,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 394.086,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "$650,000"
+  },
+  {
+   "event": 434.609,
+   "shot": "c05:s24",
+   "at": 3.0333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/page_turn.wav",
+   "src": 0.0,
+   "start": 433.684,
+   "end": 435.66,
+   "end_allowed": 436.109,
+   "ring_max": 1.5,
+   "audible_end": 435.227,
+   "event_shot": "c05:s24",
+   "cut": 436.506,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -22.5,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 434.609,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "page turn: the 1911 report"
+  },
+  {
+   "event": 520.614,
+   "shot": "c06:s13",
+   "at": 0.3,
+   "role": "boom",
+   "file": "charges_c__f6f10ea4.wav",
+   "src": 1.7,
+   "start": 520.499,
+   "end": 521.699,
+   "end_allowed": 522.114,
+   "ring_max": 1.5,
+   "audible_end": 521.488,
+   "event_shot": "c06:s13",
+   "cut": 523.724,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -13.8,
+   "gain_db": -2.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": true,
+   "measured": 520.614,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "a salute fired (1899 film)"
+  },
+  {
+   "event": 538.271,
+   "shot": "c06:s18",
+   "at": 0.0667,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/page_turn.wav",
+   "src": 0.0,
+   "start": 538.204,
+   "end": 539.321,
+   "end_allowed": 539.771,
+   "ring_max": 1.5,
+   "audible_end": 538.888,
+   "event_shot": "c06:s18",
+   "cut": 542.634,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.1,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 538.279,
+   "offset_frames": 0.25,
+   "pan": 0.0,
+   "note": "page turn: Sigsbee's words"
+  },
+  {
+   "event": 616.738,
+   "shot": "c07:s09",
+   "at": 2.4,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/shutter.wav",
+   "src": 0.0,
+   "start": 616.133,
+   "end": 617.948,
+   "end_allowed": 618.238,
+   "ring_max": 1.5,
+   "audible_end": 616.767,
+   "event_shot": "c07:s09",
+   "cut": 619.828,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -22.5,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 616.738,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "shutter: no evidence of a mine"
+  },
+  {
+   "event": 632.108,
+   "shot": "c07:s13",
+   "at": 1.3,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/pen.wav",
+   "src": 0.0,
+   "start": 630.808,
+   "end": 632.133,
+   "end_allowed": 633.608,
+   "ring_max": 1.5,
+   "audible_end": 632.131,
+   "event_shot": "c07:s13",
+   "cut": 634.718,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.7,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 632.073,
+   "offset_frames": -1.05,
+   "pan": 0.0,
+   "note": "pen: the 1/4-inch plate"
+  },
+  {
+   "event": 665.511,
+   "shot": "c07:s21",
+   "at": 0.1333,
+   "role": "pop",
+   "file": "pop_b__844f57e0.wav",
+   "src": 0.0,
+   "start": 665.486,
+   "end": 665.736,
+   "end_allowed": 667.011,
+   "ring_max": 1.5,
+   "audible_end": 665.678,
+   "event_shot": "c07:s21",
+   "cut": 668.978,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.8,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 665.511,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "20+ bunker fires"
+  },
+  {
+   "event": 674.445,
+   "shot": "c07:s23",
+   "at": 1.3667,
+   "role": "boom",
+   "file": "boom_a__2f0a40ab.wav",
+   "src": 0.0,
+   "start": 674.33,
+   "end": 675.73,
+   "end_allowed": 675.945,
+   "ring_max": 1.5,
+   "audible_end": 675.553,
+   "event_shot": "c07:s23",
+   "cut": 676.808,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -14.1,
+   "gain_db": -2.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": true,
+   "measured": 674.445,
+   "offset_frames": 0.0,
+   "pan": -0.12,
+   "note": "the powder goes off (drawing)"
+  },
+  {
+   "event": 700.945,
+   "shot": "c07:s30",
+   "at": 2.0667,
+   "role": "hit",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/stamp.wav",
+   "src": 0.0,
+   "start": 700.85,
+   "end": 701.432,
+   "end_allowed": 702.445,
+   "ring_max": 1.5,
+   "audible_end": 701.266,
+   "event_shot": "c07:s30",
+   "cut": 702.615,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -11.9,
+   "gain_db": -3.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 700.945,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "NOT PROVEN stamp"
+  },
+  {
+   "event": 714.852,
+   "shot": "c08:s06",
+   "at": 1.1667,
+   "role": "pop",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/sonar.wav",
+   "src": 0.0,
+   "start": 714.737,
+   "end": 716.352,
+   "end_allowed": 716.352,
+   "ring_max": 1.5,
+   "audible_end": 715.714,
+   "event_shot": "c08:s06",
+   "cut": 717.095,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.9,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 714.852,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "sonar: the depth"
+  },
+  {
+   "event": 733.392,
+   "shot": "c08:s10",
+   "at": 3.6667,
+   "role": "pop",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/sonar.wav",
+   "src": 0.0,
+   "start": 733.277,
+   "end": 734.175,
+   "end_allowed": 734.175,
+   "ring_max": 1.5,
+   "audible_end": 734.074,
+   "event_shot": "c08:s10",
+   "cut": 734.175,
+   "at_cut": true,
+   "transition": false,
+   "level_db": -23.2,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 733.392,
+   "offset_frames": 0.0,
+   "pan": 0.15,
+   "note": "sonar: found, 2000"
+  },
+  {
+   "event": 784.328,
+   "shot": "c08:s23",
+   "at": 2.3333,
+   "role": "tick",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/page_turn.wav",
+   "src": 0.0,
+   "start": 783.403,
+   "end": 785.379,
+   "end_allowed": 785.828,
+   "ring_max": 1.5,
+   "audible_end": 784.944,
+   "event_shot": "c08:s23",
+   "cut": 787.215,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.3,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 784.328,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "page turn: the quote"
+  },
+  {
+   "event": 787.215,
+   "shot": "c08:s24",
+   "at": 0.0,
+   "role": "riser",
+   "file": "riser_a__fd98cb0b.wav",
+   "src": 0.0,
+   "start": 785.02,
+   "end": 787.28,
+   "end_allowed": 788.715,
+   "ring_max": 1.5,
+   "audible_end": 787.274,
+   "event_shot": "c08:s24",
+   "cut": 791.515,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -19.6,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 787.215,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "into the answer"
+  },
+  {
+   "event": 792.815,
+   "shot": "c08:s25",
+   "at": 1.3,
+   "role": "tick",
+   "file": "pop_a__9da883ac.wav",
+   "src": 0.45,
+   "start": 792.65,
+   "end": 792.86,
+   "end_allowed": 793.475,
+   "ring_max": 1.5,
+   "audible_end": 792.83,
+   "event_shot": "c08:s25",
+   "cut": 793.475,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.1,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 792.815,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "tick 1"
+  },
+  {
+   "event": 796.642,
+   "shot": "c08:s26",
+   "at": 3.1667,
+   "role": "tick",
+   "file": "pop_a__9da883ac.wav",
+   "src": 0.45,
+   "start": 796.477,
+   "end": 796.687,
+   "end_allowed": 798.025,
+   "ring_max": 1.5,
+   "audible_end": 796.656,
+   "event_shot": "c08:s26",
+   "cut": 798.025,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.2,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 796.642,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "tick 2"
+  },
+  {
+   "event": 801.192,
+   "shot": "c08:s27",
+   "at": 3.1667,
+   "role": "tick",
+   "file": "pop_a__9da883ac.wav",
+   "src": 0.45,
+   "start": 801.027,
+   "end": 801.237,
+   "end_allowed": 802.125,
+   "ring_max": 1.5,
+   "audible_end": 801.206,
+   "event_shot": "c08:s27",
+   "cut": 802.125,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -23.3,
+   "gain_db": 0.0,
+   "lowpass": null,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": false,
+   "measured": 801.192,
+   "offset_frames": 0.0,
+   "pan": 0.0,
+   "note": "tick 3"
+  },
+  {
+   "event": 827.822,
+   "shot": "c08:s34",
+   "at": 0.0667,
+   "role": "boom",
+   "file": "/home/user/ship-channel/assets/sfx/openverse/sub_thunder.wav",
+   "src": 0.0,
+   "start": 827.755,
+   "end": 827.877,
+   "end_allowed": 829.322,
+   "ring_max": 1.5,
+   "audible_end": 827.877,
+   "event_shot": "c08:s34",
+   "cut": 833.275,
+   "at_cut": false,
+   "transition": false,
+   "level_db": -14.6,
+   "gain_db": -2.0,
+   "lowpass": 140,
+   "eq": null,
+   "gap_carry": null,
+   "cut_fade": null,
+   "sync": "peak",
+   "punch": true,
+   "measured": 827.83,
+   "offset_frames": 0.25,
+   "pan": -0.12,
+   "note": "last word: the ship still waiting"
+  }
+ ],
+ "beds": [
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 19.97,
+   "end": 22.2,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c01:s06",
+   "end_shot": "c01:s06",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 36.01,
+   "end": 39.4,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c01:s11",
+   "end_shot": "c01:s11",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 46.57,
+   "end": 50.87,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c01:s14",
+   "end_shot": "c01:s14",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 68.864,
+   "end": 73.884,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s02",
+   "end_shot": "c02:s02",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 78.174,
+   "end": 87.514,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s04",
+   "end_shot": "c02:s05",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 90.374,
+   "end": 97.984,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s07",
+   "end_shot": "c02:s08",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 106.224,
+   "end": 110.194,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s12",
+   "end_shot": "c02:s12",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 125.064,
+   "end": 128.564,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s19",
+   "end_shot": "c02:s19",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 140.834,
+   "end": 154.778,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c02:s23",
+   "end_shot": "c02:s26",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 177.118,
+   "end": 179.088,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c03:s07",
+   "end_shot": "c03:s07",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 182.518,
+   "end": 188.408,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c03:s09",
+   "end_shot": "c03:s10",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 194.078,
+   "end": 198.698,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c03:s12",
+   "end_shot": "c03:s12",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 205.158,
+   "end": 208.328,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c03:s15",
+   "end_shot": "c03:s15",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 222.968,
+   "end": 224.428,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c03:s20",
+   "end_shot": "c03:s20",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 229.265,
+   "end": 235.315,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s01",
+   "end_shot": "c04:s02",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 238.465,
+   "end": 243.465,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s04",
+   "end_shot": "c04:s04",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 261.835,
+   "end": 264.905,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s11",
+   "end_shot": "c04:s11",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 273.875,
+   "end": 278.035,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s14",
+   "end_shot": "c04:s14",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 280.865,
+   "end": 286.615,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s16",
+   "end_shot": "c04:s17",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 290.665,
+   "end": 303.955,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s19",
+   "end_shot": "c04:s21",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 307.615,
+   "end": 313.995,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s23",
+   "end_shot": "c04:s24",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 317.695,
+   "end": 323.275,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s26",
+   "end_shot": "c04:s27",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 328.825,
+   "end": 331.165,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c04:s30",
+   "end_shot": "c04:s30",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 336.216,
+   "end": 341.886,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c05:s01",
+   "end_shot": "c05:s01",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 414.686,
+   "end": 418.466,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c05:s20",
+   "end_shot": "c05:s20",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 465.646,
+   "end": 467.146,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c05:s32",
+   "end_shot": "c05:s32",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 520.314,
+   "end": 523.724,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c06:s13",
+   "end_shot": "c06:s13",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 533.764,
+   "end": 538.204,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c06:s17",
+   "end_shot": "c06:s17",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 641.738,
+   "end": 646.138,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c07:s16",
+   "end_shot": "c07:s16",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 657.448,
+   "end": 659.458,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c07:s19",
+   "end_shot": "c07:s19",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 665.378,
+   "end": 673.078,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c07:s21",
+   "end_shot": "c07:s22",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 679.948,
+   "end": 684.568,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c07:s25",
+   "end_shot": "c07:s26",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 689.628,
+   "end": 692.988,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c07:s28",
+   "end_shot": "c07:s28",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 717.095,
+   "end": 729.725,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c08:s07",
+   "end_shot": "c08:s09",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 762.615,
+   "end": 781.995,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c08:s18",
+   "end_shot": "c08:s22",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
+   "start": 821.435,
+   "end": 841.175,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c08:s32",
+   "end_shot": "c08:s36",
+   "note": "projector loop under archive film"
+  }
+ ],
+ "shots": [
+  [
+   "c01:s01",
+   0.0,
+   5.33
+  ],
+  [
+   "c01:s02",
+   5.33,
+   11.27
+  ],
+  [
+   "c01:s03",
+   11.27,
+   13.64
+  ],
+  [
+   "c01:s04",
+   13.64,
+   16.24
+  ],
+  [
+   "c01:s05",
+   16.24,
+   19.97
+  ],
+  [
+   "c01:s06",
+   19.97,
+   22.2
+  ],
+  [
+   "c01:s07",
+   22.2,
+   25.46
+  ],
+  [
+   "c01:s08",
+   25.46,
+   28.61
+  ],
+  [
+   "c01:s09",
+   28.61,
+   32.27
+  ],
+  [
+   "c01:s10",
+   32.27,
+   36.01
+  ],
+  [
+   "c01:s11",
+   36.01,
+   39.4
+  ],
+  [
+   "c01:s12",
+   39.4,
+   42.72
+  ],
+  [
+   "c01:s13",
+   42.72,
+   46.57
+  ],
+  [
+   "c01:s14",
+   46.57,
+   50.87
+  ],
+  [
+   "c01:s15",
+   50.87,
+   54.16
+  ],
+  [
+   "c01:s16",
+   54.16,
+   58.63
+  ],
+  [
+   "c01:s17",
+   58.63,
+   60.71
+  ],
+  [
+   "c01:s18",
+   60.71,
+   63.884
+  ],
+  [
+   "c02:s01",
+   63.884,
+   68.864
+  ],
+  [
+   "c02:s02",
+   68.864,
+   73.884
+  ],
+  [
+   "c02:s03",
+   73.884,
+   78.174
+  ],
+  [
+   "c02:s04",
+   78.174,
+   83.314
+  ],
+  [
+   "c02:s05",
+   83.314,
+   87.514
+  ],
+  [
+   "c02:s06",
+   87.514,
+   90.374
+  ],
+  [
+   "c02:s07",
+   90.374,
+   93.484
+  ],
+  [
+   "c02:s08",
+   93.484,
+   97.984
+  ],
+  [
+   "c02:s09",
+   97.984,
+   99.664
+  ],
+  [
+   "c02:s10",
+   99.664,
+   103.584
+  ],
+  [
+   "c02:s11",
+   103.584,
+   106.224
+  ],
+  [
+   "c02:s12",
+   106.224,
+   110.194
+  ],
+  [
+   "c02:s13",
+   110.194,
+   112.194
+  ],
+  [
+   "c02:s14",
+   112.194,
+   116.774
+  ],
+  [
+   "c02:s15",
+   116.774,
+   118.894
+  ],
+  [
+   "c02:s16",
+   118.894,
+   120.474
+  ],
+  [
+   "c02:s17",
+   120.474,
+   122.684
+  ],
+  [
+   "c02:s18",
+   122.684,
+   125.064
+  ],
+  [
+   "c02:s19",
+   125.064,
+   128.564
+  ],
+  [
+   "c02:s20",
+   128.564,
+   134.514
+  ],
+  [
+   "c02:s21",
+   134.514,
+   138.914
+  ],
+  [
+   "c02:s22",
+   138.914,
+   140.834
+  ],
+  [
+   "c02:s23",
+   140.834,
+   145.284
+  ],
+  [
+   "c02:s24",
+   145.284,
+   147.214
+  ],
+  [
+   "c02:s25",
+   147.214,
+   152.484
+  ],
+  [
+   "c02:s26",
+   152.484,
+   154.778
+  ],
+  [
+   "c03:s01",
+   154.778,
+   158.548
+  ],
+  [
+   "c03:s02",
+   158.548,
+   161.638
+  ],
+  [
+   "c03:s03",
+   161.638,
+   163.978
+  ],
+  [
+   "c03:s04",
+   163.978,
+   168.348
+  ],
+  [
+   "c03:s05",
+   168.348,
+   173.228
+  ],
+  [
+   "c03:s06",
+   173.228,
+   177.118
+  ],
+  [
+   "c03:s07",
+   177.118,
+   179.088
+  ],
+  [
+   "c03:s08",
+   179.088,
+   182.518
+  ],
+  [
+   "c03:s09",
+   182.518,
+   185.838
+  ],
+  [
+   "c03:s10",
+   185.838,
+   188.408
+  ],
+  [
+   "c03:s11",
+   188.408,
+   194.078
+  ],
+  [
+   "c03:s12",
+   194.078,
+   198.698
+  ],
+  [
+   "c03:s13",
+   198.698,
+   201.818
+  ],
+  [
+   "c03:s14",
+   201.818,
+   205.158
+  ],
+  [
+   "c03:s15",
+   205.158,
+   208.328
+  ],
+  [
+   "c03:s16",
+   208.328,
+   211.328
+  ],
+  [
+   "c03:s17",
+   211.328,
+   216.508
+  ],
+  [
+   "c03:s18",
+   216.508,
+   220.908
+  ],
+  [
+   "c03:s19",
+   220.908,
+   222.968
+  ],
+  [
+   "c03:s20",
+   222.968,
+   224.428
+  ],
+  [
+   "c03:s21",
+   224.428,
+   229.265
+  ],
+  [
+   "c04:s01",
+   229.265,
+   232.015
+  ],
+  [
+   "c04:s02",
+   232.015,
+   235.315
+  ],
+  [
+   "c04:s03",
+   235.315,
+   238.465
+  ],
+  [
+   "c04:s04",
+   238.465,
+   243.465
+  ],
+  [
+   "c04:s05",
+   243.465,
+   245.565
+  ],
+  [
+   "c04:s06",
+   245.565,
+   247.725
+  ],
+  [
+   "c04:s07",
+   247.725,
+   252.085
+  ],
+  [
+   "c04:s08",
+   252.085,
+   255.785
+  ],
+  [
+   "c04:s09",
+   255.785,
+   259.305
+  ],
+  [
+   "c04:s10",
+   259.305,
+   261.835
+  ],
+  [
+   "c04:s11",
+   261.835,
+   264.905
+  ],
+  [
+   "c04:s12",
+   264.905,
+   270.645
+  ],
+  [
+   "c04:s13",
+   270.645,
+   273.875
+  ],
+  [
+   "c04:s14",
+   273.875,
+   278.035
+  ],
+  [
+   "c04:s15",
+   278.035,
+   280.865
+  ],
+  [
+   "c04:s16",
+   280.865,
+   282.375
+  ],
+  [
+   "c04:s17",
+   282.375,
+   286.615
+  ],
+  [
+   "c04:s18",
+   286.615,
+   290.665
+  ],
+  [
+   "c04:s19",
+   290.665,
+   295.655
+  ],
+  [
+   "c04:s20",
+   295.655,
+   298.975
+  ],
+  [
+   "c04:s21",
+   298.975,
+   303.955
+  ],
+  [
+   "c04:s22",
+   303.955,
+   307.615
+  ],
+  [
+   "c04:s23",
+   307.615,
+   310.185
+  ],
+  [
+   "c04:s24",
+   310.185,
+   313.995
+  ],
+  [
+   "c04:s25",
+   313.995,
+   317.695
+  ],
+  [
+   "c04:s26",
+   317.695,
+   320.475
+  ],
+  [
+   "c04:s27",
+   320.475,
+   323.275
+  ],
+  [
+   "c04:s28",
+   323.275,
+   326.935
+  ],
+  [
+   "c04:s29",
+   326.935,
+   328.825
+  ],
+  [
+   "c04:s30",
+   328.825,
+   331.165
+  ],
+  [
+   "c04:s31",
+   331.165,
+   336.216
+  ],
+  [
+   "c05:s01",
+   336.216,
+   341.886
+  ],
+  [
+   "c05:s02",
+   341.886,
+   345.886
+  ],
+  [
+   "c05:s03",
+   345.886,
+   349.766
+  ],
+  [
+   "c05:s04",
+   349.766,
+   352.266
+  ],
+  [
+   "c05:s05",
+   352.266,
+   356.046
+  ],
+  [
+   "c05:s06",
+   356.046,
+   360.616
+  ],
+  [
+   "c05:s07",
+   360.616,
+   365.496
+  ],
+  [
+   "c05:s08",
+   365.496,
+   370.576
+  ],
+  [
+   "c05:s09",
+   370.576,
+   373.166
+  ],
+  [
+   "c05:s10",
+   373.166,
+   377.166
+  ],
+  [
+   "c05:s11",
+   377.166,
+   380.036
+  ],
+  [
+   "c05:s12",
+   380.036,
+   382.876
+  ],
+  [
+   "c05:s13",
+   382.876,
+   386.416
+  ],
+  [
+   "c05:s14",
+   386.416,
+   392.286
+  ],
+  [
+   "c05:s15",
+   392.286,
+   397.046
+  ],
+  [
+   "c05:s16",
+   397.046,
+   402.376
+  ],
+  [
+   "c05:s17",
+   402.376,
+   404.776
+  ],
+  [
+   "c05:s18",
+   404.776,
+   408.846
+  ],
+  [
+   "c05:s19",
+   408.846,
+   414.686
+  ],
+  [
+   "c05:s20",
+   414.686,
+   418.466
+  ],
+  [
+   "c05:s21",
+   418.466,
+   421.556
+  ],
+  [
+   "c05:s22",
+   421.556,
+   426.086
+  ],
+  [
+   "c05:s23",
+   426.086,
+   431.576
+  ],
+  [
+   "c05:s24",
+   431.576,
+   436.506
+  ],
+  [
+   "c05:s25",
+   436.506,
+   440.946
+  ],
+  [
+   "c05:s26",
+   440.946,
+   444.766
+  ],
+  [
+   "c05:s27",
+   444.766,
+   449.366
+  ],
+  [
+   "c05:s28",
+   449.366,
+   451.676
+  ],
+  [
+   "c05:s29",
+   451.676,
+   457.296
+  ],
+  [
+   "c05:s30",
+   457.296,
+   459.966
+  ],
+  [
+   "c05:s31",
+   459.966,
+   465.646
+  ],
+  [
+   "c05:s32",
+   465.646,
+   467.146
+  ],
+  [
+   "c05:s33",
+   467.146,
+   471.984
+  ],
+  [
+   "c06:s01",
+   471.984,
+   474.434
+  ],
+  [
+   "c06:s02",
+   474.434,
+   477.334
+  ],
+  [
+   "c06:s03",
+   477.334,
+   481.274
+  ],
+  [
+   "c06:s04",
+   481.274,
+   484.224
+  ],
+  [
+   "c06:s05",
+   484.224,
+   489.524
+  ],
+  [
+   "c06:s06",
+   489.524,
+   491.714
+  ],
+  [
+   "c06:s07",
+   491.714,
+   496.934
+  ],
+  [
+   "c06:s08",
+   496.934,
+   502.014
+  ],
+  [
+   "c06:s09",
+   502.014,
+   505.094
+  ],
+  [
+   "c06:s10",
+   505.094,
+   510.734
+  ],
+  [
+   "c06:s11",
+   510.734,
+   514.604
+  ],
+  [
+   "c06:s12",
+   514.604,
+   520.314
+  ],
+  [
+   "c06:s13",
+   520.314,
+   523.724
+  ],
+  [
+   "c06:s14",
+   523.724,
+   527.704
+  ],
+  [
+   "c06:s15",
+   527.704,
+   531.634
+  ],
+  [
+   "c06:s16",
+   531.634,
+   533.764
+  ],
+  [
+   "c06:s17",
+   533.764,
+   538.204
+  ],
+  [
+   "c06:s18",
+   538.204,
+   542.634
+  ],
+  [
+   "c06:s19",
+   542.634,
+   547.144
+  ],
+  [
+   "c06:s20",
+   547.144,
+   553.054
+  ],
+  [
+   "c06:s21",
+   553.054,
+   558.904
+  ],
+  [
+   "c06:s22",
+   558.904,
+   561.504
+  ],
+  [
+   "c06:s23",
+   561.504,
+   563.984
+  ],
+  [
+   "c06:s24",
+   563.984,
+   566.544
+  ],
+  [
+   "c06:s25",
+   566.544,
+   570.544
+  ],
+  [
+   "c06:s26",
+   570.544,
+   574.224
+  ],
+  [
+   "c06:s27",
+   574.224,
+   577.868
+  ],
+  [
+   "c07:s01",
+   577.868,
+   581.478
+  ],
+  [
+   "c07:s02",
+   581.478,
+   584.058
+  ],
+  [
+   "c07:s03",
+   584.058,
+   589.758
+  ],
+  [
+   "c07:s04",
+   589.758,
+   595.708
+  ],
+  [
+   "c07:s05",
+   595.708,
+   600.528
+  ],
+  [
+   "c07:s06",
+   600.528,
+   605.218
+  ],
+  [
+   "c07:s07",
+   605.218,
+   611.078
+  ],
+  [
+   "c07:s08",
+   611.078,
+   614.338
+  ],
+  [
+   "c07:s09",
+   614.338,
+   619.828
+  ],
+  [
+   "c07:s10",
+   619.828,
+   623.458
+  ],
+  [
+   "c07:s11",
+   623.458,
+   626.028
+  ],
+  [
+   "c07:s12",
+   626.028,
+   630.808
+  ],
+  [
+   "c07:s13",
+   630.808,
+   634.718
+  ],
+  [
+   "c07:s14",
+   634.718,
+   637.928
+  ],
+  [
+   "c07:s15",
+   637.928,
+   641.738
+  ],
+  [
+   "c07:s16",
+   641.738,
+   646.138
+  ],
+  [
+   "c07:s17",
+   646.138,
+   651.658
+  ],
+  [
+   "c07:s18",
+   651.658,
+   657.448
+  ],
+  [
+   "c07:s19",
+   657.448,
+   659.458
+  ],
+  [
+   "c07:s20",
+   659.458,
+   665.378
+  ],
+  [
+   "c07:s21",
+   665.378,
+   668.978
+  ],
+  [
+   "c07:s22",
+   668.978,
+   673.078
+  ],
+  [
+   "c07:s23",
+   673.078,
+   676.808
+  ],
+  [
+   "c07:s24",
+   676.808,
+   679.948
+  ],
+  [
+   "c07:s25",
+   679.948,
+   682.408
+  ],
+  [
+   "c07:s26",
+   682.408,
+   684.568
+  ],
+  [
+   "c07:s27",
+   684.568,
+   689.628
+  ],
+  [
+   "c07:s28",
+   689.628,
+   692.988
+  ],
+  [
+   "c07:s29",
+   692.988,
+   698.878
+  ],
+  [
+   "c07:s30",
+   698.878,
+   702.615
+  ],
+  [
+   "c08:s01",
+   702.615,
+   704.855
+  ],
+  [
+   "c08:s02",
+   704.855,
+   706.215
+  ],
+  [
+   "c08:s03",
+   706.215,
+   707.745
+  ],
+  [
+   "c08:s04",
+   707.745,
+   709.685
+  ],
+  [
+   "c08:s05",
+   709.685,
+   713.685
+  ],
+  [
+   "c08:s06",
+   713.685,
+   717.095
+  ],
+  [
+   "c08:s07",
+   717.095,
+   720.915
+  ],
+  [
+   "c08:s08",
+   720.915,
+   725.735
+  ],
+  [
+   "c08:s09",
+   725.735,
+   729.725
+  ],
+  [
+   "c08:s10",
+   729.725,
+   734.175
+  ],
+  [
+   "c08:s11",
+   734.175,
+   738.065
+  ],
+  [
+   "c08:s12",
+   738.065,
+   741.145
+  ],
+  [
+   "c08:s13",
+   741.145,
+   746.465
+  ],
+  [
+   "c08:s14",
+   746.465,
+   748.945
+  ],
+  [
+   "c08:s15",
+   748.945,
+   754.915
+  ],
+  [
+   "c08:s16",
+   754.915,
+   757.995
+  ],
+  [
+   "c08:s17",
+   757.995,
+   762.615
+  ],
+  [
+   "c08:s18",
+   762.615,
+   765.575
+  ],
+  [
+   "c08:s19",
+   765.575,
+   768.365
+  ],
+  [
+   "c08:s20",
+   768.365,
+   772.885
+  ],
+  [
+   "c08:s21",
+   772.885,
+   776.125
+  ],
+  [
+   "c08:s22",
+   776.125,
+   781.995
+  ],
+  [
+   "c08:s23",
+   781.995,
+   787.215
+  ],
+  [
+   "c08:s24",
+   787.215,
+   791.515
+  ],
+  [
+   "c08:s25",
+   791.515,
+   793.475
+  ],
+  [
+   "c08:s26",
+   793.475,
+   798.025
+  ],
+  [
+   "c08:s27",
+   798.025,
+   802.125
+  ],
+  [
+   "c08:s28",
+   802.125,
+   807.025
+  ],
+  [
+   "c08:s29",
+   807.025,
+   810.965
+  ],
+  [
+   "c08:s30",
+   810.965,
+   816.805
+  ],
+  [
+   "c08:s31",
+   816.805,
+   821.435
+  ],
+  [
+   "c08:s32",
+   821.435,
+   825.435
+  ],
+  [
+   "c08:s33",
+   825.435,
+   827.755
+  ],
+  [
+   "c08:s34",
+   827.755,
+   833.275
+  ],
+  [
+   "c08:s35",
+   833.275,
+   837.225
+  ],
+  [
+   "c08:s36",
+   837.225,
+   841.175
+  ]
+ ],
+ "total": 841.175
+}

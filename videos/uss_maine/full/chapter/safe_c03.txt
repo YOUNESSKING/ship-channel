@@ -1,0 +1,3 @@
+safe_area.js adjusted:
+  size 25->25.4: SIGSBEE TO WASHINGTON, 15 FEB 
+PASS: no text breaks the size / safe-area / font rules (73.9 s checked every 0.5 s)

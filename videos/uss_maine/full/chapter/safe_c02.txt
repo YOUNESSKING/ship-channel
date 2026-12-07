@@ -1,0 +1,3 @@
+safe_area.js adjusted:
+  fit x0.87: REMEMBER THAT WALL
+PASS: no text breaks the size / safe-area / font rules (75.5 s checked every 0.5 s)
