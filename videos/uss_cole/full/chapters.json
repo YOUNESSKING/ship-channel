@@ -1,0 +1,87 @@
+{
+ "duration": 828.837,
+ "fps": 30,
+ "chapters": [
+  {
+   "key": "c01",
+   "title": "Hook",
+   "start": 0.0,
+   "voice_end": 61.865,
+   "words": 168,
+   "end": 62.415,
+   "duration": 62.415
+  },
+  {
+   "key": "c02",
+   "title": "A Refuelling Stop",
+   "start": 62.415,
+   "voice_end": 183.738,
+   "words": 322,
+   "end": 184.288,
+   "duration": 121.873
+  },
+  {
+   "key": "c03",
+   "title": "Ninety-Six Hours",
+   "start": 184.288,
+   "voice_end": 252.545,
+   "words": 193,
+   "end": 253.095,
+   "duration": 68.807
+  },
+  {
+   "key": "c04",
+   "title": "Carried Home",
+   "start": 253.095,
+   "voice_end": 336.182,
+   "words": 227,
+   "end": 336.732,
+   "duration": 83.637
+  },
+  {
+   "key": "c05",
+   "title": "Who Did This",
+   "start": 336.732,
+   "voice_end": 445.805,
+   "words": 280,
+   "end": 446.355,
+   "duration": 109.623
+  },
+  {
+   "key": "c06",
+   "title": "The Secret Prison",
+   "start": 446.355,
+   "voice_end": 503.601,
+   "words": 147,
+   "end": 504.151,
+   "duration": 57.796
+  },
+  {
+   "key": "c07",
+   "title": "Starting Over",
+   "start": 504.151,
+   "voice_end": 609.468,
+   "words": 270,
+   "end": 610.018,
+   "duration": 105.867
+  },
+  {
+   "key": "c08",
+   "title": "The Evidence",
+   "start": 610.018,
+   "voice_end": 711.607,
+   "words": 246,
+   "end": 712.157,
+   "duration": 102.139
+  },
+  {
+   "key": "c09",
+   "title": "The Jury",
+   "start": 712.157,
+   "voice_end": 827.837,
+   "words": 311,
+   "end": 828.837,
+   "duration": 116.68
+  }
+ ]
+}

@@ -1,0 +1,1746 @@
+{
+ "voice": "archive (bm_fable 0.40 + am_michael 0.40 + bm_lewis 0.20)",
+ "style_md5": "c9ce4988",
+ "speed": 0.92,
+ "question_speed": 0.8522,
+ "duration": 828.837,
+ "chunks": [
+  {
+   "text": "Right now, at an American naval base in Cuba, military officers are being questioned, one by one, for a jury.",
+   "start": 0.35,
+   "end": 7.789,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "e979084b14a3.wav"
+  },
+  {
+   "text": "The crime they will judge happened twenty-six years ago, in a harbour in Yemen.",
+   "start": 8.089,
+   "end": 12.506,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "b371ac047a75.wav"
+  },
+  {
+   "text": "A small boat.",
+   "start": 12.806,
+   "end": 13.883,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "2e343c2d1aae.wav"
+  },
+  {
+   "text": "Two men.",
+   "start": 14.183,
+   "end": 14.905,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "31e96b969eb1.wav"
+  },
+  {
+   "text": "And a load of explosives, set off against the side of an American destroyer.",
+   "start": 15.205,
+   "end": 19.912,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "cb40deb45ae0.wav"
+  },
+  {
+   "text": "Seventeen sailors were killed.",
+   "start": 20.212,
+   "end": 22.173,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "52376de33e05.wav"
+  },
+  {
+   "text": "The blast tore a hole about forty feet wide in her steel.",
+   "start": 22.473,
+   "end": 25.747,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "20465ca14f57.wav"
+  },
+  {
+   "text": "She was in danger of sinking.",
+   "start": 26.047,
+   "end": 27.71,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "a0d1cc66d626.wav"
+  },
+  {
+   "text": "Her crew would not let her.",
+   "start": 28.01,
+   "end": 29.732,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "eb87555e66d2.wav"
+  },
+  {
+   "text": "She came home riding on the back of another ship, and she is still in service today.",
+   "start": 30.032,
+   "end": 34.715,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "7d1f54851605.wav"
+  },
+  {
+   "text": "The man accused of planning the attack was captured in 2002.",
+   "start": 35.015,
+   "end": 39.157,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "0139bc78f8d5.wav"
+  },
+  {
+   "text": "He has been in American hands ever since.",
+   "start": 39.457,
+   "end": 42.139,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "fc9797d1c4db.wav"
+  },
+  {
+   "text": "He has never faced a verdict.",
+   "start": 42.439,
+   "end": 44.316,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "ddc8746a5432.wav"
+  },
+  {
+   "text": "So why did it take twenty-six years to put the USS Cole bombing on trial?",
+   "start": 45.016,
+   "end": 50.187,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.8522,
+   "file": "641e8673c694.wav"
+  },
+  {
+   "text": "Most people remember the attack.",
+   "start": 50.487,
+   "end": 52.364,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "b59d0387516f.wav"
+  },
+  {
+   "text": "Almost nobody knows what happened to the case.",
+   "start": 52.663,
+   "end": 55.474,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "c0e4dd1d05e7.wav"
+  },
+  {
+   "text": "The answer runs through a refuelling stop, a secret prison, and a courtroom that kept starting over.",
+   "start": 55.774,
+   "end": 61.865,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "479d84a9f822.wav"
+  },
+  {
+   "text": "To understand that courtroom, you have to start in Aden.",
+   "start": 62.865,
+   "end": 66.166,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "29f9bba5e7d0.wav"
+  },
+  {
+   "text": "In August 2000, the USS Cole left Norfolk, Virginia, for the Middle East.",
+   "start": 66.466,
+   "end": 71.829,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "247649a18d58.wav"
+  },
+  {
+   "text": "She was a guided-missile destroyer, about five hundred feet long, with a crew of about three hundred sailors.",
+   "start": 72.129,
+   "end": 78.812,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "8ad01a4ab755.wav"
+  },
+  {
+   "text": "She was named for Darrell Cole, a Marine sergeant who was killed on Iwo Jima.",
+   "start": 79.112,
+   "end": 83.894,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "654a82045b05.wav"
+  },
+  {
+   "text": "Her captain was Commander Kirk Lippold.",
+   "start": 84.194,
+   "end": 86.565,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "77a34cbbfa46.wav"
+  },
+  {
+   "text": "Her orders took her through the Suez Canal and the Red Sea, toward the Persian Gulf.",
+   "start": 86.865,
+   "end": 91.726,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "873aa900d595.wav"
+  },
+  {
+   "text": "And on the way, she needed fuel.",
+   "start": 92.026,
+   "end": 93.919,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "b7bf55389473.wav"
+  },
+  {
+   "text": "So on the morning of the twelfth of October, she pulled into Aden, a port at the southern tip of Yemen, for a stop of a few hours.",
+   "start": 94.619,
+   "end": 102.574,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "e4e5a05c4da5.wav"
+  },
+  {
+   "text": "The ship was at Threat Condition Bravo, a raised state of alert, but this was routine.",
+   "start": 102.874,
+   "end": 108.191,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "4b72660c8e45.wav"
+  },
+  {
+   "text": "Twenty-seven American warships had refuelled at Aden before her, without trouble.",
+   "start": 108.491,
+   "end": 113.508,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "01f5684d8f30.wav"
+  },
+  {
+   "text": "She did not tie up at a pier.",
+   "start": 114.208,
+   "end": 115.905,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "f191d276feda.wav"
+  },
+  {
+   "text": "She moored at a refuelling dolphin, a platform out in the harbour.",
+   "start": 116.205,
+   "end": 120.1,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "0244409ccfe7.wav"
+  },
+  {
+   "text": "By half past nine, she was secure.",
+   "start": 120.4,
+   "end": 122.438,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "b60423e2ffd2.wav"
+  },
+  {
+   "text": "By about ten-thirty, the fuel was flowing.",
+   "start": 122.738,
+   "end": 125.272,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "541ef59534e2.wav"
+  },
+  {
+   "text": "Small boats moved around the harbour all morning.",
+   "start": 125.572,
+   "end": 128.28,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "0747324f4f58.wav"
+  },
+  {
+   "text": "Nobody had a reason to look twice at one more.",
+   "start": 128.58,
+   "end": 131.52,
+   "chapter": "c02",
+   "para": 4,
+   "speed": 0.92,
+   "file": "56838da3178e.wav"
+  },
+  {
+   "text": "At eleven-eighteen, a small boat came alongside her port side, amidships.",
+   "start": 132.22,
+   "end": 136.962,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "46fa46c0f386.wav"
+  },
+  {
+   "text": "Two men were in it.",
+   "start": 137.262,
+   "end": 138.478,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "9aff98cdc15a.wav"
+  },
+  {
+   "text": "According to the 9/11 Commission, they made friendly gestures to the crew.",
+   "start": 138.778,
+   "end": 143.732,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "8d506ec8c23e.wav"
+  },
+  {
+   "text": "Then the boat exploded.",
+   "start": 144.032,
+   "end": 145.617,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "ea3aded3c96f.wav"
+  },
+  {
+   "text": "The blast hit the Cole at the waterline, in the middle of the ship.",
+   "start": 146.317,
+   "end": 149.886,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "66a8f27e22ee.wav"
+  },
+  {
+   "text": "It tore a hole about forty feet wide in her side.",
+   "start": 150.186,
+   "end": 153.14,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "6cef70faac10.wav"
+  },
+  {
+   "text": "The Navy's history office puts it at forty feet by sixty.",
+   "start": 153.44,
+   "end": 156.951,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "d4a42be94f23.wav"
+  },
+  {
+   "text": "Steel bent inward.",
+   "start": 157.251,
+   "end": 158.754,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "a9782938f283.wav"
+  },
+  {
+   "text": "Decks buckled.",
+   "start": 159.054,
+   "end": 160.17,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "062e7f472902.wav"
+  },
+  {
+   "text": "Water poured into the spaces behind the hole.",
+   "start": 160.47,
+   "end": 163.071,
+   "chapter": "c02",
+   "para": 6,
+   "speed": 0.92,
+   "file": "bf200db46ab3.wav"
+  },
+  {
+   "text": "Seventeen sailors were killed.",
+   "start": 163.771,
+   "end": 165.731,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "52376de33e05.wav"
+  },
+  {
+   "text": "Thirty-seven were wounded, by the Navy's official count.",
+   "start": 166.031,
+   "end": 169.439,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "bc1d0899c81b.wav"
+  },
+  {
+   "text": "Among them were Lakeina Francis, a seaman, nineteen years old, and Lieutenant Andrew Triplett, thirty-one.",
+   "start": 169.739,
+   "end": 176.243,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "6356415abb0a.wav"
+  },
+  {
+   "text": "Five of the dead were nineteen.",
+   "start": 176.543,
+   "end": 178.404,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "cb01f96ae696.wav"
+  },
+  {
+   "text": "Think about that.",
+   "start": 178.704,
+   "end": 179.865,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "68b81e82de84.wav"
+  },
+  {
+   "text": "They had not fired a shot.",
+   "start": 180.165,
+   "end": 181.76,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "a82e443043a1.wav"
+  },
+  {
+   "text": "They had not even left the harbour.",
+   "start": 182.06,
+   "end": 183.738,
+   "chapter": "c02",
+   "para": 7,
+   "speed": 0.92,
+   "file": "c321c83c4f75.wav"
+  },
+  {
+   "text": "What happened next is the part of this story most people never hear.",
+   "start": 184.738,
+   "end": 188.652,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "e6ad9ca8f383.wav"
+  },
+  {
+   "text": "The Cole was flooding.",
+   "start": 188.952,
+   "end": 190.359,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "472e74469b16.wav"
+  },
+  {
+   "text": "The Pentagon's review panel later said she was in danger of sinking.",
+   "start": 190.659,
+   "end": 194.888,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "57d5f0625da7.wav"
+  },
+  {
+   "text": "Fuel oil had burst out of broken lines, and wiring was torn open, the kind of damage that starts fires.",
+   "start": 195.188,
+   "end": 202.15,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "6f6df8020227.wav"
+  },
+  {
+   "text": "There was no shipyard, no dry dock, and no American base nearby.",
+   "start": 202.45,
+   "end": 206.854,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "e76e327d2409.wav"
+  },
+  {
+   "text": "There was the crew.",
+   "start": 207.154,
+   "end": 208.301,
+   "chapter": "c03",
+   "para": 8,
+   "speed": 0.92,
+   "file": "c8ffc4f29cb6.wav"
+  },
+  {
+   "text": "They cut the damaged electrical systems off before they could spark.",
+   "start": 209.001,
+   "end": 212.944,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "e133acd37106.wav"
+  },
+  {
+   "text": "They contained the spilled fuel, so no fire broke out.",
+   "start": 213.244,
+   "end": 216.574,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "ec99bd33b3e0.wav"
+  },
+  {
+   "text": "They pumped, and patched, and shored up the bulkheads, and when one leak was stopped, they went after the next.",
+   "start": 216.874,
+   "end": 222.961,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "5faeac53704d.wav"
+  },
+  {
+   "text": "For more than ninety-six hours, they kept her afloat, in a foreign harbour, not knowing whether another boat was coming.",
+   "start": 223.261,
+   "end": 230.186,
+   "chapter": "c03",
+   "para": 9,
+   "speed": 0.92,
+   "file": "e3fd015207fe.wav"
+  },
+  {
+   "text": "The head of the Navy's history office later put it bluntly.",
+   "start": 230.886,
+   "end": 234.225,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "1956eac15c47.wav"
+  },
+  {
+   "text": "In his view, that damage would have sunk any other warship her size, in any other navy.",
+   "start": 234.525,
+   "end": 239.477,
+   "chapter": "c03",
+   "para": 10,
+   "speed": 0.92,
+   "file": "35da96c39807.wav"
+  },
+  {
+   "text": "They saved her.",
+   "start": 240.177,
+   "end": 241.278,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.92,
+   "file": "d0dccc241e96.wav"
+  },
+  {
+   "text": "And that would matter later.",
+   "start": 241.578,
+   "end": 243.061,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.92,
+   "file": "228dfcfa94d6.wav"
+  },
+  {
+   "text": "Because the evidence of what happened to the Cole was not at the bottom of a harbour.",
+   "start": 243.361,
+   "end": 248.024,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.92,
+   "file": "f4268ced4aab.wav"
+  },
+  {
+   "text": "It was still afloat, with the hole in her side, for investigators to see.",
+   "start": 248.324,
+   "end": 252.545,
+   "chapter": "c03",
+   "para": 11,
+   "speed": 0.92,
+   "file": "f2ee0ed3ebb4.wav"
+  },
+  {
+   "text": "Help came.",
+   "start": 253.545,
+   "end": 254.469,
+   "chapter": "c04",
+   "para": 12,
+   "speed": 0.92,
+   "file": "f5d74c850f72.wav"
+  },
+  {
+   "text": "American and British warships arrived.",
+   "start": 254.769,
+   "end": 257.022,
+   "chapter": "c04",
+   "para": 12,
+   "speed": 0.92,
+   "file": "0d4516410268.wav"
+  },
+  {
+   "text": "The dead were flown home through Dover Air Force Base.",
+   "start": 257.322,
+   "end": 260.494,
+   "chapter": "c04",
+   "para": 12,
+   "speed": 0.92,
+   "file": "ce8cb0fec3ba.wav"
+  },
+  {
+   "text": "Then came the next problem: how do you get a destroyer with a hole in her side across an ocean?",
+   "start": 260.794,
+   "end": 266.642,
+   "chapter": "c04",
+   "para": 12,
+   "speed": 0.8522,
+   "file": "1515818c82db.wav"
+  },
+  {
+   "text": "You carry her.",
+   "start": 267.342,
+   "end": 268.321,
+   "chapter": "c04",
+   "para": 13,
+   "speed": 0.92,
+   "file": "ab4562a7e161.wav"
+  },
+  {
+   "text": "On the twenty-ninth of October, a tug towed the Cole out of Aden harbour.",
+   "start": 268.621,
+   "end": 272.854,
+   "chapter": "c04",
+   "para": 13,
+   "speed": 0.92,
+   "file": "4ccea17a137f.wav"
+  },
+  {
+   "text": "Waiting offshore was a ship built to carry other ships: a Norwegian-owned heavy-lift ship called the Blue Marlin.",
+   "start": 273.154,
+   "end": 279.997,
+   "chapter": "c04",
+   "para": 13,
+   "speed": 0.92,
+   "file": "ba91db703036.wav"
+  },
+  {
+   "text": "Blue Marlin flooded her own tanks until her deck sank beneath the sea.",
+   "start": 280.697,
+   "end": 284.811,
+   "chapter": "c04",
+   "para": 14,
+   "speed": 0.92,
+   "file": "44ff44ae2ceb.wav"
+  },
+  {
+   "text": "The Cole was pulled in over the sunken deck.",
+   "start": 285.111,
+   "end": 287.589,
+   "chapter": "c04",
+   "para": 14,
+   "speed": 0.92,
+   "file": "bb8795004f46.wav"
+  },
+  {
+   "text": "Then Blue Marlin pumped her tanks dry, and rose, with a destroyer sitting on her back, out of the water.",
+   "start": 287.889,
+   "end": 293.856,
+   "chapter": "c04",
+   "para": 14,
+   "speed": 0.92,
+   "file": "cbc5414240ba.wav"
+  },
+  {
+   "text": "It is one of the strangest photographs the Navy has ever taken.",
+   "start": 294.556,
+   "end": 298.45,
+   "chapter": "c04",
+   "para": 15,
+   "speed": 0.92,
+   "file": "9cf620483b98.wav"
+  },
+  {
+   "text": "A warship, lifted clear of the sea, the hole in her side open to the sky, carried home like cargo.",
+   "start": 298.75,
+   "end": 305.174,
+   "chapter": "c04",
+   "para": 15,
+   "speed": 0.92,
+   "file": "cc3e8f39ef61.wav"
+  },
+  {
+   "text": "The voyage took about six weeks.",
+   "start": 305.474,
+   "end": 307.495,
+   "chapter": "c04",
+   "para": 15,
+   "speed": 0.92,
+   "file": "46b89705b739.wav"
+  },
+  {
+   "text": "On the thirteenth of December 2000, Blue Marlin reached Pascagoula, Mississippi.",
+   "start": 308.195,
+   "end": 313.487,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "59ba5f24e2a8.wav"
+  },
+  {
+   "text": "That was the yard where the Cole had been built, six years earlier.",
+   "start": 313.787,
+   "end": 317.422,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "e2f52728a2e4.wav"
+  },
+  {
+   "text": "There, workers cut out the wrecked steel and built her side again.",
+   "start": 317.722,
+   "end": 321.41,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "c5264f845281.wav"
+  },
+  {
+   "text": "It took fourteen months, more than five hundred and fifty tons of new steel, and about a quarter of a billion dollars.",
+   "start": 321.71,
+   "end": 328.639,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "ec80f141e7ac.wav"
+  },
+  {
+   "text": "In April 2002, the Cole sailed home to Norfolk.",
+   "start": 328.939,
+   "end": 332.728,
+   "chapter": "c04",
+   "para": 16,
+   "speed": 0.92,
+   "file": "e4d371fd6d16.wav"
+  },
+  {
+   "text": "It looked like a happy ending.",
+   "start": 333.428,
+   "end": 334.997,
+   "chapter": "c04",
+   "para": 17,
+   "speed": 0.92,
+   "file": "9bb0ead588b6.wav"
+  },
+  {
+   "text": "It wasn't.",
+   "start": 335.297,
+   "end": 336.182,
+   "chapter": "c04",
+   "para": 17,
+   "speed": 0.92,
+   "file": "62b46da24ac0.wav"
+  },
+  {
+   "text": "Because back in Washington, the question was not how to fix the ship.",
+   "start": 337.182,
+   "end": 341.295,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "67a626a5c90d.wav"
+  },
+  {
+   "text": "It was who had done this, and how it had been allowed to happen.",
+   "start": 341.595,
+   "end": 344.888,
+   "chapter": "c05",
+   "para": 18,
+   "speed": 0.92,
+   "file": "e56f7aba540f.wav"
+  },
+  {
+   "text": "The Navy investigated first.",
+   "start": 345.588,
+   "end": 347.741,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "f1e311036fa3.wav"
+  },
+  {
+   "text": "Its investigating officer found that about half of the sixty-two security measures the Cole was supposed to take in port were not in place.",
+   "start": 348.041,
+   "end": 356.689,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "b1f27dacfaf4.wav"
+  },
+  {
+   "text": "But the admirals who reviewed his report ruled that her captain had acted reasonably, and that even full security, under the rules in force, would not have stopped the attack.",
+   "start": 356.989,
+   "end": 367.434,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "97c6f26536cf.wav"
+  },
+  {
+   "text": "The head of the Navy put it this way: the system, all of us, did not equip this skipper for success.",
+   "start": 367.734,
+   "end": 373.579,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "3b2c591959d0.wav"
+  },
+  {
+   "text": "No one was punished.",
+   "start": 373.879,
+   "end": 375.235,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "0d2d71e59241.wav"
+  },
+  {
+   "text": "A separate Pentagon commission looked at the bigger picture, and found that ships passing through ports like Aden were not being protected the way they needed to be.",
+   "start": 375.535,
+   "end": 384.737,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "d0359b088e24.wav"
+  },
+  {
+   "text": "It made fifty-three recommendations.",
+   "start": 385.037,
+   "end": 387.286,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "bcfd2831adbf.wav"
+  },
+  {
+   "text": "It did not blame any one person.",
+   "start": 387.586,
+   "end": 389.491,
+   "chapter": "c05",
+   "para": 19,
+   "speed": 0.92,
+   "file": "c87e120b10ef.wav"
+  },
+  {
+   "text": "And then investigators found something worse.",
+   "start": 390.191,
+   "end": 392.651,
+   "chapter": "c05",
+   "para": 20,
+   "speed": 0.92,
+   "file": "b07357f31778.wav"
+  },
+  {
+   "text": "Nine months before the Cole, in January 2000, the same plotters had tried the same thing against another destroyer, the USS The Sullivans, in the same harbour.",
+   "start": 392.951,
+   "end": 403.73,
+   "chapter": "c05",
+   "para": 20,
+   "speed": 0.92,
+   "file": "6e5462723b25.wav"
+  },
+  {
+   "text": "Their boat was so overloaded with explosives that it foundered.",
+   "start": 404.03,
+   "end": 407.902,
+   "chapter": "c05",
+   "para": 20,
+   "speed": 0.92,
+   "file": "7e20a2ecb72b.wav"
+  },
+  {
+   "text": "The plotters saved the explosives, and waited for the next ship.",
+   "start": 408.202,
+   "end": 411.912,
+   "chapter": "c05",
+   "para": 20,
+   "speed": 0.92,
+   "file": "0ea779bebfad.wav"
+  },
+  {
+   "text": "Nobody in America knew.",
+   "start": 412.212,
+   "end": 414.045,
+   "chapter": "c05",
+   "para": 20,
+   "speed": 0.92,
+   "file": "74e5f9f95874.wav"
+  },
+  {
+   "text": "The 9/11 Commission later called the Cole attack a full al-Qaeda operation, supervised by Osama bin Laden.",
+   "start": 414.745,
+   "end": 423.082,
+   "chapter": "c05",
+   "para": 21,
+   "speed": 0.92,
+   "file": "4fad2596dc76.wav"
+  },
+  {
+   "text": "Less than a year after it, came September the eleventh.",
+   "start": 423.382,
+   "end": 426.512,
+   "chapter": "c05",
+   "para": 21,
+   "speed": 0.92,
+   "file": "f4143c99e356.wav"
+  },
+  {
+   "text": "In 2003, American prosecutors indicted two Yemeni men in New York for their alleged part in the plot.",
+   "start": 426.812,
+   "end": 434.185,
+   "chapter": "c05",
+   "para": 21,
+   "speed": 0.92,
+   "file": "bfc6d7880694.wav"
+  },
+  {
+   "text": "Neither ever faced an American jury.",
+   "start": 434.485,
+   "end": 437.04,
+   "chapter": "c05",
+   "para": 21,
+   "speed": 0.92,
+   "file": "1eab1dfa221c.wav"
+  },
+  {
+   "text": "One of them, Jamal al-Badawi, was killed in an American air strike in Yemen in 2019.",
+   "start": 437.34,
+   "end": 443.687,
+   "chapter": "c05",
+   "para": 21,
+   "speed": 0.92,
+   "file": "70967946e6f7.wav"
+  },
+  {
+   "text": "And one name kept coming up.",
+   "start": 443.987,
+   "end": 445.805,
+   "chapter": "c05",
+   "para": 21,
+   "speed": 0.92,
+   "file": "bf75df7a8a0d.wav"
+  },
+  {
+   "text": "His name is Abd al-Rahim al-Nashiri, a Saudi.",
+   "start": 446.805,
+   "end": 449.993,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "69f0f6168724.wav"
+  },
+  {
+   "text": "American prosecutors say he planned the attack on the Cole.",
+   "start": 450.293,
+   "end": 453.843,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "89b7cd73908c.wav"
+  },
+  {
+   "text": "He has pleaded not guilty.",
+   "start": 454.143,
+   "end": 455.89,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "999f4bf79695.wav"
+  },
+  {
+   "text": "In October 2002, he was captured in Dubai and handed to the CIA.",
+   "start": 456.19,
+   "end": 461.265,
+   "chapter": "c06",
+   "para": 22,
+   "speed": 0.92,
+   "file": "2cf5265a0376.wav"
+  },
+  {
+   "text": "What happened to him next is not a rumour.",
+   "start": 461.965,
+   "end": 464.447,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "dece82752369.wav"
+  },
+  {
+   "text": "It is in the government's own records.",
+   "start": 464.747,
+   "end": 466.923,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "26d7d5562f5a.wav"
+  },
+  {
+   "text": "For four years, the CIA held him in secret prisons.",
+   "start": 467.223,
+   "end": 470.601,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "d90b17fc3211.wav"
+  },
+  {
+   "text": "The Senate Intelligence Committee says he was waterboarded, at least three times in November 2002, and threatened with a gun and a power drill.",
+   "start": 470.901,
+   "end": 479.547,
+   "chapter": "c06",
+   "para": 23,
+   "speed": 0.92,
+   "file": "75f583884c92.wav"
+  },
+  {
+   "text": "Remember that.",
+   "start": 480.247,
+   "end": 481.274,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "8ba5db4f2820.wav"
+  },
+  {
+   "text": "It is the reason this trial took twenty-six years.",
+   "start": 481.574,
+   "end": 484.472,
+   "chapter": "c06",
+   "para": 24,
+   "speed": 0.92,
+   "file": "329ec53f0fef.wav"
+  },
+  {
+   "text": "In 2006, he was moved to Guant\u00e1namo Bay, in Cuba.",
+   "start": 485.172,
+   "end": 489.378,
+   "chapter": "c06",
+   "para": 25,
+   "speed": 0.92,
+   "file": "17a1b8b6a110.wav"
+  },
+  {
+   "text": "And the waiting began.",
+   "start": 489.678,
+   "end": 491.014,
+   "chapter": "c06",
+   "para": 25,
+   "speed": 0.92,
+   "file": "607a5ca38b3e.wav"
+  },
+  {
+   "text": "Most of what was done to him in those four years stayed secret until 2014, when the Senate committee published the summary of its report.",
+   "start": 491.314,
+   "end": 500.232,
+   "chapter": "c06",
+   "para": 25,
+   "speed": 0.92,
+   "file": "23c2275c5781.wav"
+  },
+  {
+   "text": "By then, his case had already been in court for years.",
+   "start": 500.532,
+   "end": 503.601,
+   "chapter": "c06",
+   "para": 25,
+   "speed": 0.92,
+   "file": "70cc646ef33f.wav"
+  },
+  {
+   "text": "There was no ordinary courtroom for a case like this.",
+   "start": 504.601,
+   "end": 507.615,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "edc753ffb41b.wav"
+  },
+  {
+   "text": "So the government used a new one: a military commission, with its own rules, created after September the eleventh.",
+   "start": 507.915,
+   "end": 514.902,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "b40f3b6d524b.wav"
+  },
+  {
+   "text": "Every one of those rules could be argued over, and nearly every one was.",
+   "start": 515.202,
+   "end": 519.406,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "f64f0f1cbc1f.wav"
+  },
+  {
+   "text": "In an ordinary federal court, most of those questions had been settled for decades.",
+   "start": 519.706,
+   "end": 524.753,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "d5c67d40a23c.wav"
+  },
+  {
+   "text": "What evidence counts.",
+   "start": 525.053,
+   "end": 526.495,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "e68c3bc168ba.wav"
+  },
+  {
+   "text": "What a defendant may see.",
+   "start": 526.795,
+   "end": 528.333,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "de78ab52b763.wav"
+  },
+  {
+   "text": "What a judge may keep secret.",
+   "start": 528.633,
+   "end": 530.509,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "9ecbb6838215.wav"
+  },
+  {
+   "text": "At Guant\u00e1namo, each one was new, and each answer could be appealed.",
+   "start": 530.809,
+   "end": 534.806,
+   "chapter": "c07",
+   "para": 26,
+   "speed": 0.92,
+   "file": "d3a4626ce4f0.wav"
+  },
+  {
+   "text": "The first charges came in 2008.",
+   "start": 535.506,
+   "end": 538.116,
+   "chapter": "c07",
+   "para": 27,
+   "speed": 0.92,
+   "file": "603cd6cab93d.wav"
+  },
+  {
+   "text": "A year later, after a new president halted the commissions, they were withdrawn.",
+   "start": 538.416,
+   "end": 542.698,
+   "chapter": "c07",
+   "para": 27,
+   "speed": 0.92,
+   "file": "314884949d25.wav"
+  },
+  {
+   "text": "In 2011, they were filed again, and this time the government said it would seek the death penalty.",
+   "start": 542.998,
+   "end": 549.398,
+   "chapter": "c07",
+   "para": 27,
+   "speed": 0.92,
+   "file": "9ef54b959f10.wav"
+  },
+  {
+   "text": "In November 2011, al-Nashiri was arraigned.",
+   "start": 549.698,
+   "end": 553.237,
+   "chapter": "c07",
+   "para": 27,
+   "speed": 0.92,
+   "file": "30d48679f6db.wav"
+  },
+  {
+   "text": "That was fifteen years ago.",
+   "start": 553.537,
+   "end": 555.128,
+   "chapter": "c07",
+   "para": 27,
+   "speed": 0.92,
+   "file": "f67e2a6e01e6.wav"
+  },
+  {
+   "text": "Then the case started going in circles.",
+   "start": 555.828,
+   "end": 558.026,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "e80d4b93d0c7.wav"
+  },
+  {
+   "text": "In 2017, his lead defence lawyers quit, over a suspected listening device.",
+   "start": 558.326,
+   "end": 564.434,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "207fc427e5e7.wav"
+  },
+  {
+   "text": "The judge held the chief defence counsel, a Marine general, in contempt.",
+   "start": 564.734,
+   "end": 569.292,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "43da77f54623.wav"
+  },
+  {
+   "text": "Then it came out that the judge himself had been applying for a job at the Justice Department, while he was ruling on this case.",
+   "start": 569.592,
+   "end": 576.685,
+   "chapter": "c07",
+   "para": 28,
+   "speed": 0.92,
+   "file": "779c91459265.wav"
+  },
+  {
+   "text": "In 2019, a federal appeals court threw out more than three years of his rulings.",
+   "start": 577.385,
+   "end": 583.16,
+   "chapter": "c07",
+   "para": 29,
+   "speed": 0.92,
+   "file": "b9568018ced2.wav"
+  },
+  {
+   "text": "It called his job hunt an intolerable cloud of partiality.",
+   "start": 583.46,
+   "end": 587.519,
+   "chapter": "c07",
+   "para": 29,
+   "speed": 0.92,
+   "file": "237e7a7cea0f.wav"
+  },
+  {
+   "text": "Years of work, gone.",
+   "start": 587.819,
+   "end": 589.184,
+   "chapter": "c07",
+   "para": 29,
+   "speed": 0.92,
+   "file": "1f2aef9b9d4c.wav"
+  },
+  {
+   "text": "Stop and look at the calendar.",
+   "start": 589.884,
+   "end": 591.677,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "320dc43bed5d.wav"
+  },
+  {
+   "text": "Since al-Nashiri was captured, five presidential administrations have handled this case.",
+   "start": 591.977,
+   "end": 597.29,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "17ba94c4f251.wav"
+  },
+  {
+   "text": "The Cole has been repaired, sent back to sea, and deployed again and again.",
+   "start": 597.59,
+   "end": 602.184,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "57ee2d52cee5.wav"
+  },
+  {
+   "text": "The sailors who were nineteen on that morning would be in their mid-forties now.",
+   "start": 602.484,
+   "end": 606.681,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "c2aea7b5945a.wav"
+  },
+  {
+   "text": "And the case had not yet reached a jury.",
+   "start": 606.981,
+   "end": 609.468,
+   "chapter": "c07",
+   "para": 30,
+   "speed": 0.92,
+   "file": "fa6b7d2d4ab2.wav"
+  },
+  {
+   "text": "New judges came.",
+   "start": 610.468,
+   "end": 611.794,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "570b912a330c.wav"
+  },
+  {
+   "text": "And in 2023, a military judge made the ruling that changed everything.",
+   "start": 612.094,
+   "end": 617.368,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "04ac29bc0594.wav"
+  },
+  {
+   "text": "The statements al-Nashiri gave to FBI-led interviewers at Guant\u00e1namo, in 2007, could not be used.",
+   "start": 617.668,
+   "end": 625.101,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "862a79827029.wav"
+  },
+  {
+   "text": "The judge found they were tainted by the torture that came before.",
+   "start": 625.401,
+   "end": 629.18,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "33a80f28a05d.wav"
+  },
+  {
+   "text": "In 2025, an appeals court agreed.",
+   "start": 629.48,
+   "end": 632.866,
+   "chapter": "c08",
+   "para": 31,
+   "speed": 0.92,
+   "file": "f484d91cc8a1.wav"
+  },
+  {
+   "text": "Think about that.",
+   "start": 633.566,
+   "end": 634.727,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "68b81e82de84.wav"
+  },
+  {
+   "text": "The government had held, for more than twenty years, the man it accuses of planning the attack.",
+   "start": 635.027,
+   "end": 640.392,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "d96a5fc487b5.wav"
+  },
+  {
+   "text": "And what it had done to him had cost it its strongest evidence.",
+   "start": 640.692,
+   "end": 644.285,
+   "chapter": "c08",
+   "para": 32,
+   "speed": 0.92,
+   "file": "1475b1a5127b.wav"
+  },
+  {
+   "text": "Even the families' fight for money went in circles.",
+   "start": 644.985,
+   "end": 648.069,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "961cb155c6ff.wav"
+  },
+  {
+   "text": "They sued Sudan, accused of helping al-Qaeda, and won hundreds of millions of dollars in an American court.",
+   "start": 648.369,
+   "end": 654.969,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "078a62ff629e.wav"
+  },
+  {
+   "text": "In 2019, the Supreme Court threw out that judgment, on a technicality about how the papers were served.",
+   "start": 655.269,
+   "end": 662.563,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "9eceaf4d71bc.wav"
+  },
+  {
+   "text": "In 2020, Sudan settled with the families, without admitting it had done anything.",
+   "start": 662.863,
+   "end": 668.633,
+   "chapter": "c08",
+   "para": 33,
+   "speed": 0.92,
+   "file": "20906f4d08fe.wav"
+  },
+  {
+   "text": "And there was one more turn.",
+   "start": 669.333,
+   "end": 670.931,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "f41fda47bbbf.wav"
+  },
+  {
+   "text": "In early 2026, according to The New York Times, al-Nashiri signed a plea deal that would have taken death off the table.",
+   "start": 671.231,
+   "end": 679.134,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "0ff27ea4f69a.wav"
+  },
+  {
+   "text": "One survivor of the attack, a retired master chief, supported the deal, the Times reported.",
+   "start": 679.434,
+   "end": 685.489,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "238455db4a2e.wav"
+  },
+  {
+   "text": "But a senior Pentagon official rejected it.",
+   "start": 685.789,
+   "end": 688.549,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "ef2fc35f61b1.wav"
+  },
+  {
+   "text": "So the case went to trial.",
+   "start": 688.849,
+   "end": 690.62,
+   "chapter": "c08",
+   "para": 34,
+   "speed": 0.92,
+   "file": "bd8ed6267371.wav"
+  },
+  {
+   "text": "His lawyers argued that the torture had left him unfit to stand trial at all.",
+   "start": 691.32,
+   "end": 695.934,
+   "chapter": "c08",
+   "para": 35,
+   "speed": 0.92,
+   "file": "55d53035fdd8.wav"
+  },
+  {
+   "text": "On the thirtieth of October 2026, the judge found him competent.",
+   "start": 696.234,
+   "end": 701.247,
+   "chapter": "c08",
+   "para": 35,
+   "speed": 0.92,
+   "file": "5a6a14fa5f34.wav"
+  },
+  {
+   "text": "And on the second of November, twenty-six years after the attack, jury selection began, in the first death-penalty trial the Guant\u00e1namo commissions have ever reached.",
+   "start": 701.547,
+   "end": 711.607,
+   "chapter": "c08",
+   "para": 35,
+   "speed": 0.92,
+   "file": "d98384922657.wav"
+  },
+  {
+   "text": "So here is where it stands.",
+   "start": 712.607,
+   "end": 714.298,
+   "chapter": "c09",
+   "para": 36,
+   "speed": 0.92,
+   "file": "4506429c33aa.wav"
+  },
+  {
+   "text": "In a courtroom at Guant\u00e1namo Bay, officers are being questioned, one by one, about whether they can judge him fairly, and whether they could vote for death.",
+   "start": 714.598,
+   "end": 724.045,
+   "chapter": "c09",
+   "para": 36,
+   "speed": 0.92,
+   "file": "6c152d2aed1e.wav"
+  },
+  {
+   "text": "Twenty are needed: twelve members and six alternates, plus one strike for each side.",
+   "start": 724.345,
+   "end": 729.548,
+   "chapter": "c09",
+   "para": 36,
+   "speed": 0.92,
+   "file": "622fe9e727ee.wav"
+  },
+  {
+   "text": "By mid-November, eight had been chosen.",
+   "start": 729.848,
+   "end": 732.174,
+   "chapter": "c09",
+   "para": 36,
+   "speed": 0.92,
+   "file": "cc7cff65918e.wav"
+  },
+  {
+   "text": "The trial itself is expected to run into 2027.",
+   "start": 732.474,
+   "end": 736.844,
+   "chapter": "c09",
+   "para": 36,
+   "speed": 0.92,
+   "file": "d5a67bfc53a1.wav"
+  },
+  {
+   "text": "He is presumed innocent.",
+   "start": 737.144,
+   "end": 738.846,
+   "chapter": "c09",
+   "para": 36,
+   "speed": 0.92,
+   "file": "53b986002f81.wav"
+  },
+  {
+   "text": "There is no verdict.",
+   "start": 739.146,
+   "end": 740.564,
+   "chapter": "c09",
+   "para": 36,
+   "speed": 0.92,
+   "file": "9f1eceffd584.wav"
+  },
+  {
+   "text": "And the Cole?",
+   "start": 741.264,
+   "end": 742.315,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.8522,
+   "file": "ee20e7526296.wav"
+  },
+  {
+   "text": "She is still in service.",
+   "start": 742.615,
+   "end": 744.059,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.92,
+   "file": "aef28ae526b1.wav"
+  },
+  {
+   "text": "She deployed again in 2003, and many times since.",
+   "start": 744.359,
+   "end": 748.081,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.92,
+   "file": "245f89cb4e7b.wav"
+  },
+  {
+   "text": "Some of the sailors serving aboard her today were not yet born when she was hit.",
+   "start": 748.381,
+   "end": 753.015,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.92,
+   "file": "42e75def3dc2.wav"
+  },
+  {
+   "text": "In 2024, she sailed back into the Gulf of Aden, the same waters where she was hit, and the Navy says she fired her missiles to defend ships there.",
+   "start": 753.315,
+   "end": 763.031,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.92,
+   "file": "8f8270b32f0d.wav"
+  },
+  {
+   "text": "At Naval Station Norfolk, there is a memorial to her crew: twenty-eight black pine trees.",
+   "start": 763.331,
+   "end": 769.013,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.92,
+   "file": "573f3b10aae7.wav"
+  },
+  {
+   "text": "Seventeen for the sailors who died.",
+   "start": 769.313,
+   "end": 771.46,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.92,
+   "file": "ebba0f5d4714.wav"
+  },
+  {
+   "text": "Eleven for the children they left behind.",
+   "start": 771.76,
+   "end": 774.284,
+   "chapter": "c09",
+   "para": 37,
+   "speed": 0.92,
+   "file": "f8173545bfc6.wav"
+  },
+  {
+   "text": "So why did it take twenty-six years?",
+   "start": 774.984,
+   "end": 777.277,
+   "chapter": "c09",
+   "para": 38,
+   "speed": 0.8522,
+   "file": "9299120686a2.wav"
+  },
+  {
+   "text": "Because the attack came in a harbour no one had planned to defend.",
+   "start": 777.577,
+   "end": 781.284,
+   "chapter": "c09",
+   "para": 38,
+   "speed": 0.92,
+   "file": "534be8f22ef3.wav"
+  },
+  {
+   "text": "Because the man accused of planning it disappeared into secret prisons, and what was done to him there poisoned the evidence.",
+   "start": 781.584,
+   "end": 788.813,
+   "chapter": "c09",
+   "para": 38,
+   "speed": 0.92,
+   "file": "43423575247e.wav"
+  },
+  {
+   "text": "Because the court built to try him had to invent its own rules, and lost years every time one of them was challenged.",
+   "start": 789.113,
+   "end": 796.319,
+   "chapter": "c09",
+   "para": 38,
+   "speed": 0.92,
+   "file": "45afe5596c9a.wav"
+  },
+  {
+   "text": "And underneath even that, because a country that wanted both justice and secrecy found out that it could not easily have both.",
+   "start": 796.619,
+   "end": 804.459,
+   "chapter": "c09",
+   "para": 38,
+   "speed": 0.92,
+   "file": "8fd4f7e109de.wav"
+  },
+  {
+   "text": "The crew of the Cole saved their ship in four days.",
+   "start": 805.159,
+   "end": 808.137,
+   "chapter": "c09",
+   "para": 39,
+   "speed": 0.92,
+   "file": "2ae9dd3bbd96.wav"
+  },
+  {
+   "text": "Their country has taken twenty-six years to start the trial.",
+   "start": 808.437,
+   "end": 812.002,
+   "chapter": "c09",
+   "para": 39,
+   "speed": 0.92,
+   "file": "6571fa8849b4.wav"
+  },
+  {
+   "text": "So what do you think?",
+   "start": 812.702,
+   "end": 814.049,
+   "chapter": "c09",
+   "para": 40,
+   "speed": 0.8522,
+   "file": "c6e317b6d65e.wav"
+  },
+  {
+   "text": "If a verdict ever comes, will it still be about the seventeen?",
+   "start": 814.349,
+   "end": 818.24,
+   "chapter": "c09",
+   "para": 40,
+   "speed": 0.8522,
+   "file": "3d4111b79e0d.wav"
+  },
+  {
+   "text": "Tell me in the comments.",
+   "start": 818.54,
+   "end": 819.943,
+   "chapter": "c09",
+   "para": 40,
+   "speed": 0.92,
+   "file": "34d606d8aa27.wav"
+  },
+  {
+   "text": "Because right now, in Cuba, a jury is still being chosen.",
+   "start": 820.643,
+   "end": 824.216,
+   "chapter": "c09",
+   "para": 41,
+   "speed": 0.92,
+   "file": "0652b5b5ab44.wav"
+  },
+  {
+   "text": "And somewhere at sea, the ship they saved is still sailing.",
+   "start": 824.516,
+   "end": 827.837,
+   "chapter": "c09",
+   "para": 41,
+   "speed": 0.92,
+   "file": "7dfb96bcd60c.wav"
+  }
+ ]
+}
