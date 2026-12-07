@@ -90,13 +90,14 @@ export const pt = (x0, y0, s, x, y) => [x0 + x * s, y0 - y * s];
 // ---------------------------------------------------------------- inboard cutaway (below the waterline, forward half matters)
 // compartments [id, label, x0, x1, y0, y1]; APPROXIMATE after Rickover 1976 (coal bunker A-16 against the reserve 6-inch magazine).
 export const ROOMS = [
-  ['mag10', '10-INCH MAGAZINE', 238, 262, -20, -6],
-  ['mag6', '6-INCH RESERVE MAGAZINE', 214, 238, -20, -6],
-  ['a16', 'COAL BUNKER A-16', 196, 214, -20, 8],
-  ['boil', 'BOILER ROOMS', 130, 196, -20, 8],
-  ['eng', 'ENGINE ROOMS', 66, 130, -20, 8],
-  ['aft', 'AFTER MAGAZINES', 30, 66, -18, -4],
+  ['mag10', '10-INCH MAGAZINE', 222, 262, -20, -6],
+  ['mag6', '6-INCH RESERVE MAGAZINE', 200, 222, -20, -6],
+  ['a16', 'COAL BUNKER A-16', 184, 200, -20, 8],
+  ['boil', 'BOILER ROOMS', 120, 184, -20, 8],
+  ['eng', 'ENGINE ROOMS', 62, 120, -20, 8],
+  ['aft', 'AFTER MAGAZINES', 30, 62, -18, -4],
 ];
+// frames are numbered from the bow, about 4 ft apart: frame 18 ~ x 252, frames 28-31 ~ x 200-212 (1898 / 1911 boards)
 export function cutaway(g, th, x0, y0, s, { k = 1, lit = {}, labels = {}, TX = null, fontPx = 30 } = {}) {
   const P = ([x, y]) => [x0 + x * s, y0 - y * s];
   g.save(); stroke(g, th, 2);

@@ -1,0 +1,18 @@
+m01 | c01 hook | two tall stone columns hold up nothing; an eagle stood on top until 1961 | A: tele maine-tele | B: tele maine-tele
+m02 | c01 hook / c03 | two hundred and sixty-six men died; of about 350, only two officers | A: count maine-count | B: paper maine-bars
+m03 | c01 hook / c05 | a wall of steel around the wreck: twenty cylinders, fifty feet across | A: paper maine-coffer | B: line maine-coffer
+m04 | c01 hook / c05 | two Navy boards blamed a mine, in two different places | A: line maine-cut | B: board maine-board
+m05 | c01 hook / c08 | today she lies more than three thousand feet down | A: line maine-depth | B: dawn maine-eras
+m06 | c02 | coal bunkers right against the magazines; a single steel wall | A: line maine-cut | B: line maine-plan
+m07 | c02 | four ten-inch guns in two turrets, set diagonally | A: line maine-plan | B: dawn maine-eras
+m08 | c03 | the forward magazines went up | A: line maine-cut | B: line maine-plan
+m09 | c04 | the court: a mine under the bottom at about frame 18 | A: line maine-cut | B: board maine-board
+m10 | c04 | unable to obtain evidence fixing the responsibility | A: board maine-board | B: case maine-case
+m11 | c04 | Congress declared war; in under four months, an empire | A: tele maine-tele | B: dawn maine-eras
+m12 | c05 | the pumps: about a foot every four hours | A: paper maine-coffer | B: line maine-depth
+m13 | c05 | Vreeland: not in the vicinity of frame 18 ... between frames 28 and 31 | A: line maine-cut | B: board maine-board
+m14 | c06 | about four miles out, in about six hundred fathoms | A: line maine-depth | B: dawn maine-eras
+m15 | c07 | bunker A-16 against the reserve magazine; a quarter-inch plate | A: line maine-cut | B: board maine-board
+m16 | c07 | more than twenty coal bunker fires on US warships, 1894-1908 | A: tele maine-tele | B: paper maine-bars
+m17 | c08 | Four investigations. Two said mine. One said fire. One said either. | A: case maine-case | B: board maine-board
+m18 | c08 | Because... because... and underneath even that (answer recap) | A: light maine-light | B: board maine-board

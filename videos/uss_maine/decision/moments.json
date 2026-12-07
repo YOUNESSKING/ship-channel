@@ -1,0 +1,236 @@
+[
+ {
+  "id": "m01",
+  "ch": "c01 hook",
+  "words": "two tall stone columns hold up nothing; an eagle stood on top until 1961",
+  "A": {
+   "look": "tele",
+   "scene": "maine-tele"
+  },
+  "B": {
+   "look": "tele",
+   "scene": "maine-tele"
+  }
+ },
+ {
+  "id": "m02",
+  "ch": "c01 hook / c03",
+  "words": "two hundred and sixty-six men died; of about 350, only two officers",
+  "A": {
+   "look": "count",
+   "scene": "maine-count"
+  },
+  "B": {
+   "look": "paper",
+   "scene": "maine-bars"
+  }
+ },
+ {
+  "id": "m03",
+  "ch": "c01 hook / c05",
+  "words": "a wall of steel around the wreck: twenty cylinders, fifty feet across",
+  "A": {
+   "look": "paper",
+   "scene": "maine-coffer"
+  },
+  "B": {
+   "look": "line",
+   "scene": "maine-coffer"
+  }
+ },
+ {
+  "id": "m04",
+  "ch": "c01 hook / c05",
+  "words": "two Navy boards blamed a mine, in two different places",
+  "A": {
+   "look": "line",
+   "scene": "maine-cut"
+  },
+  "B": {
+   "look": "board",
+   "scene": "maine-board"
+  }
+ },
+ {
+  "id": "m05",
+  "ch": "c01 hook / c08",
+  "words": "today she lies more than three thousand feet down",
+  "A": {
+   "look": "line",
+   "scene": "maine-depth"
+  },
+  "B": {
+   "look": "dawn",
+   "scene": "maine-eras"
+  }
+ },
+ {
+  "id": "m06",
+  "ch": "c02",
+  "words": "coal bunkers right against the magazines; a single steel wall",
+  "A": {
+   "look": "line",
+   "scene": "maine-cut"
+  },
+  "B": {
+   "look": "line",
+   "scene": "maine-plan"
+  }
+ },
+ {
+  "id": "m07",
+  "ch": "c02",
+  "words": "four ten-inch guns in two turrets, set diagonally",
+  "A": {
+   "look": "line",
+   "scene": "maine-plan"
+  },
+  "B": {
+   "look": "dawn",
+   "scene": "maine-eras"
+  }
+ },
+ {
+  "id": "m08",
+  "ch": "c03",
+  "words": "the forward magazines went up",
+  "A": {
+   "look": "line",
+   "scene": "maine-cut"
+  },
+  "B": {
+   "look": "line",
+   "scene": "maine-plan"
+  }
+ },
+ {
+  "id": "m09",
+  "ch": "c04",
+  "words": "the court: a mine under the bottom at about frame 18",
+  "A": {
+   "look": "line",
+   "scene": "maine-cut"
+  },
+  "B": {
+   "look": "board",
+   "scene": "maine-board"
+  }
+ },
+ {
+  "id": "m10",
+  "ch": "c04",
+  "words": "unable to obtain evidence fixing the responsibility",
+  "A": {
+   "look": "board",
+   "scene": "maine-board"
+  },
+  "B": {
+   "look": "case",
+   "scene": "maine-case"
+  }
+ },
+ {
+  "id": "m11",
+  "ch": "c04",
+  "words": "Congress declared war; in under four months, an empire",
+  "A": {
+   "look": "tele",
+   "scene": "maine-tele"
+  },
+  "B": {
+   "look": "dawn",
+   "scene": "maine-eras"
+  }
+ },
+ {
+  "id": "m12",
+  "ch": "c05",
+  "words": "the pumps: about a foot every four hours",
+  "A": {
+   "look": "paper",
+   "scene": "maine-coffer"
+  },
+  "B": {
+   "look": "line",
+   "scene": "maine-depth"
+  }
+ },
+ {
+  "id": "m13",
+  "ch": "c05",
+  "words": "Vreeland: not in the vicinity of frame 18 ... between frames 28 and 31",
+  "A": {
+   "look": "line",
+   "scene": "maine-cut"
+  },
+  "B": {
+   "look": "board",
+   "scene": "maine-board"
+  }
+ },
+ {
+  "id": "m14",
+  "ch": "c06",
+  "words": "about four miles out, in about six hundred fathoms",
+  "A": {
+   "look": "line",
+   "scene": "maine-depth"
+  },
+  "B": {
+   "look": "dawn",
+   "scene": "maine-eras"
+  }
+ },
+ {
+  "id": "m15",
+  "ch": "c07",
+  "words": "bunker A-16 against the reserve magazine; a quarter-inch plate",
+  "A": {
+   "look": "line",
+   "scene": "maine-cut"
+  },
+  "B": {
+   "look": "board",
+   "scene": "maine-board"
+  }
+ },
+ {
+  "id": "m16",
+  "ch": "c07",
+  "words": "more than twenty coal bunker fires on US warships, 1894-1908",
+  "A": {
+   "look": "tele",
+   "scene": "maine-tele"
+  },
+  "B": {
+   "look": "paper",
+   "scene": "maine-bars"
+  }
+ },
+ {
+  "id": "m17",
+  "ch": "c08",
+  "words": "Four investigations. Two said mine. One said fire. One said either.",
+  "A": {
+   "look": "case",
+   "scene": "maine-case"
+  },
+  "B": {
+   "look": "board",
+   "scene": "maine-board"
+  }
+ },
+ {
+  "id": "m18",
+  "ch": "c08",
+  "words": "Because... because... and underneath even that (answer recap)",
+  "A": {
+   "look": "light",
+   "scene": "maine-light"
+  },
+  "B": {
+   "look": "board",
+   "scene": "maine-board"
+  }
+ }
+]
