@@ -2,9 +2,9 @@
  "key": "c07",
  "title": "USS Maine · The Admiral's Doubt",
  "words": "../build/words.json",
- "audio_offset": 577.868,
+ "audio_offset": 578.529,
  "clips_dir": "../segments",
- "duration": 124.747,
+ "duration": 125.209,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -94,7 +94,7 @@
   },
   {
    "id": "s05",
-   "start": "t17.84",
+   "start": "t17.85",
    "sfx": false,
    "clip": {
     "file": "c07_s05.mp4",
@@ -342,9 +342,20 @@
     "file": "c07_s21.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "20+ BUNKER FIRES",
+      "at": 0.1,
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "U.S. WARSHIPS, 1894-1908 · RICKOVER, 1976, APP. A"
+   }
   },
   {
    "id": "s22",
@@ -383,7 +394,7 @@
    "params": {
     "lines": [
      {
-      "text": "NOT A MINE.",
+      "text": "NO SIGN OF A MINE.",
       "at": "@mine",
       "size": 90
      },
@@ -405,7 +416,7 @@
   },
   {
    "id": "s25",
-   "start": "t102.08",
+   "start": "t102.54",
    "sfx": false,
    "clip": {
     "file": "c07_s25.mp4",
@@ -417,7 +428,7 @@
   },
   {
    "id": "s26",
-   "start": "t104.54",
+   "start": "t105.01",
    "sfx": false,
    "clip": {
     "file": "c07_s26.mp4",
@@ -429,7 +440,7 @@
   },
   {
    "id": "s27",
-   "start": "t106.70",
+   "start": "t107.16",
    "sfx": false,
    "clip": {
     "file": "l_c07_s27.mp4",
@@ -441,7 +452,7 @@
   },
   {
    "id": "s28",
-   "start": "t111.76",
+   "start": "t112.22",
    "sfx": false,
    "clip": {
     "file": "c07_s28.mp4",
@@ -469,7 +480,7 @@
   },
   {
    "id": "s29",
-   "start": "t115.12",
+   "start": "t115.58",
    "sfx": false,
    "clip": {
     "file": "l_c07_s29.mp4",
@@ -481,7 +492,7 @@
   },
   {
    "id": "s30",
-   "start": "t121.01",
+   "start": "t121.47",
    "sfx": false,
    "clip": {
     "file": "l_c07_s30.mp4",

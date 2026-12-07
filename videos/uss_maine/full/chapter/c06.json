@@ -2,9 +2,9 @@
  "key": "c06",
  "title": "USS Maine · A Funeral at Sea",
  "words": "../build/words.json",
- "audio_offset": 471.984,
+ "audio_offset": 462.034,
  "clips_dir": "../segments",
- "duration": 105.884,
+ "duration": 116.495,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -151,6 +151,34 @@
    "params": {
     "lines": [
      {
+      "text": "CONNING TOWER",
+      "at": "@conning",
+      "size": 96
+     },
+     {
+      "text": "LASHED UPSIDE DOWN",
+      "at": "@upside",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "A COUNTERWEIGHT · RICKOVER, 1976"
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t37.72",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s11.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
       "text": "FLOWERS ON HER DECK",
       "at": "@flowers",
       "size": 90
@@ -166,45 +194,109 @@
    }
   },
   {
-   "id": "s11",
-   "start": "t38.75",
+   "id": "s12",
+   "start": "t43.36",
    "sfx": false,
    "clip": {
-    "file": "c06_s11.mp4",
+    "file": "c06_s12.mp4",
     "push": null
    },
    "template": "clip_plain",
    "variant": "push",
    "params": {}
-  },
-  {
-   "id": "s12",
-   "start": "t42.62",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c06_s12.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s13",
-   "start": "t48.33",
+   "start": "t47.23",
    "sfx": false,
-   "clip": {
-    "file": "c06_s13.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "ABOUT 4 MILES OFF HAVANA<small>ABOUT 600 FATHOMS (RICKOVER, 1976)</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>WHERE SHE WAS SUNK",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "caribbean",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -82.6,
+       "lat": 22.6,
+       "alt": 460,
+       "look": [
+        -82.36,
+        23.2
+       ],
+       "fov": 36
+      },
+      {
+       "t": 5.0,
+       "lon": -82.5,
+       "lat": 22.8,
+       "alt": 380,
+       "look": [
+        -82.36,
+        23.21
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "at": "@four"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -82.36,
+       "lat": 23.21,
+       "color": 14243627,
+       "radius": 6,
+       "at": "@cocks"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s14",
-   "start": "t51.74",
+   "start": "t52.94",
    "sfx": false,
    "clip": {
     "file": "c06_s14.mp4",
@@ -216,7 +308,7 @@
   },
   {
    "id": "s15",
-   "start": "t55.72",
+   "start": "t56.35",
    "sfx": false,
    "clip": {
     "file": "c06_s15.mp4",
@@ -228,10 +320,10 @@
   },
   {
    "id": "s16",
-   "start": "t59.65",
+   "start": "t60.85",
    "sfx": false,
    "clip": {
-    "file": "l_c06_s16.mp4",
+    "file": "c06_s16.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -240,10 +332,10 @@
   },
   {
    "id": "s17",
-   "start": "t61.78",
+   "start": "t64.78",
    "sfx": false,
    "clip": {
-    "file": "c06_s17.mp4",
+    "file": "l_c06_s17.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -252,10 +344,26 @@
   },
   {
    "id": "s18",
-   "start": "t66.22",
+   "start": "t66.91",
    "sfx": false,
    "clip": {
-    "file": "l_c06_s18.mp4",
+    "file": "c06_s18.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THE HARBOUR FLOOR, GRADED TO",
+    "number": "37.5 FT",
+    "number_at": "@thirty"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t72.39",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s19.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -263,11 +371,23 @@
    "params": {}
   },
   {
-   "id": "s19",
-   "start": "t70.65",
+   "id": "s20",
+   "start": "t76.83",
    "sfx": false,
    "clip": {
-    "file": "c06_s19.mp4",
+    "file": "l_c06_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t81.26",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s21.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -290,36 +410,11 @@
    }
   },
   {
-   "id": "s20",
-   "start": "t75.16",
-   "sfx": false,
-   "clip": {
-    "file": "l_c06_s20.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s21",
-   "start": "t81.07",
-   "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c06_s21.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
-  },
-  {
    "id": "s22",
-   "start": "t86.92",
+   "start": "t85.77",
    "sfx": false,
    "clip": {
-    "file": "c06_s22.mp4",
+    "file": "l_c06_s22.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -328,22 +423,108 @@
   },
   {
    "id": "s23",
-   "start": "t89.52",
+   "start": "t91.68",
    "sfx": false,
-   "clip": {
-    "file": "l_c06_s23.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "HER MASTS<small>ANNAPOLIS AND ARLINGTON</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>NAVAL ACADEMY, ANNAPOLIS",
+      "cls": ""
+     },
+     {
+      "text": "<i></i>ARLINGTON",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "us_east_gulf",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -77.6,
+       "lat": 37.6,
+       "alt": 520,
+       "look": [
+        -76.8,
+        38.9
+       ],
+       "fov": 37
+      },
+      {
+       "t": 3.5,
+       "lon": -77.4,
+       "lat": 37.95,
+       "alt": 420,
+       "look": [
+        -76.8,
+        38.92
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.48,
+       "lat": 38.98,
+       "at": "@Annapolis"
+      },
+      {
+       "lon": -77.07,
+       "lat": 38.876,
+       "at": "@mainmast"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -76.48,
+       "lat": 38.98,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Annapolis"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s24",
-   "start": "t92.00",
+   "start": "t97.53",
    "sfx": false,
    "clip": {
-    "file": "l_c06_s24.mp4",
+    "file": "c06_s24.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -352,7 +533,7 @@
   },
   {
    "id": "s25",
-   "start": "t94.56",
+   "start": "t100.13",
    "sfx": false,
    "clip": {
     "file": "l_c06_s25.mp4",
@@ -364,10 +545,10 @@
   },
   {
    "id": "s26",
-   "start": "t98.56",
+   "start": "t102.61",
    "sfx": false,
    "clip": {
-    "file": "c06_s26.mp4",
+    "file": "l_c06_s26.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -376,10 +557,34 @@
   },
   {
    "id": "s27",
-   "start": "t102.24",
+   "start": "t105.17",
    "sfx": false,
    "clip": {
     "file": "l_c06_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t109.17",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t112.85",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s29.mp4",
     "push": null
    },
    "template": "clip_plain",

@@ -2,7 +2,7 @@
  "key": "c03",
  "title": "USS Maine · Nine-Forty",
  "words": "../build/words.json",
- "audio_offset": 154.778,
+ "audio_offset": 139.448,
  "clips_dir": "../segments",
  "duration": 74.487,
  "fade_out": 0.0,
@@ -99,7 +99,7 @@
   },
   {
    "id": "s08",
-   "start": "t24.31",
+   "start": "t24.30",
    "sfx": false,
    "clip": {
     "file": "l_c03_s08.mp4",
@@ -259,22 +259,10 @@
   },
   {
    "id": "s20",
-   "start": "t68.19",
-   "sfx": false,
-   "clip": {
-    "file": "c03_s20.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s21",
    "start": "t69.65",
    "sfx": false,
    "clip": {
-    "file": "c03_s21.mp4",
+    "file": "c03_s20.mp4",
     "push": null
    },
    "template": "kinetic",

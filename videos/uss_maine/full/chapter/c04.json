@@ -2,9 +2,9 @@
  "key": "c04",
  "title": "USS Maine · Remember the Maine",
  "words": "../build/words.json",
- "audio_offset": 229.265,
+ "audio_offset": 213.935,
  "clips_dir": "../segments",
- "duration": 106.951,
+ "duration": 108.601,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -39,7 +39,7 @@
   },
   {
    "id": "s03",
-   "start": "t6.05",
+   "start": "t6.85",
    "sfx": false,
    "clip": {
     "file": "c04_s03.mp4",
@@ -67,7 +67,7 @@
   },
   {
    "id": "s04",
-   "start": "t9.20",
+   "start": "t10.85",
    "sfx": false,
    "clip": {
     "file": "c04_s04.mp4",
@@ -79,7 +79,7 @@
   },
   {
    "id": "s05",
-   "start": "t14.20",
+   "start": "t15.85",
    "sfx": false,
    "clip": {
     "file": "c04_s05.mp4",
@@ -91,7 +91,7 @@
   },
   {
    "id": "s06",
-   "start": "t16.30",
+   "start": "t17.95",
    "sfx": false,
    "clip": {
     "file": "c04_s06.mp4",
@@ -103,7 +103,7 @@
   },
   {
    "id": "s07",
-   "start": "t18.46",
+   "start": "t20.10",
    "sfx": false,
    "clip": {
     "file": "c04_s07.mp4",
@@ -115,19 +115,29 @@
   },
   {
    "id": "s08",
-   "start": "t22.82",
+   "start": "t24.47",
    "sfx": false,
    "clip": {
     "file": "c04_s08.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "21 MARCH 1898",
+      "at": "@March",
+      "size": 110
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE COURT SIGNS ITS FINDING · KEY WEST"
+   }
   },
   {
    "id": "s09",
-   "start": "t26.52",
+   "start": "t28.17",
    "sfx": false,
    "clip": {
     "file": "l_c04_s09.mp4",
@@ -139,7 +149,7 @@
   },
   {
    "id": "s10",
-   "start": "t30.04",
+   "start": "t31.69",
    "sfx": false,
    "clip": {
     "file": "l_c04_s10.mp4",
@@ -151,7 +161,7 @@
   },
   {
    "id": "s11",
-   "start": "t32.57",
+   "start": "t34.22",
    "sfx": false,
    "clip": {
     "file": "c04_s11.mp4",
@@ -163,7 +173,7 @@
   },
   {
    "id": "s12",
-   "start": "t35.64",
+   "start": "t37.29",
    "sfx": false,
    "clip": {
     "file": "l_c04_s12.mp4",
@@ -175,7 +185,7 @@
   },
   {
    "id": "s13",
-   "start": "t41.38",
+   "start": "t43.03",
    "sfx": false,
    "clip": {
     "file": "c04_s13.mp4",
@@ -197,12 +207,13 @@
       "color": "#D9572B"
      }
     ],
-    "dim": 0.5
+    "dim": 0.5,
+    "kicker": "SAMPSON COURT, 1898"
    }
   },
   {
    "id": "s14",
-   "start": "t44.61",
+   "start": "t46.26",
    "sfx": false,
    "clip": {
     "file": "c04_s14.mp4",
@@ -213,14 +224,14 @@
    "params": {
     "lines": [
      {
-      "text": "SPAIN: INSIDE.",
+      "text": "SPAIN: INSIDE THE SHIP.",
       "at": "@accident",
-      "size": 100
+      "size": 90
      },
      {
-      "text": "AMERICA: A MINE.",
+      "text": "U.S. NAVY COURT: A MINE.",
       "at": "@mine",
-      "size": 100,
+      "size": 90,
       "color": "#D9572B"
      }
     ],
@@ -229,7 +240,7 @@
   },
   {
    "id": "s15",
-   "start": "t48.77",
+   "start": "t50.42",
    "sfx": false,
    "clip": {
     "file": "c04_s15.mp4",
@@ -241,7 +252,7 @@
   },
   {
    "id": "s16",
-   "start": "t51.60",
+   "start": "t53.25",
    "sfx": false,
    "clip": {
     "file": "c04_s16.mp4",
@@ -253,7 +264,7 @@
   },
   {
    "id": "s17",
-   "start": "t53.11",
+   "start": "t54.76",
    "sfx": false,
    "clip": {
     "file": "c04_s17.mp4",
@@ -265,7 +276,7 @@
   },
   {
    "id": "s18",
-   "start": "t57.35",
+   "start": "t59.00",
    "sfx": false,
    "clip": {
     "file": "c04_s18.mp4",
@@ -277,7 +288,7 @@
   },
   {
    "id": "s19",
-   "start": "t61.40",
+   "start": "t63.06",
    "sfx": false,
    "clip": {
     "file": "c04_s19.mp4",
@@ -304,7 +315,7 @@
   },
   {
    "id": "s20",
-   "start": "t66.39",
+   "start": "t68.04",
    "sfx": false,
    "clip": {
     "file": "c04_s20.mp4",
@@ -316,7 +327,7 @@
   },
   {
    "id": "s21",
-   "start": "t69.71",
+   "start": "t71.36",
    "sfx": false,
    "clip": {
     "file": "c04_s21.mp4",
@@ -344,7 +355,7 @@
   },
   {
    "id": "s22",
-   "start": "t74.69",
+   "start": "t76.34",
    "sfx": false,
    "clip": {
     "file": "l_c04_s22.mp4",
@@ -356,7 +367,7 @@
   },
   {
    "id": "s23",
-   "start": "t78.35",
+   "start": "t80.00",
    "sfx": false,
    "clip": {
     "file": "c04_s23.mp4",
@@ -368,7 +379,7 @@
   },
   {
    "id": "s24",
-   "start": "t80.92",
+   "start": "t82.56",
    "sfx": false,
    "clip": {
     "file": "c04_s24.mp4",
@@ -380,7 +391,7 @@
   },
   {
    "id": "s25",
-   "start": "t84.73",
+   "start": "t86.38",
    "sfx": false,
    "clip": {
     "file": "l_c04_s25.mp4",
@@ -392,7 +403,7 @@
   },
   {
    "id": "s26",
-   "start": "t88.43",
+   "start": "t90.08",
    "sfx": false,
    "clip": {
     "file": "c04_s26.mp4",
@@ -404,7 +415,7 @@
   },
   {
    "id": "s27",
-   "start": "t91.21",
+   "start": "t92.86",
    "sfx": false,
    "clip": {
     "file": "c04_s27.mp4",
@@ -416,7 +427,7 @@
   },
   {
    "id": "s28",
-   "start": "t94.01",
+   "start": "t95.66",
    "sfx": false,
    "template": "clip_plain",
    "variant": "push",
@@ -429,7 +440,7 @@
   },
   {
    "id": "s29",
-   "start": "t97.67",
+   "start": "t99.32",
    "sfx": false,
    "clip": {
     "file": "l_c04_s29.mp4",
@@ -441,7 +452,7 @@
   },
   {
    "id": "s30",
-   "start": "t99.56",
+   "start": "t101.21",
    "sfx": false,
    "clip": {
     "file": "c04_s30.mp4",
@@ -453,7 +464,7 @@
   },
   {
    "id": "s31",
-   "start": "t101.90",
+   "start": "t103.55",
    "sfx": false,
    "clip": {
     "file": "c04_s31.mp4",

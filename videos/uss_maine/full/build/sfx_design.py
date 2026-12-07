@@ -58,7 +58,7 @@ CUES = [
  ("The external explosion, it wrote", "vicinity", "tick", "page turn: the 1911 report", E("ov:page_turn")),
 # ("Two official boards", "places", "hit", "TWO PLACES", {}),
  # c06
- ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 158.0), "file": "charges_c__f6f10ea4.wav"}),
+# ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 158.0), "file": "charges_c__f6f10ea4.wav"}),
  ("That same year, Sigsbee", "suspected", "tick", "page turn: Sigsbee's words", E("ov:page_turn")),
  # c07
  ("Its answer was blunt", "evidence", "tick", "shutter: no evidence of a mine", E("ov:shutter")),
@@ -71,9 +71,9 @@ CUES = [
  ("About three miles off Havana", "found", "pop", "sonar: found, 2000", E("ov:sonar")),
  ("said in an interview", "Cuba", "tick", "page turn: the quote", E("ov:page_turn")),
  ("So why is the USS Maine still at the bottom off Cuba? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
- ("Because America brought her back", "back", "tick", "tick 1", {}),
+ ("Because America raised her", "raised", "tick", "tick 1", {}),
  ("and then chose to bury her", "evidence", "tick", "tick 2", {}),
- ("Because every investigation", "different", "tick", "tick 3", {}),
+ ("Because the investigations that followed", "agreed", "tick", "tick 3", {}),
 # ("still waiting for someone to look", "look", "boom", "last word: the ship still waiting", E("ov:sub_thunder") | {"lowpass": 140}),
 ]
 

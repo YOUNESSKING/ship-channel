@@ -24,7 +24,8 @@ def _grade(sh, src, ss=0.0, dur=None):
     g = sh.get("grade", os.environ.get("ARCHIVE_GRADE", "none"))
     if g in (None, False, "none"): return ""
     from ship_grade import grade_filter
-    return grade_filter(src, ss, dur)
+    # 8-bit first: colorlevels on 10-bit ProRes (yuv422p10le, LoC .mov) clips to pure white/black (Maine critic r1, 2026-12-07)
+    return "format=yuv420p," + grade_filter(src, ss, dur)
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "oswald-latin-700-normal.ttf")
 _vig = {}
 

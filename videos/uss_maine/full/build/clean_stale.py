@@ -9,7 +9,7 @@ for j in json.load(open(os.path.join(H, "segs.json"))):
 for j in json.load(open(os.path.join(H, "lemo_jobs.json"))):
     d = os.path.join(LEMO, j["scene"]); o = os.path.join(SEG, j["file"]); sf = o + ".stamp"
     if not os.path.exists(o): continue
-    s = hashlib.md5((open(os.path.join(d, "index.html")).read() + open(os.path.join(LEMO, "common", "bb61.js")).read() + json.dumps(j, sort_keys=True)).encode()).hexdigest()
+    s = hashlib.md5((open(os.path.join(d, "index.html")).read() + open(os.path.join(LEMO, "common", "acr1.js")).read() + json.dumps(j, sort_keys=True)).encode()).hexdigest()
     if not os.path.exists(sf) or open(sf).read() != s: rm += [o, sf]
 PR = os.path.join(LEMO, "prerender", "three_specs")
 for f in glob.glob(os.path.join(FULL, "chapter", "work", "c0*", "three_specs", "*.json")):

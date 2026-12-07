@@ -2,9 +2,9 @@
  "key": "c02",
  "title": "USS Maine · Into Havana",
  "words": "../build/words.json",
- "audio_offset": 63.884,
+ "audio_offset": 65.197,
  "clips_dir": "../segments",
- "duration": 90.894,
+ "duration": 74.251,
  "fade_out": 0.0,
  "res": 1080,
  "anim_theme": {
@@ -106,13 +106,24 @@
     "file": "c02_s08.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "BUOY No. 4",
+      "at": "@buoy",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "1898 COURT OF INQUIRY RECORD"
+   }
   },
   {
    "id": "s09",
-   "start": "t34.10",
+   "start": "t34.51",
    "sfx": false,
    "clip": {
     "file": "c02_s09.mp4",
@@ -124,10 +135,10 @@
   },
   {
    "id": "s10",
-   "start": "t35.78",
+   "start": "t36.20",
    "sfx": false,
    "clip": {
-    "file": "c02_s10.mp4",
+    "file": "l_c02_s10.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -136,10 +147,10 @@
   },
   {
    "id": "s11",
-   "start": "t39.70",
+   "start": "t42.16",
    "sfx": false,
    "clip": {
-    "file": "l_c02_s11.mp4",
+    "file": "c02_s11.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -148,7 +159,7 @@
   },
   {
    "id": "s12",
-   "start": "t42.34",
+   "start": "t44.54",
    "sfx": false,
    "clip": {
     "file": "c02_s12.mp4",
@@ -160,7 +171,7 @@
   },
   {
    "id": "s13",
-   "start": "t46.31",
+   "start": "t48.04",
    "sfx": false,
    "clip": {
     "file": "l_c02_s13.mp4",
@@ -172,7 +183,7 @@
   },
   {
    "id": "s14",
-   "start": "t48.31",
+   "start": "t53.98",
    "sfx": false,
    "clip": {
     "file": "l_c02_s14.mp4",
@@ -184,94 +195,10 @@
   },
   {
    "id": "s15",
-   "start": "t52.89",
+   "start": "t58.39",
    "sfx": false,
    "clip": {
-    "file": "l_c02_s15.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s16",
-   "start": "t55.01",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s16.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s17",
-   "start": "t56.59",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s17.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s18",
-   "start": "t58.80",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s18.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s19",
-   "start": "t61.18",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s19.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s20",
-   "start": "t64.68",
-   "sfx": false,
-   "clip": {
-    "file": "l_c02_s20.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s21",
-   "start": "t70.63",
-   "sfx": false,
-   "clip": {
-    "file": "l_c02_s21.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s22",
-   "start": "t75.03",
-   "sfx": false,
-   "clip": {
-    "file": "c02_s22.mp4",
+    "file": "c02_s15.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -289,11 +216,11 @@
    }
   },
   {
-   "id": "s23",
-   "start": "t76.95",
+   "id": "s16",
+   "start": "t60.31",
    "sfx": false,
    "clip": {
-    "file": "c02_s23.mp4",
+    "file": "c02_s16.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -301,11 +228,11 @@
    "params": {}
   },
   {
-   "id": "s24",
-   "start": "t81.40",
+   "id": "s17",
+   "start": "t64.76",
    "sfx": false,
    "clip": {
-    "file": "c02_s24.mp4",
+    "file": "c02_s17.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -313,11 +240,11 @@
    "params": {}
   },
   {
-   "id": "s25",
-   "start": "t83.33",
+   "id": "s18",
+   "start": "t66.69",
    "sfx": false,
    "clip": {
-    "file": "c02_s25.mp4",
+    "file": "c02_s18.mp4",
     "push": null
    },
    "template": "clip_plain",
@@ -325,11 +252,11 @@
    "params": {}
   },
   {
-   "id": "s26",
-   "start": "t88.60",
+   "id": "s19",
+   "start": "t71.96",
    "sfx": false,
    "clip": {
-    "file": "c02_s26.mp4",
+    "file": "c02_s19.mp4",
     "push": null
    },
    "template": "clip_plain",

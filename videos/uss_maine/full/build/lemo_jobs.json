@@ -82,11 +82,11 @@
    "sink_dur": 2.4,
    "floor": 3500,
    "to": 3500,
-   "unit2": "≈ TWO-THIRDS OF A MILE (AP, 2000)",
+   "unit2": "MORE THAN 1 KM DOWN (AP, 2000)",
    "marks": [
     {
      "ft": 37,
-     "label": "HAVANA HARBOUR, 1898: ~37 FT",
+     "label": "HAVANA HARBOUR: ~37 FT",
      "at": 0.1
     }
    ],
@@ -104,114 +104,51 @@
    "lit": [
     {
      "id": "a16",
-     "at": 1.08,
+     "at": 1.24,
      "v": 0.6
     }
    ],
    "labels": [
     {
      "id": "a16",
-     "at": 1.08,
-     "text": "A COAL BUNKER",
+     "at": 1.24,
+     "text": "A COAL BUNKER?",
      "dx": -40
     }
    ],
-   "title": "THE ANSWER IS IN...",
-   "kicker": "ANIMATION · SCHEMATIC",
-   "dur": 2.43
+   "title": "ONE THEORY: A COAL BUNKER",
+   "kicker": "ANIMATION · SCHEMATIC · RICKOVER'S THEORY, 1976",
+   "dur": 2.69
   }
  },
  {
-  "file": "l_c02_s11.mp4",
-  "scene": "maine-tele",
-  "p": {
-   "y0": 1884,
-   "y1": 1900,
-   "items": [
-    {
-     "year": 1886,
-     "label": "ORDERED",
-     "at": 0.2
-    },
-    {
-     "year": 1889,
-     "label": "LAUNCHED",
-     "at": 0.4
-    },
-    {
-     "year": 1895,
-     "label": "COMMISSIONED",
-     "at": 1.32
-    }
-   ],
-   "span": {
-    "from": 1888,
-    "to": 1895,
-    "at": 0.88,
-    "text": "≈7 YEARS"
-   },
-   "title": "",
-   "ph": "",
-   "dur": 2.99
-  },
-  "assets": {
-   "bg.jpg": "footage/src/photos/loc_2016807872.jpg"
-  }
- },
- {
-  "file": "l_c02_s13.mp4",
-  "scene": "maine-plan",
-  "p": {
-   "hl": 0,
-   "callouts": [],
-   "title": "ABOUT 320 FEET",
-   "kicker": "SCHEMATIC · SIDE VIEW",
-   "big": "≈ 320 FT",
-   "big_at": 1.16,
-   "dur": 2.35
-  }
- },
- {
-  "file": "l_c02_s14.mp4",
+  "file": "l_c02_s10.mp4",
   "scene": "maine-plan",
   "p": {
    "view": "top",
    "hl": 3,
-   "hl_at": 2.26,
-   "callouts": [],
-   "title": "FOUR 10-INCH GUNS, SET DIAGONALLY",
-   "kicker": "SCHEMATIC · SEEN FROM ABOVE",
-   "dur": 4.93
-  }
- },
- {
-  "file": "l_c02_s15.mp4",
-  "scene": "maine-plan",
-  "p": {
-   "view": "top",
-   "hl": 3,
-   "hl_at": 0,
+   "hl_at": 1.62,
    "callouts": [
     {
      "text": "FORWARD TURRET, STARBOARD",
      "x": 196,
      "y": 22,
-     "at": 0.4
+     "at": 4.18
     },
     {
      "text": "AFTER TURRET, PORT",
      "x": 118,
      "y": -22,
-     "at": 1.5
+     "at": 5.32
     }
    ],
    "title": "FOUR 10-INCH GUNS, SET DIAGONALLY",
    "kicker": "SCHEMATIC · SEEN FROM ABOVE",
-   "dur": 2.47
+   "dur": 6.31
   }
  },
  {
-  "file": "l_c02_s20.mp4",
+  "file": "l_c02_s13.mp4",
   "scene": "maine-cut",
   "p": {
    "zoom": 1.9,
@@ -245,13 +182,14 @@
    ],
    "title": "COAL AGAINST POWDER",
    "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
-   "dur": 6.3
+   "dur": 6.29
   }
  },
  {
-  "file": "l_c02_s21.mp4",
+  "file": "l_c02_s14.mp4",
   "scene": "maine-cut",
   "p": {
+   "draw": 0.01,
    "zoom": 1.9,
    "zoom_at": -2,
    "fx": 205,
@@ -283,7 +221,7 @@
    ],
    "wall": {
     "x": 200,
-    "at": 3.76,
+    "at": 3.1,
     "text": "ONE STEEL WALL"
    },
    "title": "COAL AGAINST POWDER",
@@ -334,7 +272,12 @@
      "dx": -20
     }
    ],
-   "title": "9:40 PM, 15 FEBRUARY 1898",
+   "fire": {
+    "at": 2.38,
+    "dur": 1.2,
+    "text": ""
+   },
+   "title": "THE FORWARD MAGAZINES",
    "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
    "dur": 4.72
   }
@@ -368,7 +311,7 @@
     {
      "label": "DIED",
      "value": 266,
-     "at": 2.294,
+     "at": 2.295,
      "hero": true,
      "text": "266"
     }
@@ -404,7 +347,7 @@
    ],
    "big": "",
    "big_at": 99,
-   "dur": 6.03
+   "dur": 6.02
   },
   "assets": {
    "bg.jpg": "footage/src/photos/loc_91482396_c.jpg"
@@ -556,7 +499,7 @@
    "dur": 6.09
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/loc_2016795113.jpg"
+   "bg.jpg": "footage/src/photos/loc_2013646057.jpg"
   }
  },
  {
@@ -597,30 +540,13 @@
    "head_red": "",
    "cards": [
     {
-     "tag": "CEDED BY SPAIN",
-     "at": 0.601,
-     "kind": "number",
+     "tag": "SPAIN GIVES UP",
+     "at": 0.6,
+     "kind": "quote",
      "lines": [
-      "PUERTO RICO",
-      ""
-     ]
-    },
-    {
-     "tag": "CEDED BY SPAIN",
-     "at": 2.261,
-     "kind": "number",
-     "lines": [
-      "GUAM",
-      ""
-     ]
-    },
-    {
-     "tag": "SOLD FOR $20 MILLION",
-     "at": 2.721,
-     "kind": "number",
-     "lines": [
-      "PHILIPPINES",
-      ""
+      "Puerto Rico,",
+      "Guam,",
+      "the Philippines ($20 million)"
      ]
     }
    ],
@@ -710,33 +636,6 @@
   }
  },
  {
-  "file": "l_c05_s18.mp4",
-  "scene": "maine-plan",
-  "p": {
-   "hl": 0,
-   "callouts": [
-    {
-     "text": "STERN: ALMOST WHOLE",
-     "x": 50,
-     "y": 10,
-     "at": 0.24,
-     "up": 200,
-     "red": false
-    },
-    {
-     "text": "BOW: A TANGLE",
-     "x": 285,
-     "y": 10,
-     "at": 2.162,
-     "up": 200
-    }
-   ],
-   "title": "A SHIP TORN IN HALF",
-   "kicker": "SCHEMATIC · SIDE VIEW",
-   "dur": 4.42
-  }
- },
- {
   "file": "l_c05_s21.mp4",
   "scene": "maine-board",
   "p": {
@@ -755,14 +654,14 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "dur": 3.44
+   "dur": 3.04
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_405228092_c.jpg"
+   "bg.jpg": "footage/src/photos/loc_2002715715.jpg"
   }
  },
  {
-  "file": "l_c05_s23.mp4",
+  "file": "l_c05_s24.mp4",
   "scene": "maine-board",
   "p": {
    "head": "THE SECOND BOARD, 1911 ",
@@ -783,11 +682,11 @@
    "dur": 5.84
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_405228092_c.jpg"
+   "bg.jpg": "footage/src/photos/loc_2002715715.jpg"
   }
  },
  {
-  "file": "l_c05_s24.mp4",
+  "file": "l_c05_s25.mp4",
   "scene": "maine-board",
   "p": {
    "head": "THE SECOND BOARD, 1911 ",
@@ -804,7 +703,7 @@
     },
     {
      "tag": "VREELAND BOARD, DEC 1911",
-     "at": 3.04,
+     "at": 2.5,
      "kind": "quote",
      "lines": [
       "“not in the vicinity",
@@ -817,11 +716,11 @@
    "dur": 5.27
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_405228092_c.jpg"
+   "bg.jpg": "footage/src/photos/loc_2002715715.jpg"
   }
  },
  {
-  "file": "l_c05_s25.mp4",
+  "file": "l_c05_s26.mp4",
   "scene": "maine-cut",
   "p": {
    "mines": [
@@ -846,7 +745,7 @@
   }
  },
  {
-  "file": "l_c05_s26.mp4",
+  "file": "l_c05_s27.mp4",
   "scene": "maine-cut",
   "p": {
    "zoom": 1.8,
@@ -880,7 +779,7 @@
   }
  },
  {
-  "file": "l_c05_s29.mp4",
+  "file": "l_c05_s30.mp4",
   "scene": "maine-count",
   "p": {
    "n": 65,
@@ -888,7 +787,7 @@
    "rate": 30,
    "big": "65",
    "big_at": 3.62,
-   "sub": "REMAINS FOUND, 1911-12",
+   "sub": "REMAINS FOUND, 1911-12 · ARLINGTON'S COUNT",
    "kicker": "ANIMATION · ONE MARK PER MAN · ARLINGTON NATIONAL CEMETERY",
    "dur": 5.97
   },
@@ -897,7 +796,7 @@
   }
  },
  {
-  "file": "l_c05_s30.mp4",
+  "file": "l_c05_s31.mp4",
   "scene": "maine-count",
   "p": {
    "n": 65,
@@ -976,7 +875,7 @@
   }
  },
  {
-  "file": "l_c06_s16.mp4",
+  "file": "l_c06_s17.mp4",
   "scene": "maine-eras",
   "p": {
    "eras": [
@@ -992,7 +891,7 @@
   }
  },
  {
-  "file": "l_c06_s18.mp4",
+  "file": "l_c06_s20.mp4",
   "scene": "maine-board",
   "p": {
    "head": "SIGSBEE, 1912 ",
@@ -1018,7 +917,7 @@
   }
  },
  {
-  "file": "l_c06_s20.mp4",
+  "file": "l_c06_s22.mp4",
   "scene": "maine-plan",
   "p": {
    "hl": 2,
@@ -1037,7 +936,7 @@
   }
  },
  {
-  "file": "l_c06_s23.mp4",
+  "file": "l_c06_s25.mp4",
   "scene": "maine-tele",
   "p": {
    "items": [],
@@ -1058,7 +957,7 @@
   }
  },
  {
-  "file": "l_c06_s24.mp4",
+  "file": "l_c06_s26.mp4",
   "scene": "maine-tele",
   "p": {
    "items": [],
@@ -1079,7 +978,7 @@
   }
  },
  {
-  "file": "l_c06_s25.mp4",
+  "file": "l_c06_s27.mp4",
   "scene": "maine-tele",
   "p": {
    "y0": 1908,
@@ -1107,7 +1006,7 @@
   }
  },
  {
-  "file": "l_c06_s27.mp4",
+  "file": "l_c06_s29.mp4",
   "scene": "maine-tele",
   "p": {
    "items": [],
@@ -1119,7 +1018,7 @@
     "ry": 150,
     "at": 0.08
    },
-   "title": "AN EAGLE ON TOP",
+   "title": "AN EAGLE ON TOP · TORN DOWN, 1961",
    "ph": "USS MAINE MONUMENT, HAVANA · PHOTO ESCLA, CC BY-SA 3.0 (COMMONS)",
    "dur": 4.0
   },
@@ -1152,7 +1051,7 @@
    "cards": [
     {
      "tag": "HOW THE BATTLESHIP MAINE WAS DESTROYED",
-     "at": 1.913,
+     "at": 1.914,
      "kind": "quote",
      "lines": [
       "“There is no evidence",
@@ -1255,6 +1154,7 @@
   "file": "l_c07_s13.mp4",
   "scene": "maine-cut",
   "p": {
+   "draw": 0.01,
    "zoom": 2.0,
    "zoom_at": -2,
    "fx": 205,
@@ -1383,7 +1283,7 @@
    "dur": 6.27
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_86752216.jpg"
+   "bg.jpg": "footage/src/photos/nara_78118015.jpg"
   }
  },
  {
@@ -1560,7 +1460,7 @@
      ]
     }
    ],
-   "dur": 2.59
+   "dur": 1.99
   },
   "assets": {
    "img0.jpg": "footage/src/photos/loc_2001699985_c.jpg",
@@ -1613,7 +1513,7 @@
      ]
     }
    ],
-   "dur": 1.71
+   "dur": 2.32
   },
   "assets": {
    "img0.jpg": "footage/src/photos/loc_2001699985_c.jpg",
@@ -1802,6 +1702,7 @@
   "file": "l_c08_s13.mp4",
   "scene": "maine-cut",
   "p": {
+   "draw": 0.01,
    "zoom": 1.7,
    "zoom_at": -2,
    "fx": 230,
@@ -1844,7 +1745,7 @@
    ],
    "span": null,
    "title": "",
-   "ph": "",
+   "ph": "THE MAINE AT SUNRISE, 16 FEB 1898 (ARMY CORPS OF ENGINEERS / NARA)",
    "dur": 2.83
   },
   "assets": {
@@ -1884,7 +1785,7 @@
    "head_red": "",
    "cards": [
     {
-     "tag": "TRUMP, RADIO INTERVIEW, 12 NOV 2026 (AL JAZEERA / CNBC)",
+     "tag": "TRUMP, INTERVIEW, 13 NOV 2026 (AL JAZEERA)",
      "at": 2.32,
      "kind": "quote",
      "lines": [
@@ -1924,7 +1825,7 @@
      "cap": "THE COFFERDAM, 1911"
     },
     {
-     "label": "FOUR ANSWERS",
+     "label": "NO AGREEMENT",
      "cap": "1898 · 1911 · 1976 · 1998"
     },
     {
@@ -1936,7 +1837,7 @@
      "cap": "AS FAR AS PUBLIC RECORDS SHOW"
     }
    ],
-   "dur": 2.31
+   "dur": 2.73
   },
   "assets": {
    "img0.jpg": "footage/src/photos/nara_405228086_c.jpg",
@@ -1951,8 +1852,8 @@
   "scene": "maine-light",
   "p": {
    "ticks": [
-    1.46,
-    3.16,
+    0.9,
+    2.58,
     99,
     99,
     99
@@ -1970,7 +1871,7 @@
      "cap": "THE COFFERDAM, 1911"
     },
     {
-     "label": "FOUR ANSWERS",
+     "label": "NO AGREEMENT",
      "cap": "1898 · 1911 · 1976 · 1998"
     },
     {
@@ -1982,7 +1883,7 @@
      "cap": "AS FAR AS PUBLIC RECORDS SHOW"
     }
    ],
-   "dur": 4.9
+   "dur": 4.31
   },
   "assets": {
    "img0.jpg": "footage/src/photos/nara_405228086_c.jpg",
@@ -1999,7 +1900,7 @@
    "ticks": [
     -1,
     -1,
-    3.16,
+    2.86,
     99,
     99
    ],
@@ -2016,7 +1917,7 @@
      "cap": "THE COFFERDAM, 1911"
     },
     {
-     "label": "FOUR ANSWERS",
+     "label": "NO AGREEMENT",
      "cap": "1898 · 1911 · 1976 · 1998"
     },
     {
@@ -2028,7 +1929,7 @@
      "cap": "AS FAR AS PUBLIC RECORDS SHOW"
     }
    ],
-   "dur": 4.44
+   "dur": 4.06
   },
   "assets": {
    "img0.jpg": "footage/src/photos/nara_405228086_c.jpg",
@@ -2062,7 +1963,7 @@
      "cap": "THE COFFERDAM, 1911"
     },
     {
-     "label": "FOUR ANSWERS",
+     "label": "NO AGREEMENT",
      "cap": "1898 · 1911 · 1976 · 1998"
     },
     {

@@ -18,7 +18,7 @@ window.render = (t) => {
   g.fillStyle = 'rgba(8,16,28,0.74)'; g.fillRect(0, 0, W, H);
   g.font = '700 74px IB'; g.fillStyle = COL.text; g.fillText(P.head, 70, 150); const w1 = g.measureText(P.head).width; g.fillStyle = COL.red; g.fillText(P.head_red, 70 + w1, 150); push('h', P.head + P.head_red, 70, 90, 70 + w1 + 500, 160);
   // camera: onto each card while it is read, back out for the verdict
-  const K = []; P.cards.forEach((c, i) => { const nx = P.cards[i + 1] ? P.cards[i + 1].at - 0.3 : (P.verdict ? P.verdict_at - 0.35 : P.dur); K.push([c.at, CX[i] + CW / 2, 460, 1.55], [nx, CX[i] + CW / 2, 460, 1.55]); });
+  const K = []; P.cards.forEach((c, i) => { const nx = P.cards[i + 1] ? P.cards[i + 1].at - 0.3 : (P.verdict ? P.verdict_at - 0.35 : P.dur); const cx = i ? (CX[i - 1] + CX[i] + CW) / 2 : CX[i] + CW / 2, z = i ? 1.42 : 1.55; K.push([c.at, cx, 460, z], [nx, cx, 460, z]); });   // Maine r1: from the 2nd card on, frame the previous card too (no half-cropped card)
   K.push([P.verdict ? P.verdict_at : P.dur, 960, 560, 1.0]);
   let cam = [0, K[0] ? K[0][1] : 960, 460, 1.55];
   for (let i = 0; i < K.length - 1; i++) { const [t0, x0, y0, z0] = K[i], [t1, x1, y1, z1] = K[i + 1]; if (t >= t0 && t < t1) { const k = eo(seg(t, t0, t1)); cam = [t, lerp(x0, x1, k), lerp(y0, y1, k), lerp(z0, z1, k)]; break; } if (t >= t1) cam = [t, x1, y1, z1]; }
@@ -27,8 +27,8 @@ window.render = (t) => {
     g.globalAlpha = a; g.fillStyle = COL.red; g.fillRect(x, CY - 34, 8, 18); g.font = '30px JM'; g.fillStyle = '#E4E6EA'; g.fillText(c.tag.toUpperCase(), x + 18, CY - 17);
     const ch = c.kind === 'number' ? CH : Math.min(CH + 80, 78 + (c.lines.length - 1) * 60 + 40 + (c.small ? 50 : 0) + (c.stamp ? 60 : 0));
     g.fillStyle = COL.paper; g.fillRect(x, CY, CW, ch); g.fillStyle = COL.ink;
-    if (c.kind === 'number') { g.font = '700 120px IB'; g.fillStyle = c.red ? COL.red : COL.ink; g.fillText(c.lines[0], x + 34, CY + 160); g.font = '34px JM'; g.fillStyle = '#3a3a36'; (c.lines.slice(1)).forEach((l, j) => g.fillText(l, x + 36, CY + 220 + j * 44)); }
-    else { g.font = 'italic 44px SI'; c.lines.forEach((l, j) => g.fillText(l, x + 34, CY + 78 + j * 60)); }
+    if (c.kind === 'number') { g.font = '700 120px IB'; const nw = g.measureText(c.lines[0]).width; if (nw > CW - 64) g.font = `700 ${Math.floor(120 * (CW - 64) / nw)}px IB`; g.fillStyle = c.red ? COL.red : COL.ink; g.fillText(c.lines[0], x + 34, CY + 160); g.font = '34px JM'; g.fillStyle = '#3a3a36'; (c.lines.slice(1)).forEach((l, j) => g.fillText(l, x + 36, CY + 220 + j * 44)); }
+    else { g.font = 'italic 44px SI'; const qw = Math.max(...c.lines.map((l) => g.measureText(l).width)); if (qw > CW - 60) g.font = `italic ${Math.floor(44 * (CW - 60) / qw)}px SI`; c.lines.forEach((l, j) => g.fillText(l, x + 34, CY + 78 + j * 60)); }
     if (c.small) { g.font = '28px JM'; g.fillStyle = '#5a5a55'; g.fillText(c.small, x + 36, CY + ch - 26 - (c.stamp ? 60 : 0)); }
     if (c.stamp && t >= (c.stamp_at ?? c.at)) { const k = clamp((t - (c.stamp_at ?? c.at)) / 0.12); g.globalAlpha = a * k;
       if (c.strike) { g.strokeStyle = COL.red; g.lineWidth = 5; c.lines.forEach((l, j) => { g.font = 'italic 44px SI'; const lw = g.measureText(l).width; g.beginPath(); g.moveTo(x + 30, CY + 64 + j * 60); g.lineTo(x + 38 + lw, CY + 64 + j * 60); g.stroke(); }); }
