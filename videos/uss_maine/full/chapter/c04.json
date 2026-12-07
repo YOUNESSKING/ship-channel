@@ -418,99 +418,14 @@
    "id": "s28",
    "start": "t94.01",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "GUANTÁNAMO BAY<small>U.S. NAVAL BASE, LEASED 1903</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>GUANTÁNAMO BAY",
-      "cls": ""
-     },
-     {
-      "text": "HAVANA",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "caribbean",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -79.5,
-       "lat": 17.6,
-       "alt": 1150,
-       "look": [
-        -77.2,
-        21.0
-       ],
-       "fov": 40
-      },
-      {
-       "t": 5.0,
-       "lon": -77.2,
-       "lat": 18.2,
-       "alt": 820,
-       "look": [
-        -75.6,
-        20.3
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -75.15,
-       "lat": 19.9,
-       "at": "@Guantnamo"
-      },
-      {
-       "lon": -82.355,
-       "lat": 23.145,
-       "at": 0.3
-      }
-     ],
-     "rings": [
-      {
-       "lon": -75.15,
-       "lat": 19.9,
-       "color": 14243627,
-       "radius": 7,
-       "at": "@Guantnamo"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c04_s28.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s29",

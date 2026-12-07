@@ -17,99 +17,14 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "HAVANA, CUBA<small>TODAY</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>THE USS MAINE MONUMENT",
-      "cls": ""
-     },
-     {
-      "text": "FLORIDA STRAITS",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "caribbean",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -82.9,
-       "lat": 21.6,
-       "alt": 900,
-       "look": [
-        -82.36,
-        23.12
-       ],
-       "fov": 40
-      },
-      {
-       "t": 5.0,
-       "lon": -82.55,
-       "lat": 22.35,
-       "alt": 520,
-       "look": [
-        -82.36,
-        23.14
-       ],
-       "fov": 37
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -82.355,
-       "lat": 23.145,
-       "at": "@columns"
-      },
-      {
-       "lon": -81.9,
-       "lat": 24.0,
-       "at": 0.4
-      }
-     ],
-     "rings": [
-      {
-       "lon": -82.355,
-       "lat": 23.145,
-       "color": 14243627,
-       "radius": 7,
-       "at": "@columns"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s01.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s02",
@@ -263,99 +178,14 @@
    "id": "s13",
    "start": "t42.72",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "OFF HAVANA<small>CUBAN WATERS</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>WRECK OF THE MAINE (FOUND 2000)",
-      "cls": ""
-     },
-     {
-      "text": "HAVANA",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "caribbean",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -82.5,
-       "lat": 22.2,
-       "alt": 600,
-       "look": [
-        -82.36,
-        23.18
-       ],
-       "fov": 38
-      },
-      {
-       "t": 3.5,
-       "lon": -82.42,
-       "lat": 22.6,
-       "alt": 420,
-       "look": [
-        -82.36,
-        23.2
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -82.36,
-       "lat": 23.21,
-       "at": 0.3
-      },
-      {
-       "lon": -82.355,
-       "lat": 23.095,
-       "at": 0.2
-      }
-     ],
-     "rings": [
-      {
-       "lon": -82.36,
-       "lat": 23.21,
-       "color": 14243627,
-       "radius": 6,
-       "at": 0.3
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s13.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s14",

@@ -41,110 +41,14 @@
    "id": "s03",
    "start": "t10.00",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "90 NAUTICAL MILES<small>KEY WEST TO HAVANA</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>HAVANA",
-      "cls": ""
-     },
-     {
-      "text": "KEY WEST",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "caribbean",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -82.2,
-       "lat": 21.4,
-       "alt": 1100,
-       "look": [
-        -82.0,
-        23.9
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.5,
-       "lon": -82.1,
-       "lat": 22.0,
-       "alt": 860,
-       "look": [
-        -82.05,
-        23.85
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -82.355,
-       "lat": 23.145,
-       "at": 0.2
-      },
-      {
-       "lon": -81.78,
-       "lat": 24.555,
-       "at": "@Key"
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         -81.78,
-         24.555
-        ],
-        [
-         -82.355,
-         23.145
-        ]
-       ],
-       "t0": "@ninety",
-       "dur": 1.4,
-       "color": 13625586,
-       "dash": 12,
-       "gap": 9,
-       "width": 4
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c02_s03.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s04",
