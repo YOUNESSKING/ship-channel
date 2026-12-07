@@ -1,0 +1,30 @@
+"""c02 Into Havana (1:04-2:35): why she was there; the ship; the coal-bunker wall (set-up); three quiet weeks."""
+from shots_common import *
+
+SHOTS = [
+ ("To understand that funeral", P(CROWD12, "HAVANA WATCHES THE MAINE TOWED TO SEA FOR HER FUNERAL, 16 MARCH 1912 (ARMY CORPS OF ENGINEERS / NARA)", "in", [0.6, 0.35])),
+ ("In January 1898", F(FCUBANS, 15.0, f"ILLUSTRATIVE · {ED} · CUBAN VOLUNTEERS EMBARKING, 1898 {LOCS}")),
+ ("against Spain, ninety", mapshot("caribbean", [{"t": 0, "lon": -82.2, "lat": 21.4, "alt": 1100, "look": [-82.0, 23.9], "fov": 40}, {"t": 4.5, "lon": -82.1, "lat": 22.0, "alt": 860, "look": [-82.05, 23.85], "fov": 38}],
+     [banner("HAVANA, 1898", "CUBA AT WAR WITH SPAIN"), pin("HAVANA", True), pin("KEY WEST · 90 NAUTICAL MILES")],
+     [{"fixed": [36, 78], "at": 0}, {"lon": HAVANA[0], "lat": HAVANA[1], "at": 0.2}, {"lon": KEYWEST[0], "lat": KEYWEST[1], "at": "@ninety"}],
+     dashed=[{"pts": [KEYWEST, HAVANA], "t0": "@ninety", "dur": 1.4, "color": 0xCFE8F2, "dash": 12, "gap": 9, "width": 4}])),
+ ("Americans lived and traded", F(FLEE, 30.0, f"ILLUSTRATIVE · {ED} · THE PRADO, HAVANA, 1899 {LOCS}")),
+ ("So Washington sent a warship", F(FOREGON, 20.0, f"ILLUSTRATIVE · {AMB} · AN AMERICAN WARSHIP OF 1898, USS OREGON {LOCS}")),
+ ("On the twenty-fifth of January", [P(ENTER, "THE MAINE ENTERING HAVANA HARBOUR PAST MORRO CASTLE, 25 JANUARY 1898 (ARMY SIGNAL CORPS / NARA)", "in", [0.45, 0.5]),
+     F(FMORRO, 44.0, f"ILLUSTRATIVE · {ED} · PAST MORRO CASTLE, HAVANA HARBOUR, 1898 {LOCS}")]),
+ ("A Spanish pilot took her", K(F(FMORRO, 20.0, f"ILLUSTRATIVE · {ED} · ENTERING HAVANA HARBOUR PAST MORRO CASTLE, 1898 {LOCS}"), [{"text": "BUOY No. 4", "at": "@buoy", "size": 120, "color": "#D9572B"}], kicker="1898 COURT OF INQUIRY RECORD", dim=0.5)),
+ ("She was a strange ship", L("maine-plan", hl=0, callouts=[], title="USS MAINE, 1895", kicker="SCHEMATIC · SIDE VIEW")),
+ ("Four ten-inch guns", L("maine-plan", view="top", hl=3, hl_at="@turrets", callouts=[dict(text="FORWARD TURRET, STARBOARD", x=196, y=22, at="@starboard"), dict(text="AFTER TURRET, PORT", x=118, y=-22, at="@port")],
+     title="FOUR 10-INCH GUNS, SET DIAGONALLY", kicker="SCHEMATIC · SEEN FROM ABOVE")),
+ ("And under her decks", F(FBROOK, 14.0, f"ILLUSTRATIVE · {ED} · A COAL-BURNING CRUISER, USS BROOKLYN, 1897 {LOCS}")),
+ ("Tons of it", F(FINDIANA, 22.0, f"ILLUSTRATIVE · {ED} · COAL ALONGSIDE THE BATTLESHIP USS INDIANA, 1898 {LOCS}")),
+ ("Some of those bunkers", L("maine-cut", zoom=1.9, zoom_at=0.4, fx=205, lit=[dict(id="a16", at="@bunkers", v=0.25), dict(id="mag6", at="@magazines", v=0.25)],
+     labels=[dict(id="a16", at="@bunkers", text="COAL", dx=-30), dict(id="mag6", at="@powder", text="POWDER", dx=30)], title="COAL AGAINST POWDER", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
+ ("Between the coal and the powder", L("maine-cut", draw=0.01, zoom=1.9, zoom_at=-2, fx=205, lit=[dict(id="a16", at=0, v=0.25), dict(id="mag6", at=0, v=0.25)],
+     labels=[dict(id="a16", at=0, text="COAL", dx=-30), dict(id="mag6", at=0, text="POWDER", dx=30)], wall=dict(x=200, at="@single", text="ONE STEEL WALL"), title="COAL AGAINST POWDER", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
+ ("Remember that wall", L("maine-cut", draw=0.01, zoom=1.9, zoom_at=-2, fx=205, lit=[dict(id="a16", at=0, v=0.25), dict(id="mag6", at=0, v=0.25)], labels=[dict(id="a16", at=0, text="COAL", dx=-30), dict(id="mag6", at=0, text="POWDER", dx=30)], wall=dict(x=200, at=0, text="REMEMBER THAT WALL"), title="COAL AGAINST POWDER", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
+ ("For three weeks, nothing happened", F(FTEXAS, 45.0, f"ILLUSTRATIVE · {ED} · USS TEXAS, 1898 {LOCS}")),
+ ("The crew stayed on the ship", F(FBROOK, 26.0, f"ILLUSTRATIVE · {ED} · SAILORS AT THE RAIL, USS BROOKLYN, 1897 {LOCS}")),
+ ("Her captain, Charles Sigsbee", F(FSIGS, 30.0, f"{ED} · SECRETARY LONG AND CAPTAIN SIGSBEE, WASHINGTON, 1898 {LOCS}")),
+ ("It looked like a quiet visit", F(FCOLORS, 20.0, f"ILLUSTRATIVE · {ED} · MORNING COLOURS ON A U.S. CRUISER, 1899 {LOCS}")),
+]

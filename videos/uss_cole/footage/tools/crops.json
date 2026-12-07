@@ -1,0 +1,152 @@
+{
+ "loc_2002705705": {
+  "crop": [
+   0.075,
+   0.06,
+   0.48,
+   0.79
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2002705705_c.jpg"
+ },
+ "loc_2002707948": {
+  "crop": [
+   0.075,
+   0.06,
+   0.48,
+   0.8
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2002707948_c.jpg"
+ },
+ "loc_2003680303": {
+  "crop": [
+   0.075,
+   0.06,
+   0.48,
+   0.79
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2003680303_c.jpg"
+ },
+ "loc_2004682801": {
+  "crop": [
+   0.075,
+   0.06,
+   0.48,
+   0.8
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2004682801_c.jpg"
+ },
+ "loc_2004682802": {
+  "crop": [
+   0.075,
+   0.06,
+   0.48,
+   0.79
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2004682802_c.jpg"
+ },
+ "loc_2004682803": {
+  "crop": [
+   0.075,
+   0.06,
+   0.48,
+   0.79
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2004682803_c.jpg"
+ },
+ "loc_2005675861": {
+  "crop": [
+   0.075,
+   0.08,
+   0.48,
+   0.8
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2005675861_c.jpg"
+ },
+ "loc_2015646664": {
+  "crop": [
+   0.09,
+   0.1,
+   0.49,
+   0.85
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2015646664_c.jpg"
+ },
+ "loc_2019634858": {
+  "crop": [
+   0.06,
+   0.1,
+   0.48,
+   0.82
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_2019634858_c.jpg"
+ },
+ "loc_95518056": {
+  "crop": [
+   0.06,
+   0.1,
+   0.48,
+   0.82
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_95518056_c.jpg"
+ },
+ "loc_93504905": {
+  "crop": [
+   0.1,
+   0.14,
+   0.49,
+   0.75
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_93504905_c.jpg"
+ },
+ "loc_95512865": {
+  "crop": [
+   0.04,
+   0.03,
+   0.96,
+   0.8
+  ],
+  "stereo": false,
+  "file": "src/photos/loc_95512865_c.jpg"
+ },
+ "loc_91482484": {
+  "crop": [
+   0.1,
+   0.14,
+   0.49,
+   0.75
+  ],
+  "stereo": true,
+  "file": "src/photos/loc_91482484_c.jpg"
+ },
+ "loc_2022637221": {
+  "crop": [
+   0.02,
+   0.02,
+   0.98,
+   0.84
+  ],
+  "stereo": false,
+  "file": "src/photos/loc_2022637221_c.jpg"
+ },
+ "loc_2022637220": {
+  "crop": [
+   0.02,
+   0.02,
+   0.98,
+   0.86
+  ],
+  "stereo": false,
+  "file": "src/photos/loc_2022637220_c.jpg"
+ }
+}
