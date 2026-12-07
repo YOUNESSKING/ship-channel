@@ -40,6 +40,7 @@ for x in ids:
             subprocess.run(["curl", "-sS", "-L", "--http1.1", "-C", "-", "--retry", "6", "--retry-all-errors", "-A", UA, "-o", tmp, o["url"]], check=True)
             if kind == "photo":
                 im = Image.open(tmp); im.load()
+                if im.mode in ("I;16", "I;16B", "I;16L", "I"): im = im.convert("I").point(lambda v: v * (1 / 256)).convert("L")  # 16-bit greyscale masters
                 if im.mode not in ("RGB", "L"): im = im.convert("RGB")
                 s = int(os.environ.get("CAP", 3840)) / max(im.size)
                 if s < 1: im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)

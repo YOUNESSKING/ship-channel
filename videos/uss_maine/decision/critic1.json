@@ -1,0 +1,365 @@
+{
+ "critic": "critic 1 - YouTube retention editor (long-form documentary)",
+ "picks": [
+  {
+   "id": "m01",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "look": 8,
+     "trust": 7
+    },
+    "B": {
+     "words": 6,
+     "phone": 8,
+     "look": 7,
+     "trust": 8
+    }
+   },
+   "why": "The circle points at the empty top the narrator is describing - the absence is the hook image. B is a useful date line but proves 'monument built', not 'columns hold up nothing'.",
+   "fix": "Aim the ring at the bare column tops on the Havana photo (not the sky beside them); draw a faint dashed eagle outline inside the ring then fade it out on '1961'; add the ANIMATION label; keep the title bar off the column tops."
+  },
+  {
+   "id": "m02",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 9,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 5,
+     "phone": 8,
+     "look": 7,
+     "trust": 7
+    }
+   },
+   "why": "A lands 266 as one big red number with a mark per man: instant gut punch on a phone. B splits 264/2 and never shows 266 or 350; the '2' bar is invisible, so it fights the spoken line.",
+   "fix": "Grid of ~350 marks in steel, 266 fill red as the number counts up, then 2 marks pulse ice-white on 'only two officers'; caption 'OF ABOUT 350 ABOARD'. Crop the stereo card to one half."
+  },
+  {
+   "id": "m03",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 7,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 7,
+     "phone": 9,
+     "look": 8,
+     "trust": 8
+    }
+   },
+   "why": "Equal on the words; paper gives the hook a different texture between the count (m02) and the navy line schematic (m04), keeping the neighbour rule.",
+   "fix": "Animate the 20 cylinders driving in one by one with the counter ticking to 20; add a '50 FT' dimension arrow across one cylinder on 'fifty feet across'; darken the cylinder outlines for phone contrast; seat the wreck lower so it reads as underwater."
+  },
+  {
+   "id": "m04",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "look": 9,
+     "trust": 9
+    },
+    "B": {
+     "words": 5,
+     "phone": 7,
+     "look": 8,
+     "trust": 8
+    }
+   },
+   "why": "A shows two blasts at two places on one hull - the paradox in a single picture. B's quote card only shows one board and needs reading.",
+   "fix": "Burst 1898 first, then 1911 on the spoken 'two different places'; draw a red bracket between them labelled 'about 40 ft apart' only if the fact sheet confirms; enlarge the frame labels (they are small at phone size)."
+  },
+  {
+   "id": "m05",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 4,
+     "phone": 8,
+     "look": 6,
+     "trust": 6
+    }
+   },
+   "why": "The depth arrow proves 'three thousand feet down' with scale against the 37 ft harbour. B shows the ship floating at the surface, which contradicts 'lies down'.",
+   "fix": "Show the 37 ft harbour tick to scale, then the arrow plunge; use the planned sea-floor grade so it does not read as the same look as m04; align the number with m14 (3,500 vs 3,600 ft) - pick one sourced figure or say 'more than 3,000 FT'."
+  },
+  {
+   "id": "m06",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "look": 9,
+     "trust": 8
+    },
+    "B": {
+     "words": 5,
+     "phone": 8,
+     "look": 8,
+     "trust": 7
+    }
+   },
+   "why": "A zooms into the two compartments touching - the danger is obvious. B is a full side view with two tiny pins; the 'single steel wall' is invisible.",
+   "fix": "Draw the shared bulkhead as one bright red line and label it 'ONE STEEL WALL' on the spoken words; make COAL/POWDER boxes steel-tinted so only the wall is red (one red accent)."
+  },
+  {
+   "id": "m07",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 7,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 4,
+     "phone": 8,
+     "look": 7,
+     "trust": 6
+    }
+   },
+   "why": "A at least points to two turrets; B is a dark silhouette with text. Neither shows 'set diagonally'.",
+   "fix": "Switch A to a top-down plan view (the en-echelon arrangement only reads from above): two turrets offset port-forward / starboard-aft with 2 barrels each, counter '4 x 10-INCH'; add ANIMATION label."
+  },
+  {
+   "id": "m08",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 6,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 5,
+     "phone": 8,
+     "look": 7,
+     "trust": 7
+    }
+   },
+   "why": "A highlights the forward magazines that 'went up'. B only says 'the bow'.",
+   "fix": "The 'FORWARD MAGAZINES' label is red-glow on red and unreadable - set it in ice-white Oswald 500 under the box; flash/expand the boxes on 'went up'; keep the time stamp."
+  },
+  {
+   "id": "m09",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "look": 9,
+     "trust": 9
+    },
+    "B": {
+     "words": 7,
+     "phone": 7,
+     "look": 8,
+     "trust": 8
+    }
+   },
+   "why": "A puts the court's mine at frame 18 on the hull - the spatial set-up the 1911 reversal pays off. B is just text.",
+   "fix": "Show a frame ruler along the keel with '18' ticked; keep the quoted words as a small lower line; this is step 1 of the m04 diagram - reuse the exact geometry so m13/m04 match."
+  },
+  {
+   "id": "m10",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 7,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "look": 7,
+     "trust": 8
+    }
+   },
+   "why": "Both prove it; A's moving board with a big red 'NOBODY NAMED' plays better for retention and breaks the line-schematic run after m09.",
+   "fix": "Enlarge the quote card (text too small on a phone) or cut it to 'unable to obtain evidence fixing the responsibility' at a larger size; stamp 'NOBODY NAMED' on the word 'responsibility'; crop the stereo card to one half."
+  },
+  {
+   "id": "m11",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 7,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 4,
+     "phone": 8,
+     "look": 6,
+     "trust": 6
+    }
+   },
+   "why": "A's month timeline over the wreck proves 'under four months'. B is a generic silhouette with a year.",
+   "fix": "Highlight APR->AUG span in red with 'UNDER 4 MONTHS'; end on 'AN EMPIRE' with Puerto Rico / Guam / Philippines names (or a quick map, since places = map); keep only one red element per beat."
+  },
+  {
+   "id": "m12",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 3,
+     "phone": 8,
+     "look": 6,
+     "trust": 5
+    }
+   },
+   "why": "A shows the water inside the cofferdam and the wreck emerging - exactly 'the pumps'. B is a 37 ft depth arrow that says nothing about pumping.",
+   "fix": "Animate the water line dropping with a clock '+4 HRS' and the counter '-1 FT' each step; make the dashed hull above water solid as it is exposed; bigger rate text on screen."
+  },
+  {
+   "id": "m13",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 7,
+     "look": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    }
+   },
+   "why": "A is the stronger diagram but is the identical image already used in m04 and the same look as m09/m14/m15 around it; the board pans from the 1898 quote to Vreeland's quote, delivering the reversal in the Board's own words and keeps the neighbour rule.",
+   "fix": "Pan the camera on the spoken 'not in the vicinity of frame 18' then land on 'between frames 28 and 31'; add a small frame ruler on the card with the red marker sliding 18 -> 28-31; crop the photo strip to the 1911 cofferdam."
+  },
+  {
+   "id": "m14",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 7,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 5,
+     "phone": 8,
+     "look": 6,
+     "trust": 6
+    }
+   },
+   "why": "A proves the depth (600 fathoms ~ 3,600 ft) and pays off the hook's m05 image. B is a silhouette with a year.",
+   "fix": "'About four miles out' is a place = needs a map: open on a small Havana chart with a 4-mile line from Morro, then drop to the depth gauge; reconcile with m05's figure."
+  },
+  {
+   "id": "m15",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 7,
+     "look": 9,
+     "trust": 9
+    },
+    "B": {
+     "words": 4,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    }
+   },
+   "why": "A returns to the m06 picture with bunker A-16 and the reserve magazine - a clean set-up/pay-off. B's quote is not what is being said.",
+   "fix": "Draw the 1/4-INCH PLATE as the red line between the boxes (one red accent: make the boxes steel, keep 'FIRE?' small or white); move the two labels so they do not stagger/overlap; add 'POSITIONS APPROXIMATE'."
+  },
+  {
+   "id": "m16",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 5,
+     "phone": 9,
+     "look": 7,
+     "trust": 7
+    }
+   },
+   "why": "A's timeline with a 20+ bracket proves 'more than twenty, 1894-1908' and places the Maine in the run. B is a single bar with nothing to compare.",
+   "fix": "Drop one tick per recorded fire along the line (20+ ticks) so the count builds visually; keep MAINE marked; make the background photo a bunker/coaling image rather than the wreck if one exists."
+  },
+  {
+   "id": "m17",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "look": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 6,
+     "phone": 8,
+     "look": 8,
+     "trust": 8
+    }
+   },
+   "why": "A's four-dot timeline structures 'four investigations' and reads as a clean verdict card. B shows one card ('Either') at a time.",
+   "fix": "Build to an end state with all four verdicts in a row on the spoken words: 1898 MINE, 1911 MINE, 1976 FIRE, 1998 EITHER - only FIRE in red; crop the stereo card to one half."
+  },
+  {
+   "id": "m18",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 7,
+     "look": 9,
+     "trust": 8
+    },
+    "B": {
+     "words": 5,
+     "phone": 8,
+     "look": 7,
+     "trust": 7
+    }
+   },
+   "why": "The light table recaps the answer as evidence being ticked off - satisfying payoff and a distinct look for the ending. B is one word card.",
+   "fix": "Bring each card in on its 'because' (not all at once); ticks in ice-white with only the final card's tick red; enlarge the small sub-captions; end by pushing in on the 'CUBAN WATERS' card to echo the hook image."
+  }
+ ]
+}

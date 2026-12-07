@@ -1,78 +1,78 @@
 {
- "duration": 819.729,
+ "duration": 832.339,
  "fps": 30,
  "chapters": [
   {
    "key": "c01",
    "title": "Hook",
    "start": 0.0,
-   "voice_end": 70.647,
-   "words": 200,
-   "end": 71.197,
-   "duration": 71.197
+   "voice_end": 63.334,
+   "words": 176,
+   "end": 63.884,
+   "duration": 63.884
   },
   {
    "key": "c02",
    "title": "Into Havana",
-   "start": 71.197,
-   "voice_end": 161.541,
+   "start": 63.884,
+   "voice_end": 154.228,
    "words": 237,
-   "end": 162.091,
+   "end": 154.778,
    "duration": 90.894
   },
   {
    "key": "c03",
    "title": "Nine-Forty",
-   "start": 162.091,
-   "voice_end": 230.608,
-   "words": 195,
-   "end": 231.158,
-   "duration": 69.067
+   "start": 154.778,
+   "voice_end": 228.715,
+   "words": 207,
+   "end": 229.265,
+   "duration": 74.487
   },
   {
    "key": "c04",
    "title": "Remember the Maine",
-   "start": 231.158,
-   "voice_end": 337.471,
+   "start": 229.265,
+   "voice_end": 335.578,
    "words": 285,
-   "end": 338.021,
+   "end": 336.128,
    "duration": 106.863
   },
   {
    "key": "c05",
    "title": "The Wall of Steel",
-   "start": 338.021,
-   "voice_end": 472.675,
-   "words": 362,
-   "end": 473.225,
-   "duration": 135.204
+   "start": 336.128,
+   "voice_end": 471.436,
+   "words": 363,
+   "end": 471.986,
+   "duration": 135.858
   },
   {
    "key": "c06",
    "title": "A Funeral at Sea",
-   "start": 473.225,
-   "voice_end": 579.12,
-   "words": 287,
-   "end": 579.67,
-   "duration": 106.445
+   "start": 471.986,
+   "voice_end": 577.32,
+   "words": 285,
+   "end": 577.87,
+   "duration": 105.884
   },
   {
    "key": "c07",
    "title": "The Admiral's Doubt",
-   "start": 579.67,
-   "voice_end": 691.248,
-   "words": 276,
-   "end": 691.798,
-   "duration": 112.128
+   "start": 577.87,
+   "voice_end": 703.519,
+   "words": 314,
+   "end": 704.069,
+   "duration": 126.199
   },
   {
    "key": "c08",
    "title": "Out of Reach",
-   "start": 691.798,
-   "voice_end": 818.729,
-   "words": 350,
-   "end": 819.729,
-   "duration": 127.931
+   "start": 704.069,
+   "voice_end": 831.339,
+   "words": 355,
+   "end": 832.339,
+   "duration": 128.27
   }
  ]
 }
