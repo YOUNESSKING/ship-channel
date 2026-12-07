@@ -1,0 +1,27 @@
+{
+ "chapter": "c03",
+ "cues": [
+  {
+   "shot": "s03",
+   "at": 1.264,
+   "role": "boom",
+   "note": "sub thud: the explosion (lithograph)",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  },
+  {
+   "shot": "s17",
+   "at": 1.619,
+   "role": "tick",
+   "note": "typewriter: the telegram",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s18",
+   "at": 2.282,
+   "role": "tick",
+   "note": "typewriter: the telegram",
+   "file": "ov:typewriter"
+  }
+ ]
+}

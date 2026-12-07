@@ -1,0 +1,59 @@
+{
+ "chapter": "c08",
+ "cues": [
+  {
+   "shot": "s06",
+   "at": 1.181,
+   "role": "pop",
+   "note": "sonar: the depth",
+   "file": "ov:sonar"
+  },
+  {
+   "shot": "s10",
+   "at": 3.675,
+   "role": "pop",
+   "note": "sonar: found, 2000",
+   "file": "ov:sonar"
+  },
+  {
+   "shot": "s23",
+   "at": 2.319,
+   "role": "tick",
+   "note": "page turn: the quote",
+   "file": "ov:page_turn"
+  },
+  {
+   "shot": "s24",
+   "at": 0.0,
+   "role": "riser",
+   "note": "into the answer",
+   "lead": true
+  },
+  {
+   "shot": "s25",
+   "at": 1.302,
+   "role": "tick",
+   "note": "tick 1"
+  },
+  {
+   "shot": "s26",
+   "at": 3.162,
+   "role": "tick",
+   "note": "tick 2"
+  },
+  {
+   "shot": "s27",
+   "at": 3.165,
+   "role": "tick",
+   "note": "tick 3"
+  },
+  {
+   "shot": "s34",
+   "at": 0.079,
+   "role": "boom",
+   "note": "last word: the ship still waiting",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  }
+ ]
+}

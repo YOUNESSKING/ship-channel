@@ -1,0 +1,39 @@
+{
+ "chapter": "c04",
+ "cues": [
+  {
+   "shot": "s09",
+   "at": 1.784,
+   "role": "tick",
+   "note": "shutter: the court's finding",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s10",
+   "at": 1.284,
+   "role": "tick",
+   "note": "pen: frame 18",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s12",
+   "at": 0.824,
+   "role": "tick",
+   "note": "shutter: nobody named",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s13",
+   "at": 1.401,
+   "role": "hit",
+   "note": "NOBODY NAMED stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s22",
+   "at": 2.284,
+   "role": "hit",
+   "note": "WAR lands"
+  }
+ ]
+}

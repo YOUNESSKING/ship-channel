@@ -1,0 +1,47 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 0.25,
+   "role": "whoosh",
+   "note": "first map: down to Havana"
+  },
+  {
+   "shot": "s04",
+   "at": 0.258,
+   "role": "boom",
+   "note": "sub thud: she blew up (wreck photo)",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  },
+  {
+   "shot": "s10",
+   "at": 0.604,
+   "role": "tick",
+   "note": "pen: the two boards' marks",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s11",
+   "at": 1.538,
+   "role": "tick",
+   "note": "typewriter: Rickover's words",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s12",
+   "at": 0.117,
+   "role": "pop",
+   "note": "sonar: depth of the wreck",
+   "file": "ov:sonar"
+  },
+  {
+   "shot": "s15",
+   "at": 2.084,
+   "role": "hit",
+   "note": "REMEMBER THE MAINE stamp",
+   "file": "ov:stamp"
+  }
+ ]
+}

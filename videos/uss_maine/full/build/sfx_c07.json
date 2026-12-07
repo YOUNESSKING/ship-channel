@@ -1,0 +1,39 @@
+{
+ "chapter": "c07",
+ "cues": [
+  {
+   "shot": "s09",
+   "at": 2.412,
+   "role": "tick",
+   "note": "shutter: no evidence of a mine",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s13",
+   "at": 1.298,
+   "role": "tick",
+   "note": "pen: the 1/4-inch plate",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s21",
+   "at": 0.144,
+   "role": "pop",
+   "note": "20+ bunker fires"
+  },
+  {
+   "shot": "s23",
+   "at": 1.383,
+   "role": "boom",
+   "note": "the powder goes off (drawing)",
+   "file": "boom_a__2f0a40ab.wav"
+  },
+  {
+   "shot": "s30",
+   "at": 2.062,
+   "role": "hit",
+   "note": "NOT PROVEN stamp",
+   "file": "ov:stamp"
+  }
+ ]
+}

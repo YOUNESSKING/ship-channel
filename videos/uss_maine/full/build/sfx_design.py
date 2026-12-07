@@ -58,7 +58,7 @@ CUES = [
  ("The external explosion, it wrote", "vicinity", "tick", "page turn: the 1911 report", E("ov:page_turn")),
  ("Two official boards", "places", "hit", "TWO PLACES", {}),
  # c06
- ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 46.0), "file": "ov:gun_distant"}),
+ ("The guns fired a salute", "salute", "boom", "a salute fired (1899 film)", {"gun": ("loc_98501276", 158.0), "file": "ov:gun_distant"}),
  ("That same year, Sigsbee", "suspected", "tick", "page turn: Sigsbee's words", E("ov:page_turn")),
  # c07
  ("Its answer was blunt", "evidence", "tick", "shutter: no evidence of a mine", E("ov:shutter")),

@@ -1,0 +1,20 @@
+{
+ "chapter": "c06",
+ "cues": [
+  {
+   "shot": "s13",
+   "at": 0.3,
+   "role": "boom",
+   "note": "a salute fired (1899 film)",
+   "file": "ov:gun_distant",
+   "pan": 0.0
+  },
+  {
+   "shot": "s18",
+   "at": 0.079,
+   "role": "tick",
+   "note": "page turn: Sigsbee's words",
+   "file": "ov:page_turn"
+  }
+ ]
+}
