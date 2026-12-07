@@ -1,6 +1,6 @@
 """c06 The Secret Prison (7:45-8:49): the accused (no face shown), capture, CIA custody per the Senate report, Guantánamo 2006, 2014."""
 from shots_common import *
-SSCI = dict(head="THE SENATE INTELLIGENCE COMMITTEE, 2014 ", head_red="")
+SSCI = dict(head="SENATE REPORT, 2014 ", head_red="")
 SHOTS = [
  ("His name is Abd al-Rahim", L("cole-board", head="THE ACCUSED ", head_red="", cards=[dict(tag="SAUDI · ACCUSED BY U.S. PROSECUTORS", at="@name", kind="number", lines=["ABD AL-RAHIM", "AL-NASHIRI"])],
      verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ)})),
@@ -25,7 +25,7 @@ SHOTS = [
      rings=[{"lon": GTMO[0], "lat": GTMO[1], "color": 0xD9572B, "radius": 5, "at": "@Guantánamo"}])),
  ("And the waiting began", F(COURTV, 111.0, "THE FLAG AT GUANTÁNAMO BAY, 2012 · DOD (DVIDS)", fit="pillar")),
  ("Pieces of what was done", K(P(CAMPJ, "CAMP JUSTICE, GUANTÁNAMO BAY (DOD / DVIDS)", "in", [0.5, 0.5]), [{"text": "2008 · 2009", "at": 0.1, "size": 96}, {"text": "IT CAME OUT IN PIECES", "at": "@Pieces", "size": 86, "color": "#D9572B"}], kicker="CIA DIRECTOR'S TESTIMONY · CIA INSPECTOR GENERAL REPORT", dim=0.55)),
- ("The fullest account", L("cole-tele", y0=2007, y1=2015.5, items=[dict(year=2008.1, text="2008", label="WATERBOARDING CONFIRMED", at=0.05), dict(year=2009.6, text="2009", label="CIA IG REPORT OUT", at=0.3),
+ ("The fullest account", L("cole-tele", y0=2007, y1=2015.5, items=[dict(year=2008.1, text="2008", label="CONFIRMED", at=0.05), dict(year=2009.6, text="2009", label="IG REPORT", at=0.3),
      dict(year=2014.9, text="2014", label="SENATE REPORT", at="@2014", red=True)], span=None, title="IT CAME OUT IN PIECES", ph="", assets={"bg.jpg": PH(COURT_TERM)})),
  ("when the Senate committee published", L("cole-board", cards=[dict(tag="SSCI, 9 DEC 2014", at="@published", kind="number", lines=["THE SUMMARY", "MADE PUBLIC"])],
      verdict="", verdict_at=99, assets={"bg.jpg": PH(CAMPJ2)}, **SSCI)),

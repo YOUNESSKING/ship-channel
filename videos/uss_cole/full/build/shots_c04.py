@@ -36,5 +36,5 @@ SHOTS = [
  ("It took fourteen months", N(F(ANNIV20, 1115.0, "USS COLE UNDER WAY AFTER HER REPAIR · ARCHIVE FOOTAGE IN A U.S. NAVY VIDEO (DVIDS)"), "THE REPAIR", "14", "@fourteen", "MONTHS")),
  ("more than five hundred and fifty", N(F(BMV, 131.0, "COLE ON THE BLOCKS AT PASCAGOULA, DEC 2000 · U.S. NAVY VIDEO · LOW-RESOLUTION ORIGINAL (DVIDS)"), "550+ TONS OF NEW STEEL · COST", "≈$250M", "@quarter", None)),
  ("In April 2002, the Cole sailed home", P(HOME02, "USS COLE RETURNS TO NORFOLK AFTER REPAIRS, 25 APR 2002 (U.S. NAVY)", "in", [0.5, 0.5])),
- ("It looked like a happy ending", K(P(FAMILY02, "FAMILIES GREET USS COLE IN NORFOLK, 25 APR 2002 (U.S. NAVY)", "in", [0.5, 0.5]), [{"text": "A HAPPY ENDING?", "at": "@happy", "size": 96}, {"text": "IT WASN'T.", "at": "@wasn", "size": 120, "color": "#D9572B"}], dim=0.55)),
+ ("It looked like a happy ending", K(P(FAMILY02, "FAMILIES GREET USS COLE IN NORFOLK, 25 APR 2002 (U.S. NAVY)", "in", [0.5, 0.5]), [{"text": "A HAPPY ENDING?", "at": "@happy", "size": 96}, {"text": "IT WASN'T.", "at": "@wasnt", "size": 120, "color": "#D9572B"}], dim=0.55)),
 ]

@@ -216,7 +216,7 @@
      "lat": 26,
      "text": "MIDDLE EAST",
      "at": 3.0,
-     "dx": -30,
+     "align": "right",
      "red": true
     }
    ],
@@ -411,7 +411,11 @@
     "at": 1.44,
     "dur": 2.6,
     "text": "A SMALL BOAT",
-    "sub": "PORT SIDE, AMIDSHIPS"
+    "sub": "PORT SIDE, AMIDSHIPS",
+    "from": [
+     300,
+     170
+    ]
    },
    "clock": {
     "text": "11:18",
@@ -968,7 +972,7 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head": "NAVY INQUIRY, 2001 ",
    "head_red": "",
    "dur": 5.19
   },
@@ -1011,7 +1015,7 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head": "NAVY INQUIRY, 2001 ",
    "head_red": "",
    "dur": 5.55
   },
@@ -1054,7 +1058,7 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "head": "THE NAVY'S INVESTIGATION, JAN 2001 ",
+   "head": "NAVY INQUIRY, 2001 ",
    "head_red": "",
    "dur": 5.89
   },
@@ -1374,7 +1378,7 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "head": "THE SENATE INTELLIGENCE COMMITTEE, 2014 ",
+   "head": "SENATE REPORT, 2014 ",
    "head_red": "",
    "dur": 3.21
   },
@@ -1410,7 +1414,7 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "head": "THE SENATE INTELLIGENCE COMMITTEE, 2014 ",
+   "head": "SENATE REPORT, 2014 ",
    "head_red": "",
    "dur": 4.74
   },
@@ -1428,13 +1432,13 @@
     {
      "year": 2008.1,
      "text": "2008",
-     "label": "WATERBOARDING CONFIRMED",
+     "label": "CONFIRMED",
      "at": 0.05
     },
     {
      "year": 2009.6,
      "text": "2009",
-     "label": "CIA IG REPORT OUT",
+     "label": "IG REPORT",
      "at": 0.3
     },
     {
@@ -1471,7 +1475,7 @@
    ],
    "verdict": "",
    "verdict_at": 99,
-   "head": "THE SENATE INTELLIGENCE COMMITTEE, 2014 ",
+   "head": "SENATE REPORT, 2014 ",
    "head_red": "",
    "dur": 3.94
   },
@@ -2409,11 +2413,11 @@
    "rate": 40,
    "big": "8",
    "big_at": 1.32,
-   "sub": "CHOSEN BY 18 NOV 2026",
+   "sub": "CHOSEN",
    "n2": 12,
    "n2_at": 0.4,
-   "n2_text": "STILL TO BE CHOSEN (LAST PRESS REPORT)",
-   "kicker": "ANIMATION · ONE MARK PER OFFICER · JUST SECURITY",
+   "n2_text": "STILL TO BE CHOSEN",
+   "kicker": "ANIMATION · ONE MARK PER OFFICER · AS OF 18 NOV 2026 (JUST SECURITY, LAST REPORT)",
    "dur": 2.98
   },
   "assets": {

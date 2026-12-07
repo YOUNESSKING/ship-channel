@@ -1,92 +1,89 @@
-"""USS Maine animation decision sheet (QUALITY_SYSTEM 2a point 9): every animation moment, 2 candidate looks, one still each.
-python3 moments.py [mNN ...] -> stills/<id>_A.jpg, _B.jpg + moments.json. Looks: line = cyan line art on navy (cutaway / plan / depth),
-paper = ink on a paper chart (cofferdam, bars), board = evidence board over a dimmed photo, case = dated case file, tele = telestrator
-over a real photo / timeline rail, dawn = silhouette on a dawn band, count = memorial count, light = archive light table.
-Photo assets come from footage/footage.json stems (PHOTOS below); a missing photo falls back to the navy sheet."""
-import json, os, shutil, subprocess, urllib.parse
-H = os.path.dirname(os.path.abspath(__file__)); V = os.path.dirname(H); LEMO = os.path.join(V, "lemo"); PH = os.path.join(V, "footage/src/photos")
-LIB = "/home/user/lemomo-ai/lemo-opuscar"; OUT = os.path.join(H, "stills"); os.makedirs(OUT, exist_ok=True)
-PHOTOS = json.load(open(os.path.join(H, "photos.json"))) if os.path.exists(os.path.join(H, "photos.json")) else {}
-ph = lambda k: PHOTOS.get(k, k + ".jpg")
+"""USS Cole animation decision sheet (QUALITY_SYSTEM 2a point 9): every animation moment, 2 candidate looks, one still each.
+python3 moments.py -> stills/<id>_A.jpg, _B.jpg + moments.json. A = the look in the shot list (lemo scenes in ../lemo), B = an alternative."""
+import json, os, shutil, subprocess
+H = os.path.dirname(os.path.abspath(__file__)); V = os.path.dirname(H); LEMO = os.path.join(V, "lemo"); OUT = os.path.join(H, "stills")
+PH = lambda s: os.path.join(V, "footage/src/photos", s + ".jpg")
 def c(scene, look, t, p, assets=None): return dict(scene=scene, look=look, t=t, p=p, assets=assets or {})
-MINES2 = [dict(x=252, at=0.4, text="1898: FRAME 18", sub="SAMPSON COURT", dx=110), dict(x=206, at=1.4, text="1911: FRAMES 28-31", sub="VREELAND BOARD", dx=-110)]
-FOUR = [dict(date="MAR 1898", tag="SAMPSON COURT (NAVY)", lines=["A MINE,", "AT FRAME 18"]), dict(date="DEC 1911", tag="VREELAND BOARD (NAVY)", lines=["A MINE,", "FRAMES 28-31"]),
-        dict(date="1976", tag="RICKOVER (NAVY HISTORY DIV.)", lines=["NO EVIDENCE", "OF A MINE"], red=True), dict(date="1998", tag="NATIONAL GEOGRAPHIC", lines=["INCONCLUSIVE"])]
+CASE = [dict(date="JUNE 2008", tag="FIRST CHARGES", lines=["DEATH PENALTY", "SOUGHT"]), dict(date="FEB 2009", tag="A NEW PRESIDENT HALTS THE COMMISSIONS", lines=["CHARGES", "WITHDRAWN"]),
+        dict(date="2011", tag="CHARGED AGAIN", lines=["DEATH PENALTY", "SOUGHT AGAIN"], red=True), dict(date="9 NOV 2011", tag="GUANTÁNAMO", lines=["ARRAIGNED"])]
+CIMG = {"img0.jpg": PH("dvids_img_64536"), "img1.jpg": PH("cm_Former_air_terminal_repurposed_as_the_site_of_th"), "img2.jpg": PH("cm_US_Navy_111109_N_RF645_192_Brig_Gen_Mark_S_Marti"), "img3.jpg": PH("cm_Accused_USS_Cole_mastermind_al_Nashiri_press_con")}
+CAPE = [[44.98, 12.79], [50.5, 11.6], [51.5, 5], [44, -6], [41.5, -15], [36.5, -26], [31, -32], [20, -36.2], [12, -30], [0, -15], [-20, 0], [-45, 10], [-60, 14.5], [-75, 15.5], [-85, 20.5], [-86.5, 25], [-88.56, 30.35]]
+WHY = [dict(label="A HARBOUR", cap="ADEN, 12 OCT 2000"), dict(label="SECRET PRISONS", cap="CIA, 2002-2006"), dict(label="NEW RULES", cap="THE COMMISSIONS, 2008-2026"), dict(label="JUSTICE OR SECRECY", cap="BOTH, NOT EASILY")]
+LIMG = {f"img{i}.jpg": PH(k) for i, k in enumerate(["cm_Defense_gov_News_Photo_001012_N_0000N_002", "dvids_img_64538", "cm_Former_air_terminal_repurposed_as_the_site_of_th", "dvids_img_2231535"])}
+BG = lambda s: {"bg.jpg": PH(s)}
 M = [
- ("m01", "c01 hook", "two tall stone columns hold up nothing; an eagle stood on top until 1961",
-  c("maine-tele", "tele", 1.6, dict(items=[], span=None, circle=dict(cx=960, cy=330, rx=230, ry=150, at=0.2), title="THE EAGLE, PULLED DOWN IN 1961", ph="USS MAINE MONUMENT, HAVANA"), {"bg.jpg": ph("monument")}),
-  c("maine-tele", "tele", 3.0, dict(y0=1895, y1=1965, items=[dict(year=1898, label="SHE BLOWS UP", at=0.2), dict(year=1925, label="MONUMENT BUILT", at=0.9), dict(year=1961, label="EAGLE PULLED DOWN", at=1.6, red=True)], span=None, title="", ph=""), {"bg.jpg": ph("monument")})),
- ("m02", "c01 hook / c03", "two hundred and sixty-six men died; of about 350, only two officers",
-  c("maine-count", "count", 4.0, dict(n=266, at=0.1, rate=120, big="266", big_at=2.4, sub="DEAD · USS MAINE, 1898", kicker="ANIMATION · ONE MARK PER MAN · U.S. NAVY FIGURES"), {"bg.jpg": ph("wreck1898")}),
-  c("maine-bars", "paper", 3.5, dict(title="WHO DIED ON THE MAINE", kicker="U.S. NAVY FIGURES (RICKOVER, 1976)", items=[dict(label="SAILORS AND MARINES", value=264, at=0.2, hero=True, text="264"), dict(label="OFFICERS", value=2, at=1.0, text="2")], big="", big_at=9), {"bg.jpg": ph("wreck1898")})),
- ("m03", "c01 hook / c05", "a wall of steel around the wreck: twenty cylinders, fifty feet across",
-  c("maine-coffer", "paper", 3.4, dict(mode="plan", drive_at=0.2, drive_dur=2.6, title="THE COFFERDAM, 1910-11", kicker="ANIMATION · SCHEMATIC · ARMY CORPS OF ENGINEERS")),
-  c("maine-coffer", "line", 3.4, dict(mode="plan", theme="line", drive_at=0.2, drive_dur=2.6, title="THE COFFERDAM, 1910-11", kicker="ANIMATION · SCHEMATIC · ARMY CORPS OF ENGINEERS"))),
- ("m04", "c01 hook / c05", "two Navy boards blamed a mine, in two different places",
-  c("maine-cut", "line", 2.6, dict(mines=MINES2, zoom=1, title="TWO BOARDS, TWO MINES", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
-  c("maine-board", "board", 3.0, dict(head="WHERE WAS THE MINE? ", head_red="", cards=[dict(tag="SAMPSON COURT, 1898", at=0.2, kind="quote", lines=["“at about", "frame 18”"]), dict(tag="VREELAND BOARD, 1911", at=1.4, kind="quote", lines=["“not in the vicinity", "of frame 18”"])], verdict="", verdict_at=9), {"bg.jpg": ph("cofferdam"),})),
- ("m05", "c01 hook / c08", "today she lies more than three thousand feet down",
-  c("maine-depth", "line", 4.5, dict(sink_at=0.3, sink_dur=3, floor=3500, to=3500, unit2="≈ TWO-THIRDS OF A MILE (AP, 2000)", marks=[dict(ft=37, label="HAVANA HARBOUR, 1898: ~37 FT", at=0.2)], title="", kicker="ANIMATION · SCHEMATIC · DEPTH APPROXIMATE")),
-  c("maine-eras", "dawn", 2.5, dict(eras=[dict(year="3,000+ FT", text="DOWN, A FEW MILES OFF HAVANA", at=0.2, red=True)], kicker="SCHEMATIC · USS MAINE"))),
- ("m06", "c02", "coal bunkers right against the magazines; a single steel wall",
-  c("maine-cut", "line", 3.2, dict(zoom=1.9, zoom_at=0.6, fx=205, lit=[dict(id="a16", at=1.0, v=0.2), dict(id="mag6", at=1.4, v=0.2)], labels=[dict(id="a16", at=1.0, text="COAL", dx=-30), dict(id="mag6", at=1.4, text="POWDER", dx=30)], wall=dict(x=200, at=1.8, text="ONE STEEL WALL"), title="ONE STEEL WALL", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
-  c("maine-plan", "line", 3.0, dict(hl=0, callouts=[dict(text="COAL", x=205, y=-8, at=0.5, up=180), dict(text="POWDER", x=226, y=-12, at=1.0, up=260)], title="USS MAINE", kicker="SCHEMATIC · SIDE VIEW"))),
- ("m07", "c02", "four ten-inch guns in two turrets, set diagonally",
-  c("maine-plan", "line", 3.0, dict(view="top", hl=3, hl_at=0.9, callouts=[dict(text="FORWARD TURRET, STARBOARD", x=196, y=22, at=1.0), dict(text="AFTER TURRET, PORT", x=118, y=-22, at=1.4)], title="FOUR 10-INCH GUNS, SET DIAGONALLY", kicker="SCHEMATIC · SEEN FROM ABOVE")),
-  c("maine-eras", "dawn", 2.5, dict(eras=[dict(year="1895", text="FOUR 10-INCH GUNS, TWO TURRETS", at=0.2)], kicker="SCHEMATIC · USS MAINE"))),
- ("m08", "c03", "the forward magazines went up",
-  c("maine-cut", "line", 2.4, dict(lit=[dict(id="mag10", at=0.3), dict(id="mag6", at=0.3)], labels=[dict(id="mag10", at=0.4, text="FORWARD MAGAZINES", dx=-20)], title="9:40 PM, 15 FEBRUARY 1898", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
-  c("maine-plan", "line", 2.4, dict(hl=0, callouts=[dict(text="THE BOW", x=280, y=5, at=0.3, up=200)], title="9:40 PM, 15 FEBRUARY 1898", kicker="SCHEMATIC · SIDE VIEW"))),
- ("m09", "c04", "the court: a mine under the bottom at about frame 18",
-  c("maine-cut", "line", 2.0, dict(mines=[dict(x=252, at=0.3, text="“ABOUT FRAME 18”", sub="SAMPSON COURT, 21 MAR 1898")], title="THE NAVY COURT, 1898", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
-  c("maine-board", "board", 2.4, dict(head="THE NAVY COURT, 1898 ", head_red="", cards=[dict(tag="SAMPSON COURT, 21 MAR 1898", at=0.2, kind="quote", lines=["“a mine situated under", "the bottom of the ship", "at about frame 18”"])], verdict="", verdict_at=9), {"bg.jpg": ph("court")})),
- ("m10", "c04", "unable to obtain evidence fixing the responsibility",
-  c("maine-board", "board", 2.4, dict(head="WHO DID IT? ", head_red="", cards=[dict(tag="SAMPSON COURT, 1898", at=0.2, kind="quote", lines=["“unable to obtain", "evidence fixing the", "responsibility”"])], verdict="NOBODY NAMED", verdict_at=1.8), {"bg.jpg": ph("court")}),
-  c("maine-case", "case", 2.4, dict(focus=0, cards=[dict(date="21 MAR 1898", tag="SAMPSON COURT (NAVY)", lines=["A MINE.", "NOBODY NAMED."], red=True)], title="THE VERDICT", kicker="SOURCE: COURT OF INQUIRY REPORT, 1898"), {"img0.jpg": ph("court")})),
- ("m11", "c04", "Congress declared war; in under four months, an empire",
-  c("maine-tele", "tele", 3.4, dict(y0=1898.0, y1=1899.2, items=[dict(year=1898.12, text="FEB", label="SHE BLOWS UP", at=0.2), dict(year=1898.31, text="APR", label="WAR", at=0.8, red=True), dict(year=1898.61, text="AUG", label="CEASE-FIRE", at=1.4), dict(year=1898.94, text="DEC", label="TREATY OF PARIS", at=2.0)], span=None, title="1898", ph=""), {"bg.jpg": ph("war")}),
-  c("maine-eras", "dawn", 2.5, dict(eras=[dict(year="1898", text="WAR WITH SPAIN", at=0.2, red=True)], kicker="SCHEMATIC · USS MAINE"))),
- ("m12", "c05", "the pumps: about a foot every four hours",
-  c("maine-coffer", "paper", 3.6, dict(mode="side", drive_at=-2, drive_dur=0.1, pump_at=0.3, pump_dur=3.0, low=4, title="PUMPING OUT, 1911", kicker="ANIMATION · SCHEMATIC · ABOUT 1 FT EVERY 4 HOURS")),
-  c("maine-depth", "line", 3.5, dict(max=40, to=37, sink_at=0.2, sink_dur=3, unit2="", marks=[], title="PUMPING OUT, 1911", kicker="ANIMATION · SCHEMATIC"))),
- ("m13", "c05", "Vreeland: not in the vicinity of frame 18 ... between frames 28 and 31",
-  c("maine-cut", "line", 2.8, dict(mines=MINES2, title="THE SECOND BOARD, 1911", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
-  c("maine-board", "board", 3.0, dict(head="THE SECOND BOARD, 1911 ", head_red="", cards=[dict(tag="VREELAND BOARD, DEC 1911", at=0.2, kind="quote", lines=["“not in the vicinity", "of frame 18”"]), dict(tag="VREELAND BOARD, DEC 1911", at=1.4, kind="quote", lines=["“between frames", "28 and 31”"])], verdict="", verdict_at=9), {"bg.jpg": ph("cofferdam")})),
- ("m14", "c06", "about four miles out, in about six hundred fathoms",
-  c("maine-depth", "line", 4.0, dict(max=4000, to=3600, sink_at=0.2, sink_dur=3, unit2="600 FATHOMS (RICKOVER)", marks=[], title="16 MARCH 1912", kicker="ANIMATION · SCHEMATIC · ABOUT 4 MILES OFF HAVANA")),
-  c("maine-eras", "dawn", 2.5, dict(eras=[dict(year="1912", text="SUNK AGAIN, ON PURPOSE", at=0.2, red=True)], kicker="SCHEMATIC · USS MAINE"))),
- ("m15", "c07", "bunker A-16 against the reserve magazine; a quarter-inch plate",
-  c("maine-cut", "line", 4.6, dict(zoom=2.0, zoom_at=0.3, fx=205, labels=[dict(id="a16", at=0.6, text="COAL BUNKER A-16", dx=-40), dict(id="mag6", at=0.9, text="6-INCH RESERVE MAGAZINE", dx=40, dy=40)], fire=dict(at=1.4, dur=2.0, text="FIRE?"), wall=dict(x=200, at=1.0, text="≈ 1/4-INCH PLATE"), title="RICKOVER, 1976", kicker="ANIMATION · SCHEMATIC · AFTER HANSEN AND PRICE")),
-  c("maine-board", "board", 3.0, dict(head="RICKOVER, 1976 ", head_red="", cards=[dict(tag="HOW THE BATTLESHIP MAINE WAS DESTROYED", at=0.2, kind="quote", lines=["“There is no evidence", "that a mine destroyed", "the Maine.”"])], verdict="", verdict_at=9), {"bg.jpg": ph("rickover")})),
- ("m16", "c07", "more than twenty coal bunker fires on US warships, 1894-1908",
-  c("maine-tele", "tele", 3.4, dict(y0=1893, y1=1909, items=[dict(year=1894, label="", at=0.2), dict(year=1898, label="MAINE", at=0.8, red=True), dict(year=1908, label="", at=1.4)], span={"from": 1894, "to": 1908, "at": 2.0, "text": "20+ BUNKER FIRES"}, title="COAL BUNKER FIRES, U.S. WARSHIPS", ph="SOURCE: RICKOVER, 1976, APPENDIX A"), {"bg.jpg": ph("coal")}),
-  c("maine-bars", "paper", 3.0, dict(title="COAL BUNKER FIRES, 1894-1908", kicker="U.S. WARSHIPS · RICKOVER, 1976", items=[dict(label="REPORTED FIRES", value=20, at=0.2, hero=True, text="20+")], big="", big_at=9), {"bg.jpg": ph("coal")})),
- ("m17", "c08", "Four investigations. Two said mine. One said fire. One said either.",
-  c("maine-case", "case", 3.0, dict(focus=3, from_=2, cards=FOUR, title="FOUR INVESTIGATIONS", kicker="SOURCES: NAVY 1898, 1911, 1976 · NATIONAL GEOGRAPHIC 1998"), {"img0.jpg": ph("court"), "img1.jpg": ph("cofferdam"), "img2.jpg": ph("rickover"), "img3.jpg": ph("wreck1898")}),
-  c("maine-board", "board", 4.0, dict(head="WHAT SANK HER? ", head_red="", cards=[dict(tag="NAVY, 1898 + 1911", at=0.2, kind="number", lines=["MINE", "two boards, two places"]), dict(tag="RICKOVER, 1976", at=1.2, kind="number", lines=["FIRE?", "coal bunker A-16"], red=True), dict(tag="NAT. GEOGRAPHIC, 1998", at=2.2, kind="number", lines=["EITHER", "inconclusive"])], verdict="", verdict_at=9), {"bg.jpg": ph("wreck1898")})),
- ("m18", "c08", "Because... because... and underneath even that (answer recap)",
-  c("maine-light", "light", 3.6, dict(ticks=[0.3, 1.0, 1.7, 2.4, 3.0], title="WHY SHE IS STILL DOWN THERE", kicker="THE EVIDENCE, ONE MORE TIME", cards=[dict(label="SUNK ON PURPOSE", cap="16 MARCH 1912"), dict(label="EVIDENCE ABOARD", cap="THE COFFERDAM, 1911"), dict(label="FOUR ANSWERS", cap="1898 · 1911 · 1976 · 1998"), dict(label="CUBAN WATERS", cap="HAVANA HARBOUR"), dict(label="NO U.S. SURVEY", cap="AS FAR AS PUBLIC RECORDS SHOW")]), {f"img{i}.jpg": ph(k) for i, k in enumerate(["scuttle", "cofferdam", "court", "havana", "wreck1898"])}),
-  c("maine-board", "board", 3.6, dict(head="WHY SHE IS STILL DOWN THERE ", head_red="", cards=[dict(tag="1912", at=0.2, kind="number", lines=["SUNK", "on purpose"]), dict(tag="1898-1998", at=1.2, kind="number", lines=["4", "different answers"]), dict(tag="TODAY", at=2.2, kind="number", lines=["CUBA", "her waters"], red=True)], verdict="", verdict_at=9), {"bg.jpg": ph("havana")})),
+ ("m01", "c01 hook / c02", "a small boat, two men, came alongside her port side",
+  c("cole-top", "paper", 2.0, dict(moor_at=-2, boat=dict(at=0, dur=2.2, text="A SMALL BOAT", sub="TWO MEN ABOARD"), title="ADEN HARBOUR, 12 OCT 2000", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE")),
+  c("cole-top", "line", 2.0, dict(theme="line", moor_at=-2, boat=dict(at=0, dur=2.2, text="A SMALL BOAT", sub="TWO MEN ABOARD"), title="ADEN HARBOUR, 12 OCT 2000", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE"))),
+ ("m02", "c01 hook / c02", "the blast tore a hole about forty feet wide, near the waterline, amidships",
+  c("cole-plan", "line", 3.0, dict(hole=dict(at=0.5, text="NEAR THE WATERLINE", sub="AMIDSHIPS, PORT SIDE"), title="USS COLE · THE BLAST", kicker="ANIMATION · SCHEMATIC")),
+  c("cole-cut", "line", 3.0, dict(zoom_at=-2, hole=dict(at=0.5, text="40 × 60 FT · NHHC"), title="THE HOLE", kicker="ANIMATION · SCHEMATIC"))),
+ ("m03", "c01 hook", "seventeen sailors were killed",
+  c("cole-count", "count", 2.5, dict(n=17, at=0.05, rate=12, big="17", big_at=1.5, sub="SAILORS KILLED · 12 OCT 2000", kicker="ANIMATION · ONE MARK PER SAILOR · U.S. NAVY"), BG("cm_USS_Cole_Memorial_at_Naval_Station_Norfolk_DVIDS")),
+  c("cole-eras", "dawn", 2.0, dict(eras=[dict(year="17", text="SAILORS KILLED, 12 OCT 2000", at=0.2, red=True)], kicker="SCHEMATIC · USS COLE (DDG-67)"))),
+ ("m04", "c01 hook", "captured in 2002; twenty-four years, never faced a verdict",
+  c("cole-tele", "tele", 3.5, dict(y0=2000, y1=2028, items=[dict(year=2002, label="CAPTURED", at=0.1), dict(year=2026, label="NO VERDICT", at=1.2, red=True)], span={"from": 2002, "to": 2026, "at": 2.0, "text": "24 YEARS"}, title="IN AMERICAN HANDS", ph=""), BG("cm_Former_air_terminal_repurposed_as_the_site_of_th")),
+  c("cole-eras", "dawn", 3.0, dict(mode="gap", eras=[], gap={"from": "2002", "to": "2026", "at": 0.2, "text": "NO VERDICT"}, kicker="SCHEMATIC · USS COLE (DDG-67)"))),
+ ("m05", "c01 hook", "a refuelling stop, a secret prison, and a courtroom that kept starting over",
+  c("cole-board", "board", 3.5, dict(head="THE ANSWER RUNS THROUGH ", head_red="", cards=[dict(tag="ADEN, 2000", at=-1, kind="number", lines=["A REFUELLING", "STOP"]), dict(tag="CIA, 2002-06", at=0.5, kind="number", lines=["A SECRET", "PRISON"]), dict(tag="GUANTÁNAMO, 2008-26", at=1.5, kind="number", lines=["A COURT THAT", "KEPT STARTING OVER"])], verdict="", verdict_at=99), BG("cm_Defense_gov_News_Photo_001015_N_0000X_003")),
+  c("cole-light", "light", 3.0, dict(ticks=[99, 99, 99, 99], focus=-1, title="THE ANSWER RUNS THROUGH", kicker="THREE PLACES", cards=WHY), LIMG)),
+ ("m06", "c02", "left Norfolk on a deployment to the Mediterranean and the Middle East",
+  c("cole-route", "paper", 3.6, dict(route=[[-76.3, 36.9], [-30, 37], [-6, 35.9], [15, 35], [32.3, 31.3], [32.55, 29.9], [38, 21.5], [44.98, 12.79]], draw=[0.1, 3.4], view0={"lon": -15, "lat": 28, "ppd": 13}, title="NORFOLK TO THE MIDDLE EAST, 2000", kicker="ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH", pins=[dict(lon=-76.3, lat=36.9, text="NORFOLK", at=0.1), dict(lon=50, lat=26, text="MIDDLE EAST", at=1, red=True)])),
+  c("cole-eras", "dawn", 2.0, dict(eras=[dict(year="AUG 2000", text="NORFOLK TO THE MIDDLE EAST", at=0.2)], kicker="SCHEMATIC · USS COLE (DDG-67)"))),
+ ("m07", "c02", "a guided-missile destroyer, about five hundred feet long",
+  c("cole-plan", "line", 3.0, dict(draw=1.4, scale=dict(at=1.5, text="ABOUT 500 FEET (505 FT)"), title="USS COLE (DDG-67)", kicker="SCHEMATIC · ARLEIGH BURKE CLASS · PORT SIDE")),
+  c("cole-plan", "paper", 3.0, dict(theme="paper", draw=1.4, scale=dict(at=1.5, text="ABOUT 500 FEET (505 FT)"), title="USS COLE (DDG-67)", kicker="SCHEMATIC · ARLEIGH BURKE CLASS · PORT SIDE"))),
+ ("m08", "c02", "she moored at a refuelling dolphin; by about ten-thirty the fuel was flowing",
+  c("cole-top", "paper", 2.0, dict(moor_at=0.1, labels=[dict(text="REFUELLING DOLPHIN", sub="A PLATFORM OUT IN THE HARBOUR", x=420, y=860, at=0.5)], clock=dict(text="10:30", sub="FUEL FLOWING", at=0.5), title="ADEN HARBOUR, 12 OCT 2000", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE")),
+  c("cole-top", "line", 2.0, dict(theme="line", moor_at=0.1, labels=[dict(text="REFUELLING DOLPHIN", sub="A PLATFORM OUT IN THE HARBOUR", x=420, y=860, at=0.5)], clock=dict(text="10:30", sub="FUEL FLOWING", at=0.5), title="ADEN HARBOUR, 12 OCT 2000", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE"))),
+ ("m09", "c02", "the Navy first said the attackers hid among the mooring boats. That was wrong.",
+  c("cole-board", "board", 3.5, dict(head="THE FIRST ACCOUNT ", head_red="", cards=[dict(tag="U.S. NAVY, OCT 2000", at=0.2, kind="number", lines=["HIDDEN AMONG", "THE MOORING BOATS"])], verdict="WITHDRAWN", verdict_at=2.0), BG("cm_Defense_gov_News_Photo_001015_N_0000X_003")),
+  c("cole-case", "case", 2.5, dict(focus=0, at=0.1, stamp="WITHDRAWN", stamp_at=1.5, title="THE FIRST ACCOUNT", kicker="U.S. NAVY, OCT 2000", cards=[dict(date="OCT 2000", tag="U.S. NAVY", lines=["HIDDEN AMONG", "THE MOORING BOATS"])]), {"img0.jpg": PH("cm_Defense_gov_News_Photo_001015_N_0000X_003")})),
+ ("m10", "c02 / c03", "water poured into the spaces behind the hole; the Cole was flooding",
+  c("cole-cut", "line", 2.5, dict(zoom_at=-2, hole=dict(at=-1, dur=0.1), flood=[dict(id="mer1", at=0.1, dur=2.2), dict(id="amr2", at=0.4, dur=2.2)], labels=[dict(id="mer1", at=0.6, text="WATER POURS IN")], title="BEHIND THE HOLE", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")),
+  c("cole-cut", "paper", 2.5, dict(theme="paper", zoom_at=-2, hole=dict(at=-1, dur=0.1), flood=[dict(id="mer1", at=0.1, dur=2.2), dict(id="amr2", at=0.4, dur=2.2)], labels=[dict(id="mer1", at=0.6, text="WATER POURS IN")], title="BEHIND THE HOLE", kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"))),
+ ("m11", "c04", "Blue Marlin flooded her tanks, the Cole was pulled in over the deck, then she rose",
+  c("cole-lift", "line", 2.5, dict(sink=[-9, 0.1], float=[-7, 0.1], rise=[0.2, 2.6], labels=[dict(text="TANKS PUMPED DRY: SHE RISES", x=150, y=930, at=0.3)], title="HOW YOU CARRY A DESTROYER", kicker="ANIMATION · SCHEMATIC · TO ONE SCALE")),
+  c("cole-lift", "paper", 2.5, dict(theme="paper", sink=[-9, 0.1], float=[-7, 0.1], rise=[0.2, 2.6], labels=[dict(text="TANKS PUMPED DRY: SHE RISES", x=150, y=930, at=0.3)], title="HOW YOU CARRY A DESTROYER", kicker="ANIMATION · SCHEMATIC · TO ONE SCALE"))),
+ ("m12", "c04", "she took the long way, around the Cape of Good Hope",
+  c("cole-route", "paper", 4.4, dict(route=CAPE, draw=[0.1, 4.2], view0={"lon": -18, "lat": -2, "ppd": 11}, title="THE LONG WAY HOME", kicker="ANIMATION · ROUTE AS REPORTED, NOV 2000 · MAP: NATURAL EARTH", pins=[dict(lon=44.98, lat=12.79, text="ADEN", at=0.1, red=True), dict(lon=19, lat=-35, text="CAPE OF GOOD HOPE", at=2, dy=40)])),
+  c("cole-eras", "dawn", 2.0, dict(eras=[dict(year="6 WEEKS", text="AROUND THE CAPE OF GOOD HOPE", at=0.2)], kicker="SCHEMATIC · USS COLE (DDG-67)"))),
+ ("m13", "c05", "about half of 62 measures not in place; the admirals ruled she acted reasonably",
+  c("cole-board", "board", 3.5, dict(head="THE NAVY'S INVESTIGATION, JAN 2001 ", head_red="", cards=[dict(tag="NAVY INVESTIGATING OFFICER", at=-1, kind="number", lines=["ABOUT HALF:", "NOT IN PLACE"]), dict(tag="ADMIRALS WHO REVIEWED IT", at=0.5, kind="number", lines=["CAPTAIN ACTED", "REASONABLY"])], verdict="", verdict_at=99), BG("nara_6517391")),
+  c("cole-case", "case", 2.5, dict(focus=1, at=0.1, title="THE NAVY'S INVESTIGATION", kicker="JAN 2001", cards=[dict(date="JAN 2001", tag="INVESTIGATING OFFICER", lines=["ABOUT HALF:", "NOT IN PLACE"]), dict(date="JAN 2001", tag="ADMIRALS WHO REVIEWED IT", lines=["CAPTAIN ACTED", "REASONABLY"])]), {"img0.jpg": PH("nara_6517391"), "img1.jpg": PH("nara_6510391")})),
+ ("m14", "c05", "nine months before, the same plotters tried against USS The Sullivans; the boat foundered",
+  c("cole-top", "paper", 3.0, dict(moor_at=-2, boat=dict(at=0.3, dur=2.0, stop=0.55), labels=[dict(text="OVERLOADED: IT FOUNDERED", x=1250, y=260, at=1.5, red=True)], title="ADEN HARBOUR, 3 JAN 2000 · USS THE SULLIVANS", kicker="ANIMATION · SCHEMATIC · 9/11 COMMISSION REPORT")),
+  c("cole-tele", "tele", 2.5, dict(y0=1999.6, y1=2001.2, items=[dict(year=2000.0, text="JAN 2000", label="THE SULLIVANS: FAILED", at=0.5, red=True), dict(year=2000.78, text="OCT 2000", label="COLE", at=0.2)], span=None, title="TWO ATTEMPTS, ONE HARBOUR", ph=""), BG("cm_Defense_gov_News_Photo_001015_N_0000X_003"))),
+ ("m15", "c06", "the Senate committee: waterboarded at least three times; a gun and a power drill",
+  c("cole-board", "board", 3.0, dict(head="THE SENATE INTELLIGENCE COMMITTEE, 2014 ", head_red="", cards=[dict(tag="SSCI REPORT, 2014 · NOV 2002", at=-1, kind="quote", lines=["“subjected to the", "waterboard at least", "three times”"]), dict(tag="SSCI, CITING THE CIA INSPECTOR GENERAL", at=0.5, kind="number", lines=["THREATENED WITH", "A GUN AND", "A POWER DRILL"])], verdict="", verdict_at=99), BG("dvids_img_64538")),
+  c("cole-case", "case", 2.5, dict(focus=1, at=0.1, title="THE SENATE REPORT", kicker="SSCI, 2014", cards=[dict(date="NOV 2002", tag="SSCI REPORT", lines=["WATERBOARDED", "3+ TIMES"]), dict(date="2002-03", tag="SSCI, CITING THE CIA IG", lines=["A GUN AND", "A POWER DRILL"])]), {"img0.jpg": PH("dvids_img_64538"), "img1.jpg": PH("dvids_img_64536")})),
+ ("m16", "c07", "charges 2008, withdrawn 2009, filed again 2011, arraigned November 2011",
+  c("cole-case", "case", 2.5, dict(focus=2, at=0.1, title="THE CASE, 2008-2011", kicker="SOURCES: DOD · PRESS", cards=CASE), CIMG),
+  c("cole-tele", "tele", 3.5, dict(y0=2007.5, y1=2012.5, items=[dict(year=2008.4, text="2008", label="CHARGED", at=0.1), dict(year=2009.1, text="2009", label="WITHDRAWN", at=0.6), dict(year=2011.3, text="2011", label="CHARGED AGAIN", at=1.2, red=True)], span=None, title="THE CASE, 2008-2011", ph=""), BG("dvids_img_64536"))),
+ ("m17", "c07", "five presidential administrations have handled this case",
+  c("cole-tele", "tele", 4.0, dict(y0=2000.5, y1=2027.5, items=[dict(year=2002, label="BUSH", at=0.1), dict(year=2009, label="OBAMA", at=0.9), dict(year=2017, label="TRUMP", at=1.7), dict(year=2021, label="BIDEN", at=2.5), dict(year=2025, label="TRUMP", at=3.3, red=True)], span=None, title="FIVE ADMINISTRATIONS", ph=""), BG("nara_6640521")),
+  c("cole-eras", "dawn", 2.0, dict(eras=[dict(year="5", text="ADMINISTRATIONS SINCE 2002", at=0.2, red=True)], kicker="SCHEMATIC · USS COLE (DDG-67)"))),
+ ("m18", "c08", "families won $300M+; the Supreme Court threw it out; Sudan settled without admitting wrongdoing",
+  c("cole-case", "case", 2.5, dict(focus=2, at=0.1, title="THE FAMILIES v. SUDAN", kicker="SOURCES: SUPREME COURT · STATE DEPT · AP", cards=[dict(date="2012", tag="U.S. FEDERAL COURT", lines=["FAMILIES WIN", "$300M+"]), dict(date="MAR 2019", tag="U.S. SUPREME COURT, 8-1", lines=["JUDGMENT", "THROWN OUT"]), dict(date="FEB 2020", tag="SUDAN SETTLES", lines=["NO ADMISSION", "OF WRONGDOING"], red=True)]),
+    {"img0.jpg": PH("nara_6612078"), "img1.jpg": PH("dvids_img_6883774"), "img2.jpg": PH("cm_US_Navy_111012_N_NW885_024_A_wreath_is_placed_at")}),
+  c("cole-board", "board", 3.0, dict(head="THE FAMILIES v. SUDAN ", head_red="", cards=[dict(tag="SUPREME COURT, 2019", at=-1, kind="number", lines=["JUDGMENT", "THROWN OUT"]), dict(tag="FEB 2020", at=0.5, kind="number", lines=["SETTLED, NO", "ADMISSION"])], verdict="", verdict_at=99), BG("nara_6612078"))),
+ ("m19", "c09", "twenty are needed; by mid-November, eight had been chosen",
+  c("cole-count", "count", 2.5, dict(n=8, at=-1, rate=40, big="8", big_at=0.2, sub="CHOSEN BY 18 NOV 2026", n2=12, n2_at=0.4, n2_text="STILL TO BE CHOSEN (LAST PRESS REPORT)", kicker="ANIMATION · ONE MARK PER OFFICER · JUST SECURITY"), BG("cm_Former_air_terminal_repurposed_as_the_site_of_th")),
+  c("cole-bars", "paper", 3.0, dict(title="THE JURY: 8 OF 20 CHOSEN", kicker="JUST SECURITY, 18 NOV 2026", items=[dict(label="CHOSEN", value=8, at=0.2, hero=True, text="8"), dict(label="NEEDED", value=20, at=0.8, text="20")], big="", big_at=99))),
+ ("m20", "c09", "Because... because... because... and underneath even that (the answer recap)",
+  c("cole-light", "light", 3.0, dict(ticks=[-1, -1, 0.5, 99], focus=2, title="WHY IT TOOK 26 YEARS", kicker="THE EVIDENCE, ONE MORE TIME", cards=WHY), LIMG),
+  c("cole-case", "case", 2.5, dict(focus=3, at=0.1, title="WHY IT TOOK 26 YEARS", kicker="THE ANSWER", cards=[dict(date="2000", tag="ADEN", lines=["A HARBOUR"]), dict(date="2002-06", tag="CIA", lines=["SECRET PRISONS"]), dict(date="2008-26", tag="GUANTÁNAMO", lines=["NEW RULES"]), dict(date="TODAY", tag="THE COUNTRY", lines=["JUSTICE OR", "SECRECY"], red=True)]),
+    {f"img{i}.jpg": v for i, v in enumerate(LIMG.values())})),
 ]
-def render(cand, name):
-    d = os.path.join(LEMO, cand["scene"])
-    for k in ("bg.jpg", "img0.jpg", "img1.jpg", "img2.jpg", "img3.jpg", "img4.jpg"):
-        if os.path.exists(os.path.join(d, k)): os.remove(os.path.join(d, k))
-    for k, v in cand["assets"].items():
-        if os.path.exists(os.path.join(PH, v)): shutil.copy(os.path.join(PH, v), os.path.join(d, k))
-    p = dict(cand["p"])
-    if "from_" in p: p["from"] = p.pop("from_")
-    p.setdefault("dur", max(5, cand["t"] + 1))
-    q = "p=" + urllib.parse.quote(json.dumps(p))
-    r = subprocess.run(["node", "core/render/still.mjs", d, str(cand["t"]), "--q", q, "--prefix", name + "_", "--out", OUT], cwd=LIB, capture_output=True, text=True)
-    src = [l.split()[0] for l in r.stdout.splitlines() if l.startswith(OUT)]
-    if r.returncode or not src: print("FAIL", name, r.stderr[-400:]); return None
-    os.replace(src[0], os.path.join(OUT, name + ".jpg")); return name + ".jpg"
-if __name__ == "__main__":
-    import sys; only = sys.argv[1:]; rows = []
-    for mid, ch, words, a, b in M:
-        if not only or mid in only: render(a, mid + "_A"); render(b, mid + "_B")
-        rows.append(dict(id=mid, ch=ch, words=words, A=dict(look=a["look"], scene=a["scene"]), B=dict(look=b["look"], scene=b["scene"])))
-    json.dump(rows, open(os.path.join(H, "moments.json"), "w"), indent=1)
-    open(os.path.join(H, "MOMENTS.txt"), "w").write("\n".join(f"{r['id']} | {r['ch']} | {r['words']} | A: {r['A']['look']} {r['A']['scene']} | B: {r['B']['look']} {r['B']['scene']}" for r in rows) + "\n")
-    print(len(rows), "moments")
+out = []
+for mid, ch, words, A, B in M:
+    for side, cfg in (("A", A), ("B", B)):
+        d = os.path.join(LEMO, cfg["scene"])
+        for k, v in cfg["assets"].items(): shutil.copy(v, os.path.join(d, k))
+        p = dict(cfg["p"], dur=max(cfg["t"] + 1.5, 4.0))
+        f = os.path.join(OUT, f"{mid}_{side}.jpg")
+        r = subprocess.run(["node", os.path.join(LEMO, "still.mjs"), cfg["scene"], json.dumps(p), str(cfg["t"]), f], capture_output=True, text=True, cwd=LEMO)
+        if r.returncode: print("FAIL", mid, side, r.stderr[-300:])
+    out.append(dict(id=mid, ch=ch, words=words, A=dict(scene=A["scene"], look=A["look"]), B=dict(scene=B["scene"], look=B["look"])))
+json.dump(out, open(os.path.join(H, "moments.json"), "w"), indent=1, ensure_ascii=False)
+print(len(out), "moments")

@@ -1,0 +1,262 @@
+[
+ {
+  "id": "m01",
+  "ch": "c01 hook / c02",
+  "words": "a small boat, two men, came alongside her port side",
+  "A": {
+   "scene": "cole-top",
+   "look": "paper"
+  },
+  "B": {
+   "scene": "cole-top",
+   "look": "line"
+  }
+ },
+ {
+  "id": "m02",
+  "ch": "c01 hook / c02",
+  "words": "the blast tore a hole about forty feet wide, near the waterline, amidships",
+  "A": {
+   "scene": "cole-plan",
+   "look": "line"
+  },
+  "B": {
+   "scene": "cole-cut",
+   "look": "line"
+  }
+ },
+ {
+  "id": "m03",
+  "ch": "c01 hook",
+  "words": "seventeen sailors were killed",
+  "A": {
+   "scene": "cole-count",
+   "look": "count"
+  },
+  "B": {
+   "scene": "cole-eras",
+   "look": "dawn"
+  }
+ },
+ {
+  "id": "m04",
+  "ch": "c01 hook",
+  "words": "captured in 2002; twenty-four years, never faced a verdict",
+  "A": {
+   "scene": "cole-tele",
+   "look": "tele"
+  },
+  "B": {
+   "scene": "cole-eras",
+   "look": "dawn"
+  }
+ },
+ {
+  "id": "m05",
+  "ch": "c01 hook",
+  "words": "a refuelling stop, a secret prison, and a courtroom that kept starting over",
+  "A": {
+   "scene": "cole-board",
+   "look": "board"
+  },
+  "B": {
+   "scene": "cole-light",
+   "look": "light"
+  }
+ },
+ {
+  "id": "m06",
+  "ch": "c02",
+  "words": "left Norfolk on a deployment to the Mediterranean and the Middle East",
+  "A": {
+   "scene": "cole-route",
+   "look": "paper"
+  },
+  "B": {
+   "scene": "cole-eras",
+   "look": "dawn"
+  }
+ },
+ {
+  "id": "m07",
+  "ch": "c02",
+  "words": "a guided-missile destroyer, about five hundred feet long",
+  "A": {
+   "scene": "cole-plan",
+   "look": "line"
+  },
+  "B": {
+   "scene": "cole-plan",
+   "look": "paper"
+  }
+ },
+ {
+  "id": "m08",
+  "ch": "c02",
+  "words": "she moored at a refuelling dolphin; by about ten-thirty the fuel was flowing",
+  "A": {
+   "scene": "cole-top",
+   "look": "paper"
+  },
+  "B": {
+   "scene": "cole-top",
+   "look": "line"
+  }
+ },
+ {
+  "id": "m09",
+  "ch": "c02",
+  "words": "the Navy first said the attackers hid among the mooring boats. That was wrong.",
+  "A": {
+   "scene": "cole-board",
+   "look": "board"
+  },
+  "B": {
+   "scene": "cole-case",
+   "look": "case"
+  }
+ },
+ {
+  "id": "m10",
+  "ch": "c02 / c03",
+  "words": "water poured into the spaces behind the hole; the Cole was flooding",
+  "A": {
+   "scene": "cole-cut",
+   "look": "line"
+  },
+  "B": {
+   "scene": "cole-cut",
+   "look": "paper"
+  }
+ },
+ {
+  "id": "m11",
+  "ch": "c04",
+  "words": "Blue Marlin flooded her tanks, the Cole was pulled in over the deck, then she rose",
+  "A": {
+   "scene": "cole-lift",
+   "look": "line"
+  },
+  "B": {
+   "scene": "cole-lift",
+   "look": "paper"
+  }
+ },
+ {
+  "id": "m12",
+  "ch": "c04",
+  "words": "she took the long way, around the Cape of Good Hope",
+  "A": {
+   "scene": "cole-route",
+   "look": "paper"
+  },
+  "B": {
+   "scene": "cole-eras",
+   "look": "dawn"
+  }
+ },
+ {
+  "id": "m13",
+  "ch": "c05",
+  "words": "about half of 62 measures not in place; the admirals ruled she acted reasonably",
+  "A": {
+   "scene": "cole-board",
+   "look": "board"
+  },
+  "B": {
+   "scene": "cole-case",
+   "look": "case"
+  }
+ },
+ {
+  "id": "m14",
+  "ch": "c05",
+  "words": "nine months before, the same plotters tried against USS The Sullivans; the boat foundered",
+  "A": {
+   "scene": "cole-top",
+   "look": "paper"
+  },
+  "B": {
+   "scene": "cole-tele",
+   "look": "tele"
+  }
+ },
+ {
+  "id": "m15",
+  "ch": "c06",
+  "words": "the Senate committee: waterboarded at least three times; a gun and a power drill",
+  "A": {
+   "scene": "cole-board",
+   "look": "board"
+  },
+  "B": {
+   "scene": "cole-case",
+   "look": "case"
+  }
+ },
+ {
+  "id": "m16",
+  "ch": "c07",
+  "words": "charges 2008, withdrawn 2009, filed again 2011, arraigned November 2011",
+  "A": {
+   "scene": "cole-case",
+   "look": "case"
+  },
+  "B": {
+   "scene": "cole-tele",
+   "look": "tele"
+  }
+ },
+ {
+  "id": "m17",
+  "ch": "c07",
+  "words": "five presidential administrations have handled this case",
+  "A": {
+   "scene": "cole-tele",
+   "look": "tele"
+  },
+  "B": {
+   "scene": "cole-eras",
+   "look": "dawn"
+  }
+ },
+ {
+  "id": "m18",
+  "ch": "c08",
+  "words": "families won $300M+; the Supreme Court threw it out; Sudan settled without admitting wrongdoing",
+  "A": {
+   "scene": "cole-case",
+   "look": "case"
+  },
+  "B": {
+   "scene": "cole-board",
+   "look": "board"
+  }
+ },
+ {
+  "id": "m19",
+  "ch": "c09",
+  "words": "twenty are needed; by mid-November, eight had been chosen",
+  "A": {
+   "scene": "cole-count",
+   "look": "count"
+  },
+  "B": {
+   "scene": "cole-bars",
+   "look": "paper"
+  }
+ },
+ {
+  "id": "m20",
+  "ch": "c09",
+  "words": "Because... because... because... and underneath even that (the answer recap)",
+  "A": {
+   "scene": "cole-light",
+   "look": "light"
+  },
+  "B": {
+   "scene": "cole-case",
+   "look": "case"
+  }
+ }
+]

@@ -17,7 +17,7 @@ def still(f, s):
     if j["kind"] == "photo": return Image.open(os.path.join(V, "footage/src/photos", j["src"]))
     src = os.path.join(V, "footage/src/film", j["src"]); tmp = os.path.join(OUT, "_f.jpg")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(j["ss"] + 0.5), "-i", src, "-frames:v", "1", tmp]); return Image.open(tmp) if os.path.exists(tmp) else None
-md = ["# Pre-render shot list (USS Maine)", ""]
+md = ["# Pre-render shot list (USS Cole)", ""]
 for p in sorted(glob.glob(os.path.join(FULL, "chapter", "c0*.json"))):
     ch = json.load(open(p)); sh = ch["shots"]; off = ch["audio_offset"]; st = [float(s["start"][1:]) for s in sh] + [ch["duration"]]
     tiles = []; md += [f"## {ch['key']} {ch['title']}", ""]

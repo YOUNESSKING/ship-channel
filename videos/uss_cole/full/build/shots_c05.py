@@ -1,7 +1,7 @@
 """c05 Who Did This (5:53-7:45): the Navy investigation (both halves), the commission, The Sullivans, al-Qaeda per the 9/11 Commission,
 the 2003 indictment, al-Badawi."""
 from shots_common import *
-JAG = dict(head="THE NAVY'S INVESTIGATION, JAN 2001 ", head_red="")
+JAG = dict(head="NAVY INQUIRY, 2001 ", head_red="")
 C1 = dict(tag="REQUIRED IN PORT", kind="number", lines=["62 SECURITY", "MEASURES"])
 C2 = dict(tag="NAVY INVESTIGATING OFFICER", kind="number", lines=["ABOUT HALF:", "NOT IN PLACE"])
 C3 = dict(tag="ADMIRALS WHO REVIEWED IT", kind="number", lines=["CAPTAIN ACTED", "REASONABLY"])
