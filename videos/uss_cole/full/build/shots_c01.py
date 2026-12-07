@@ -20,7 +20,7 @@ SHOTS = [
  ("The blast tore a hole", N(P(HOLE, "THE HOLE IN USS COLE'S PORT SIDE, ADEN, 12 OCT 2000 (DOD PHOTO)", "in", [0.5, 0.55]), "THE HOLE", "≈40 FT", "@forty", "WIDE")),
  ("By the Pentagon's own account", K(F(DAMAGE, 82.0, f"INSIDE THE DAMAGED COLE, ADEN · {V2000}"), [{"text": "IN DANGER", "at": "@danger", "size": 100}, {"text": "OF SINKING", "at": "@sinking", "size": 110, "color": "#D9572B"}],
      kicker="COLE COMMISSION CO-CHAIRS, NOV 2000", dim=0.5)),
- ("Her crew would not let her", F(HEROES, 18.3, "SHORING TIMBERS INSIDE COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)")),
+ ("Her crew would not let her", F(HEROES, 18.3, "COLE'S CREW ASLEEP ON DECK AFTER THE ATTACK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)")),
  ("She came home riding", P(BM_AIR, "USS COLE ON THE HEAVY-LIFT SHIP MV BLUE MARLIN OFF ADEN, 31 OCT 2000 (U.S. NAVY / NARA)", "in", [0.5, 0.5])),
  ("She still sails today", F(WREATH20, 613.0, "USS COLE AT SEA, OCT 2020 · U.S. NAVY (DVIDS)")),
  ("The man accused of planning", P(CAMPJ, "CAMP JUSTICE, SITE OF THE MILITARY COMMISSIONS, GUANTÁNAMO BAY (DOD / DVIDS)", "in", [0.5, 0.5])),

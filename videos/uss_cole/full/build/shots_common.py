@@ -10,7 +10,7 @@ FILM = {"film": {"grain": 0.0, "vignette": 0.6}}
 DOC = dict(exag=4, sea=0.6, seaColor=0x2f5f7a, exposure=1.45, sky="linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
            fog=[0x55656f, 0.00025], sun={"az": 120, "el": 35}, css_filter="saturate(.8) contrast(1.08)", **FILM)
 
-ADEN = [44.98, 12.79]; GTMO = [-75.15, 19.92]; NORFOLK = [-76.33, 36.95]; PASCAGOULA = [-88.56, 30.35]; SUEZ = [32.55, 29.95]
+ADEN = [44.98, 12.79]; GTMO = [-75.15, 19.98]; NORFOLK = [-76.33, 36.95]; PASCAGOULA = [-88.56, 30.35]; SUEZ = [32.55, 29.95]
 DOVER = [-75.47, 39.13]; DUBAI = [55.27, 25.2]
 
 def banner(title, sub): return {"text": f"{title}<small>{sub}</small>", "cls": "banner"}

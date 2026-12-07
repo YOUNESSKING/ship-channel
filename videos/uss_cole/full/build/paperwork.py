@@ -6,11 +6,7 @@ FJ = json.load(open(os.path.join(V, "footage", "footage.json")))
 BYFILE = {os.path.basename(x["file"]): x for x in FJ["photos"] + FJ["films"]}
 for k in list(BYFILE):   # clean crops (footage/crop.py) carry their original's record
     if k.endswith(".jpg"): BYFILE.setdefault(k[:-4] + "_c.jpg", BYFILE[k])
-_ARC = {"loc_98500677": "McKinley and party (American Mutoscope & Biograph, 1899)", "loc_00694279": "Parade of Marines, U.S. cruiser \"Brooklyn\" (Edison, 1898)",
-        "loc_98501217": "Morning colors on U.S. cruiser \"Raleigh\" (Edison, 1899)", "loc_98501222": "U.S. cruiser \"Raleigh\" (Edison, 1899)",
-        "loc_98501276": "U.S. cruiser \"Olympia\" leading naval parade (Edison, 1899)", "loc_98501077": "Pack mules with ammunition on the Santiago Trail, Cuba (Edison, 1898)"}
-for k, t in _ARC.items():   # downloaded after the footage list was written (archive.org mirror of the LoC Paper Print films)
-    BYFILE.setdefault(k + ".mp4", {"title": t, "url": f"https://www.loc.gov/item/{k[4:]}/ (via archive.org loc-film-{k[4:]})", "rights": "Library of Congress Paper Print collection; archive.org licence: Public Domain Mark 1.0", "shows": t, "not_shows": "not the USS Maine; ILLUSTRATIVE only"})
+BYFILE.setdefault("ssci_cover.jpg", {"title": "Report of the Senate Select Committee on Intelligence, Committee Study of the CIA's Detention and Interrogation Program (S. Rept. 113-288), cover page, 9 Dec 2014", "url": "https://www.govinfo.gov/content/pkg/CRPT-113srpt288/pdf/CRPT-113srpt288.pdf", "rights": "U.S. Senate report (GPO): U.S. government work, public domain"})
 segs = json.load(open(os.path.join(HERE, "segs.json")))
 T = {}
 for p in sorted(glob.glob(os.path.join(FULL, "chapter", "c0*.json"))):
@@ -22,12 +18,12 @@ mmss = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
 used = {}
 for j in segs: used.setdefault(j["src"], []).append(j)
 
-C = ["# USS Maine (1895-1898): credits", "",
+C = ["# USS Cole (DDG-67): credits", "",
      "Every file on screen and every recording heard. Rights read per item (footage/FOOTAGE_LIST.md quotes each rights field).",
-     "Only public domain (US works and pre-1931 publications: Library of Congress, NARA, U.S. Navy, Army Corps of Engineers, Army Signal Corps; LoC Paper Print films 1897-99), CC BY-SA (Havana monument: Escla, CC BY-SA 3.0; Annapolis foremast: Culprit99, CC BY-SA 4.0). No NC/ND, no news footage, no modern documentary footage, no 2000 wreck video.",
+     "Only public domain (U.S. government works: U.S. Navy, DoD, DVIDS, NARA, NASA, U.S. Senate), CC BY and CC BY-SA (Wikimedia Commons photos of Aden: see the rights column; credit in the description). No news footage, no courtroom sketches. The dead are shown only as their Navy portraits from the Navy's 20th-anniversary video.",
      "",
      "## Film and video", "", "| file | title | source | rights | used at |", "|---|---|---|---|---|"]
-M = ["# USS Maine (1895-1898): film manifest", "", "Every film/video clip on screen: source window, burned-in label, what it shows, what it does NOT show.", "",
+M = ["# USS Cole (DDG-67): film manifest", "", "Every film/video clip on screen: source window, burned-in label, what it shows, what it does NOT show.", "",
      "| at | segment | source | window (s) | label | shows | does NOT show |", "|---|---|---|---|---|---|---|"]
 for src, js in sorted(used.items()):
     m = BYFILE.get(src, {}); kind = js[0]["kind"]
@@ -51,9 +47,10 @@ C += ["", "## Photographs used inside animations (dimmed backgrounds, evidence c
 for b, shots in sorted(AN.items()):
     m = BYFILE[b]; C.append(f"| {b} | {(m.get('title') or '')[:90]} | {m.get('url', '')} | {(m.get('rights') or '')[:140]} | {', '.join(sorted(set(shots)))} |")
 C += ["", "## Maps and drawings", "",
-      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (caribbean, us_east_gulf). Wreck and mooring positions are approximate (no published coordinates).",
-      "- Line art of USS Maine (side profile, top view, below-waterline cutaway with magazines and coal bunker A-16, cofferdam, depth chart): original SCHEMATIC drawings for this video (`videos/uss_maine/lemo/common/acr1.js`), after the Navy's outboard profile (NARA 6039420) and published dimensions; magazine and bunker positions approximate (after the 1911 board's frames 28-31 and Rickover 1976); labelled SCHEMATIC / ANIMATION.",
-      "- Documents shown: U.S. Navy plans of USS Maine (NARA), Capt. Sigsbee's telegram of 15 Feb 1898 (NARA 300266), The Sun (New York) 17 Feb 1898 front page (LoC Chronicling America): public domain.",
+      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (gulf_of_aden, caribbean, chesapeake, us_south). Positions approximate.",
+      "- Paper-chart world maps (route, Dubai, Sudan): Natural Earth 1:50m land (public domain), via world-atlas 2.0.2.",
+      "- Line art of USS Cole (Arleigh Burke class Flight I: side profile from port, amidships cutaway, top view at her mooring, Blue Marlin lift): original SCHEMATIC drawings for this video (`videos/uss_cole/lemo/common/acr1.js`), after published dimensions and Navy photos; compartment and hole positions approximate; labelled SCHEMATIC / ANIMATION.",
+      "- Document shown: the cover page of the Senate Intelligence Committee report, S. Rept. 113-288 (2014), public domain.",
       "", "## Music", "", "- Chris Zabriskie, *Music from Neptune Flux* (tracks 01, 02, 03), CC BY 4.0, https://chriszabriskie.com/ — credit in the description: \"Music: Chris Zabriskie, Neptune Flux, CC BY 4.0\".",
       "", "## Sound effects", "",
       "- Epidemic Sound (owner's subscription licence): files `assets/sfx/epidemic/*` (IDs in `assets/sfx/EPIDEMIC_SFX.md`).",

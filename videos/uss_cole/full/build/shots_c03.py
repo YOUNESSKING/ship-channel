@@ -2,7 +2,7 @@
 from shots_common import *
 CUT = dict(zoom_at=-2, hole=dict(at=-1, dur=0.1), kicker="ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE")
 SHOTS = [
- ("What happened next is the part", F(HEROES, 20.6, "COLE'S CREW ASLEEP ON DECK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)")),
+ ("What happened next is the part", F(DAMAGE, 2.0, f"FIRE HOSES IN A PASSAGEWAY OF THE DAMAGED COLE, ADEN · {V2000}")),
  ("The Cole was flooding", L("cole-cut", flood=[dict(id="mer1", at=-1, dur=0.1, to=0.6), dict(id="amr2", at=0, dur=1.2, to=0.8), dict(id="mer2", at=0.3, dur=1.2, to=0.3)], title="FLOODING", **CUT)),
  ("The two men who led the Pentagon's", K(P(COMMISSION, "GEN. WILLIAM CROUCH AND ADM. HAROLD GEHMAN, WHO LED THE PENTAGON'S USS COLE REVIEW (DOD)", "in", [0.5, 0.45]), [{"text": "IN DANGER", "at": "@danger", "size": 100}, {"text": "OF SINKING", "at": "@sinking", "size": 110, "color": "#D9572B"}], kicker="THE CO-CHAIRS, 2 NOV 2000", dim=0.55)),
  ("Fuel oil had burst", [F(DAMAGE, 67.45, f"WATER AND OIL ON A DECK INSIDE COLE · {V2000}"),
@@ -18,7 +18,7 @@ SHOTS = [
  ("They pumped, and patched", [F(DAMAGE, 109.5, f"SHORING BRACED AGAINST A BULKHEAD, COLE · {V2000}"), F(PINCKNEY, 21.6, f"{ILL}A HOSE TEAM ON ANOTHER DESTROYER, USS PINCKNEY · U.S. NAVY (DVIDS)")]),
  ("For more than ninety-six hours", N(F(ART, 30.8, f"{ILL}COLE SAILORS IN FIREFIGHTING GEAR, 2017 · U.S. NAVY (DVIDS)"), "THE FIGHT TO KEEP HER AFLOAT", "96+", "@ninety", "HOURS")),
  ("in a foreign harbour, not knowing", K(P(ADEN_X1, "THE DAMAGED COLE IN ADEN HARBOUR, 15 OCT 2000 (DOD PHOTO)", "in", [0.5, 0.5]), [{"text": "WAS ANOTHER BOAT", "at": "@another", "size": 90}, {"text": "COMING?", "at": "@coming", "size": 110, "color": "#D9572B"}], dim=0.55)),
- ("The head of the Navy's history office", F(DAMAGE, 2.0, f"A PASSAGEWAY INSIDE THE DAMAGED COLE · {V2000}")),
+ ("The head of the Navy's history office", P(HOLE, "THE DAMAGED COLE IN ADEN HARBOUR, 12 OCT 2000 (DOD PHOTO)", "in", [0.45, 0.6])),
  ("In his view", K(P(HOLE2, "THE DAMAGED COLE, ADEN, 12 OCT 2000 (DOD PHOTO)", "in", [0.5, 0.5]), [{"text": "“WOULD HAVE SUNK ANY OTHER", "at": "@sunk", "size": 72}, {"text": "WARSHIP OF THAT SIZE”", "at": "@size", "size": 80, "color": "#D9572B"}], kicker="NHHC DIRECTOR S. J. COX, IN HIS VIEW", dim=0.55)),
  ("They saved her", F(WREATH20, 642.5, "USS COLE'S PORT SIDE AMIDSHIPS, WHERE SHE WAS HIT, 2020 · U.S. NAVY (DVIDS)")),
  ("Because the evidence of what happened", F(DAMAGE, 136.0, f"COLE'S PORT SIDE, THE HOLE COVERED, ADEN · {V2000}")),

@@ -35,7 +35,7 @@
   "kind": "film",
   "src": "dvids_vid_578152.mp4",
   "ss": 18.3,
-  "label": "SHORING TIMBERS INSIDE COLE, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "label": "COLE'S CREW ASLEEP ON DECK AFTER THE ATTACK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c01_s09.mp4",
   "dur": 2.37
@@ -344,9 +344,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_578152.mp4",
-  "ss": 20.6,
-  "label": "COLE'S CREW ASLEEP ON DECK, ADEN, OCT 2000 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_365987.mp4",
+  "ss": 2.0,
+  "label": "FIRE HOSES IN A PASSAGEWAY OF THE DAMAGED COLE, ADEN · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
   "grade": "none",
   "file": "c03_s01.mp4",
   "dur": 4.89
@@ -424,11 +424,15 @@
   "dur": 4.95
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_365987.mp4",
-  "ss": 2.0,
-  "label": "A PASSAGEWAY INSIDE THE DAMAGED COLE · U.S. NAVY VIDEO, OCT 2000 · LOW-RESOLUTION ORIGINAL (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "cm_Defense_gov_News_Photo_001012_N_0000N_002.jpg",
+  "label": "THE DAMAGED COLE IN ADEN HARBOUR, 12 OCT 2000 (DOD PHOTO)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.6
+  ],
+  "grade": "ship",
   "file": "c03_s14.mp4",
   "dur": 3.99
  },
