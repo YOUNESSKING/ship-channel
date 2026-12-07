@@ -50,3 +50,4 @@ Archive voice (owner pick 2026-11-10): the British-blend vowels make r-less "her
 | bass (fish) | exact phonemes `bˈæs` (in context, with the comma) | `bˈeɪs` ("base") → `bˈæs` | Mallows Bay |
 | largemouth | exact phonemes `lˈɑːɹdʒmaʊθ` | `lˈɑːɹdʒɛməθ` → `lˈɑːɹdʒmaʊθ` | Mallows Bay |
 | Nanjemoy, Potomac, Widewater, Quantico, NOAA | (as written) | `nˈændʒɪmˌɔɪ`, `pətˈoʊmək`, fine; NOAA = "Noah" | Mallows Bay |
+| al-Nashiri / Abd al-Rahim / Pascagoula / Lakeina | exact phonemes `ˌælnɐʃˈɪɹi`, `ˈɑːbd ˌælɹɐhˈiːm`, `pˌæskəɡˈuːlə`, `lɐkˈiːnə` | `ˈælnæʃˈiəɹi`, `ˈæbd ˈælɹˈæhɪm`, `pˈæskɐɡˌuːlə` (PAS-ka-goula), `lˈækeɪnə` (LACK-ay-na) → fixed; Aden `ˈeɪdən`, Guantánamo, al-Qaeda, Lippold, Badawi fine (whisper small.en gate OK) | USS Cole (Archive) |

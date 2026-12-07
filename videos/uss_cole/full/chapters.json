@@ -1,5 +1,5 @@
 {
- "duration": 867.843,
+ "duration": 874.055,
  "fps": 30,
  "chapters": [
   {
@@ -15,73 +15,73 @@
    "key": "c02",
    "title": "A Refuelling Stop",
    "start": 65.401,
-   "voice_end": 194.176,
+   "voice_end": 194.206,
    "words": 346,
-   "end": 194.726,
-   "duration": 129.325
+   "end": 194.756,
+   "duration": 129.355
   },
   {
    "key": "c03",
    "title": "Ninety-Six Hours",
-   "start": 194.726,
-   "voice_end": 263.861,
+   "start": 194.756,
+   "voice_end": 263.891,
    "words": 198,
-   "end": 264.411,
+   "end": 264.441,
    "duration": 69.685
   },
   {
    "key": "c04",
    "title": "Carried Home",
-   "start": 264.411,
-   "voice_end": 352.596,
+   "start": 264.441,
+   "voice_end": 352.627,
    "words": 243,
-   "end": 353.147,
+   "end": 353.177,
    "duration": 88.736
   },
   {
    "key": "c05",
    "title": "Who Did This",
-   "start": 353.147,
-   "voice_end": 464.757,
+   "start": 353.177,
+   "voice_end": 464.787,
    "words": 286,
-   "end": 465.307,
+   "end": 465.337,
    "duration": 112.16
   },
   {
    "key": "c06",
    "title": "The Secret Prison",
-   "start": 465.307,
-   "voice_end": 528.87,
+   "start": 465.337,
+   "voice_end": 528.9,
    "words": 164,
-   "end": 529.42,
+   "end": 529.45,
    "duration": 64.113
   },
   {
    "key": "c07",
    "title": "Starting Over",
-   "start": 529.42,
-   "voice_end": 638.999,
+   "start": 529.45,
+   "voice_end": 639.03,
    "words": 280,
-   "end": 639.549,
-   "duration": 110.129
+   "end": 639.58,
+   "duration": 110.13
   },
   {
    "key": "c08",
    "title": "The Evidence",
-   "start": 639.549,
-   "voice_end": 746.26,
+   "start": 639.58,
+   "voice_end": 746.29,
    "words": 261,
-   "end": 746.81,
-   "duration": 107.261
+   "end": 746.84,
+   "duration": 107.26
   },
   {
    "key": "c09",
    "title": "The Jury",
-   "start": 746.81,
-   "voice_end": 866.843,
-   "words": 328,
-   "end": 867.843,
-   "duration": 121.033
+   "start": 746.84,
+   "voice_end": 873.055,
+   "words": 343,
+   "end": 874.055,
+   "duration": 127.215
   }
  ]
 }

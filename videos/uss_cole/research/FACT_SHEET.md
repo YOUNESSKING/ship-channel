@@ -94,7 +94,9 @@ Built 2026-12-07 from RESEARCH.md (source keys in [brackets] refer to it). **Not
 | 79 | Sudan signed a settlement with Cole families on 7 Feb 2020 (amount not disclosed; State Dept later: $72.5M private settlement with a number of Cole victims) | [AP-SUDAN]; [STATE-2021] | confirmed (State statement via CNN/KTVZ) |
 | 80 | The $335M Sudan paid (2020-21) covered the 1998 embassy bombings, the Cole, and USAID officer Granville; it is in addition to the $72.5M | [STATE-2021] | confirmed (via press quote of State) |
 
-80 rows. Rows 70-72 and 76 (Dec part) are press-only.
+| 81 | Cole pulled into Guantánamo Bay 10 Jul 2025 and departed 19 Jul 2025 | DVIDS videos 969811 and 970910 (Navy, PO1 J. W.; public domain), dated on the DVIDS pages | confirmed (Navy video pages) |
+
+81 rows. Rows 70-72 and 76 (Dec part) are press-only.
 
 ---
 
