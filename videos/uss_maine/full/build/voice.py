@@ -34,10 +34,10 @@ PHON_FIX.update(json.load(open(os.path.join(HERE, "phon_fix.json"))) if os.path.
 # hook: the approved test-v4 phrase splits and pauses (speed None = SPEED, else the question speed). The SS United States
 # sentences of paragraph 5 are read from the narration file (they will be re-written after 12 November), so they are not here.
 HOOK = []
-CHAPTERS = [("c01", "Hook", "Right now, in Los Angeles, you can walk"), ("c02", "Another Age", "To understand that turret"),
-            ("c03", "The Morning", "On the morning of the nineteenth of April"), ("c04", "The Promise", "Five days later, the President"),
-            ("c05", "The Blame", "Now the Navy needed an answer."), ("c06", "The Drop Test", "Congress had its auditors look again"),
-            ("c07", "Undetermined", "It looked like the answer had been found."), ("c08", "The Turret Nobody Fixed", "It could have ended there.")]
+CHAPTERS = [("c01", "Hook", "Right now, on the seafront in Havana"), ("c02", "Into Havana", "To understand that funeral"),
+            ("c03", "Nine-Forty", "On the night of the fifteenth of February"), ("c04", "Remember the Maine", "His country did not wait."),
+            ("c05", "The Wall of Steel", "She sat there for twelve years."), ("c06", "A Funeral at Sea", "Now the Army had a problem."),
+            ("c07", "The Admiral's Doubt", "And for sixty years, that was the end"), ("c08", "Out of Reach", "Four investigations.")]
 # real archive audio spoken by the person on film (not TTS): sentence -> (film, start s, end s). Iowa: President Bush at the
 # Norfolk memorial service, 24 Apr 1989 (NARA 636171244, White House TV, public domain), 579.15-582.25 s.
 CLIPS = {}
