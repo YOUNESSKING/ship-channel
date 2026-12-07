@@ -56,3 +56,26 @@ Looks used: line-art cutaway (maine-cut, maine-plan incl. a top view, maine-dept
   - sensitive wording attributed: "NOT SABOTAGE" removed, the telegram quote uses ellipses, NatGeo 1998 "more likely than Rickover thought", Trump's interview outlet named, "de facto oil blockade · Al Jazeera";
   - no photo reused within 3 min; sharper film picked for several shots.
 - Packaging: `PACKAGING.md` (titles 93/87/86, 20 vidIQ credits).
+
+## Render, critics, fixes (2026-12-07)
+- v1 master: QA 0 fail. Critic round 1 (9 critics) scored 3-6/10, mostly because 43 film segments rendered blank: the shared ship grade clips 10-bit ProRes to white or black. Fixed in `tools/maps/archive_shots.py` (8 bit before the grade). New gate: `tools/qa/blank_segments.py`. Full list in `CRITICS_r1.md`.
+- Narration fixes (attribution and facts):
+  - "The answer runs through a coal bunker"
+  - "Ten weeks later, America was at war with Spain"
+  - "late that afternoon"
+  - "No sign of a mine"
+  - "never agreed"
+  - "buoy number four"
+- Narration cuts and additions:
+  - the résumé block cut from the first 2 min
+  - four sourced lines added (#18, #29, #30, #41, #45) to keep 14:02
+  - title question now at 0:48.0
+- Parent rule check after the fixes: film 17% and c02 3/19 animated → 7 photo/text shots turned into film (clean windows), 2 c02 animations. Result: animation 34, film 21, photo 20, text 19, map 7%.
+- Verification critic on v2: 7.5/10, 35/39 MUST fixed. Its 6 open items fixed:
+  - c05 opening film
+  - c08 parade reel reuse → open-sea film, pillarboxed
+  - 65 label
+  - board camera sliver
+  - Guantánamo map edge
+  - depth wording
+- Effects at the funeral: the salute cue was removed (burial at sea), and the last-word sub thud too (below the big-beat level).

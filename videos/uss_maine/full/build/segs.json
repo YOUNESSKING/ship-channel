@@ -1373,9 +1373,10 @@
  {
   "kind": "film",
   "src": "loc_98500969.mov",
-  "ss": 16.0,
+  "ss": 14.0,
   "label": "ILLUSTRATIVE · EDISON FILM · OPEN SEA, 1898 (LIBRARY OF CONGRESS)",
   "grade": "ship",
+  "fit": "pillar",
   "file": "c08_s19.mp4",
   "dur": 3.14
  },

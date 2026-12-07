@@ -4,6 +4,5 @@ safe_area.js adjusted:
   size 25->25.4: CHIEF OF ENGINEERS, JUNE 1911 
   size 25->25.4: CONGRESS PAID, IN ALL
   size 25->25.4: AS RICKOVER, 1976, RECORDS
-  fit x0.92: $650,000
-  fit x0.95: BOW: A TANGLE OF STEEL
+  fit x0.97: $650,000
 PASS: no text breaks the size / safe-area / font rules (118.4 s checked every 0.5 s)

@@ -4,6 +4,4 @@ safe_area.js adjusted:
   size 25->25.4: SAMPSON COURT, 1898
   size 25->25.4: U.S. STATE DEPARTMENT, OFFICE 
   size 25->25.4: CONGRESS, JOINT RESOLUTION, 20
-  fit x0.97: U.S. NAVY COURT: A MINE.
-  fit x0.85: CAUSE THE WAR ON ITS OWN
 PASS: no text breaks the size / safe-area / font rules (75.1 s checked every 0.5 s)

@@ -34,7 +34,7 @@ SHOTS = [
      rings=[{"lon": SCUTTLE[0], "lat": SCUTTLE[1], "color": 0xD9572B, "radius": 20, "at": "@Cuban"}])),
  ("Under American law", L("maine-board", head="U.S. LAW ", head_red="", cards=[dict(tag="SUNKEN MILITARY CRAFT ACT, 2004", at="@law", kind="number", lines=["U.S. PROPERTY", "unless formally given up"])], verdict="", verdict_at=99, assets={"bg.jpg": PH("loc_2016798840")})),
  ("unless Washington formally", F(FFLEET, 30.0, f"ILLUSTRATIVE · {ED} · USS BROOKLYN, NEW YORK, 1898 {LOCS}")),
- ("But the water above her", F(FBUCC, 16.0, f"ILLUSTRATIVE · {ED} · OPEN SEA, 1898 {LOCS}")),
+ ("But the water above her", F(FBUCC, 14.0, f"ILLUSTRATIVE · {ED} · OPEN SEA, 1898 {LOCS}", fit="pillar")),
  ("Any American ship that wanted", K(F(FINDIANA, 28.0, f"ILLUSTRATIVE · {ED} · AN AMERICAN WARSHIP, 1898 {LOCS}"), [{"text": "CUBA'S PERMISSION", "at": "@permission", "size": 100, "color": "#D9572B"}], dim=.5)),
  ("And right now, that permission", F(FFLAG, 40.0, f"{ED} · THE U.S. FLAG OVER MORRO CASTLE, HAVANA, 1899 {LOCS}")),
  ("Since early this year", K(F(FEVAC, 60.0, f"ILLUSTRATIVE · {ED} · HAVANA, 1899 {LOCS}"), [{"text": "A DE FACTO", "at": "@blocked", "size": 96}, {"text": "OIL BLOCKADE", "at": "@oil", "size": 110, "color": "#D9572B"}], kicker="SINCE EARLY 2026 · AL JAZEERA", dim=0.5)),
