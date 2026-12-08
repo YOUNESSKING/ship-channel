@@ -35,7 +35,7 @@ PHON_FIX.update(json.load(open(os.path.join(HERE, "phon_fix.json"))) if os.path.
 # sentences of paragraph 5 are read from the narration file (they will be re-written after 12 November), so they are not here.
 HOOK = []
 CHAPTERS = [("c01", "Hook", "Nearly twelve hundred men sailed"), ("c02", "The Secret Cargo", "To understand those days in the water"),
-            ("c03", "Alone", "From Tinian she sailed to Guam"), ("c04", "Twelve Minutes", "Just after midnight on the thirtieth of July, Hashimoto"),
+            ("c03", "Alone", "From Tinian she sailed to Guam"), ("c04", "Twelve Minutes", "Minutes later, Hashimoto fired six"),
             ("c05", "The Water", "Very few of them had a raft"), ("c06", "Found by Accident", "On the fourth day"),
             ("c07", "The Court-Martial", "Then came the question of blame"), ("c08", "Fifty-Five Years", "Seven years later came the film"),
             ("c09", "The Last Man", "There was still one thing missing")]
