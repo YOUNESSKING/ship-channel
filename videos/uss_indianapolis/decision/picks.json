@@ -1,0 +1,218 @@
+[
+ {
+  "id": "m01",
+  "pick": "A",
+  "look": "line",
+  "scene": "indy-plan",
+  "how": "critics split: tie rule (higher 'proves the words' score, then look A)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m02",
+  "pick": "B",
+  "look": "line",
+  "scene": "indy-plan",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "B",
+  "c2": "A"
+ },
+ {
+  "id": "m03",
+  "pick": "B",
+  "look": "bars",
+  "scene": "indy-bars",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m04",
+  "pick": "B",
+  "look": "board",
+  "scene": "indy-board",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m05",
+  "pick": "A",
+  "look": "cut",
+  "scene": "indy-cut",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m06",
+  "pick": "A",
+  "look": "line",
+  "scene": "indy-plan",
+  "how": "critics split: tie rule (higher 'proves the words' score, then look A)",
+  "c1": "B",
+  "c2": "A"
+ },
+ {
+  "id": "m07",
+  "pick": "A",
+  "look": "bars",
+  "scene": "indy-bars",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m08",
+  "pick": "A",
+  "look": "route",
+  "scene": "indy-route",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m09",
+  "pick": "A",
+  "look": "route",
+  "scene": "indy-route",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m10",
+  "pick": "A",
+  "look": "board",
+  "scene": "indy-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m11",
+  "pick": "A",
+  "look": "top",
+  "scene": "indy-top",
+  "how": "critics split: tie rule (higher 'proves the words' score, then look A)",
+  "c1": "B",
+  "c2": "A"
+ },
+ {
+  "id": "m12",
+  "pick": "A",
+  "look": "night",
+  "scene": "indy-eras",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "B",
+  "c2": "A"
+ },
+ {
+  "id": "m13",
+  "pick": "A",
+  "look": "top",
+  "scene": "indy-top",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m14",
+  "pick": "A",
+  "look": "sink",
+  "scene": "indy-sink",
+  "how": "critics split: tie rule (higher 'proves the words' score, then look A)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m15",
+  "pick": "A",
+  "look": "bars",
+  "scene": "indy-bars",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m16",
+  "pick": "A",
+  "look": "route",
+  "scene": "indy-route",
+  "how": "critics split: tie rule (higher 'proves the words' score, then look A)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m17",
+  "pick": "A",
+  "look": "count",
+  "scene": "indy-count",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m18",
+  "pick": "A",
+  "look": "board",
+  "scene": "indy-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m19",
+  "pick": "B",
+  "look": "case",
+  "scene": "indy-case",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m20",
+  "pick": "A",
+  "look": "board",
+  "scene": "indy-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m21",
+  "pick": "A",
+  "look": "tele",
+  "scene": "indy-tele",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m22",
+  "pick": "B",
+  "look": "route",
+  "scene": "indy-route",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m23",
+  "pick": "A",
+  "look": "tele",
+  "scene": "indy-tele",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m24",
+  "pick": "B",
+  "look": "board",
+  "scene": "indy-board",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ }
+]

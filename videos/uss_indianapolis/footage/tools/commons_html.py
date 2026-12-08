@@ -88,8 +88,7 @@ if __name__ == "__main__":
             if not r or not r["ok"] or t in done: continue
             stem = stem_for(t); f = os.path.join(outdir, stem + ".jpg"); w = min(r["w"] or 3840, 3840)
             ok = False
-            for ww in (3840, 2560, 1920, 1280, 1024, 800, 640):  # Wikimedia now serves only standard thumbnail widths
-                if ww > w: continue
+            for ww in [x for x in (3840, 2560, 1920) if x <= w] + [1280]:  # Wikimedia serves only standard thumbnail widths; 1280 also works for smaller files (served at original size)
                 u = thumb_url(t, ww)
                 if not u: break
                 tmp = f + ".part"
