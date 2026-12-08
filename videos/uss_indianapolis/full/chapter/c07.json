@@ -1,0 +1,606 @@
+{
+ "key": "c07",
+ "title": "USS Indianapolis · The Court-Martial",
+ "words": "../build/words.json",
+ "audio_offset": 529.864,
+ "clips_dir": "../segments",
+ "duration": 102.795,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.63",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "DECEMBER 1945<small>THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III</small>",
+      "cls": "banner"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.4,
+       "lat": 36.7,
+       "alt": 420,
+       "look": [
+        -76.99,
+        38.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": -76.6,
+       "lat": 37.1,
+       "alt": 340,
+       "look": [
+        -76.99,
+        38.7
+       ],
+       "fov": 39
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t5.97",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "WASHINGTON NAVY YARD<small>3–19 DECEMBER 1945 · THE COURT-MARTIAL</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>WASHINGTON NAVY YARD",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.75,
+       "lat": 37.75,
+       "alt": 260,
+       "look": [
+        -76.995,
+        38.873
+       ],
+       "fov": 37
+      },
+      {
+       "t": 4.0,
+       "lon": -76.85,
+       "lat": 38.05,
+       "alt": 190,
+       "look": [
+        -76.995,
+        38.873
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.995,
+       "lat": 38.873,
+       "at": "@Washington"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -76.995,
+       "lat": 38.873,
+       "color": 14243627,
+       "radius": 4,
+       "at": "@Washington"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t9.63",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t13.77",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NIMITZ AND SPRUANCE",
+      "at": 0.1,
+      "size": 90
+     },
+     {
+      "text": "OPPOSED A TRIAL",
+      "at": "@opposed",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "CONGRESS LATER FOUND (2000)"
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t16.88",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s06.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THE COURT-MARTIAL WENT AHEAD",
+    "number": "2",
+    "number_at": "@two",
+    "unit": "CHARGES"
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t20.58",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t23.34",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t26.76",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t28.59",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t30.83",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s11.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HIS ORDERS LEFT ZIGZAGGING",
+      "at": "@orders",
+      "size": 84
+     },
+     {
+      "text": "UP TO HIM",
+      "at": "@up",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "CONGRESS LATER FOUND (2000)"
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t34.04",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t38.25",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t43.27",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t46.65",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t49.65",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t52.72",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t55.42",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t57.56",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HUNDREDS OF U.S. WARSHIPS",
+      "at": 0.1,
+      "size": 92
+     },
+     {
+      "text": "LOST IN COMBAT",
+      "at": "@lost",
+      "size": 100
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "CONGRESS LATER FOUND (2000)"
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t61.36",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s20.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "CAPTAIN COURT-MARTIALED FOR LOSING HIS SHIP TO THE ENEMY",
+    "number": "ONLY 1",
+    "number_at": "@only",
+    "subline": "CONGRESS LATER FOUND (2000)"
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t65.93",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t69.17",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t71.71",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t74.87",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t76.79",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t81.57",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s26.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“NEITHER CHARGED WITH,",
+      "at": "@neither",
+      "size": 86
+     },
+     {
+      "text": "NOR TRIED, FOR LOSING”",
+      "at": "@tried",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "U.S. NAVY PUBLIC RELEASE, 23 FEB 1946"
+   }
+  },
+  {
+   "id": "s27",
+   "start": "t86.21",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t88.85",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t93.10",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s29.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HE NEVER RECOVERED",
+      "at": "@never",
+      "size": 96
+     },
+     {
+      "text": "FROM THE STIGMA",
+      "at": "@stigma",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "CONGRESS LATER FOUND (2000)"
+   }
+  },
+  {
+   "id": "s30",
+   "start": "t98.22",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s30.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "CHARLES B. McVAY III",
+    "number": "1968",
+    "number_at": "@1968"
+   }
+  }
+ ]
+}

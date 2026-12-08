@@ -1,0 +1,1200 @@
+[
+ {
+  "file": "l_c01_s05.mp4",
+  "scene": "indy-plan",
+  "p": {
+   "draw": 1.0,
+   "title": "PARTS OF THE FIRST ATOMIC BOMB USED IN WAR",
+   "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE",
+   "callouts": [
+    {
+     "cargo": "crate",
+     "text": "A WOODEN CRATE · HANGAR DECK",
+     "at": 1.6,
+     "up": 260
+    },
+    {
+     "cargo": "canister",
+     "text": "A CANISTER · OFFICER'S CABIN",
+     "at": 2.86,
+     "up": 270,
+     "dx": 460,
+     "elbow": 0,
+     "red": true
+    }
+   ],
+   "dur": 5.2
+  }
+ },
+ {
+  "file": "l_c01_s07.mp4",
+  "scene": "indy-plan",
+  "p": {
+   "draw": 0.4,
+   "title": "TWO TORPEDOES · 30 JULY 1945",
+   "kicker": "ANIMATION · SCHEMATIC · JUST AFTER MIDNIGHT · HIT POSITIONS APPROXIMATE",
+   "hits": [
+    {
+     "id": "t1",
+     "at": 0.8,
+     "hole": true,
+     "text": "TORPEDO 1"
+    },
+    {
+     "id": "t2",
+     "at": 1.5,
+     "hole": true,
+     "text": "TORPEDO 2"
+    }
+   ],
+   "dur": 2.25
+  }
+ },
+ {
+  "file": "l_c01_s09.mp4",
+  "scene": "indy-bars",
+  "p": {
+   "max": 1200,
+   "ticks": [
+    0,
+    300,
+    600,
+    900,
+    1200
+   ],
+   "tick_fmt": "{v}",
+   "title": "CLOSE TO 900 INTO THE SEA",
+   "kicker": "ANIMATION · MEN · NHHC FINAL ACCOUNTING (2018)",
+   "sheet_h": 760,
+   "items": [
+    {
+     "label": "1,195 SAILED",
+     "from": 0,
+     "to": 1195,
+     "at": 0.1
+    },
+    {
+     "label": "CLOSE TO 900 WENT INTO THE SEA",
+     "from": 0,
+     "to": 900,
+     "soft": 800,
+     "at": 0.58
+    }
+   ],
+   "dur": 3.13
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148728740.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s15.mp4",
+  "scene": "indy-tele",
+  "p": {
+   "title": "COURT-MARTIAL TO EXONERATED",
+   "ph": "ANIMATION · PHOTO: USS INDIANAPOLIS, 10 JULY 1945 (U.S. NAVY / NARA)",
+   "even": true,
+   "alt": false,
+   "items": [
+    {
+     "year": 1945,
+     "label": "COURT-MARTIALED",
+     "at": 0.1
+    },
+    {
+     "year": 2001,
+     "label": [
+      "EXONERATED",
+      "IN HIS RECORD"
+     ],
+     "at": 2.72,
+     "red": true
+    }
+   ],
+   "span": {
+    "from": 0,
+    "to": 1,
+    "at": 0.76,
+    "text": "MORE THAN HALF A CENTURY"
+   },
+   "dur": 4.96
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_505631723.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s19.mp4",
+  "scene": "indy-board",
+  "p": {
+   "head": "THE ANSWER RUNS THROUGH",
+   "head_red": "",
+   "kicker": "THREE THREADS",
+   "cards": [
+    {
+     "tag": "THREAD 1",
+     "kind": "text",
+     "lines": [
+      "A SECRET",
+      "CARGO"
+     ],
+     "at": 1.5
+    },
+    {
+     "tag": "THREAD 2",
+     "kind": "text",
+     "lines": [
+      "A WARNING THAT",
+      "NEVER REACHED",
+      "HER CAPTAIN"
+     ],
+     "red": true,
+     "at": 3.1
+    }
+   ],
+   "dur": 5.51
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727930.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s20.mp4",
+  "scene": "indy-board",
+  "p": {
+   "head": "THE ANSWER RUNS THROUGH",
+   "head_red": "",
+   "kicker": "THREE THREADS",
+   "cards": [
+    {
+     "tag": "THREAD 1",
+     "kind": "text",
+     "lines": [
+      "A SECRET",
+      "CARGO"
+     ],
+     "at": -2
+    },
+    {
+     "tag": "THREAD 2",
+     "kind": "text",
+     "lines": [
+      "A WARNING THAT",
+      "NEVER REACHED",
+      "HER CAPTAIN"
+     ],
+     "red": true,
+     "at": -1
+    },
+    {
+     "tag": "THREAD 3",
+     "kind": "text",
+     "lines": [
+      "A SCHOOLBOY'S",
+      "HISTORY PROJECT"
+     ],
+     "at": 0.44
+    }
+   ],
+   "wide_at": 1.32,
+   "dur": 2.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727930.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s04.mp4",
+  "scene": "indy-cut",
+  "p": {
+   "zoom": 1,
+   "ghost": 0.7,
+   "title": "OFF OKINAWA, 31 MARCH 1945",
+   "kicker": "ANIMATION · SCHEMATIC · POSITION APPROXIMATE",
+   "through": {
+    "x": 80,
+    "at": 0.8,
+    "text": "ITS BOMB WENT STRAIGHT THROUGH HER",
+    "sub": "A SUICIDE PLANE · PORT QUARTER, AFT (THE HIDDEN SIDE) · 9 KILLED",
+    "dx": 40,
+    "dy": 380
+   },
+   "dur": 4.02
+  }
+ },
+ {
+  "file": "l_c02_s09.mp4",
+  "scene": "indy-plan",
+  "p": {
+   "draw": 0.8,
+   "zoom": 1.25,
+   "zoom_at": 0.2,
+   "fx": 300,
+   "title": "HUNTERS POINT, SAN FRANCISCO, JULY 1945",
+   "callouts": [
+    {
+     "cargo": "crate",
+     "text": "A LARGE WOODEN CRATE",
+     "sub": "LASHED DOWN ON THE HANGAR DECK",
+     "up": 330,
+     "at": 1.66
+    }
+   ],
+   "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE",
+   "dur": 5.94
+  }
+ },
+ {
+  "file": "l_c02_s10.mp4",
+  "scene": "indy-plan",
+  "p": {
+   "draw": 0.2,
+   "zoom": 1.6,
+   "zoom_at": 0.1,
+   "fx": 385,
+   "title": "THE CANISTER",
+   "callouts": [
+    {
+     "cargo": "crate",
+     "text": "A LARGE WOODEN CRATE",
+     "sub": "LASHED DOWN ON THE HANGAR DECK",
+     "up": 330,
+     "at": -1
+    },
+    {
+     "cargo": "canister",
+     "text": "A SMALLER, HEAVY CANISTER",
+     "sub": "BOLTED TO THE FLOOR OF AN OFFICER'S CABIN",
+     "up": 270,
+     "dx": 460,
+     "elbow": 0,
+     "red": true,
+     "at": 1.1
+    }
+   ],
+   "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE",
+   "dur": 5.37
+  }
+ },
+ {
+  "file": "l_c02_s14.mp4",
+  "scene": "indy-bars",
+  "p": {
+   "max": 100,
+   "ticks": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ],
+   "tick_fmt": "{v} %",
+   "title": "ABOUT HALF",
+   "sheet_h": 640,
+   "kicker": "ANIMATION · BY THE ESTIMATE OF THE NAVY'S OWN HISTORIANS (NHHC) · JULY 1945",
+   "items": [
+    {
+     "label": "ALL THE BOMB-GRADE URANIUM AMERICA HAD",
+     "from": 0,
+     "to": 100,
+     "at": 0.3
+    },
+    {
+     "label": "IN THE CANISTER: ABOUT HALF",
+     "from": 0,
+     "to": 50,
+     "at": 3.54,
+     "hero": true
+    }
+   ],
+   "dur": 6.09
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727932.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s19.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "16 JULY 1945 · THE SAME MORNING",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": -114,
+    "lat": 35,
+    "ppd": 70
+   },
+   "pins": [
+    {
+     "lon": -122.42,
+     "lat": 37.8,
+     "text": "SAN FRANCISCO",
+     "sub": "SAILED 08:00",
+     "at": 0.1,
+     "dy": -60
+    },
+    {
+     "lon": -106.48,
+     "lat": 33.68,
+     "text": "NEW MEXICO DESERT",
+     "sub": "≈3½ HOURS EARLIER",
+     "at": 2.48,
+     "align": "right",
+     "red": true,
+     "dy": 60
+    }
+   ],
+   "notes": [
+    {
+     "text": "THE FIRST ATOMIC TEST",
+     "sub": "TRINITY · 16 JULY 1945",
+     "x": 1460,
+     "y": 330,
+     "at": 3.04,
+     "align": "center"
+    }
+   ],
+   "dur": 4.27
+  }
+ },
+ {
+  "file": "l_c02_s21.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "THE RUN TO TINIAN, JULY 1945",
+   "route": [
+    [
+     -122.42,
+     37.8
+    ],
+    [
+     -157.95,
+     21.35
+    ]
+   ],
+   "draw": [
+    0.1,
+    1.6
+   ],
+   "pins": [
+    {
+     "lon": -122.42,
+     "lat": 37.8,
+     "text": "SAN FRANCISCO",
+     "sub": "SAILED 16 JULY, 08:00",
+     "align": "right",
+     "dx": -40,
+     "dy": -70,
+     "at": 0.1
+    },
+    {
+     "lon": -157.95,
+     "lat": 21.35,
+     "text": "PEARL HARBOR",
+     "sub": "74.5 HOURS · A RECORD",
+     "dy": 60,
+     "red": true,
+     "at": 1.52
+    }
+   ],
+   "view0": {
+    "lon": 178,
+    "lat": 26,
+    "ppd": 14.5
+   },
+   "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
+   "dur": 4.69
+  }
+ },
+ {
+  "file": "l_c02_s22.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "THE RUN TO TINIAN, JULY 1945",
+   "tracks": [
+    {
+     "pts": [
+      [
+       -122.42,
+       37.8
+      ],
+      [
+       -157.95,
+       21.35
+      ]
+     ],
+     "at": -1,
+     "dur": 0.1,
+     "marker": false
+    },
+    {
+     "pts": [
+      [
+       -157.95,
+       21.35
+      ],
+      [
+       145.63,
+       15.0
+      ]
+     ],
+     "at": 0.3,
+     "dur": 3.6
+    }
+   ],
+   "pins": [
+    {
+     "lon": -122.42,
+     "lat": 37.8,
+     "text": "SAN FRANCISCO",
+     "sub": "SAILED 16 JULY, 08:00",
+     "align": "right",
+     "dx": -40,
+     "dy": -70,
+     "at": -1
+    },
+    {
+     "lon": -157.95,
+     "lat": 21.35,
+     "text": "PEARL HARBOR",
+     "sub": "74.5 HOURS · A RECORD",
+     "dy": 60,
+     "red": true,
+     "at": -1
+    },
+    {
+     "lon": 145.63,
+     "lat": 15.0,
+     "text": "TINIAN",
+     "sub": "IN THE MARIANAS",
+     "at": 3.7,
+     "dy": 60
+    }
+   ],
+   "view0": {
+    "lon": 178,
+    "lat": 26,
+    "ppd": 14.5
+   },
+   "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
+   "dur": 5.92
+  }
+ },
+ {
+  "file": "l_c03_s02.mp4",
+  "scene": "indy-route",
+  "p": {
+   "tracks": [
+    {
+     "pts": [
+      [
+       144.79,
+       13.44
+      ],
+      [
+       125.55,
+       10.75
+      ]
+     ],
+     "at": 0.5,
+     "dur": 2.4
+    }
+   ],
+   "pins": [
+    {
+     "lon": 144.79,
+     "lat": 13.44,
+     "text": "GUAM",
+     "sub": "SAILED 28 JULY",
+     "align": "right",
+     "dy": -56,
+     "at": 0.1
+    },
+    {
+     "lon": 125.55,
+     "lat": 10.75,
+     "text": "LEYTE GULF",
+     "sub": "THE PHILIPPINES",
+     "dx": 140,
+     "dy": 70,
+     "at": 2.36
+    }
+   ],
+   "title": "GUAM TO LEYTE, ALONE",
+   "view0": {
+    "lon": 135,
+    "lat": 12,
+    "ppd": 68
+   },
+   "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
+   "dur": 4.07
+  }
+ },
+ {
+  "file": "l_c03_s11.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "24 JULY 1945 · USS UNDERHILL",
+     "kind": "text",
+     "lines": [
+      "SUNK BY A KAITEN",
+      "SUICIDE TORPEDO",
+      "FROM SUBMARINE I-53"
+     ],
+     "small": "FOUR DAYS BEFORE SHE LEFT GUAM",
+     "at": 0.64
+    }
+   ],
+   "head": "WHAT CONGRESS LATER FOUND (2000)",
+   "head_red": "",
+   "kicker": "PUBLIC LAW 106-398 · NOT OUR VERDICT: THE FINDINGS OF CONGRESS",
+   "dur": 4.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727934.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s13.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "24 JULY 1945 · USS UNDERHILL",
+     "kind": "text",
+     "lines": [
+      "SUNK BY A KAITEN",
+      "SUICIDE TORPEDO",
+      "FROM SUBMARINE I-53"
+     ],
+     "small": "FOUR DAYS BEFORE SHE LEFT GUAM",
+     "at": -2
+    },
+    {
+     "tag": "CONGRESS LATER FOUND (2000)",
+     "kind": "text",
+     "lines": [
+      "CODE-BREAKERS KNEW",
+      "I-58 WAS IN THE",
+      "AREA OF HER COURSE"
+     ],
+     "small": "PUBLIC LAW 106-398",
+     "at": 1.82
+    }
+   ],
+   "head": "WHAT CONGRESS LATER FOUND (2000)",
+   "head_red": "",
+   "kicker": "PUBLIC LAW 106-398 · NOT OUR VERDICT: THE FINDINGS OF CONGRESS",
+   "dur": 4.77
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727934.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s15.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "24 JULY 1945 · USS UNDERHILL",
+     "kind": "text",
+     "lines": [
+      "SUNK BY A KAITEN",
+      "SUICIDE TORPEDO",
+      "FROM SUBMARINE I-53"
+     ],
+     "small": "FOUR DAYS BEFORE SHE LEFT GUAM",
+     "at": -2
+    },
+    {
+     "tag": "CONGRESS LATER FOUND (2000)",
+     "kind": "text",
+     "lines": [
+      "CODE-BREAKERS KNEW",
+      "I-58 WAS IN THE",
+      "AREA OF HER COURSE"
+     ],
+     "small": "PUBLIC LAW 106-398",
+     "at": -1
+    },
+    {
+     "tag": "CONGRESS LATER FOUND (2000)",
+     "kind": "text",
+     "lines": [
+      "McVAY WAS",
+      "NOT TOLD"
+     ],
+     "small": "PUBLIC LAW 106-398",
+     "red": true,
+     "at": 0.42
+    }
+   ],
+   "head": "WHAT CONGRESS LATER FOUND (2000)",
+   "head_red": "",
+   "kicker": "PUBLIC LAW 106-398 · NOT OUR VERDICT: THE FINDINGS OF CONGRESS",
+   "dur": 2.56
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727934.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s16.mp4",
+  "scene": "indy-top",
+  "p": {
+   "title": "ZIGZAG: A STEERING PATTERN",
+   "ship": {
+    "x0": 1500,
+    "x1": 1200,
+    "at": 0,
+    "dur": 5.6
+   },
+   "zigzag": {
+    "at": 0.9,
+    "y": 800,
+    "text": "ZIGZAG: HARDER TO HIT"
+   },
+   "labels": [
+    {
+     "text": "USS INDIANAPOLIS",
+     "sub": "HER ORDERS: ZIGZAG LEFT UP TO HER CAPTAIN",
+     "x": 1350,
+     "y": 560,
+     "at": 0.3
+    }
+   ],
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "spread": null,
+   "sub": null,
+   "dur": 5.93
+  }
+ },
+ {
+  "file": "l_c03_s18.mp4",
+  "scene": "indy-top",
+  "p": {
+   "title": "NIGHT OF 29 JULY 1945",
+   "ship": {
+    "x0": 1300,
+    "x1": 1050,
+    "at": 0,
+    "dur": 3.4
+   },
+   "zigzag": {
+    "at": -1,
+    "y": 800
+   },
+   "labels": [
+    {
+     "text": "THAT NIGHT",
+     "sub": "A STRAIGHT COURSE",
+     "x": 1180,
+     "y": 560,
+     "at": 1.88,
+     "red": true
+    }
+   ],
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "spread": null,
+   "sub": null,
+   "dur": 3.33
+  }
+ },
+ {
+  "file": "l_c03_s26.mp4",
+  "scene": "indy-eras",
+  "p": {
+   "moon": {
+    "at": 1.64,
+    "dur": 1.6,
+    "x": 1380,
+    "y": 300
+   },
+   "labels": [],
+   "title": "NIGHT OF 29–30 JULY 1945",
+   "kicker": "ANIMATION · SCHEMATIC · THE VIEW FROM I-58",
+   "dur": 4.17
+  }
+ },
+ {
+  "file": "l_c03_s27.mp4",
+  "scene": "indy-eras",
+  "p": {
+   "moon": {
+    "at": -3,
+    "dur": 0.1,
+    "x": 1380,
+    "y": 300
+   },
+   "labels": [
+    {
+     "text": "A DARK SHAPE ON THE HORIZON",
+     "at": 1.38,
+     "x": 120,
+     "y": 330
+    }
+   ],
+   "title": "NIGHT OF 29–30 JULY 1945",
+   "kicker": "ANIMATION · SCHEMATIC · THE VIEW FROM I-58",
+   "dur": 3.86
+  }
+ },
+ {
+  "file": "l_c07_s07.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "CHARGE 1",
+     "kind": "text",
+     "lines": [
+      "FAILING TO ORDER",
+      "ABANDON SHIP IN TIME"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "ACQUITTED",
+     "stamp_red": false,
+     "at": 0.05,
+     "stamp_at": 99
+    }
+   ],
+   "head": "THE COURT-MARTIAL, ",
+   "head_red": "DEC 1945",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT'S VERDICTS, NOT OURS",
+   "dur": 3.11
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6919451.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s08.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "CHARGE 1",
+     "kind": "text",
+     "lines": [
+      "FAILING TO ORDER",
+      "ABANDON SHIP IN TIME"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "ACQUITTED",
+     "stamp_red": false,
+     "at": -1,
+     "stamp_at": 99
+    },
+    {
+     "tag": "CHARGE 2",
+     "kind": "text",
+     "lines": [
+      "HAZARDING HIS SHIP",
+      "BY FAILING TO ZIGZAG"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "CONVICTED",
+     "at": 0.24,
+     "stamp_at": 99
+    }
+   ],
+   "head": "THE COURT-MARTIAL, ",
+   "head_red": "DEC 1945",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT'S VERDICTS, NOT OURS",
+   "dur": 3.77
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6919451.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s09.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "CHARGE 1",
+     "kind": "text",
+     "lines": [
+      "FAILING TO ORDER",
+      "ABANDON SHIP IN TIME"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "ACQUITTED",
+     "stamp_red": false,
+     "at": -1,
+     "stamp_at": 0.38
+    },
+    {
+     "tag": "CHARGE 2",
+     "kind": "text",
+     "lines": [
+      "HAZARDING HIS SHIP",
+      "BY FAILING TO ZIGZAG"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "CONVICTED",
+     "at": -1,
+     "stamp_at": 99
+    }
+   ],
+   "head": "THE COURT-MARTIAL, ",
+   "head_red": "DEC 1945",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT'S VERDICTS, NOT OURS",
+   "dur": 2.18
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6919451.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s13.mp4",
+  "scene": "indy-case",
+  "p": {
+   "focus": 0,
+   "at": 0.34,
+   "title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS",
+   "strip": false,
+   "cards": [
+    {
+     "date": "13 DEC 1945",
+     "tag": "WITNESS · BROUGHT FROM JAPAN",
+     "lines": [
+      "CDR MOCHITSURA",
+      "HASHIMOTO",
+      "COMMANDER, I-58"
+     ],
+     "small": "THE MAN WHO SANK HER TOOK THE STAND",
+     "red": true,
+     "cap": "PHOTO: THE SHIP HE SANK, USS INDIANAPOLIS, c.1937 (NHHC NH 53230)"
+    },
+    {
+     "date": "DEC 1945",
+     "tag": "THE COURT ITSELF",
+     "lines": [
+      "RECOMMENDED",
+      "MERCY"
+     ],
+     "small": "SOURCE: NHHC",
+     "cap": "PHOTO: HER GENERAL PLANS, 1933 (NARA)"
+    },
+    {
+     "date": "1946",
+     "tag": "THE SECRETARY OF THE NAVY",
+     "lines": [
+      "REMITTED THE",
+      "SENTENCE",
+      "IN FULL"
+     ],
+     "small": "McVAY RESTORED TO DUTY · SOURCE: NHHC",
+     "red": true,
+     "cap": "PHOTO: USS INDIANAPOLIS OFF MARE ISLAND, APRIL 1942 (NARA 19-N-29298)"
+    }
+   ],
+   "dur": 5.36
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_NH_53230.jpg",
+   "img1.jpg": "footage/src/photos/nara_6919451.jpg",
+   "img2.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_19_N_29298.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s15.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "CHARGE 1",
+     "kind": "text",
+     "lines": [
+      "FAILING TO ORDER",
+      "ABANDON SHIP IN TIME"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "ACQUITTED",
+     "stamp_red": false,
+     "at": -1,
+     "stamp_at": -1
+    },
+    {
+     "tag": "CHARGE 2",
+     "kind": "text",
+     "lines": [
+      "HAZARDING HIS SHIP",
+      "BY FAILING TO ZIGZAG"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "CONVICTED",
+     "at": -1,
+     "stamp_at": 99
+    },
+    {
+     "tag": "WITNESS · CDR HASHIMOTO, I-58",
+     "kind": "text",
+     "lines": [
+      "ZIGZAGGING WOULD",
+      "NOT HAVE SAVED HER"
+     ],
+     "small": "HIS TESTIMONY, PARAPHRASED · CONGRESS (2000)",
+     "at": 1.0,
+     "stamp_at": 99,
+     "red": true
+    }
+   ],
+   "head": "THE COURT-MARTIAL, ",
+   "head_red": "DEC 1945",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT'S VERDICTS, NOT OURS",
+   "dur": 3.36
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6919451.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s17.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "CHARGE 1",
+     "kind": "text",
+     "lines": [
+      "FAILING TO ORDER",
+      "ABANDON SHIP IN TIME"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "ACQUITTED",
+     "stamp_red": false,
+     "at": -1,
+     "stamp_at": -1
+    },
+    {
+     "tag": "CHARGE 2",
+     "kind": "text",
+     "lines": [
+      "HAZARDING HIS SHIP",
+      "BY FAILING TO ZIGZAG"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "CONVICTED",
+     "at": -1,
+     "stamp_at": 0.5
+    },
+    {
+     "tag": "WITNESS · CDR HASHIMOTO, I-58",
+     "kind": "text",
+     "lines": [
+      "ZIGZAGGING WOULD",
+      "NOT HAVE SAVED HER"
+     ],
+     "small": "HIS TESTIMONY, PARAPHRASED · CONGRESS (2000)",
+     "at": -1,
+     "stamp_at": 99
+    }
+   ],
+   "wide_at": -1,
+   "head": "THE COURT-MARTIAL, ",
+   "head_red": "DEC 1945",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT'S VERDICTS, NOT OURS",
+   "dur": 3.04
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6919451.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s22.mp4",
+  "scene": "indy-case",
+  "p": {
+   "focus": 1,
+   "from": 0,
+   "slide": 0.5,
+   "at": 0.84,
+   "title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS",
+   "strip": false,
+   "cards": [
+    {
+     "date": "13 DEC 1945",
+     "tag": "WITNESS · BROUGHT FROM JAPAN",
+     "lines": [
+      "CDR MOCHITSURA",
+      "HASHIMOTO",
+      "COMMANDER, I-58"
+     ],
+     "small": "THE MAN WHO SANK HER TOOK THE STAND",
+     "red": true,
+     "cap": "PHOTO: THE SHIP HE SANK, USS INDIANAPOLIS, c.1937 (NHHC NH 53230)"
+    },
+    {
+     "date": "DEC 1945",
+     "tag": "THE COURT ITSELF",
+     "lines": [
+      "RECOMMENDED",
+      "MERCY"
+     ],
+     "small": "SOURCE: NHHC",
+     "cap": "PHOTO: HER GENERAL PLANS, 1933 (NARA)"
+    },
+    {
+     "date": "1946",
+     "tag": "THE SECRETARY OF THE NAVY",
+     "lines": [
+      "REMITTED THE",
+      "SENTENCE",
+      "IN FULL"
+     ],
+     "small": "McVAY RESTORED TO DUTY · SOURCE: NHHC",
+     "red": true,
+     "cap": "PHOTO: USS INDIANAPOLIS OFF MARE ISLAND, APRIL 1942 (NARA 19-N-29298)"
+    }
+   ],
+   "dur": 2.89
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_NH_53230.jpg",
+   "img1.jpg": "footage/src/photos/nara_6919451.jpg",
+   "img2.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_19_N_29298.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s23.mp4",
+  "scene": "indy-case",
+  "p": {
+   "focus": 2,
+   "from": 1,
+   "slide": 0.5,
+   "at": 1.0,
+   "title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS",
+   "strip": false,
+   "cards": [
+    {
+     "date": "13 DEC 1945",
+     "tag": "WITNESS · BROUGHT FROM JAPAN",
+     "lines": [
+      "CDR MOCHITSURA",
+      "HASHIMOTO",
+      "COMMANDER, I-58"
+     ],
+     "small": "THE MAN WHO SANK HER TOOK THE STAND",
+     "red": true,
+     "cap": "PHOTO: THE SHIP HE SANK, USS INDIANAPOLIS, c.1937 (NHHC NH 53230)"
+    },
+    {
+     "date": "DEC 1945",
+     "tag": "THE COURT ITSELF",
+     "lines": [
+      "RECOMMENDED",
+      "MERCY"
+     ],
+     "small": "SOURCE: NHHC",
+     "cap": "PHOTO: HER GENERAL PLANS, 1933 (NARA)"
+    },
+    {
+     "date": "1946",
+     "tag": "THE SECRETARY OF THE NAVY",
+     "lines": [
+      "REMITTED THE",
+      "SENTENCE",
+      "IN FULL"
+     ],
+     "small": "McVAY RESTORED TO DUTY · SOURCE: NHHC",
+     "red": true,
+     "cap": "PHOTO: USS INDIANAPOLIS OFF MARE ISLAND, APRIL 1942 (NARA 19-N-29298)"
+    }
+   ],
+   "dur": 3.5
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_NH_53230.jpg",
+   "img1.jpg": "footage/src/photos/nara_6919451.jpg",
+   "img2.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_19_N_29298.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s27.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "CHARGE 1",
+     "kind": "text",
+     "lines": [
+      "FAILING TO ORDER",
+      "ABANDON SHIP IN TIME"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "ACQUITTED",
+     "stamp_red": false,
+     "at": -1,
+     "stamp_at": -1
+    },
+    {
+     "tag": "CHARGE 2",
+     "kind": "text",
+     "lines": [
+      "HAZARDING HIS SHIP",
+      "BY FAILING TO ZIGZAG"
+     ],
+     "small": "SOURCE: NHHC",
+     "stamp": "CONVICTED",
+     "at": -1,
+     "stamp_at": -1
+    }
+   ],
+   "verdict": "STAYED ON HIS RECORD",
+   "verdict_at": 1.14,
+   "head": "THE COURT-MARTIAL, ",
+   "head_red": "DEC 1945",
+   "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT'S VERDICTS, NOT OURS",
+   "dur": 2.98
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_6919451.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s28.mp4",
+  "scene": "indy-tele",
+  "p": {
+   "items": [
+    {
+     "year": 1945,
+     "text": "DEC 1945",
+     "label": "COURT-MARTIAL",
+     "at": 0.1
+    },
+    {
+     "year": 1946,
+     "text": "1946",
+     "label": "BACK TO DUTY",
+     "at": 0.5
+    },
+    {
+     "year": 1949,
+     "text": "1949",
+     "label": [
+      "RETIRED,",
+      "REAR ADMIRAL"
+     ],
+     "at": 1.08
+    }
+   ],
+   "title": "CHARLES B. McVAY III",
+   "ph": "ANIMATION · PHOTO: HIS SHIP AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+   "even": true,
+   "alt": false,
+   "dim": 0.55,
+   "dur": 4.6
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727932.jpg"
+  }
+ }
+]

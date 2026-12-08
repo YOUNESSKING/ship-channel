@@ -1,0 +1,503 @@
+{
+ "key": "c01",
+ "title": "USS Indianapolis · Hook",
+ "words": "../build/words.json",
+ "audio_offset": 0.0,
+ "clips_dir": "../segments",
+ "duration": 62.687,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE PHILIPPINE SEA<small>HER LAST VOYAGE · JULY 1945</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "GUAM",
+      "cls": "place"
+     },
+     {
+      "text": "USS INDIANAPOLIS · LOST HERE",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 140.2,
+       "lat": 7.6,
+       "alt": 900,
+       "look": [
+        138.0,
+        12.4
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.3,
+       "lon": 137.0,
+       "lat": 8.9,
+       "alt": 620,
+       "look": [
+        135.4,
+        12.1
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 144.79,
+       "lat": 13.44,
+       "at": 0.3
+      },
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "at": 2.2
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         144.79,
+         13.44
+        ],
+        [
+         134.8,
+         12.03
+        ]
+       ],
+       "color": 10476784,
+       "at": 0.2,
+       "dur": 2.0
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "color": 10476784,
+       "radius": 6,
+       "at": 2.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t3.21",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t5.67",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t7.78",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s04.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "HAROLD BRAY · THE LAST LIVING SURVIVOR",
+    "number": "99",
+    "number_at": "@ninety",
+    "unit": "YEARS OLD"
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t11.15",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t16.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "PHILIPPINE SEA<small>30 JULY 1945 · JUST AFTER MIDNIGHT</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "USS INDIANAPOLIS",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 135.6,
+       "lat": 10.2,
+       "alt": 420,
+       "look": [
+        134.8,
+        12.03
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.3,
+       "lon": 135.2,
+       "lat": 10.9,
+       "alt": 280,
+       "look": [
+        134.8,
+        12.05
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "at": "@midnight"
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "color": 10476784,
+       "radius": 5,
+       "at": "@midnight"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t19.28",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t21.18",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s08.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SHE SANK IN ABOUT",
+    "number": "12",
+    "number_at": "@twelve",
+    "unit": "MINUTES"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t23.65",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t26.43",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t28.20",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s11.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "CAME HOME",
+    "number": "316",
+    "number_at": "@sixteen",
+    "unit": "SURVIVORS"
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t31.00",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s12.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "A HOLLYWOOD FILM",
+    "number": "1975",
+    "number_at": "@1975",
+    "subline": "THE FILM JAWS MADE THIS STORY FAMOUS"
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t35.21",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s13.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AND GOT PARTS OF IT",
+      "at": 0.1,
+      "size": 92
+     },
+     {
+      "text": "WRONG",
+      "at": "@wrong",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t37.31",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t39.49",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t44.10",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HOW DID NEARLY 1,200 MEN",
+      "at": 0.1,
+      "size": 86
+     },
+     {
+      "text": "COME DOWN TO ONE?",
+      "at": "@one",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t48.45",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t50.65",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "NO ONE EVEN REPORTED",
+      "at": "@why",
+      "size": 92
+     },
+     {
+      "text": "HER MISSING",
+      "at": "@missing",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "WHY?"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t54.89",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t60.05",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

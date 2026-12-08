@@ -1,0 +1,752 @@
+{
+ "key": "c02",
+ "title": "USS Indianapolis · The Secret Cargo",
+ "words": "../build/words.json",
+ "audio_offset": 62.687,
+ "clips_dir": "../segments",
+ "duration": 107.072,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.69",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s02.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "START WITH",
+      "at": 0.1,
+      "size": 92
+     },
+     {
+      "text": "A CRATE",
+      "at": "@crate",
+      "size": 124,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "SPRING 1945"
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t6.63",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t11.24",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t14.91",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MARE ISLAND NAVY YARD, CALIFORNIA<small>1945 · REPAIRS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>MARE ISLAND",
+      "cls": ""
+     },
+     {
+      "text": "SAN FRANCISCO BAY",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.7,
+       "lat": 37.0,
+       "alt": 340,
+       "look": [
+        -122.27,
+        38.09
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -122.45,
+       "lat": 37.45,
+       "alt": 200,
+       "look": [
+        -122.27,
+        38.09
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.27,
+       "lat": 38.09,
+       "at": "@Mare"
+      },
+      {
+       "lon": -122.35,
+       "lat": 37.7,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": -122.27,
+       "lat": 38.09,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Mare"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t18.88",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s06.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "HE JOINED HER HERE",
+    "text": "SEAMAN 2ND CLASS HAROLD BRAY · HIS FIRST SHIP",
+    "at": "@Harold"
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t22.97",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t27.32",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "HUNTERS POINT, SAN FRANCISCO<small>JULY 1945</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>HUNTERS POINT",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.55,
+       "lat": 37.3,
+       "alt": 260,
+       "look": [
+        -122.37,
+        37.73
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.0,
+       "lon": -122.45,
+       "lat": 37.48,
+       "alt": 170,
+       "look": [
+        -122.37,
+        37.73
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.37,
+       "lat": 37.73,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -122.37,
+       "lat": 37.73,
+       "color": 14243627,
+       "radius": 5,
+       "at": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t30.06",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t35.65",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t40.67",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t44.73",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s12.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "THEY WORKED FOR",
+    "text": "THE MANHATTAN PROJECT",
+    "at": "@Manhattan"
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t49.35",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s13.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "INSIDE THE CANISTER",
+    "number": "U-235",
+    "number_at": "@uranium",
+    "subline": "URANIUM FOR THE BOMB CALLED LITTLE BOY"
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t53.82",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t59.56",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t64.72",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s16.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "HER CAPTAIN",
+    "text": "CAPT. CHARLES B. McVAY III",
+    "at": "@Charles"
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t67.84",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t70.59",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SAN FRANCISCO<small>16 JULY 1945 · 08:00</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "HUNTERS POINT",
+      "cls": "place"
+     },
+     {
+      "text": "GOLDEN GATE",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.6,
+       "lat": 37.35,
+       "alt": 230,
+       "look": [
+        -122.4,
+        37.75
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.8,
+       "lon": -123.1,
+       "lat": 37.05,
+       "alt": 420,
+       "look": [
+        -123.6,
+        37.65
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.37,
+       "lat": 37.73,
+       "at": 0.2
+      },
+      {
+       "lon": -122.48,
+       "lat": 37.81,
+       "at": "@morning"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -122.37,
+         37.73
+        ],
+        [
+         -122.4,
+         37.8
+        ],
+        [
+         -122.48,
+         37.81
+        ],
+        [
+         -123.3,
+         37.7
+        ],
+        [
+         -124.6,
+         37.4
+        ]
+       ],
+       "color": 14243627,
+       "at": "@eight",
+       "dur": 2.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t74.28",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t78.20",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE FIRST ATOMIC BOMB WAS TESTED",
+      "at": 0.1,
+      "size": 80
+     },
+     {
+      "text": "NOBODY ABOARD KNEW",
+      "at": "@Nobody",
+      "size": 112,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t83.38",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t87.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c02_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t93.30",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "TINIAN, MARIANA ISLANDS<small>26 JULY 1945</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>TINIAN",
+      "cls": ""
+     },
+     {
+      "text": "SAIPAN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 146.1,
+       "lat": 13.6,
+       "alt": 420,
+       "look": [
+        145.63,
+        15.0
+       ],
+       "fov": 38
+      },
+      {
+       "t": 2.9,
+       "lon": 145.85,
+       "lat": 14.2,
+       "alt": 260,
+       "look": [
+        145.63,
+        15.0
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "at": "@twenty"
+      },
+      {
+       "lon": 145.75,
+       "lat": 15.18,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@twenty"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t96.04",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s24.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THE CARGO WAS OFF THE SHIP IN",
+    "number": "≈20",
+    "number_at": "@twenty",
+    "unit": "MINUTES"
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t99.12",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t103.05",
+   "sfx": false,
+   "clip": {
+    "file": "c02_s26.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REMEMBER THAT CRATE",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "ITS STORY WAS NOT FINISHED",
+      "at": "@story",
+      "size": 92,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  }
+ ]
+}

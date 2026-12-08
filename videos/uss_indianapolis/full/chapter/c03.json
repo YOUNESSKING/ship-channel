@@ -1,0 +1,769 @@
+{
+ "key": "c03",
+ "title": "USS Indianapolis · Alone",
+ "words": "../build/words.json",
+ "audio_offset": 169.759,
+ "clips_dir": "../segments",
+ "duration": 91.028,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "TINIAN TO GUAM<small>JULY 1945</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "TINIAN",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>GUAM",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 145.4,
+       "lat": 12.0,
+       "alt": 700,
+       "look": [
+        145.2,
+        14.2
+       ],
+       "fov": 40
+      },
+      {
+       "t": 2.9,
+       "lon": 145.3,
+       "lat": 12.6,
+       "alt": 560,
+       "look": [
+        145.2,
+        14.2
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "at": 0.1
+      },
+      {
+       "lon": 144.79,
+       "lat": 13.44,
+       "at": "@Guam"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         145.63,
+         15.0
+        ],
+        [
+         144.79,
+         13.44
+        ]
+       ],
+       "color": 14243627,
+       "at": 0.3,
+       "dur": 1.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t2.75",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t6.47",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t8.36",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s04.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "DESTROYER ESCORT",
+    "number": "NONE",
+    "number_at": "@No",
+    "subline": "SHE WOULD GO ALONE"
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t12.03",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AN ESCORT?",
+      "at": 0.1,
+      "size": 96
+     },
+     {
+      "text": "NOT NECESSARY",
+      "at": "@necessary",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "OFFICERS AT GUAM, JULY 1945"
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t15.75",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HIS REQUEST FOR AN ESCORT",
+      "at": "@request",
+      "size": 84
+     },
+     {
+      "text": "WAS TURNED DOWN",
+      "at": "@turned",
+      "size": 112,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "CONGRESS LATER FOUND (2000)"
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t20.77",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t22.83",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s08.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "UNDER HIS ORDERS",
+      "at": "@under",
+      "size": 92
+     },
+     {
+      "text": "HE WAS GIVEN NONE",
+      "at": "@none",
+      "size": 112,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "McVAY TO THE NAVY COURT OF INQUIRY, 1945"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t26.56",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t28.46",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t30.68",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t35.32",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "USS UNDERHILL (DE-682)<small>SUNK 24 JULY 1945 · NORTH-EAST OF THE PHILIPPINES</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "UNDERHILL LOST HERE",
+      "cls": "place"
+     },
+     {
+      "text": "LUZON, PHILIPPINES",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 127.6,
+       "lat": 15.4,
+       "alt": 720,
+       "look": [
+        125.5,
+        19.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.0,
+       "lon": 127.1,
+       "lat": 16.4,
+       "alt": 540,
+       "look": [
+        125.5,
+        19.7
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 125.5,
+       "lat": 19.8,
+       "at": 0.3
+      },
+      {
+       "lon": 121.6,
+       "lat": 17.2,
+       "at": "@north"
+      }
+     ],
+     "rings": [
+      {
+       "lon": 125.5,
+       "lat": 19.8,
+       "color": 10476784,
+       "radius": 6,
+       "at": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t38.32",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t42.74",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t46.52",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t48.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t54.31",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "PHILIPPINE SEA<small>NIGHT OF 29 JULY 1945 · DARK, OVERCAST</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "GUAM",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>USS INDIANAPOLIS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 137.4,
+       "lat": 9.4,
+       "alt": 620,
+       "look": [
+        136.0,
+        12.1
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.1,
+       "lon": 136.6,
+       "lat": 10.3,
+       "alt": 460,
+       "look": [
+        135.9,
+        12.15
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 144.79,
+       "lat": 13.44,
+       "at": 0.1
+      },
+      {
+       "lon": 135.9,
+       "lat": 12.15,
+       "at": "@twenty"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         144.79,
+         13.44
+        ],
+        [
+         135.9,
+         12.15
+        ]
+       ],
+       "color": 10476784,
+       "at": 0.1,
+       "dur": 2.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t58.43",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t61.41",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REMEMBER THAT WORD",
+      "at": 0.1,
+      "size": 88
+     },
+     {
+      "text": "ZIGZAG",
+      "at": "@Zigzag",
+      "size": 140,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t64.05",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t67.47",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "29 JULY 1945<small>THE LAST CONTACT</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "USS INDIANAPOLIS",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>LST-779",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 138.0,
+       "lat": 10.0,
+       "alt": 520,
+       "look": [
+        136.7,
+        12.4
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.0,
+       "lon": 137.4,
+       "lat": 10.8,
+       "alt": 400,
+       "look": [
+        136.6,
+        12.45
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 136.8,
+       "lat": 12.2,
+       "at": 0.2
+      },
+      {
+       "lon": 136.6,
+       "lat": 12.9,
+       "at": "@small"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t70.39",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s22.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "A SMALL LANDING SHIP",
+    "number": "LST-779",
+    "number_at": "@seven",
+    "subline": "ONE OF THE LAST SHIPS TO SEE HER"
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t74.88",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t78.43",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s24.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "I-58'S COMMANDER",
+    "text": "CMDR. MOCHITSURA HASHIMOTO",
+    "at": "@Mochitsura"
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t81.09",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t83.70",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t87.52",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

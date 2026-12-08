@@ -1,0 +1,627 @@
+[
+ {
+  "kind": "film",
+  "src": "ia_NPC__5211.mp4",
+  "ss": 86.0,
+  "label": "USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c01_s02.mp4",
+  "dur": 2.81
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_8052293.jpg",
+  "label": "HAROLD BRAY (SEATED, CENTRE) WITH NAVY CHIEF SELECTEES, BENICIA, CALIF., 2023 · U.S. NAVY (DVIDS)",
+  "move": "in",
+  "focus": [
+   0.47,
+   0.33
+  ],
+  "grade": "ship",
+  "file": "c01_s03.mp4",
+  "dur": 2.47
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_4576813.jpg",
+  "label": "HAROLD BRAY, INDIANAPOLIS SURVIVOR, AT THE 2018 REUNION · U.S. NAVY (DVIDS)",
+  "move": "in",
+  "focus": [
+   0.3,
+   0.27
+  ],
+  "grade": "ship",
+  "file": "c01_s04.mp4",
+  "dur": 3.72
+ },
+ {
+  "kind": "film",
+  "src": "nara_80214.mp4",
+  "ss": 190.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TARGET HULK GOES DOWN AFTER A TORPEDO TEST, 1945",
+  "grade": "ship",
+  "file": "c01_s08.mp4",
+  "dur": 2.82
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 326.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · EMPTY OPEN SEA SEEN FROM A FLYING BOAT, 1945",
+  "grade": "ship",
+  "file": "c01_s10.mp4",
+  "dur": 2.12
+ },
+ {
+  "kind": "film",
+  "src": "nara_79722.mp4",
+  "ss": 118.4,
+  "label": "INDIANAPOLIS SURVIVORS COME ASHORE AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c01_s11.mp4",
+  "dur": 3.14
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420942.mp4",
+  "ss": 16.3,
+  "label": "SAILORS GIVE ROSES TO INDIANAPOLIS SURVIVORS, 2015 REUNION · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c01_s12.mp4",
+  "dur": 4.56
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 252.2,
+  "label": "A KAPOK LIFE JACKET LIKE THE CREW'S, MUSEUM CLOSE-UP · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c01_s13.mp4",
+  "dur": 2.46
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148728704.jpg",
+  "label": "CAPT. CHARLES B. McVAY III TALKS TO WAR CORRESPONDENTS AFTER THE SINKING, AUG 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.43,
+   0.22
+  ],
+  "grade": "ship",
+  "file": "c01_s14.mp4",
+  "dur": 2.53
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 304.4,
+  "label": "A SURVIVOR READS THE NAMES ON THE USS INDIANAPOLIS MEMORIAL WALL · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c01_s16.mp4",
+  "dur": 4.71
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11032.mp4",
+  "ss": 264.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN IN KAPOK LIFE JACKETS IN THE OPEN SEA (RESCUE EXERCISE), FEB 1945",
+  "grade": "ship",
+  "file": "c01_s17.mp4",
+  "dur": 2.55
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_last_voyage_chart.jpg",
+  "label": "U.S. NAVY CHART OF HER LAST VOYAGE: GUAM TOWARD LEYTE (U.S. NAVY / COMMONS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.43
+  ],
+  "grade": "ship",
+  "file": "c01_s18.mp4",
+  "dur": 4.59
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_895105.mp4",
+  "ss": 52.4,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · HEADS IN THE OPEN OCEAN, A MODERN SWIM CALL (DVIDS)",
+  "grade": "none",
+  "file": "c02_s01.mp4",
+  "dur": 3.04
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC__5211.mp4",
+  "ss": 1.0,
+  "label": "ADMIRALS WALK INDIANAPOLIS' DECK OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c02_s02.mp4",
+  "dur": 4.29
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11755.mp4",
+  "ss": 201.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP UNDER AIR ATTACK OFF OKINAWA, 16 APR 1945",
+  "grade": "ship",
+  "file": "c02_s03.mp4",
+  "dur": 4.96
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148727932.jpg",
+  "label": "USS INDIANAPOLIS AT THE PIER, MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.55,
+   0.6
+  ],
+  "grade": "ship",
+  "file": "c02_s06.mp4",
+  "dur": 4.44
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148727930.jpg",
+  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945, REPAIRS DONE · U.S. NAVY (NARA)",
+  "move": "in",
+  "focus": [
+   0.55,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s07.mp4",
+  "dur": 4.7
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 161.0,
+  "label": "OFFICERS AT INDIANAPOLIS' RAIL, IWO JIMA, FEB 1945 · U.S. NAVY FILM (NARA / ARCHIVE.ORG)",
+  "grade": "ship",
+  "file": "c02_s11.mp4",
+  "dur": 4.4
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Project_Alberta.jpg",
+  "label": "PROJECT ALBERTA, THE MANHATTAN PROJECT TEAM ON TINIAN, 1945 (U.S. GOVERNMENT / COMMONS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "grade": "ship",
+  "file": "c02_s12.mp4",
+  "dur": 4.97
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Little_Boy_bomb.jpg",
+  "label": "A LITTLE BOY-TYPE BOMB, THE TYPE DROPPED ON HIROSHIMA (U.S. GOVERNMENT / COMMONS)",
+  "move": "in",
+  "focus": [
+   0.62,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c02_s13.mp4",
+  "dur": 4.82
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 217.0,
+  "label": "SAILORS ON INDIANAPOLIS' DECK, IWO JIMA, 1945 · U.S. NAVY FILM (NARA / ARCHIVE.ORG)",
+  "grade": "ship",
+  "file": "c02_s15.mp4",
+  "dur": 5.51
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148727936.jpg",
+  "label": "INDIANAPOLIS' BRIDGE AND FUNNELS, MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "grade": "ship",
+  "file": "c02_s16.mp4",
+  "dur": 3.47
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_4796a.mp4",
+  "ss": 5.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S 8-INCH TURRETS AND BRIDGE, JULY 1944",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c02_s17.mp4",
+  "dur": 3.09
+ },
+ {
+  "kind": "photo",
+  "src": "nara_505631723.jpg",
+  "label": "USS INDIANAPOLIS, 10 JULY 1945, DAYS BEFORE SHE SAILED · U.S. NAVY (NARA)",
+  "move": "in",
+  "focus": [
+   0.75,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c02_s20.mp4",
+  "dur": 5.53
+ },
+ {
+  "kind": "film",
+  "src": "nara_77256.mp4",
+  "ss": 357.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · TINIAN'S FLAT COAST SEEN FROM THE SEA, JULY 1944",
+  "grade": "ship",
+  "file": "c02_s24.mp4",
+  "dur": 3.43
+ },
+ {
+  "kind": "photo",
+  "src": "nara_204976297.jpg",
+  "label": "NORTH FIELD, TINIAN, THE B-29 BASE, 1945 (USAAF / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.58
+  ],
+  "grade": "ship",
+  "file": "c02_s25.mp4",
+  "dur": 4.29
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Agnew_TinianNorthField.jpg",
+  "label": "NORTH FIELD, TINIAN, SUMMER 1945 (U.S. GOVERNMENT / COMMONS)",
+  "move": "in",
+  "focus": [
+   0.55,
+   0.6
+  ],
+  "grade": "ship",
+  "file": "c02_s26.mp4",
+  "dur": 4.37
+ },
+ {
+  "kind": "film",
+  "src": "nara_78469.mp4",
+  "ss": 25.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S 5-INCH MOUNT AT SEA (USS CHESTER), FEB 1945",
+  "grade": "ship",
+  "file": "c03_s03.mp4",
+  "dur": 2.24
+ },
+ {
+  "kind": "film",
+  "src": "nara_79810.mp4",
+  "ss": 397.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · OPEN SEA IN THE WESTERN PACIFIC, SEP 1945",
+  "grade": "ship",
+  "file": "c03_s04.mp4",
+  "dur": 4.02
+ },
+ {
+  "kind": "film",
+  "src": "nara_79722.mp4",
+  "ss": 9.0,
+  "label": "APRA HARBOR, GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c03_s05.mp4",
+  "dur": 4.07
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_CA_35_underway_in_1944_stbd.jpg",
+  "label": "USS INDIANAPOLIS UNDERWAY, 1944 (U.S. NAVY / NHHC VIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.62,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c03_s06.mp4",
+  "dur": 5.37
+ },
+ {
+  "kind": "film",
+  "src": "nara_78623.mp4",
+  "ss": 200.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · SENIOR NAVY OFFICERS CONFER ON A WARSHIP'S DECK, FEB 1945",
+  "grade": "ship",
+  "file": "c03_s07.mp4",
+  "dur": 2.41
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC__5211.mp4",
+  "ss": 20.0,
+  "label": "OFFICERS AT INDIANAPOLIS' RAIL OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c03_s08.mp4",
+  "dur": 4.08
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_15514.mp4",
+  "ss": 29.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE'S PERISCOPE CUTS THE SEA (U.S. BOAT), 1945",
+  "grade": "ship",
+  "file": "c03_s09.mp4",
+  "dur": 2.25
+ },
+ {
+  "kind": "film",
+  "src": "nara_79867.mp4",
+  "ss": 105.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S CONNING TOWER (I-400, NOT I-53), AUG 1945",
+  "grade": "ship",
+  "file": "c03_s10.mp4",
+  "dur": 2.57
+ },
+ {
+  "kind": "photo",
+  "src": "cm_80_G_351895.jpg",
+  "label": "JAPANESE SUBMARINES I-58 AND I-53 AFTER THE SURRENDER, 1945 (U.S. NAVY 80-G-351895 / COMMONS)",
+  "move": "in",
+  "focus": [
+   0.33,
+   0.64
+  ],
+  "grade": "ship",
+  "file": "c03_s14.mp4",
+  "dur": 4.13
+ },
+ {
+  "kind": "film",
+  "src": "nara_78371.mp4",
+  "ss": 105.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SHIP'S LONG WAKE ON THE OPEN SEA, FROM THE AIR, 1945",
+  "grade": "ship",
+  "file": "c03_s19.mp4",
+  "dur": 2.99
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148728704.jpg",
+  "label": "CAPT. CHARLES B. McVAY III, AUG 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.43,
+   0.22
+  ],
+  "grade": "ship",
+  "file": "c03_s20.mp4",
+  "dur": 3.77
+ },
+ {
+  "kind": "film",
+  "src": "nara_79345.mp4",
+  "ss": 252.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SMALL WARSHIP AT SEA UNDER BIG CLOUDS, AUG 1945",
+  "grade": "ship",
+  "file": "c03_s22.mp4",
+  "dur": 4.84
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_15514.mp4",
+  "ss": 49.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE SURFACES (U.S. BOAT, NOT I-58), 1945",
+  "grade": "ship",
+  "file": "c03_s23.mp4",
+  "dur": 3.9
+ },
+ {
+  "kind": "film",
+  "src": "nara_79867.mp4",
+  "ss": 53.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S CONNING TOWER AND FLAG (I-400, NOT I-58), AUG 1945",
+  "grade": "ship",
+  "file": "c03_s24.mp4",
+  "dur": 3.01
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_2649.mp4",
+  "ss": 6.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FROM A SUBMARINE'S BRIDGE, HER BOW CUTS THE SWELL (U.S. BOAT), 1942",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c03_s25.mp4",
+  "dur": 2.96
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148728704.jpg",
+  "label": "CAPT. CHARLES B. McVAY III TALKS TO CORRESPONDENTS AFTER THE SINKING, GUAM, AUG 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.32,
+   0.22
+  ],
+  "grade": "ship",
+  "file": "c07_s01.mp4",
+  "dur": 2.98
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 160.5,
+  "label": "OFFICERS AT USS INDIANAPOLIS' RAIL OFF IWO JIMA, FEB 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c07_s04.mp4",
+  "dur": 4.49
+ },
+ {
+  "kind": "photo",
+  "src": "cm_80_G_287121.jpg",
+  "label": "ADMIRALS NIMITZ, KING AND SPRUANCE ABOARD USS INDIANAPOLIS, JULY 1944 (U.S. NAVY / NHHC)",
+  "move": "in",
+  "focus": [
+   0.55,
+   0.32
+  ],
+  "grade": "ship",
+  "file": "c07_s05.mp4",
+  "dur": 3.46
+ },
+ {
+  "kind": "film",
+  "src": "nara_79804.mp4",
+  "ss": 57.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · SAILORS AND MARINES IN RANKS ON HER SISTER SHIP USS PORTLAND, SEP 1945",
+  "grade": "ship",
+  "file": "c07_s06.mp4",
+  "dur": 4.05
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_4796a.mp4",
+  "ss": 5.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S TURRETS AND BRIDGE, 1944",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c07_s10.mp4",
+  "dur": 2.59
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_4796a.mp4",
+  "ss": 117.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS ON A HEAVY CRUISER'S BRIDGE WING, 1944",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c07_s11.mp4",
+  "dur": 3.55
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_15446.mp4",
+  "ss": 137.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · SURRENDERED JAPANESE SUBMARINES AT KURE, 1945 (NOT I-58)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c07_s12.mp4",
+  "dur": 4.56
+ },
+ {
+  "kind": "film",
+  "src": "nara_79867.mp4",
+  "ss": 53.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S CONNING TOWER (I-400, NOT HIS I-58), AUG 1945",
+  "grade": "ship",
+  "file": "c07_s14.mp4",
+  "dur": 3.73
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_15514.mp4",
+  "ss": 2.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A U.S. FLEET SUBMARINE ON THE SURFACE, 1945",
+  "grade": "ship",
+  "file": "c07_s16.mp4",
+  "dur": 3.42
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11755.mp4",
+  "ss": 201.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TASK GROUP UNDER AIR ATTACK OFF OKINAWA, APR 1945",
+  "grade": "ship",
+  "file": "c07_s18.mp4",
+  "dur": 2.49
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11755.mp4",
+  "ss": 181.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, APR 1945",
+  "grade": "ship",
+  "file": "c07_s19.mp4",
+  "dur": 4.15
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148727936.jpg",
+  "label": "USS INDIANAPOLIS, HIS SHIP, AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "grade": "ship",
+  "file": "c07_s20.mp4",
+  "dur": 4.93
+ },
+ {
+  "kind": "film",
+  "src": "nara_79810.mp4",
+  "ss": 397.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE ISLANDS OF TRUK AT THE WAR'S END, SEP 1945",
+  "grade": "ship",
+  "file": "c07_s21.mp4",
+  "dur": 3.59
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 317.0,
+  "label": "OFFICERS PIPED ABOARD USS INDIANAPOLIS, 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c07_s24.mp4",
+  "dur": 2.28
+ },
+ {
+  "kind": "film",
+  "src": "nara_79804.mp4",
+  "ss": 129.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS READ A DOCUMENT ABOARD USS PORTLAND, SEP 1945",
+  "grade": "ship",
+  "file": "c07_s25.mp4",
+  "dur": 5.13
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC__5211.mp4",
+  "ss": 3.0,
+  "label": "ADMIRALS WALK USS INDIANAPOLIS' DECK, JULY 1944 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c07_s26.mp4",
+  "dur": 4.99
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 372.4,
+  "label": "AN ADMIRAL AT USS INDIANAPOLIS' RAIL, 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c07_s29.mp4",
+  "dur": 5.47
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148727934.jpg",
+  "label": "USS INDIANAPOLIS, HIS LAST COMMAND, AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c07_s30.mp4",
+  "dur": 4.93
+ }
+]
