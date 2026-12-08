@@ -34,11 +34,11 @@ PHON_FIX.update(json.load(open(os.path.join(HERE, "phon_fix.json"))) if os.path.
 # hook: the approved test-v4 phrase splits and pauses (speed None = SPEED, else the question speed). The SS United States
 # sentences of paragraph 5 are read from the narration file (they will be re-written after 12 November), so they are not here.
 HOOK = []
-CHAPTERS = [("c01", "Hook", "Right now, at an American naval base in Cuba"), ("c02", "A Refuelling Stop", "To understand that courtroom"),
-            ("c03", "Ninety-Six Hours", "What happened next is the part"), ("c04", "Carried Home", "Help came."),
-            ("c05", "Who Did This", "Because back in Washington"), ("c06", "The Secret Prison", "His name is Abd al-Rahim al-Nashiri"),
-            ("c07", "Starting Over", "There was no ordinary courtroom"), ("c08", "The Evidence", "New judges came."),
-            ("c09", "The Jury", "So here is where it stands.")]
+CHAPTERS = [("c01", "Hook", "Nearly twelve hundred men sailed"), ("c02", "The Secret Cargo", "To understand those four days"),
+            ("c03", "Alone", "From Tinian she sailed to Guam"), ("c04", "Twelve Minutes", "Just after midnight on the thirtieth"),
+            ("c05", "The Water", "Very few of them had a raft"), ("c06", "Found by Accident", "On the fourth day"),
+            ("c07", "The Court-Martial", "Then the Navy went looking"), ("c08", "Fifty-Five Years", "Seven years later came the film"),
+            ("c09", "The Last Man", "There was still one thing missing")]
 # real archive audio spoken by the person on film (not TTS): sentence -> (film, start s, end s). Iowa: President Bush at the
 # Norfolk memorial service, 24 Apr 1989 (NARA 636171244, White House TV, public domain), 579.15-582.25 s.
 CLIPS = {}
