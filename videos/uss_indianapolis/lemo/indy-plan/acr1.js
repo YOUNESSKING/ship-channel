@@ -36,9 +36,11 @@ export function sheet(g, th, W = 1920, H = 1080) {
   for (let y = 0; y < H; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
 }
 // text with an optional record for the frame checker (TX list)
+let HALO = null;   // optional soft halo behind labels drawn over line art (setHalo(theme.bg))
+export function setHalo(c) { HALO = c; }
 export function T(g, s, x, y, font, col, align = 'left', TX = null) {
   if (s === undefined || s === null || s === '') return;
-  g.save(); g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y);
+  g.save(); g.font = font; g.fillStyle = col; g.textAlign = align; if (HALO) { g.shadowColor = HALO; g.shadowBlur = 14; g.fillText(s, x, y); g.fillText(s, x, y); g.shadowBlur = 0; } g.fillText(s, x, y);
   if (TX) { const w = g.measureText(s).width, px = parseInt(font.match(/(\d+)px/)[1]); const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; TX.push({ text: s, x0, y0: y - px * 0.85, x1: x0 + w, y1: y + px * 0.15 }); }
   g.restore();
 }
@@ -59,9 +61,9 @@ export const HULL = [[0, 17], [200, 18], [200, 27], [400, 28], [520, 30], [590, 
 const tur = (xc, base, len, h, dir) => [[xc - len / 2, base], [xc - len / 2 + (dir < 0 ? 5 : 2), base + h], [xc + len / 2 - (dir > 0 ? 5 : 2), base + h], [xc + len / 2, base]];
 // turrets: n, centre x, barbette foot, barbette top (turret base), turret height, length, dir (+1 guns to the bow, -1 to the stern)
 export const TURRETS = [
-  { n: 1, x: 495, foot: 30, base: 33, h: 9, len: 30, dir: 1, name: 'TURRET 1' },
-  { n: 2, x: 455, foot: 28, base: 41, h: 9, len: 30, dir: 1, name: 'TURRET 2' },
-  { n: 3, x: 140, foot: 18, base: 22, h: 9, len: 30, dir: -1, name: 'TURRET 3' },
+  { n: 1, x: 495, foot: 30, base: 33, h: 10, len: 32, dir: 1, name: 'TURRET 1' },
+  { n: 2, x: 452, foot: 28, base: 42, h: 10, len: 32, dir: 1, name: 'TURRET 2' },
+  { n: 3, x: 140, foot: 18, base: 22, h: 10, len: 32, dir: -1, name: 'TURRET 3' },
 ];
 export function turretGeom(t) { const x0 = t.x - t.len / 2, x1 = t.x + t.len / 2; const front = t.dir > 0 ? x1 : x0; return { x0, x1, front, top: t.base + t.h, gy: t.base + t.h * 0.5 }; }
 // parts: [id, points, closed]

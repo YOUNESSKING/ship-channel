@@ -10,14 +10,14 @@ const P = params({ dur: 6, title: 'TWELVE MINUTES', kicker: 'ANIMATION · SCHEMA
   holes: true, pose: null });
 window.DUR = P.dur; const th = theme('line');
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
-const S = 1.9, X0 = 360, Y0 = 600, PIV = [300, 0]; let TX = [];
-const POSE = P.pose || [[0, 0, 0, 0], [3, 1, 0.3, 1], [6, 3, 0.7, 3], [8, 8, 1, 6], [10, 22, 1, 14], [11, 38, 1, 30], [11.6, 50, 1, 70], [12, 56, 1, 170]];
+const S = 1.8, X0 = 410, Y0 = 640, PIV = [300, 0]; let TX = [];
+const POSE = P.pose || [[0, 0, 0, 0], [3, 1, 0.3, 1], [6, 3, 0.7, 3], [8, 8, 1, 6], [10, 22, 1, 14], [11, 36, 1, 30], [11.5, 46, 1, 70], [11.85, 54, 1, 260], [12, 56, 1, 420]];
 function pose(m) { const M = m * 12 / P.minutes; let i = 0; while (i < POSE.length - 2 && M > POSE[i + 1][0]) i++; const a = POSE[i], b = POSE[i + 1], k = eio(seg(M, a[0], b[0]));
   return { tilt: lerp(a[1], b[1], k), roll: lerp(a[2], b[2], k), sink: lerp(a[3], b[3], k), pivot: PIV }; }
 const BX0 = 330, BX1 = 1640, BY = 880;
 window.render = (t) => {
   TX = []; sheet(g, th);
-  const m = P.minutes * seg(t, P.t0, P.t1), o = pose(m), gone = seg(m, P.minutes * 0.965, P.minutes);
+  const m = P.minutes * seg(t, P.t0, P.t1), o = pose(m), gone = seg(m, P.minutes * 0.975, P.minutes);
   // sea: opaque below the surface line
   const sea = g.createLinearGradient(0, Y0, 0, H); sea.addColorStop(0, '#0d2438'); sea.addColorStop(1, C.abyss); g.fillStyle = sea; g.fillRect(0, Y0, W, H - Y0);
   g.strokeStyle = 'rgba(159,220,240,0.06)'; g.lineWidth = 1; for (let y = Y0 + 18; y < H; y += 24) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }

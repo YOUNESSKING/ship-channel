@@ -39,7 +39,7 @@ window.render = (t) => {
       if (c.strike) { g.strokeStyle = COL.red; g.lineWidth = 5; c.lines.forEach((l, j) => { g.font = 'italic 44px SI'; const lw = g.measureText(l).width; g.beginPath(); g.moveTo(x + 30, CY + 64 + j * 60); g.lineTo(x + 38 + lw, CY + 64 + j * 60); g.stroke(); }); }
       { const sc = 1 + 0.3 * (1 - eo(seg(t, c.stamp_at ?? c.at, (c.stamp_at ?? c.at) + 0.25))); const sr = c.stamp_red !== false; g.save(); g.translate(x + 34, CY + ch - 30); g.scale(sc, sc); g.rotate(-0.04); g.font = '700 42px IB'; const sw = g.measureText(c.stamp).width;
         g.strokeStyle = sr ? COL.red : COL.ink; g.lineWidth = 4; g.strokeRect(-12, -44, sw + 24, 56); g.fillStyle = sr ? COL.red : COL.ink; g.fillText(c.stamp, 0, 0); g.restore(); } g.globalAlpha = a; push('s' + i, c.stamp, x + 34, CY + ch - 64, x + CW - 20, CY + ch - 20); }
-    g.globalAlpha = 1; push('c' + i, c.tag + ': ' + c.lines.join(' '), x, CY, x + CW, CY + ch); });
+    g.globalAlpha = 1; push('c' + i, c.tag + ': ' + c.lines.join(' '), x, CY - 40, x + CW, c.kind === 'number' ? CY + ch : CY + 96 + (c.lines.length - 1) * 60); });
   if (P.verdict && t >= P.verdict_at) { const a = clamp((t - P.verdict_at) / 0.1); g.globalAlpha = a; g.strokeStyle = P.verdict_red ? COL.red : COL.text; g.lineWidth = 3; g.setLineDash([16, 11]); g.strokeRect(460, 690, 1000, 190); g.setLineDash([]);
     g.font = '700 130px IB'; let vw = g.measureText(P.verdict).width; if (vw > 940) g.font = `700 ${Math.floor(130 * 940 / vw)}px IB`; g.fillStyle = P.verdict_red ? COL.red : COL.text; g.textAlign = 'center'; g.fillText(P.verdict, 960, 835); g.textAlign = 'left'; g.globalAlpha = 1; push('v', P.verdict, 480, 700, 1440, 850); }
   g.restore();

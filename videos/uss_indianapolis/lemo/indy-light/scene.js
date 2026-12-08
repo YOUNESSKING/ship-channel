@@ -1,4 +1,6 @@
-// The answer recap on an archive light table (critics 2026-12-04): the real photos behind each reason lie on a backlit table and a
+// Archive light table (from cole-light): real photos lie on a backlit table as cards; a red pen ticks each one on its word; the camera
+// can lean toward one card (focus). Used here as the roadmap: three threads (cards from `cards`, photos img0..img2.jpg).
+// Params: dur, cards [{label, cap}] (3 or 5), ticks [at per card] or tk0..tk4, focus (-1 = none), title, kicker
 import { sheet, params, seg, eo, eio, clamp } from './acr1.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
 const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
@@ -13,8 +15,8 @@ function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
   for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
   g.stroke(); g.restore(); }
 function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
-// red pen ticks each one on its word. Params: ticks [at per card], focus (card the camera leans toward), title, kicker.
-const P = params({ dur: 5, ticks: [99, 99, 99, 99, 99], focus: -1, title: 'WHY IT COST SO MUCH', kicker: 'THE EVIDENCE, ONE MORE TIME' });
+const P = params({ dur: 5, ticks: [99, 99, 99, 99, 99], focus: -1, title: 'THREE THREADS', kicker: 'THE ANSWER RUNS THROUGH',
+  cards: [{ label: 'A SECRET CARGO', cap: 'TINIAN, JULY 1945 (U.S. NAVY)' }, { label: 'A WARNING THAT NEVER ARRIVED', cap: 'GUAM, 1945 (U.S. NAVY)' }, { label: "A SCHOOLBOY'S PROJECT", cap: '1996 (PHOTO CREDIT)' }] });
 window.DUR = P.dur;
 P.ticks = [0, 1, 2, 3, 4].map((i) => (P['tk' + i] !== undefined ? P['tk' + i] : P.ticks[i]));
 await document.fonts.load('italic 40px SI');
@@ -32,7 +34,7 @@ window.render = (t) => {
   g.save(); const cx = f ? POSG[P.focus][0] : 960, cy = f ? POSG[P.focus][1] : 540, k = f ? eio(seg(t, 0, 0.9)) : 0; const zz = z * (f ? 1 + (POSG[P.focus][1] > 600 ? 0.3 : 0.6) * k : 1); g.translate(960, 540); g.scale(zz, zz); g.translate(-(960 + (cx - 960) * k), -(540 + (cy - 540) * k));
   CARDS.forEach(([label, cap, x0_, y0_, r], i) => { const POS = POSG[i]; const x = POS[0] - 230, y = POS[1] - 150; g.save(); g.translate(x + 230, y + 150); g.scale(CARDS.length <= 3 ? 1.12 : 0.8, CARDS.length <= 3 ? 1.12 : 0.8); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 425); g.shadowBlur = 0;
     cover(IMG[i], -230, -150, 460, 290, null);
-    g.font = '700 42px IB'; g.fillStyle = C.ink; g.fillText(label, -225, 186); g.font = '32px JM'; g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 226);
+    g.font = '700 42px IB'; { const w = g.measureText(label).width; if (w > 450) g.font = `700 ${Math.floor(42 * 450 / w)}px IB`; } g.fillStyle = C.ink; g.fillText(label, -225, 186); g.font = '30px JM'; { const w = g.measureText(cap).width; if (w > 450) g.font = `${Math.max(26, Math.floor(30 * 450 / w))}px JM`; } g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 226);
     const tk = eo(seg(t, P.ticks[i], P.ticks[i] + 0.35)); if (tk > 0) { g.strokeStyle = C.red; g.lineWidth = 10; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(150, 120);
       const p1 = [185, 160], p2 = [255, 70]; if (tk < 0.4) g.lineTo(150 + (p1[0] - 150) * tk / 0.4, 120 + (p1[1] - 120) * tk / 0.4); else { g.lineTo(...p1); const q = (tk - 0.4) / 0.6; g.lineTo(p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q); } g.stroke(); }
     g.restore(); push('c' + i, label, POS[0] - 180, POS[1] + 125, POS[0] + 30, POS[1] + 165); });

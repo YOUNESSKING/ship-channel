@@ -11,11 +11,11 @@ html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 // optional red highlight of a part (hl), a scale bar, a push-in toward fx/fy (ship feet).
 // Params: dur, theme ('line'|'paper'), title, kicker, draw, hl, hl_at, callouts [{text, sub, x, y | cargo, at, up, red, dx}],
 // hits [{id:'t1'|'t2', at, text, sub, hole}], zoom, zoom_at, fx, fy, scale {at, text}
-import { C, L, params, theme, sheet, T, profile, hole, hit, CARGO, pt, seg, eo, eio } from './acr1.js';
+import { C, L, params, theme, sheet, T, setHalo, profile, hole, hit, CARGO, pt, seg, eo, eio } from './acr1.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 5, theme: 'line', title: 'USS INDIANAPOLIS (CA-35)', kicker: 'SCHEMATIC · PORTLAND CLASS · STARBOARD SIDE · 1945', draw: 1.2, hl: 0, hl_at: 0,
   callouts: [], hits: [], zoom: 1, zoom_at: 0, fx: 330, fy: 0, scale: null });
-window.DUR = P.dur; const th = theme(P.theme);
+window.DUR = P.dur; const th = theme(P.theme); setHalo(th.bg);
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 const S = 1600 / L, X0 = 160, Y0 = 700; let TX = [];
 window.render = (t) => {
@@ -32,14 +32,14 @@ window.render = (t) => {
   const CO = (P.callouts || []).map((c) => { const q = c.cargo ? CARGO[c.cargo] : c; return Object.assign({ text: c.cargo ? q.label : '' }, c, { x: q.x, y: q.y }); });
   for (const c of CO) { const a = eo(seg(t, c.at, c.at + 0.35)); if (a <= 0) continue; const [x, y] = pt(X0, Y0, S, c.x, c.y); const up = (c.up ?? 200) / z;
     g.save(); g.globalAlpha = a; g.strokeStyle = c.red ? C.red : th.line; g.lineWidth = 2 / z; g.beginPath(); g.moveTo(x, y); g.lineTo(x, y - up * a); g.stroke(); g.fillStyle = c.red ? C.red : th.line; g.beginPath(); g.arc(x, y, 6 / z, 0, 7); g.fill(); g.restore(); }
-  if (P.scale) { const a = eo(seg(t, P.scale.at, P.scale.at + 0.5)); if (a > 0) { const [xa, y] = pt(X0, Y0, S, 0, -44), [xb] = pt(X0, Y0, S, L, -44); g.save(); g.globalAlpha = a; g.strokeStyle = th.line; g.lineWidth = 2;
+  if (P.scale) { const a = eo(seg(t, P.scale.at, P.scale.at + 0.5)); if (a > 0) { const [xa, y] = pt(X0, Y0, S, 0, -72), [xb] = pt(X0, Y0, S, L, -72); g.save(); g.globalAlpha = a; g.strokeStyle = th.line; g.lineWidth = 2;
     g.beginPath(); g.moveTo(xa, y - 14); g.lineTo(xa, y + 14); g.moveTo(xa, y); g.lineTo(xa + (xb - xa) * a, y); g.moveTo(xb, y - 14); g.lineTo(xb, y + 14); g.stroke(); g.restore(); } }
   g.restore();
   for (const c of CO) { const a = eo(seg(t, c.at, c.at + 0.35)); if (a <= 0) continue; const [x, y] = map(pt(X0, Y0, S, c.x, c.y)); const up = c.up ?? 200, col = c.red ? C.red : th.text;
     g.globalAlpha = a; T(g, c.text, x + (c.dx || 0), y - up - 16, '700 36px IB', col, 'center', TX); if (c.sub) T(g, c.sub, x + (c.dx || 0), y - up + 24, '500 28px JM', th.sub, 'center', TX); g.globalAlpha = 1; }
   for (const h of P.hits || []) { const q = hit(h.id), a = eo(seg(t, h.at + 0.2, h.at + 0.6)); if (a <= 0 || h.text === '') continue; const [x] = map(pt(X0, Y0, S, q.x, q.y)), [, yk] = map(pt(X0, Y0, S, q.x, -24));
     g.globalAlpha = a; T(g, h.text ?? q.label, x + (h.dx || 0), yk + 64, '700 40px IB', C.red, 'center', TX); if (h.sub) T(g, h.sub, x + (h.dx || 0), yk + 106, '500 28px JM', th.sub, 'center', TX); g.globalAlpha = 1; }
-  if (P.scale) { const a = eo(seg(t, P.scale.at, P.scale.at + 0.5)); if (a > 0) { const [xa, y] = map(pt(X0, Y0, S, 0, -44)), [xb] = map(pt(X0, Y0, S, L, -44)); g.globalAlpha = a; T(g, P.scale.text, (xa + xb) / 2, y + 60, '700 40px IB', th.text, 'center', TX); g.globalAlpha = 1; } }
+  if (P.scale) { const a = eo(seg(t, P.scale.at, P.scale.at + 0.5)); if (a > 0) { const [xa, y] = map(pt(X0, Y0, S, 0, -72)), [xb] = map(pt(X0, Y0, S, L, -72)); g.globalAlpha = a; T(g, P.scale.text, (xa + xb) / 2, y + 58, '700 40px IB', th.text, 'center', TX); g.globalAlpha = 1; } }
   { const gr = g.createLinearGradient(0, 0, 0, 230); gr.addColorStop(0, th.name === 'paper' ? 'rgba(244,241,234,0.95)' : 'rgba(11,26,44,0.95)'); gr.addColorStop(1, th.name === 'paper' ? 'rgba(244,241,234,0)' : 'rgba(11,26,44,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, 230); }
   T(g, P.title, 120, 130, '700 56px IB', th.text, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', th.sub, 'left', TX);
 };
