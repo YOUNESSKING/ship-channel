@@ -17,9 +17,13 @@ PIN_SF = dict(lon=SF[0], lat=SF[1], text="SAN FRANCISCO", sub="SAILED 16 JULY, 0
 PIN_PH = dict(lon=PEARL[0], lat=PEARL[1], text="PEARL HARBOR", sub="74.5 HOURS · A RECORD", dy=60, red=True)
 
 SHOTS = [
- ("To understand those days", F(SWIM, 53.5, f"{ILL}U.S. NAVY VIDEO · HEADS IN THE OPEN OCEAN, A MODERN SWIM CALL (DVIDS)")),
- ("start with a crate", K(F(SAIPAN44, 4.5, "ADMIRALS ON INDIANAPOLIS' DECK OFF SAIPAN, JULY 1944 · U.S. NAVY FILM (ARCHIVE.ORG)", crop=TCROP),
-     [{"text": "START WITH", "at": 0.1, "size": 92}, {"text": "A CRATE", "at": "@crate", "size": 124, "color": "#D9572B"}], kicker="SPRING 1945", dim=0.55)),
+ ("To understand those days", mapshot("west_pacific",   # critic r1: no modern swim call; a slow push toward where she went down
+     [{"t": 0, "lon": 135.6, "lat": 9.6, "alt": 760, "look": [134.8, 12.03], "fov": 40}, {"t": 3.1, "lon": 135.3, "lat": 10.4, "alt": 520, "look": [134.8, 12.03], "fov": 38}],
+     [banner("THE PHILIPPINE SEA", "30 JULY 1945"), pin("WHERE SHE WENT DOWN", True)],
+     [{"fixed": [36, 78], "at": 0}, {"lon": SINK[0], "lat": SINK[1], "at": 0.2}],
+     rings=[{"lon": SINK[0], "lat": SINK[1], "color": RED, "radius": 5, "at": 0.2}])),
+ ("start with a crate", L("indy-plan", draw=1.0, zoom=1.25, zoom_at=0.2, fx=300, title="START WITH A CRATE",   # critic r1: the crate itself, no SPRING 1945 kicker
+     callouts=[dict(CRATE, at="@crate", up=210)], **PLAN)),
  ("off Okinawa", F(OKI_AIR, 201.8, f"{ILL}U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, 16 APR 1945")),
  ("Its bomb went straight", L("indy-cut", zoom=1, ghost=0.7, title="OFF OKINAWA, 31 MARCH 1945", kicker="ANIMATION · SCHEMATIC · POSITION APPROXIMATE",
      through=dict(x=80, at="@bomb", text="ITS BOMB WENT STRAIGHT THROUGH HER", sub="A SUICIDE PLANE · PORT QUARTER, AFT (THE HIDDEN SIDE)", dx=40, dy=380),
@@ -39,7 +43,7 @@ SHOTS = [
      rings=[{"lon": HUNTERS[0], "lat": HUNTERS[1], "color": RED, "radius": 5, "at": 0.3}])),
  ("sailors watched a large", L("indy-plan", draw=0.8, zoom=1.25, zoom_at=0.2, fx=300, title="HUNTERS POINT, SAN FRANCISCO, JULY 1945", callouts=[dict(CRATE, at="@crate", up=210)], **PLAN)),
  ("A smaller, heavy canister", L("indy-plan", draw=0.2, zoom=1.6, zoom_at=0.1, fx=385, title="THE CANISTER", callouts=[dict(CAN, at="@canister", up=200)], **PLAN)),
- ("Two men rode with it", F(IWO45, 161.0, "OFFICERS ON INDIANAPOLIS' DECK, FEB 1945, NOT THE TWO COURIERS · U.S. NAVY FILM (NARA)")),
+ ("Two men rode with it", F(IWO45, 161.0, f"{ILL}OFFICERS ON INDIANAPOLIS' DECK, FEB 1945, NOT THE COURIERS · NAVY FILM (NARA)")),
  ("They were not artillery", LT(P(ALBERTA, "PROJECT ALBERTA, THE MANHATTAN PROJECT TEAM ON TINIAN, 1945 (U.S. GOVERNMENT / COMMONS)", "in", [0.5, 0.55]),
      "THEY WORKED FOR", "THE MANHATTAN PROJECT", at="@Manhattan")),
  ("Inside the canister", N(P(LB_TYPE, "A LITTLE BOY-TYPE BOMB, THE TYPE DROPPED ON HIROSHIMA (U.S. GOVERNMENT / COMMONS)", "in", [0.62, 0.45]),
@@ -50,7 +54,7 @@ SHOTS = [
      assets={"bg.jpg": PH("nara_519394")})),
  ("America had", F(IWO45, 217.6, "SAILORS ON INDIANAPOLIS' DECK, IWO JIMA, 1945 · U.S. NAVY FILM (NARA / ARCHIVE.ORG)")),
  ("Her captain, Charles McVay", LT(P(BRIDGE45, "INDIANAPOLIS' BRIDGE AND FUNNELS, MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)", "in", [0.5, 0.3]),
-     "HER CAPTAIN", "CAPT. CHARLES B. McVAY III", at="@Charles")),
+     "HER BRIDGE · HER CAPTAIN WAS", "CAPT. CHARLES B. McVAY III", at="@Charles")),   # critic r1: the photo shows his bridge, not him
  ("every day he saved", F(GUAM44, 6.0, f"{ILL}U.S. NAVY FILM · A HEAVY CRUISER'S 8-INCH TURRETS AND BRIDGE, JULY 1944", crop="1008:567:136:0")),
  ("She sailed at eight", mapshot("california",
      [{"t": 0, "lon": -122.6, "lat": 37.35, "alt": 230, "look": [-122.4, 37.75], "fov": 38}, {"t": 3.8, "lon": -123.1, "lat": 37.05, "alt": 420, "look": [-123.6, 37.65], "fov": 38}],
@@ -75,7 +79,7 @@ SHOTS = [
      [{"fixed": [36, 78], "at": 0}, {"lon": TINIAN[0], "lat": TINIAN[1], "at": "@twenty"}, {"lon": SAIPAN[0], "lat": SAIPAN[1], "at": 0.4}],
      rings=[{"lon": TINIAN[0], "lat": TINIAN[1], "color": RED, "radius": 5, "at": "@twenty"}])),
  ("The cargo was off", N(F(MARIANAS44, 360.9, f"{ILL}U.S. NAVY FILM · TINIAN'S FLAT COAST SEEN FROM THE SEA, JULY 1944"), "THE CARGO WAS OFF THE SHIP IN", "≈20", "@twenty", "MINUTES")),
- ("on its way to an airfield", P(NFIELD, "NORTH FIELD, TINIAN, THE B-29 BASE, 1945 (USAAF / NARA)", "in", [0.5, 0.58])),
+ ("on its way to an airfield", P(NFIELD + "_c", "NORTH FIELD, TINIAN, THE B-29 BASE, 1945 (USAAF / NARA)", "in", [0.5, 0.58])),
  ("Remember that crate", K(P(NFIELD45, "NORTH FIELD, TINIAN, SUMMER 1945 (U.S. GOVERNMENT / COMMONS)", "in", [0.55, 0.6]),
      [{"text": "REMEMBER THAT CRATE", "at": 0.1, "size": 96}, {"text": "ITS STORY WAS NOT FINISHED", "at": "@story", "size": 92, "color": "#D9572B"}], dim=0.55)),
 ]
