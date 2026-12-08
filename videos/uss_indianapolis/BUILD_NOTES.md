@@ -56,3 +56,7 @@ Critic fixes (both critics): no red X marks on timelines/maps (respect), ANIMATI
 - Pre-render words-vs-picture critic (`full/prerender_check/CRITIC_A.md` c01-c05: 28 MUST / 13 SHOULD; `CRITIC_B.md` c06-c09: 25 MUST / 9 SHOULD), on SHOTS.md + contact sheets of the cut segments: all MUST fixed (`FIXES_A.md`, `FIXES_B.md`). Main finds: DVIDS memorial videos with burned-in "1,196-man crew" / "317 survived" text and a news-studio presenter (removed: never-say numbers); the 10 July 1945 Mare Island photo used six times (now once); burned timecode (tighter crop); a kapok-jacket label over a survivor interview; cards landing late ("BOW DOWN", "≈3½ HOURS", "316", "8"); daylight film under "in the dark"; the hook's first map now orients (Leyte to Guam, sinking point).
 - Film windows re-checked frame by frame at 0.5 s (`FILM_WINDOWS_A.md`, `FILM_WINDOWS_B.md`): ~40 windows moved off slates, cuts, flashes, film burn, lower thirds and wrong subjects.
 - Blank-film gate in the render chain (`chain1.sh`: stops on failure). Maps pre-rendered frame-exactly (24 maps; `lemo/prerender/`).
+
+## Render v1, QA and critic round 1 (2026-12-08)
+- v1 master: 880.4 s, -14.0 LUFS, TP -1.8 dBFS, LRA 2.0; `check_video.py --listen` 0 fail 0 warn; mix animation 33, film 27, text 20, map 10, photo 10 %.
+- Critics: 2 on the first 2 min + 3 chapter groups (scores and fixes in `CRITICS_r1.md`). One fix round by three forks (one per chapter group, each editing only its shots files); check_video re-run before the re-render; v2 chain started (`full/build/chain2.sh`).

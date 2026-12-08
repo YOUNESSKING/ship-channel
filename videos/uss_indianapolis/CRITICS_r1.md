@@ -1,0 +1,14 @@
+# Critic round 1 (2026-12-08, master v1, 14:40)
+Scores: first 2 min 6.5 (retention editor) / 7.5 (story); c01 7, c02 7.5, c03 6.5, c04 7, c05 7, c06 6, c07 7, c08 6.5, c09 6.5.
+Sensitivity: all five pass. No shark imagery or counts, Jaws never shown or heard, no photos of the dead, no wreck footage, no torpedo/explosion sound over crew photos, Bray only Navy/DVIDS material. Reports: `full/critics/*/CRITIC*.md`. Fix lists: `full/critics/FIXES_c01_c03.md`, `FIXES_c04_c06.md`, `FIXES_c07_c09.md`.
+
+## MUST fixes taken (summary; about 45 rows)
+- Everywhere: number blocks (y 440 -> 370) and kicker lower thirds (y 540 -> 465) raised so sublines never overprint the burned-in source label (new `y` param in `templates/blocks/number_clip.py` and `lower_third.py`, old default unchanged).
+- Sound: music silences re-keyed and held: the hits ("two of them hit", 14 s), "she was gone" (14 s), the water/shark passage (20 s), McVay's death (6 s); the impact on "316 came home" removed.
+- Hook: frame 1 shows the "LOST HERE" pin; the soft Saipan colour film replaced by the sharp 1939 still; Bray photos cropped onto him and honestly aged (2018, age 91; 2023, age 96); both torpedo hits drawn before the cut; "1975" and "WRONG" no longer over a survivor's face (WRONG over the NHHC memorial name wall); thread 2 tagged "CONGRESS LATER FOUND (2000)"; the modern swim call replaced by a map push to where she sank; "start with a crate" on the deck schematic.
+- c02-c03: North Field scan border cropped; Tinian-Guam seam and Luzon label fixed; "She would go alone" on film with her wake; no admirals under McVay's testimony line; stand-in submarine clips cut from 6 to 2 (I-53/I-58 photos, Hashimoto's own portrait, a route animation).
+- c04-c06: "could not find their way up" now a dark below-decks cutaway (was sunny film); kapok card sourced "UP TO 3 DAYS (ALL HANDS)"; "4 OFFICERS" sourced (fact rows 41a / 49a added from fact-check B); map tile edge and off-frame labels fixed; Marks push on his face; the near-blank night/rescue maps widened with land and tracks.
+- c07-c09: map plane edges fixed; McVay now on screen (Aug 1945 Navy photo, pushed on his face) for "never recovered from the stigma"; ringed NARA photos replaced; the law sequence split into a big quote card and a big "THE GUILTY VERDICT WAS NEVER FORMALLY OVERTURNED" on its word; repeated 2015/2018 clips swapped; "ONE: HAROLD BRAY" on his name, held 3.6 s; Bray's age and status carry source and date ("TURNS 99 · NHHC", "STILL ALIVE AS OF DEC 2026"), the monument marked as a press report.
+- Kept on purpose: narration unchanged (the two flagged claims are sourced: All Hands kapok rating, four officers disciplined); the searchlight shot (no PD night searchlight film exists).
+
+After the fixes: `check_video.py` re-run BEFORE the re-render: pacing OK, mix animation 33, text 21, film 24, photo 11, map 11 %; only fails = live 3D maps, which the render chain pre-renders.
