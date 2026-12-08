@@ -1,0 +1,29 @@
+{
+  "pick": "A",
+  "scores": {
+    "A": {"line1_pull": 9, "shocks_45s": 9, "title_question_by_045": 5, "roadmap_curiosity": 8, "accuracy_respect_risk": 7, "total": 38},
+    "B": {"line1_pull": 6, "shocks_45s": 7, "title_question_by_045": 8, "roadmap_curiosity": 7, "accuracy_respect_risk": 5, "total": 33}
+  },
+  "proves_words_or_accuracy": {"A": 7, "B": 5},
+  "edits": [
+    {"old": "His name is Harold Bray, and he is ninety-nine. In the summer of 1945 he was a teenage sailor who had been aboard for about two weeks.",
+     "new": "His name is Harold Bray. He is ninety-nine, and in 1945 he had been aboard for about two weeks.",
+     "why": "Saves ~10 words toward the 0:45 gate; drops 'teenage' unless FACT_SHEET.md confirms his age at the sinking (the fact sheet is not in research/ yet; only SURVIVOR_CHECK.md is)."},
+    {"old": "Then, just after midnight, two torpedoes hit her. She sank in about twelve minutes.",
+     "new": "Then two torpedoes hit her, and she sank in about twelve minutes.",
+     "why": "Tighter; 'just after midnight' is paid off in chapter 3 anyway."},
+    {"old": "Hundreds of men went into the sea. For four days, nobody came. When it was over, three hundred and sixteen were alive.",
+     "new": "About nine hundred men went into the sea. For four days, nobody came. Three hundred and sixteen came out alive.",
+     "why": "'Hundreds' is the one vague line in the shock run; ~900 is a concrete number (in the brief) that lands on screen, and it sets up the Jaws error (1,100) in c08."},
+    {"old": "In 1975, a Hollywood film made this story famous with one speech. Parts of that speech were wrong. The truth is stranger.",
+     "new": "In 1975, Jaws made this story famous with one speech, and got parts of it wrong.",
+     "why": "Naming Jaws (allowed: name only) is a recognition spike; 'The truth is stranger' is filler. Saves ~8 words."},
+    {"old": "It took Congress and the Navy more than half a century to clear his name.",
+     "new": "Clearing him took more than half a century.",
+     "why": "Saves words and avoids implying the conviction was formally overturned; it was not; the 2000 law and 2001 letter say his record should show he was exonerated. The body text (c08) carries the exact attribution."},
+    {"old": "Almost nobody knows that no one even reported the ship missing.",
+     "new": "Almost nobody knows why no one even reported her missing.",
+     "why": "Keeps the shock but turns it into an open loop ('why') instead of a stated fact, so c05 still pays off."}
+  ],
+  "notes": "Hook A as written is 150 words to the title question = ~58 s at 155 wpm, so it fails gate 4 (by 0:45). With the 6 edits it is ~123 words = ~45-48 s; Archive voice at speed 0.92 may run slower, so time the TTS and cut 'Days earlier,' or 'on the last voyage' if it lands after 0:47. A wins on line 1 (paradox number, present tense, a named living man) and on the gate-12 'today' anchor; Bray is stated with the facts from NHHC/DVIDS only (99, last survivor) and respectfully. B's line 1 ('Most people ... learned it from a fictional shark hunter') is an unprovable overclaim, opens on a film the channel may not show (no clip/still/audio), so frame 1 cannot prove the words, and it centres the movie, not the ship. B also lists specific Jaws errors in the hook: 'date wrong' (Quint says June 29) and 'number of men in the water wrong' (1,100 vs ~900) are documented, but 'leaves out the strangest part' needs the screenplay checked (Quint does mention not being reported/listed; verify before any line says he leaves it out). B does not name Bray, which weakens the 'one man' title. Both hooks give away 'nobody reported her missing' early; edit 6 keeps that as a question. Accuracy note: 'For four days, nobody came' is fine as rough summary (found by chance on day 4, 2 Aug), but the body should say 'found by accident' precisely. FACT_SHEET.md referenced by HOOK.md was not found in research/; every hook number (two weeks, ~900, 316, 12 min) must be checked against it before voice."
+}
