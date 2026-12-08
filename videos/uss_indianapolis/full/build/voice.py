@@ -17,7 +17,7 @@ build/words_v7.json), build/chunks.json, chapters.json, build/voice_gate.json (w
   ONLY_VOICE=1 python3 build/voice.py   # voice only (no whisper)"""
 import difflib, hashlib, json, os, re, shutil, sys, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); FULL = os.path.dirname(HERE); ROOT = os.path.abspath(os.path.join(FULL, "../../.."))
-NARR = os.environ.get("NARR", os.path.join(ROOT, "videos/uss_indianapolis/script/NARRATION_v1.txt"))
+NARR = os.environ.get("NARR", os.path.join(ROOT, "videos/uss_indianapolis/script/NARRATION_v2.txt"))
 STYLE_FILE = os.path.join(ROOT, "tts/voices/archive_style.npy")
 VOICE_TAG, SPEED = "archive", 0.92
 QSPEED = round(SPEED * 0.88 / 0.95, 4)          # 0.8522: the am_michael take read questions at 0.88 against 0.95
@@ -34,10 +34,10 @@ PHON_FIX.update(json.load(open(os.path.join(HERE, "phon_fix.json"))) if os.path.
 # hook: the approved test-v4 phrase splits and pauses (speed None = SPEED, else the question speed). The SS United States
 # sentences of paragraph 5 are read from the narration file (they will be re-written after 12 November), so they are not here.
 HOOK = []
-CHAPTERS = [("c01", "Hook", "Nearly twelve hundred men sailed"), ("c02", "The Secret Cargo", "To understand those four days"),
-            ("c03", "Alone", "From Tinian she sailed to Guam"), ("c04", "Twelve Minutes", "Just after midnight on the thirtieth"),
+CHAPTERS = [("c01", "Hook", "Nearly twelve hundred men sailed"), ("c02", "The Secret Cargo", "To understand those days in the water"),
+            ("c03", "Alone", "From Tinian she sailed to Guam"), ("c04", "Twelve Minutes", "Just after midnight on the thirtieth of July, Hashimoto"),
             ("c05", "The Water", "Very few of them had a raft"), ("c06", "Found by Accident", "On the fourth day"),
-            ("c07", "The Court-Martial", "Then the Navy went looking"), ("c08", "Fifty-Five Years", "Seven years later came the film"),
+            ("c07", "The Court-Martial", "Then came the question of blame"), ("c08", "Fifty-Five Years", "Seven years later came the film"),
             ("c09", "The Last Man", "There was still one thing missing")]
 # real archive audio spoken by the person on film (not TTS): sentence -> (film, start s, end s). Iowa: President Bush at the
 # Norfolk memorial service, 24 Apr 1989 (NARA 636171244, White House TV, public domain), 579.15-582.25 s.
