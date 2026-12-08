@@ -1,0 +1,16 @@
+# Fixes c04-c06 (critic round 1), shots files only
+- c04 284.1 "many could not find their way up": sunny Portland ladder film -> dark `indy-cut` cutaway, "BELOW DECKS, IN THE DARK" (labels BELOW DECKS · NO LIGHTS / NO POWER on "below"; no people drawn). c04 animation share +1.
+- c04 317.7 "Congress would later call": LCS 17 2020 clip -> 1943-44 NHHC underway photo (cm_NH_124466, push on bridge/bow; 3+ min after its c02 use). LCS 17 video now twice in c04, not three times.
+- c05 329.1 label: "MEN IN LIFE VESTS IN THE SEA, AIR-SEA RESCUE EXERCISE" (not "kapok").
+- c05 336 white sky: nara_79321 window 326.0 -> 340.0 with crop 704:396:8:60 (horizon near the top, no white field).
+- c05 367.5 bars: kicker "KAPOK RATING: UP TO 3 DAYS (ALL HANDS, U.S. NAVY)", bar sub "RATED FOR UP TO 3 DAYS" (fact row 41a).
+- c05 397.5 "4 OFFICERS": label "...(NOT THE OFFICERS DISCIPLINED)", subline "LETTERS OF REPRIMAND OR ADMONITION (NHHC)" (fact row 49a); block now y=370 (central N default).
+- c05 400.3/402.5 map: camera moved north/lower (inside the bake, no SE tile corner), end look 130.9 so the sink pin sits mid-frame; pin text "≈900 IN THE WATER".
+- c06 406.9: cut-off PELELIU pin removed (not spoken).
+- c06 429.7 Marks push focus [0.42,0.3] -> [0.42,0.15] (face stays in frame).
+- c06 441.2 "50+ MEN" label shortened to "A MAN HAULED TO A FLYING BOAT"; block y=370.
+- c06 451.7 NIGHT OF 2-3 AUGUST: wide view (ppd 52->64, Philippines + Palau in frame), Peleliu pin, ghost dashed approach track to the Doyle, kicker "POSITIONS AND TRACK APPROXIMATE".
+- c06 487.6 THROUGH 3 AUGUST: same wide view, three converging dashed tracks from land-side directions (kicker already "SHIPS' TRACKS ILLUSTRATIVE").
+- Claytor lower third: relies on the central LT y=465 (clears the label).
+- Not done (NICE): searchlight shot (no PD night searchlight film; indy-eras would put two eras scenes back to back).
+- Recommend: remove the "hit" cue on "316 came home" in sfx_design.py (or replace with the -23 dB tick).

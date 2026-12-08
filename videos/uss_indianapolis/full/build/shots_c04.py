@@ -34,7 +34,11 @@ SHOTS = [
  ("Fires broke out", K(P("cm_USS_Indianapolis_CA_35_19_N_29301_c", "HER BRIDGE AND FORWARD FUNNEL, MARE ISLAND, APR 1942 · U.S. NAVY (NHHC VIA COMMONS)", "in", [0.45, 0.35]),
      [{"text": "FIRES", "at": "@Fires", "size": 110}, {"text": "POWER FAILED", "at": "@Power", "size": 110, "color": "#D9572B"}], dim=0.55)),
  ("In the dark", K(F("nara_78469", 254.2, ILL + "U.S. NAVY FILM · OVER A HEAVY CRUISER'S BOW (USS CHESTER), 1945"), [{"text": "IN THE DARK", "at": "@dark", "size": 110}], dim=0.7)),
- ("and many could not find", F("nara_79804", 41.0, ILL + "U.S. NAVY FILM · A LADDER ABOARD HER SISTER SHIP USS PORTLAND, SEP 1945")),
+ # critic r1: the sunny Portland ladder film contradicted "in the dark" -> the dark cutaway, below decks (no people drawn)
+ ("and many could not find", L("indy-cut", holes=[{"id": "t1", "at": -5, "text": ""}, {"id": "t2", "at": -5, "text": ""}],
+     flood=[{"id": "bow", "at": -5, "dur": 0.5}, {"id": "fuel2", "at": -5, "dur": 0.5}],
+     labels=[{"id": "berth", "at": 0.3, "text": "BELOW DECKS · NO LIGHTS"}, {"id": "boiler", "at": "@below", "text": "NO POWER"}],
+     title="BELOW DECKS, IN THE DARK", kicker="ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE")),
  ("In the radio rooms", K(P("cm_USS_Indianapolis_CA_35_inboard_and_outboard_prof", "USS INDIANAPOLIS INBOARD PROFILE, c.1944 · U.S. NAVY (WIKIMEDIA COMMONS)", "in", [0.5, 0.35]),
      [{"text": "RADIO ROOMS", "at": "@radio", "size": 96}, {"text": "A CALL FOR HELP", "at": "@call", "size": 110, "color": "#D9572B"}], dim=0.6)),
  ("could find no station", L("indy-board", head="NAVY COURT OF INQUIRY, 1945 ", head_red="", kicker="ANIMATION · THE NAVY'S OWN FINDING",
@@ -53,7 +57,7 @@ SHOTS = [
      rings=[{"lon": SINK[0], "lat": SINK[1], "color": CYAN, "radius": 6, "at": "@nine"}])),
  ("Twelve minutes, and a heavy cruiser", N(F("ia_NPC__5211", 97.0, "USS INDIANAPOLIS OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)", crop="1120:630:80:0"),
      "A HEAVY CRUISER ≈600 FT LONG, GONE IN", "12", "@Twelve", "MINUTES")),
- ("Congress would later call", F("dvids_vid_761118", 74.0, "USS INDIANAPOLIS (LCS 17) HONORS THE CA-35 CREW, 75TH ANNIVERSARY, 2020 · U.S. NAVY (DVIDS)")),
+ ("Congress would later call", P("cm_NH_124466", "USS INDIANAPOLIS UNDERWAY, 1943-44 (U.S. NAVY / NHHC VIA COMMONS)", "in", [0.68, 0.42])),   # critic r1: one LCS 17 clip less
  ("worst sea disaster", K(F("dvids_vid_761118", 20.0, "THE CREW OF USS INDIANAPOLIS (LCS 17) AT A MEMORIAL AT SEA, 2020 · U.S. NAVY (DVIDS)"),
      [{"text": "THE WORST SEA DISASTER", "at": "@worst", "size": 92}, {"text": "IN THE HISTORY OF THE UNITED STATES NAVY", "at": "@history", "size": 66, "color": "#D9572B"}],
      kicker="CONGRESS' WORDS · PUBLIC LAW 106-398 (2000)", dim=0.55)),

@@ -57,7 +57,6 @@ CUES = [
  ("The Navy's own inquiry would later blame", "system", "tick", "page turn: the inquiry", E("ov:page_turn")),
  # c06
  ("The Doyle sent the first message", "first", "tick", "typewriter: the first message", E("ov:typewriter")),
- ("Three hundred and sixteen came home. Harold Bray", "Three", "hit", "316 lands", E("boom_a__2f0a40ab.wav")),
  # c07
  ("Failing to order abandon ship in time", "Failing", "tick", "shutter: charge 1 card", E("ov:shutter")),
  ("He was cleared of the first", "cleared", "hit", "NOT GUILTY stamp", E("ov:stamp")),
