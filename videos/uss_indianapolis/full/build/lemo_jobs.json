@@ -1196,5 +1196,290 @@
   "assets": {
    "bg.jpg": "footage/src/photos/nara_148727932.jpg"
   }
+ },
+ {
+  "file": "l_c08_s06.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "QUINT, IN JAWS (1975)",
+     "kind": "text",
+     "lines": [
+      "1,100 MEN",
+      "IN THE WATER"
+     ],
+     "small": "A FICTIONAL CHARACTER",
+     "at": 0.44
+    },
+    {
+     "tag": "THE RECORD · NHHC FINAL ACCOUNTING",
+     "kind": "text",
+     "lines": [
+      "CLOSE TO 900",
+      "IN THE WATER"
+     ],
+     "small": "1,195 ABOARD",
+     "at": 4.36,
+     "red": true
+    }
+   ],
+   "head": "THE SPEECH VS ",
+   "head_red": "THE RECORD",
+   "kicker": "ANIMATION · JAWS (1975), A FICTIONAL CHARACTER'S SPEECH · NAMED ONLY",
+   "dur": 5.67
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_496082668.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s07.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "THE IMPRESSION THE SPEECH LEAVES",
+     "kind": "text",
+     "lines": [
+      "THE SHARKS TOOK",
+      "ALMOST EVERYONE ELSE"
+     ],
+     "at": 0.78
+    },
+    {
+     "tag": "THE RECORD",
+     "kind": "text",
+     "lines": [
+      "MOST DIED OF THIRST,",
+      "EXPOSURE AND WOUNDS"
+     ],
+     "small": "NO ONE KNOWS HOW MANY THE SHARKS TOOK",
+     "at": 2.98
+    }
+   ],
+   "verdict": "THEY DID NOT",
+   "verdict_at": 4.282,
+   "head": "THE SPEECH VS ",
+   "head_red": "THE RECORD",
+   "kicker": "ANIMATION · JAWS (1975), A FICTIONAL CHARACTER'S SPEECH · NAMED ONLY",
+   "dur": 6.26
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_496082668.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s09.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "PENSACOLA, FLORIDA",
+   "kicker": "ANIMATION · MAP: NATURAL EARTH · NO PHOTO SHOWN",
+   "view0": {
+    "lon": -84,
+    "lat": 33.5,
+    "ppd": 42
+   },
+   "pins": [
+    {
+     "lon": -87.22,
+     "lat": 30.42,
+     "text": "PENSACOLA",
+     "sub": "A SIXTH GRADER, HUNTER SCOTT",
+     "at": 1.98,
+     "red": true,
+     "dy": 40
+    }
+   ],
+   "dur": 4.35
+  }
+ },
+ {
+  "file": "l_c08_s17.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "A LETTER FROM JAPAN, NOVEMBER 1999",
+   "kicker": "ANIMATION · ROUTE SCHEMATIC · MAP: NATURAL EARTH · SOURCE: CONGRESS (2000)",
+   "view0": {
+    "lon": -150,
+    "lat": 33,
+    "ppd": 7.2
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       139.7,
+       35.7
+      ],
+      [
+       -160,
+       46
+      ],
+      [
+       -110,
+       47
+      ],
+      [
+       -77.009,
+       38.89
+      ]
+     ],
+     "at": 1.34,
+     "dur": 2.4
+    }
+   ],
+   "pins": [
+    {
+     "lon": 139.7,
+     "lat": 35.7,
+     "text": "JAPAN",
+     "sub": "FROM HASHIMOTO",
+     "at": 1.82,
+     "align": "right",
+     "dy": -40
+    },
+    {
+     "lon": -77.009,
+     "lat": 38.89,
+     "text": "WASHINGTON",
+     "sub": "TO THE SENATE COMMITTEE",
+     "at": 5.872,
+     "red": true,
+     "dy": 40
+    }
+   ],
+   "dur": 5.58
+  }
+ },
+ {
+  "file": "l_c08_s20.mp4",
+  "scene": "indy-tele",
+  "p": {
+   "items": [
+    {
+     "year": 1999,
+     "text": "SEPT 1999",
+     "label": "SENATE HEARING",
+     "at": 0.1
+    },
+    {
+     "year": 2000,
+     "text": "OCT 2000",
+     "label": "A LAW SAYS HIS RECORD",
+     "quote": [
+      "“should now reflect that",
+      "he is exonerated”"
+     ],
+     "sub": "PUBLIC LAW 106-398, 2000",
+     "at": 1.92
+    }
+   ],
+   "title": "THE WORD 'EXONERATED'",
+   "ph": "ANIMATION · PHOTO: CAPT. McVAY AT GUAM, AUGUST 1945 (U.S. NAVY / NARA)",
+   "even": true,
+   "alt": false,
+   "dim": 0.5,
+   "lfs": 32,
+   "dur": 5.96
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148728704.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s21.mp4",
+  "scene": "indy-tele",
+  "p": {
+   "items": [
+    {
+     "year": 1999,
+     "text": "SEPT 1999",
+     "label": "SENATE HEARING",
+     "at": -1
+    },
+    {
+     "year": 2000,
+     "text": "OCT 2000",
+     "label": "A LAW SAYS HIS RECORD",
+     "quote": [
+      "“should now reflect that",
+      "he is exonerated”"
+     ],
+     "sub": "PUBLIC LAW 106-398, 2000",
+     "at": -1
+    },
+    {
+     "year": 2001,
+     "text": "JULY 2001",
+     "label": [
+      "THE NAVY PUT",
+      "THOSE WORDS IN HIS FILE"
+     ],
+     "at": 0.26
+    }
+   ],
+   "title": "THE WORD 'EXONERATED'",
+   "ph": "ANIMATION · PHOTO: CAPT. McVAY AT GUAM, AUGUST 1945 (U.S. NAVY / NARA)",
+   "even": true,
+   "alt": false,
+   "dim": 0.5,
+   "lfs": 32,
+   "dur": 4.41
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148728704.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s22.mp4",
+  "scene": "indy-tele",
+  "p": {
+   "items": [
+    {
+     "year": 1999,
+     "text": "SEPT 1999",
+     "label": "SENATE HEARING",
+     "at": -1
+    },
+    {
+     "year": 2000,
+     "text": "OCT 2000",
+     "label": "A LAW SAYS HIS RECORD",
+     "quote": [
+      "“should now reflect that",
+      "he is exonerated”"
+     ],
+     "sub": "PUBLIC LAW 106-398, 2000",
+     "at": -1
+    },
+    {
+     "year": 2001,
+     "text": "JULY 2001",
+     "label": [
+      "THE NAVY PUT",
+      "THOSE WORDS IN HIS FILE"
+     ],
+     "at": -1
+    }
+   ],
+   "note": {
+    "text": "THE VERDICT WAS NEVER FORMALLY OVERTURNED",
+    "red": true,
+    "size": 50,
+    "y": 925,
+    "at": 4.454
+   },
+   "title": "THE WORD 'EXONERATED'",
+   "ph": "ANIMATION · PHOTO: CAPT. McVAY AT GUAM, AUGUST 1945 (U.S. NAVY / NARA)",
+   "even": true,
+   "alt": false,
+   "dim": 0.5,
+   "lfs": 32,
+   "dur": 5.85
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148728704.jpg"
+  }
  }
 ]

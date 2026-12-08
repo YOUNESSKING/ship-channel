@@ -1,6 +1,6 @@
 # Shot list report (make_chapters.py)
 
-103 shots; 60 film/photo segments; 31 Lemo scenes
+128 shots; 76 film/photo segments; 38 Lemo scenes
 
 | ch | shot | start | dur | template | clip |
 |---|---|---|---|---|---|
@@ -107,6 +107,31 @@
 | c07 | s28 | 618.71 | 4.25 | clip_plain | l_c07_s28.mp4 |
 | c07 | s29 | 622.96 | 5.12 | kinetic | c07_s29.mp4 |
 | c07 | s30 | 628.08 | 4.57 | number_clip | c07_s30.mp4 |
+| c08 | s01 | 632.66 | 5.68 | number_clip | c08_s01.mp4 |
+| c08 | s02 | 638.34 | 4.29 | kinetic | c08_s02.mp4 |
+| c08 | s03 | 642.63 | 2.68 | clip_plain | c08_s03.mp4 |
+| c08 | s04 | 645.31 | 2.56 | clip_plain | c08_s04.mp4 |
+| c08 | s05 | 647.87 | 2.16 | kinetic | c08_s05.mp4 |
+| c08 | s06 | 650.03 | 5.32 | clip_plain | l_c08_s06.mp4 |
+| c08 | s07 | 655.35 | 5.91 | clip_plain | l_c08_s07.mp4 |
+| c08 | s08 | 661.26 | 3.34 | clip_plain | c08_s08.mp4 |
+| c08 | s09 | 664.6 | 4.0 | clip_plain | l_c08_s09.mp4 |
+| c08 | s10 | 668.6 | 5.45 | kinetic | c08_s10.mp4 |
+| c08 | s11 | 674.05 | 2.52 | clip_plain | c08_s11.mp4 |
+| c08 | s12 | 676.57 | 2.44 | clip_plain | c08_s12.mp4 |
+| c08 | s13 | 679.01 | 3.11 | kinetic | c08_s13.mp4 |
+| c08 | s14 | 682.12 | 3.04 | clip_plain | c08_s14.mp4 |
+| c08 | s15 | 685.16 | 4.83 | three_scene |  |
+| c08 | s16 | 689.99 | 4.89 | three_scene |  |
+| c08 | s17 | 694.88 | 5.23 | clip_plain | l_c08_s17.mp4 |
+| c08 | s18 | 700.11 | 5.52 | kinetic | c08_s18.mp4 |
+| c08 | s19 | 705.63 | 4.49 | number_clip | c08_s19.mp4 |
+| c08 | s20 | 710.12 | 5.62 | clip_plain | l_c08_s20.mp4 |
+| c08 | s21 | 715.74 | 4.06 | clip_plain | l_c08_s21.mp4 |
+| c08 | s22 | 719.8 | 5.5 | clip_plain | l_c08_s22.mp4 |
+| c08 | s23 | 725.3 | 5.03 | number_clip | c08_s23.mp4 |
+| c08 | s24 | 730.33 | 3.12 | clip_plain | c08_s24.mp4 |
+| c08 | s25 | 733.45 | 2.95 | kinetic | c08_s25.mp4 |
 
 ## Pacing flags (> 6 s or < 1.2 s)
 

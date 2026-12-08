@@ -623,5 +623,155 @@
   "grade": "ship",
   "file": "c07_s30.mp4",
   "dur": 4.93
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_640884.mp4",
+  "ss": 21.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · SHIPS ON THE OPEN PHILIPPINE SEA, 2018 (DVIDS)",
+  "grade": "none",
+  "file": "c08_s01.mp4",
+  "dur": 6.03
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_640884.mp4",
+  "ss": 37.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · SUN ON THE PHILIPPINE SEA, 2018 (DVIDS)",
+  "grade": "none",
+  "file": "c08_s02.mp4",
+  "dur": 4.64
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 74.0,
+  "label": "THE INDIANAPOLIS FLAG ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s03.mp4",
+  "dur": 3.03
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 52.0,
+  "label": "THE SHIP'S BELL, U.S.S. INDIANAPOLIS 1932 · U.S. NAVY VIDEO, 2015 (DVIDS)",
+  "grade": "none",
+  "file": "c08_s04.mp4",
+  "dur": 2.9
+ },
+ {
+  "kind": "photo",
+  "src": "derived_sea_505631723.jpg",
+  "label": "THE OPEN SEA (CROPPED FROM A U.S. NAVY PHOTO, 10 JULY 1945, NARA)",
+  "move": "right",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c08_s05.mp4",
+  "dur": 2.51
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 304.5,
+  "label": "THE INDIANAPOLIS MEMORIAL WALL OF NAMES · U.S. NAVY VIDEO, 2015 (DVIDS)",
+  "grade": "none",
+  "file": "c08_s08.mp4",
+  "dur": 3.7
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 60.2,
+  "label": "THE USS INDIANAPOLIS EXHIBIT, NAVAL HISTORY AND HERITAGE COMMAND · U.S. NAVY VIDEO (DVIDS)",
+  "grade": "none",
+  "file": "c08_s10.mp4",
+  "dur": 5.79
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 41.0,
+  "label": "USS INDIANAPOLIS SURVIVOR CLEATUS LEBOW, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s11.mp4",
+  "dur": 2.87
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 21.0,
+  "label": "A USS INDIANAPOLIS SURVIVOR, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s12.mp4",
+  "dur": 2.8
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 68.2,
+  "label": "A USS INDIANAPOLIS SURVIVOR, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s13.mp4",
+  "dur": 3.46
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420942.mp4",
+  "ss": 16.5,
+  "label": "SAILORS GIVE ROSES TO USS INDIANAPOLIS SURVIVORS, 70TH REUNION, 2015 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s14.mp4",
+  "dur": 3.39
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_15446.mp4",
+  "ss": 161.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · JAPANESE SUBMARINES MOORED AT KURE, 1945 (NOT I-58)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c08_s18.mp4",
+  "dur": 5.88
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 20.0,
+  "label": "SAILORS IN DRESS WHITES ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s19.mp4",
+  "dur": 4.84
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC__5211.mp4",
+  "ss": 85.0,
+  "label": "USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c08_s23.mp4",
+  "dur": 5.38
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 76.0,
+  "label": "THE COLOUR GUARD ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s24.mp4",
+  "dur": 3.47
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 217.0,
+  "label": "SAILORS GIVE ROSES TO USS INDIANAPOLIS SURVIVORS, 2015 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c08_s25.mp4",
+  "dur": 3.3
  }
 ]

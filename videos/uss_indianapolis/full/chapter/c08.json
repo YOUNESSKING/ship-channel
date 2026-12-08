@@ -1,0 +1,561 @@
+{
+ "key": "c08",
+ "title": "USS Indianapolis · Fifty-Five Years",
+ "words": "../build/words.json",
+ "audio_offset": 632.659,
+ "clips_dir": "../segments",
+ "duration": 103.74,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s01.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SEVEN YEARS LATER: A MOVIE, JAWS",
+    "number": "1975",
+    "number_at": "@1975"
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t5.68",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s02.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "QUINT,",
+      "at": "@Quint",
+      "size": 110
+     },
+     {
+      "text": "A FICTIONAL CHARACTER",
+      "at": "@tells",
+      "size": 84
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "JAWS (1975) · NAMED ONLY"
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t9.97",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t12.65",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.21",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "QUINT: JUNE",
+      "at": "@dates",
+      "size": 96
+     },
+     {
+      "text": "THE RECORD: 30 JULY 1945",
+      "at": "@June",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "THE SPEECH VS THE RECORD"
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t17.37",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t22.69",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t28.60",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t31.94",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t35.94",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s10.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HUNTER SCOTT",
+      "at": "@Hunter",
+      "size": 100
+     },
+     {
+      "text": "A SCHOOL HISTORY PROJECT",
+      "at": "@school",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "SPARKED BY THE MOVIE · NO PHOTO SHOWN"
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t41.39",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t43.91",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t46.35",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s13.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THEIR CAPTAIN",
+      "at": "@captain",
+      "size": 96
+     },
+     {
+      "text": "MADE TO CARRY THE BLAME",
+      "at": "@carry",
+      "size": 92,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "WHAT THE SURVIVORS SAID"
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t49.46",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t52.50",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SEPTEMBER 1999<small>THE SURVIVORS AND A SCHOOLBOY GO TO WASHINGTON</small>",
+      "cls": "banner"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.3,
+       "lat": 36.8,
+       "alt": 420,
+       "look": [
+        -77.0,
+        38.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": -76.55,
+       "lat": 37.25,
+       "alt": 330,
+       "look": [
+        -77.0,
+        38.7
+       ],
+       "fov": 39
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t57.33",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "U.S. SENATE ARMED SERVICES COMMITTEE<small>14 SEPTEMBER 1999 · A HEARING</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>U.S. CAPITOL",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -77.25,
+       "lat": 37.85,
+       "alt": 250,
+       "look": [
+        -77.009,
+        38.89
+       ],
+       "fov": 37
+      },
+      {
+       "t": 5.0,
+       "lon": -77.15,
+       "lat": 38.15,
+       "alt": 180,
+       "look": [
+        -77.009,
+        38.89
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -77.009,
+       "lat": 38.89,
+       "at": "@Senate"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -77.009,
+       "lat": 38.89,
+       "color": 14243627,
+       "radius": 4,
+       "at": "@Senate"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t62.22",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t67.45",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HE COULD HAVE SUNK HER",
+      "at": "@could",
+      "size": 92
+     },
+     {
+      "text": "ZIGZAG OR NOT",
+      "at": "@whether",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "HASHIMOTO'S LETTER, 24 NOV 1999, PARAPHRASED · CONGRESS (2000)"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t72.97",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s19.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "OCT 2000 · A SECTION IN A DEFENSE LAW",
+    "number": "SEC. 545",
+    "number_at": "@section",
+    "subline": "PUBLIC LAW 106-398"
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t77.46",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t83.08",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t87.14",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t92.64",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s23.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "YEARS AFTER THE SINKING: 'EXONERATED' IN HIS RECORD",
+    "number": "56",
+    "number_at": "@fifty"
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t97.67",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t100.79",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s25.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE CONGRESSIONAL",
+      "at": "@Congressional",
+      "size": 92
+     },
+     {
+      "text": "GOLD MEDAL",
+      "at": "@Gold",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "VOTED 2018 · PRESENTED 2020"
+   }
+  }
+ ]
+}
