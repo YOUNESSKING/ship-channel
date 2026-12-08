@@ -56,7 +56,7 @@ SHOTS = [
      dashed=[{"pts": [GUAM, NIGHT29], "color": CYAN, "at": 0.1, "dur": 2.2}])),
  ("and the Indianapolis was sailing", L("indy-top", title="NIGHT OF 29 JULY 1945", ship={"x0": 1300, "x1": 1050, "at": 0, "dur": 3.4},
      zigzag={"at": -1, "y": 800}, labels=[dict(text="THAT NIGHT", sub="A STRAIGHT COURSE", x=1180, y=560, at="@straight", red=True)], **TOP)),
- ("Remember that word", K(F(ASR_AIR, 105.8, f"{ILL}U.S. NAVY FILM · A SHIP'S LONG WAKE ON THE OPEN SEA, FROM THE AIR, 1945"),
+ ("Remember that word", K(F(ASR_AIR, 121.5, f"{ILL}U.S. NAVY FILM · A SHIP'S LONG WAKE ON THE OPEN SEA, FROM THE AIR, 1945"),
      [{"text": "REMEMBER THAT WORD", "at": 0.1, "size": 88}, {"text": "ZIGZAG", "at": "@Zigzag", "size": 140, "color": "#D9572B"}], dim=0.55)),
  ("It would follow her captain", P(MCVAY, "CAPT. CHARLES B. McVAY III, AUG 1945 (U.S. NAVY / NARA)", "in", [0.43, 0.22])),
  ("That day, she passed", mapshot("west_pacific",
