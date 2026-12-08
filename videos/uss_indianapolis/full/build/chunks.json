@@ -3,7 +3,7 @@
  "style_md5": "c9ce4988",
  "speed": 0.92,
  "question_speed": 0.8522,
- "duration": 653.764,
+ "duration": 873.6,
  "chunks": [
   {
    "text": "Nearly twelve hundred men sailed on the last voyage of the USS Indianapolis.",
@@ -24,1442 +24,1793 @@
    "file": "fa4dead5e481.wav"
   },
   {
-   "text": "His name is Harold Bray, and he is ninety-nine.",
+   "text": "His name is Harold Bray.",
    "start": 7.902,
-   "end": 10.97,
+   "end": 9.67,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "52208c8a5288.wav"
+   "file": "91c56e81e01a.wav"
   },
   {
-   "text": "In the summer of 1945 he was a teenage sailor who had been aboard for about two weeks.",
-   "start": 11.09,
-   "end": 17.362,
+   "text": "He is ninety-nine.",
+   "start": 9.79,
+   "end": 11.151,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "e7df6c8f46b1.wav"
+   "file": "7af85c6bbba9.wav"
   },
   {
-   "text": "Days earlier, his ship had carried parts of the first atomic bomb used in war.",
-   "start": 17.482,
-   "end": 22.263,
+   "text": "In 1945, he was eighteen.",
+   "start": 11.271,
+   "end": 13.952,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "ae57c5585b9d.wav"
+   "file": "5371b8516d6b.wav"
   },
   {
-   "text": "Then, just after midnight, two torpedoes hit her.",
-   "start": 22.383,
-   "end": 25.367,
+   "text": "Days earlier, that ship had carried parts of the first atomic bomb used in war.",
+   "start": 14.072,
+   "end": 18.803,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "05b028c8d8d7.wav"
+   "file": "7a1cc5a73685.wav"
   },
   {
-   "text": "She sank in about twelve minutes.",
-   "start": 25.487,
-   "end": 27.526,
+   "text": "Then, just after midnight on the thirtieth of July, two Japanese torpedoes hit her, and she sank in about twelve minutes.",
+   "start": 18.923,
+   "end": 26.452,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "edef898012a3.wav"
+   "file": "92b7e7afe678.wav"
   },
   {
-   "text": "Hundreds of men went into the sea.",
-   "start": 27.646,
-   "end": 29.725,
+   "text": "Close to nine hundred men went into the sea.",
+   "start": 26.572,
+   "end": 29.232,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "2888d9711fe4.wav"
+   "file": "620d5b7c56eb.wav"
   },
   {
-   "text": "For four days, nobody came.",
-   "start": 29.845,
-   "end": 31.769,
+   "text": "For days, nobody came.",
+   "start": 29.352,
+   "end": 31.004,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "6590a8defc06.wav"
+   "file": "992710c1ab56.wav"
   },
   {
-   "text": "When it was over, three hundred and sixteen were alive.",
-   "start": 31.889,
-   "end": 34.908,
+   "text": "Three hundred and sixteen came home.",
+   "start": 31.124,
+   "end": 33.518,
    "chapter": "c01",
    "para": 0,
    "speed": 0.92,
-   "file": "e8b4741cec90.wav"
+   "file": "7087e69958f7.wav"
   },
   {
-   "text": "In 1975, a Hollywood film made this story famous with one speech.",
-   "start": 35.308,
-   "end": 40.855,
+   "text": "In 1975, the film Jaws made this story famous with one speech, and got the date and some of the numbers wrong.",
+   "start": 33.918,
+   "end": 42.057,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
-   "file": "957b9e8d1b80.wav"
-  },
-  {
-   "text": "Parts of that speech were wrong.",
-   "start": 41.155,
-   "end": 42.852,
-   "chapter": "c01",
-   "para": 1,
-   "speed": 0.92,
-   "file": "1ae03777e946.wav"
-  },
-  {
-   "text": "The truth is stranger.",
-   "start": 43.152,
-   "end": 44.68,
-   "chapter": "c01",
-   "para": 1,
-   "speed": 0.92,
-   "file": "a89c40eb9a41.wav"
+   "file": "7fb574d3f938.wav"
   },
   {
    "text": "Her captain was court-martialed.",
-   "start": 44.98,
-   "end": 46.856,
+   "start": 42.357,
+   "end": 44.234,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
    "file": "94531f4985ea.wav"
   },
   {
-   "text": "It took Congress and the Navy more than half a century to clear his name.",
-   "start": 47.156,
-   "end": 51.494,
+   "text": "It took more than half a century to put the word exonerated in his record.",
+   "start": 44.534,
+   "end": 48.843,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
-   "file": "6032f918d730.wav"
+   "file": "1e5d4daf32cf.wav"
   },
   {
-   "text": "So how did nearly twelve hundred men become one?",
-   "start": 51.794,
-   "end": 54.717,
+   "text": "So how did nearly twelve hundred men come down to one last man?",
+   "start": 49.143,
+   "end": 53.199,
    "chapter": "c01",
    "para": 1,
    "speed": 0.8522,
-   "file": "9bdc5c0adb83.wav"
+   "file": "2405d2d75891.wav"
   },
   {
    "text": "Most people know about the sharks.",
-   "start": 55.017,
-   "end": 56.913,
+   "start": 53.499,
+   "end": 55.395,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
    "file": "044bdc756697.wav"
   },
   {
-   "text": "Almost nobody knows that no one even reported the ship missing.",
-   "start": 57.213,
-   "end": 61.201,
+   "text": "Almost nobody knows why no one even reported her missing.",
+   "start": 55.695,
+   "end": 59.633,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
-   "file": "9b6345863db7.wav"
+   "file": "2914e3c70001.wav"
   },
   {
-   "text": "The answer runs through a secret cargo, a warning that never reached the bridge, and a schoolboy's history project.",
-   "start": 61.501,
-   "end": 68.503,
+   "text": "The answer runs through a secret cargo, a warning that never reached her captain, and a schoolboy's history project.",
+   "start": 59.933,
+   "end": 67.063,
    "chapter": "c01",
    "para": 1,
    "speed": 0.92,
-   "file": "50cde31796f2.wav"
+   "file": "68a5e51cf064.wav"
   },
   {
-   "text": "To understand those four days, start with a crate.",
-   "start": 69.503,
-   "end": 72.473,
+   "text": "To understand those days in the water, start with a crate.",
+   "start": 68.063,
+   "end": 71.459,
    "chapter": "c02",
    "para": 2,
    "speed": 0.92,
-   "file": "04e1a93022b7.wav"
+   "file": "faeeb9f6bc63.wav"
   },
   {
-   "text": "In July 1945, at Hunters Point in San Francisco, sailors watched a large wooden crate being lifted aboard and lashed down on her hangar deck.",
-   "start": 72.773,
-   "end": 83.278,
+   "text": "In the spring of 1945, off Okinawa, a Japanese suicide plane hit the Indianapolis.",
+   "start": 71.759,
+   "end": 78.672,
    "chapter": "c02",
    "para": 2,
    "speed": 0.92,
-   "file": "eb476b7d109e.wav"
+   "file": "9517d671e291.wav"
   },
   {
-   "text": "A smaller, heavy canister was bolted to the floor of an officer's cabin and guarded around the clock.",
-   "start": 83.578,
-   "end": 89.754,
+   "text": "Its bomb went straight through her and killed nine of her crew.",
+   "start": 78.972,
+   "end": 82.344,
    "chapter": "c02",
    "para": 2,
    "speed": 0.92,
-   "file": "e2232a6a2413.wav"
+   "file": "169f9b7c0aaf.wav"
   },
   {
-   "text": "Inside were parts of the bomb called Little Boy, including its uranium.",
-   "start": 90.054,
-   "end": 94.546,
+   "text": "She limped home to Mare Island, in California, for repairs.",
+   "start": 82.644,
+   "end": 86.317,
    "chapter": "c02",
    "para": 2,
    "speed": 0.92,
-   "file": "92b3ea624ac8.wav"
+   "file": "c95d3155f060.wav"
+  },
+  {
+   "text": "That is where a young sailor named Harold Bray joined her.",
+   "start": 86.617,
+   "end": 90.004,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "2132aa1cd87a.wav"
+  },
+  {
+   "text": "In July, the repairs were barely finished when she got new orders.",
+   "start": 90.704,
+   "end": 94.752,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "68456644b0d5.wav"
+  },
+  {
+   "text": "At Hunters Point in San Francisco, sailors watched a large wooden crate being lifted aboard and lashed down on her hangar deck.",
+   "start": 95.052,
+   "end": 103.081,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "b6a3a07285e0.wav"
+  },
+  {
+   "text": "A smaller, heavy canister was bolted to the floor of an officer's cabin.",
+   "start": 103.381,
+   "end": 108.106,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "4e73818cb648.wav"
+  },
+  {
+   "text": "Two men rode with it, dressed as Army artillery officers.",
+   "start": 108.406,
+   "end": 112.158,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "09cbce8de8c7.wav"
+  },
+  {
+   "text": "They were not artillery officers.",
+   "start": 112.458,
+   "end": 114.416,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "4222dd185757.wav"
+  },
+  {
+   "text": "They worked for the Manhattan Project.",
+   "start": 114.716,
+   "end": 116.781,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "a75b80a74c93.wav"
+  },
+  {
+   "text": "Inside the canister was uranium for the bomb called Little Boy.",
+   "start": 117.081,
+   "end": 121.255,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "e8af29b244f6.wav"
+  },
+  {
+   "text": "By the estimate of the Navy's own historians, it was about half of all the bomb-grade uranium America had.",
+   "start": 121.555,
+   "end": 128.443,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "67b042f2c818.wav"
   },
   {
    "text": "Almost no one on board knew what they were carrying.",
-   "start": 94.846,
-   "end": 97.858,
+   "start": 129.143,
+   "end": 132.155,
    "chapter": "c02",
-   "para": 2,
+   "para": 4,
    "speed": 0.92,
    "file": "8f27c68ddf5a.wav"
   },
   {
    "text": "Her captain, Charles McVay, was told only that every day he saved would shorten the war.",
-   "start": 98.158,
-   "end": 103.721,
+   "start": 132.455,
+   "end": 138.018,
    "chapter": "c02",
-   "para": 2,
+   "para": 4,
    "speed": 0.92,
    "file": "b0251e8ef82f.wav"
   },
   {
-   "text": "She sailed on the sixteenth of July.",
-   "start": 104.421,
-   "end": 106.622,
+   "text": "She sailed at eight in the morning on the sixteenth of July.",
+   "start": 138.318,
+   "end": 141.716,
    "chapter": "c02",
-   "para": 3,
+   "para": 4,
    "speed": 0.92,
-   "file": "a300bfc1016a.wav"
+   "file": "344a267dd4ce.wav"
   },
   {
-   "text": "That same morning, in the New Mexico desert, the first atomic bomb was tested.",
-   "start": 106.922,
-   "end": 111.855,
+   "text": "About three and a half hours earlier, in the New Mexico desert, the first atomic bomb had been tested.",
+   "start": 142.016,
+   "end": 148.176,
    "chapter": "c02",
-   "para": 3,
+   "para": 4,
    "speed": 0.92,
-   "file": "a49b4c8ec912.wav"
+   "file": "a40226f16e23.wav"
   },
   {
-   "text": "The Indianapolis raced across the Pacific, past Pearl Harbor, and on to the island of Tinian in the Marianas.",
-   "start": 112.155,
-   "end": 119.256,
+   "text": "Nobody aboard knew that either.",
+   "start": 148.476,
+   "end": 150.414,
    "chapter": "c02",
-   "para": 3,
+   "para": 4,
    "speed": 0.92,
-   "file": "c38e25abb02c.wav"
+   "file": "c23666a18008.wav"
+  },
+  {
+   "text": "She ran to Pearl Harbor in seventy-four and a half hours, a record.",
+   "start": 151.114,
+   "end": 155.158,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "df49c4d84776.wav"
+  },
+  {
+   "text": "She stopped there only to refuel, and went on to the island of Tinian, in the Marianas.",
+   "start": 155.458,
+   "end": 160.73,
+   "chapter": "c02",
+   "para": 5,
+   "speed": 0.92,
+   "file": "bb6801ea3b7f.wav"
   },
   {
    "text": "She arrived on the twenty-sixth of July.",
-   "start": 119.556,
-   "end": 121.995,
+   "start": 161.03,
+   "end": 163.469,
    "chapter": "c02",
-   "para": 3,
+   "para": 5,
    "speed": 0.92,
    "file": "74380f5973ce.wav"
   },
   {
-   "text": "The cargo went ashore, to an airfield built for the B-29 bombers.",
-   "start": 122.295,
-   "end": 126.709,
+   "text": "The cargo was off the ship in about twenty minutes, on its way to an airfield built for the B-29 bombers.",
+   "start": 163.769,
+   "end": 170.486,
    "chapter": "c02",
-   "para": 3,
+   "para": 5,
    "speed": 0.92,
-   "file": "3b51b13ff658.wav"
+   "file": "59fbdc7adc87.wav"
   },
   {
    "text": "Remember that crate.",
-   "start": 127.009,
-   "end": 128.283,
+   "start": 170.786,
+   "end": 172.06,
    "chapter": "c02",
-   "para": 3,
+   "para": 5,
    "speed": 0.92,
    "file": "96118ae7e852.wav"
   },
   {
    "text": "Its story was not finished.",
-   "start": 128.583,
-   "end": 130.357,
+   "start": 172.36,
+   "end": 174.134,
    "chapter": "c02",
-   "para": 3,
+   "para": 5,
    "speed": 0.92,
    "file": "7793857e5736.wav"
   },
   {
-   "text": "From Tinian she sailed to Guam, and from Guam she was ordered west, to Leyte in the Philippines, to train for the invasion of Japan.",
-   "start": 131.357,
-   "end": 139.816,
+   "text": "From Tinian she sailed to Guam, and from Guam she was ordered west, to Leyte in the Philippines, to finish her crew's training.",
+   "start": 175.134,
+   "end": 182.867,
    "chapter": "c03",
-   "para": 4,
+   "para": 6,
    "speed": 0.92,
-   "file": "bb2bdc2ff4a4.wav"
+   "file": "edc29133d964.wav"
   },
   {
    "text": "She would go alone.",
-   "start": 140.116,
-   "end": 141.31,
+   "start": 183.167,
+   "end": 184.361,
    "chapter": "c03",
-   "para": 4,
+   "para": 6,
    "speed": 0.92,
    "file": "c601a3d2187e.wav"
   },
   {
    "text": "No destroyer would escort her.",
-   "start": 141.61,
-   "end": 143.484,
+   "start": 184.661,
+   "end": 186.535,
    "chapter": "c03",
-   "para": 4,
+   "para": 6,
    "speed": 0.92,
    "file": "f0f342e3f124.wav"
   },
   {
-   "text": "Cruisers had made that run without escorts before, and the war in those waters was thought to be quiet.",
-   "start": 143.784,
-   "end": 149.994,
+   "text": "Officers at Guam judged an escort not necessary.",
+   "start": 186.835,
+   "end": 190.251,
    "chapter": "c03",
-   "para": 4,
+   "para": 6,
    "speed": 0.92,
-   "file": "1108ac67f8c2.wav"
+   "file": "9918ba4bd0d9.wav"
   },
   {
-   "text": "It was not quiet.",
-   "start": 150.694,
-   "end": 151.994,
+   "text": "Congress would later find that her captain's request for an escort was turned down.",
+   "start": 190.551,
+   "end": 195.269,
    "chapter": "c03",
-   "para": 5,
+   "para": 6,
    "speed": 0.92,
-   "file": "42e61025a55f.wav"
+   "file": "6bf98bd9fefe.wav"
   },
   {
-   "text": "American code-breakers knew that Japanese submarines were operating along her route.",
-   "start": 152.294,
-   "end": 157.694,
+   "text": "At the Navy's court of inquiry, McVay said only that under his orders he was given none.",
+   "start": 195.569,
+   "end": 200.661,
    "chapter": "c03",
-   "para": 5,
+   "para": 6,
    "speed": 0.92,
-   "file": "c17ed8eb6e56.wav"
+   "file": "197de2b4aa07.wav"
   },
   {
-   "text": "That warning did not reach Captain McVay.",
-   "start": 157.994,
-   "end": 160.453,
+   "text": "The route was not safe.",
+   "start": 201.361,
+   "end": 202.964,
    "chapter": "c03",
-   "para": 5,
+   "para": 7,
    "speed": 0.92,
-   "file": "accc717cbbd6.wav"
+   "file": "16d34a5f8692.wav"
   },
   {
-   "text": "His orders let him decide when to zigzag, the steering pattern that makes a ship harder to hit.",
-   "start": 160.753,
-   "end": 166.371,
+   "text": "Four days before she left Guam, a Japanese suicide torpedo had sunk an American destroyer escort, the Underhill, north-east of the Philippines.",
+   "start": 203.264,
+   "end": 212.821,
    "chapter": "c03",
-   "para": 5,
+   "para": 7,
    "speed": 0.92,
-   "file": "d49eb4dbdc69.wav"
+   "file": "d633209ff28b.wav"
   },
   {
-   "text": "On the night of the twenty-ninth of July, the sky was dark and overcast, and the Indianapolis was sailing a straight course.",
-   "start": 166.671,
-   "end": 173.955,
+   "text": "Congress later found that Navy code-breakers knew a Japanese submarine, I-58, was operating in the area of her course, and that McVay was not told.",
+   "start": 213.121,
+   "end": 223.234,
    "chapter": "c03",
-   "para": 5,
+   "para": 7,
    "speed": 0.92,
-   "file": "9afac90eb59a.wav"
+   "file": "7c5392e55805.wav"
+  },
+  {
+   "text": "His orders left zigzagging up to him, the steering pattern that makes a ship harder to hit.",
+   "start": 223.534,
+   "end": 228.811,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "6e5b2a91f7c3.wav"
+  },
+  {
+   "text": "On the night of the twenty-ninth, the sky was dark and overcast, and the Indianapolis was sailing a straight course.",
+   "start": 229.111,
+   "end": 235.914,
+   "chapter": "c03",
+   "para": 7,
+   "speed": 0.92,
+   "file": "08fc6c6f7c96.wav"
   },
   {
    "text": "Remember that word.",
-   "start": 174.255,
-   "end": 175.491,
+   "start": 236.214,
+   "end": 237.45,
    "chapter": "c03",
-   "para": 5,
+   "para": 7,
    "speed": 0.92,
    "file": "9272b97cede9.wav"
   },
   {
    "text": "Zigzag.",
-   "start": 175.791,
-   "end": 176.599,
+   "start": 237.75,
+   "end": 238.558,
    "chapter": "c03",
-   "para": 5,
+   "para": 7,
    "speed": 0.92,
    "file": "a1b9c0bd236a.wav"
   },
   {
    "text": "It would follow her captain for the rest of his life.",
-   "start": 176.899,
-   "end": 179.615,
+   "start": 238.858,
+   "end": 241.574,
    "chapter": "c03",
-   "para": 5,
+   "para": 7,
    "speed": 0.92,
    "file": "ef1195af9fc9.wav"
   },
   {
-   "text": "Somewhere ahead of her was the Japanese submarine I-58.",
-   "start": 180.315,
-   "end": 184.297,
+   "text": "That day, she passed a small landing ship, LST seven hundred seventy-nine.",
+   "start": 242.274,
+   "end": 247.105,
    "chapter": "c03",
-   "para": 6,
+   "para": 8,
    "speed": 0.92,
-   "file": "24b227ebe3fb.wav"
+   "file": "1a84b0b613cb.wav"
   },
   {
-   "text": "Her commander, Mochitsura Hashimoto, had been hunting for days without finding a target.",
-   "start": 184.597,
-   "end": 190.294,
+   "text": "It was one of the last ships to see her.",
+   "start": 247.405,
+   "end": 249.386,
    "chapter": "c03",
-   "para": 6,
+   "para": 8,
    "speed": 0.92,
-   "file": "9c25d8b090c4.wav"
+   "file": "b4cb8d6a725d.wav"
   },
   {
-   "text": "A little before midnight, the moon came out from behind the clouds, and his lookouts saw a dark shape on the horizon.",
-   "start": 190.594,
-   "end": 197.321,
+   "text": "Somewhere ahead of her was that submarine, I-58.",
+   "start": 249.686,
+   "end": 252.931,
    "chapter": "c03",
-   "para": 6,
+   "para": 8,
    "speed": 0.92,
-   "file": "905017372f63.wav"
+   "file": "e7aff24315db.wav"
   },
   {
-   "text": "Just after midnight on the thirtieth of July, Hashimoto fired a spread of six torpedoes.",
-   "start": 198.321,
-   "end": 204.054,
-   "chapter": "c04",
-   "para": 7,
+   "text": "Her commander, Mochitsura Hashimoto, had been hunting in these waters for days.",
+   "start": 253.231,
+   "end": 258.205,
+   "chapter": "c03",
+   "para": 8,
    "speed": 0.92,
-   "file": "6f19d0c1a854.wav"
+   "file": "ebccd1514aca.wav"
   },
   {
-   "text": "Two of them hit the Indianapolis on her starboard side, forward.",
-   "start": 204.354,
-   "end": 208.123,
-   "chapter": "c04",
-   "para": 7,
+   "text": "Just before midnight, the moon came out from behind the clouds, and his lookouts saw a dark shape on the horizon.",
+   "start": 258.505,
+   "end": 265.162,
+   "chapter": "c03",
+   "para": 8,
    "speed": 0.92,
-   "file": "7da2d46f6d5c.wav"
+   "file": "69f9421fedd1.wav"
   },
   {
-   "text": "The first tore away part of her bow.",
-   "start": 208.423,
-   "end": 210.606,
+   "text": "Minutes later, Hashimoto fired six torpedoes.",
+   "start": 266.162,
+   "end": 269.356,
    "chapter": "c04",
-   "para": 7,
+   "para": 9,
    "speed": 0.92,
-   "file": "e9c1683490ed.wav"
+   "file": "3c08321c6db4.wav"
   },
   {
-   "text": "The second struck near the middle of the ship, close to a fuel tank and a magazine.",
-   "start": 210.906,
-   "end": 215.482,
+   "text": "Just after midnight on the thirtieth of July, two of them hit the Indianapolis on her starboard side, forward.",
+   "start": 269.656,
+   "end": 276.375,
    "chapter": "c04",
-   "para": 7,
+   "para": 9,
    "speed": 0.92,
-   "file": "0cc05f693ff0.wav"
+   "file": "16b7873073ae.wav"
+  },
+  {
+   "text": "The first tore away her bow.",
+   "start": 276.675,
+   "end": 278.376,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "7759a0ff5a2f.wav"
+  },
+  {
+   "text": "The second struck further aft, near a fuel tank and a magazine.",
+   "start": 278.676,
+   "end": 282.517,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "48fc35ef8af3.wav"
   },
   {
    "text": "Fires broke out.",
-   "start": 215.782,
-   "end": 217.156,
+   "start": 282.817,
+   "end": 284.191,
    "chapter": "c04",
-   "para": 7,
+   "para": 9,
    "speed": 0.92,
    "file": "35c60934a42a.wav"
   },
   {
    "text": "Power failed across much of the ship.",
-   "start": 217.456,
-   "end": 219.684,
+   "start": 284.491,
+   "end": 286.719,
    "chapter": "c04",
-   "para": 7,
+   "para": 9,
    "speed": 0.92,
    "file": "4e19e4a01443.wav"
   },
   {
    "text": "In the dark, men could not hear orders, and many could not find their way up from below.",
-   "start": 219.984,
-   "end": 224.931,
+   "start": 287.019,
+   "end": 291.966,
    "chapter": "c04",
-   "para": 7,
+   "para": 9,
    "speed": 0.92,
    "file": "06306da159bb.wav"
   },
   {
-   "text": "She began to list, then roll.",
-   "start": 225.631,
-   "end": 227.566,
+   "text": "In the radio rooms, men tried to send a call for help.",
+   "start": 292.666,
+   "end": 295.96,
    "chapter": "c04",
-   "para": 8,
+   "para": 10,
+   "speed": 0.92,
+   "file": "6b67d8f0f24f.wav"
+  },
+  {
+   "text": "Navy investigators could find no station that had received it.",
+   "start": 296.26,
+   "end": 300.312,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "d4f8376eb3d7.wav"
+  },
+  {
+   "text": "She began to list, then roll.",
+   "start": 300.612,
+   "end": 302.547,
+   "chapter": "c04",
+   "para": 10,
    "speed": 0.92,
    "file": "8789dd5033b2.wav"
   },
   {
-   "text": "Her bow went down and her stern rose out of the water, with her propellers still turning.",
-   "start": 227.866,
-   "end": 232.708,
+   "text": "Her bow went down and her stern rose out of the water.",
+   "start": 302.847,
+   "end": 305.811,
    "chapter": "c04",
-   "para": 8,
+   "para": 10,
    "speed": 0.92,
-   "file": "adf0f9283206.wav"
+   "file": "d4a35d8e4a9d.wav"
   },
   {
    "text": "About twelve minutes after the first hit, she was gone.",
-   "start": 233.008,
-   "end": 236.096,
+   "start": 306.111,
+   "end": 309.198,
    "chapter": "c04",
-   "para": 8,
+   "para": 10,
    "speed": 0.92,
    "file": "d18041e97bf7.wav"
   },
   {
-   "text": "Around three hundred men went down with her.",
-   "start": 236.395,
-   "end": 238.988,
+   "text": "About three hundred men went down with her.",
+   "start": 309.498,
+   "end": 312.004,
    "chapter": "c04",
-   "para": 8,
+   "para": 10,
    "speed": 0.92,
-   "file": "def5998904d1.wav"
+   "file": "935f844cb2c8.wav"
   },
   {
-   "text": "The rest, roughly nine hundred, were in the water, in the middle of the Philippine Sea.",
-   "start": 239.288,
-   "end": 244.053,
+   "text": "Close to nine hundred were in the water, in the middle of the Philippine Sea.",
+   "start": 312.304,
+   "end": 316.422,
    "chapter": "c04",
-   "para": 8,
+   "para": 10,
    "speed": 0.92,
-   "file": "6b0c2a64a6db.wav"
+   "file": "dd214cc63741.wav"
   },
   {
    "text": "Think about that.",
-   "start": 244.353,
-   "end": 245.514,
+   "start": 316.722,
+   "end": 317.883,
    "chapter": "c04",
-   "para": 8,
+   "para": 10,
    "speed": 0.92,
    "file": "68b81e82de84.wav"
   },
   {
-   "text": "Twelve minutes, and a warship of nearly ten thousand tons had disappeared.",
-   "start": 245.814,
-   "end": 250.169,
+   "text": "Twelve minutes, and a heavy cruiser six hundred feet long had disappeared.",
+   "start": 318.183,
+   "end": 322.443,
    "chapter": "c04",
-   "para": 8,
+   "para": 10,
    "speed": 0.92,
-   "file": "7aca4320cce6.wav"
+   "file": "0cf73d7d45f0.wav"
+  },
+  {
+   "text": "Congress would later call it the worst sea disaster in the history of the United States Navy.",
+   "start": 322.743,
+   "end": 328.397,
+   "chapter": "c04",
+   "para": 10,
+   "speed": 0.92,
+   "file": "b0502e2cf3c3.wav"
   },
   {
    "text": "Very few of them had a raft.",
-   "start": 251.169,
-   "end": 253.088,
+   "start": 329.397,
+   "end": 331.316,
    "chapter": "c05",
-   "para": 9,
+   "para": 11,
    "speed": 0.92,
    "file": "d82f01aa4e4a.wav"
   },
   {
-   "text": "Most had only a life jacket, and some had nothing at all.",
-   "start": 253.388,
-   "end": 256.779,
+   "text": "Most had only a kapok life jacket, and some had nothing at all.",
+   "start": 331.616,
+   "end": 335.553,
    "chapter": "c05",
-   "para": 9,
+   "para": 11,
    "speed": 0.92,
-   "file": "a3519de7d037.wav"
+   "file": "d3b7090fc9e5.wav"
   },
   {
    "text": "The sea was covered in fuel oil.",
-   "start": 257.079,
-   "end": 259.133,
+   "start": 335.853,
+   "end": 337.906,
    "chapter": "c05",
-   "para": 9,
+   "para": 11,
    "speed": 0.92,
    "file": "60d76efb7645.wav"
   },
   {
    "text": "It burned their eyes and filled their throats.",
-   "start": 259.433,
-   "end": 261.973,
+   "start": 338.206,
+   "end": 340.746,
    "chapter": "c05",
-   "para": 9,
+   "para": 11,
    "speed": 0.92,
    "file": "9f112555bd0c.wav"
   },
   {
    "text": "When the sun came up on the first morning, they could not see their ship, and they could not see each other.",
-   "start": 262.273,
-   "end": 267.664,
+   "start": 341.046,
+   "end": 346.437,
    "chapter": "c05",
-   "para": 9,
+   "para": 11,
    "speed": 0.92,
    "file": "5a43334e1da3.wav"
   },
   {
-   "text": "The survivors had drifted into groups, some of them miles apart.",
-   "start": 267.964,
-   "end": 271.978,
+   "text": "The current had spread them into groups, some of them miles apart.",
+   "start": 346.737,
+   "end": 350.523,
    "chapter": "c05",
-   "para": 9,
+   "para": 11,
    "speed": 0.92,
-   "file": "625a37a013a9.wav"
+   "file": "5c50420a53b6.wav"
   },
   {
    "text": "And the next part is the one everyone thinks they know.",
-   "start": 272.678,
-   "end": 275.853,
+   "start": 351.223,
+   "end": 354.398,
    "chapter": "c05",
-   "para": 10,
+   "para": 12,
    "speed": 0.92,
    "file": "6aa2846efc40.wav"
   },
   {
-   "text": "Sharks came.",
-   "start": 276.153,
-   "end": 277.112,
+   "text": "Survivors described shark attacks, and some men were taken.",
+   "start": 354.698,
+   "end": 358.409,
    "chapter": "c05",
-   "para": 10,
+   "para": 12,
    "speed": 0.92,
-   "file": "1c0258c4e23e.wav"
-  },
-  {
-   "text": "Survivors described them clearly, and some men were taken.",
-   "start": 277.412,
-   "end": 280.951,
-   "chapter": "c05",
-   "para": 10,
-   "speed": 0.92,
-   "file": "dc851cda5b56.wav"
+   "file": "4136b1570655.wav"
   },
   {
    "text": "But no one knows how many, and most of the men who died in the water died of other things.",
-   "start": 281.251,
-   "end": 286.609,
+   "start": 358.709,
+   "end": 364.068,
    "chapter": "c05",
-   "para": 10,
+   "para": 12,
    "speed": 0.92,
    "file": "716a5d376c87.wav"
   },
   {
-   "text": "Exposure.",
-   "start": 286.909,
-   "end": 287.902,
-   "chapter": "c05",
-   "para": 10,
-   "speed": 0.92,
-   "file": "1ef2b0b39f71.wav"
-  },
-  {
    "text": "Thirst.",
-   "start": 288.202,
-   "end": 288.937,
+   "start": 364.368,
+   "end": 365.102,
    "chapter": "c05",
-   "para": 10,
+   "para": 12,
    "speed": 0.92,
    "file": "ef389e665238.wav"
   },
   {
-   "text": "Wounds.",
-   "start": 289.237,
-   "end": 289.997,
+   "text": "Exposure.",
+   "start": 365.402,
+   "end": 366.396,
    "chapter": "c05",
-   "para": 10,
+   "para": 12,
    "speed": 0.92,
-   "file": "ae5bac72deaf.wav"
+   "file": "1ef2b0b39f71.wav"
   },
   {
-   "text": "Swallowing salt water, which drove men to madness.",
-   "start": 290.296,
-   "end": 293.505,
+   "text": "Wounds and burns.",
+   "start": 366.696,
+   "end": 368.195,
    "chapter": "c05",
-   "para": 10,
+   "para": 12,
    "speed": 0.92,
-   "file": "139b376cc46a.wav"
+   "file": "aef490d29349.wav"
   },
   {
-   "text": "Their kapok life jackets, built to float for about two days, slowly soaked through.",
-   "start": 293.805,
-   "end": 298.717,
+   "text": "Some swallowed salt water, and it drove them out of their minds.",
+   "start": 368.495,
+   "end": 372.266,
    "chapter": "c05",
-   "para": 10,
+   "para": 12,
    "speed": 0.92,
-   "file": "839e2b0b8565.wav"
+   "file": "9ab8ea9e826a.wav"
   },
   {
-   "text": "Meanwhile, on land, the Indianapolis was due at Leyte on the morning of the thirty-first of July.",
-   "start": 299.417,
-   "end": 305.602,
+   "text": "Their life jackets, rated to keep a man afloat for only a few days, slowly soaked through.",
+   "start": 372.566,
+   "end": 378.205,
    "chapter": "c05",
-   "para": 11,
+   "para": 12,
    "speed": 0.92,
-   "file": "2a24d3018585.wav"
+   "file": "80de0dd3a547.wav"
+  },
+  {
+   "text": "Meanwhile, on land, the Indianapolis was due at Leyte on the thirty-first of July.",
+   "start": 378.905,
+   "end": 384.294,
+   "chapter": "c05",
+   "para": 13,
+   "speed": 0.92,
+   "file": "4fe37d2381dc.wav"
   },
   {
    "text": "She did not arrive.",
-   "start": 305.902,
-   "end": 307.219,
+   "start": 384.594,
+   "end": 385.911,
    "chapter": "c05",
-   "para": 11,
+   "para": 13,
    "speed": 0.92,
    "file": "c0e4aba1e4ef.wav"
   },
   {
    "text": "And nobody reported it.",
-   "start": 307.519,
-   "end": 309.199,
+   "start": 386.211,
+   "end": 387.891,
    "chapter": "c05",
-   "para": 11,
+   "para": 13,
    "speed": 0.92,
    "file": "13530cbff166.wav"
   },
   {
-   "text": "The rules of the time did not require anyone to report that a warship had failed to arrive.",
-   "start": 309.499,
-   "end": 315.373,
+   "text": "Her orders to the training group had arrived garbled, and the group's staff never decoded them.",
+   "start": 388.191,
+   "end": 393.684,
    "chapter": "c05",
-   "para": 11,
+   "para": 13,
    "speed": 0.92,
-   "file": "0ee2b6f453bc.wav"
+   "file": "d31bb9570eab.wav"
   },
   {
-   "text": "Her name stayed on a board.",
-   "start": 315.673,
-   "end": 317.25,
+   "text": "The officers at Leyte who tracked ships did not raise an alarm.",
+   "start": 393.984,
+   "end": 397.812,
    "chapter": "c05",
-   "para": 11,
+   "para": 13,
    "speed": 0.92,
-   "file": "97aca935a70f.wav"
+   "file": "e074221f5c43.wav"
   },
   {
-   "text": "No one went looking.",
-   "start": 317.55,
-   "end": 318.83,
+   "text": "The Navy's own inquiry would later blame the system for tracking ships.",
+   "start": 398.112,
+   "end": 402.249,
    "chapter": "c05",
-   "para": 11,
+   "para": 13,
    "speed": 0.92,
-   "file": "ec05f85c171d.wav"
+   "file": "a3857c1f7c69.wav"
+  },
+  {
+   "text": "Four officers were disciplined.",
+   "start": 402.549,
+   "end": 404.451,
+   "chapter": "c05",
+   "para": 13,
+   "speed": 0.92,
+   "file": "c492aa9a66ed.wav"
   },
   {
    "text": "Think about that.",
-   "start": 319.13,
-   "end": 320.291,
+   "start": 404.751,
+   "end": 405.912,
    "chapter": "c05",
-   "para": 11,
+   "para": 13,
    "speed": 0.92,
    "file": "68b81e82de84.wav"
   },
   {
-   "text": "Nearly nine hundred men were in the water, and the Navy did not know she was gone.",
-   "start": 320.591,
-   "end": 325.333,
+   "text": "Close to nine hundred men were in the water, and nobody on land knew the ship was gone.",
+   "start": 406.212,
+   "end": 411.245,
    "chapter": "c05",
-   "para": 11,
+   "para": 13,
    "speed": 0.92,
-   "file": "d08c3f30ae93.wav"
+   "file": "ebdeb9e9c3d6.wav"
   },
   {
-   "text": "On the fourth day, the second of August, a Navy patrol bomber flew over that stretch of sea on a routine flight.",
-   "start": 326.333,
-   "end": 332.991,
+   "text": "On the fourth day, the second of August, late in the morning, a Navy patrol bomber flew over that stretch of sea on a routine flight.",
+   "start": 412.245,
+   "end": 420.041,
    "chapter": "c06",
-   "para": 12,
+   "para": 14,
    "speed": 0.92,
-   "file": "7d17a7c98826.wav"
+   "file": "77728ac9c90e.wav"
   },
   {
-   "text": "The pilot, Lieutenant Wilbur Gwinn, was looking down at the water while his crew fixed an aerial.",
-   "start": 333.291,
-   "end": 338.813,
+   "text": "The pilot, Lieutenant Wilbur Gwinn, happened to look down at the water.",
+   "start": 420.341,
+   "end": 424.316,
    "chapter": "c06",
-   "para": 12,
+   "para": 14,
    "speed": 0.92,
-   "file": "e57971ef4835.wav"
+   "file": "d01b863a8d06.wav"
   },
   {
    "text": "He saw an oil slick.",
-   "start": 339.113,
-   "end": 340.554,
+   "start": 424.616,
+   "end": 426.056,
    "chapter": "c06",
-   "para": 12,
+   "para": 14,
    "speed": 0.92,
    "file": "d7ce0947e821.wav"
   },
   {
    "text": "Then he saw men.",
-   "start": 340.854,
-   "end": 342.123,
+   "start": 426.356,
+   "end": 427.625,
    "chapter": "c06",
-   "para": 12,
+   "para": 14,
    "speed": 0.92,
    "file": "1d44e71704dc.wav"
   },
   {
    "text": "He had found them by accident.",
-   "start": 342.423,
-   "end": 344.184,
+   "start": 427.925,
+   "end": 429.686,
    "chapter": "c06",
-   "para": 12,
+   "para": 14,
    "speed": 0.92,
    "file": "6da54ad2c09b.wav"
   },
   {
    "text": "Help came in the order it could.",
-   "start": 344.884,
-   "end": 346.643,
+   "start": 430.386,
+   "end": 432.145,
    "chapter": "c06",
-   "para": 13,
+   "para": 15,
    "speed": 0.92,
    "file": "0b61514f1bc4.wav"
   },
   {
    "text": "A seaplane, a PBY Catalina flown by Lieutenant Adrian Marks, reached them that afternoon.",
-   "start": 346.943,
-   "end": 352.942,
+   "start": 432.445,
+   "end": 438.444,
    "chapter": "c06",
-   "para": 13,
+   "para": 15,
    "speed": 0.92,
    "file": "c74547b99380.wav"
   },
   {
    "text": "Marks saw men alone in the water, and he made a choice against standing orders.",
-   "start": 353.242,
-   "end": 357.897,
+   "start": 438.744,
+   "end": 443.399,
    "chapter": "c06",
-   "para": 13,
+   "para": 15,
    "speed": 0.92,
    "file": "109dc0b97304.wav"
   },
   {
    "text": "He landed his plane on the open sea.",
-   "start": 358.197,
-   "end": 360.401,
+   "start": 443.699,
+   "end": 445.904,
    "chapter": "c06",
-   "para": 13,
+   "para": 15,
    "speed": 0.92,
    "file": "54a9348585ab.wav"
   },
   {
-   "text": "His crew pulled in fifty-six men.",
-   "start": 360.701,
-   "end": 362.889,
+   "text": "His crew pulled in more than fifty men.",
+   "start": 446.204,
+   "end": 448.455,
    "chapter": "c06",
-   "para": 13,
+   "para": 15,
    "speed": 0.92,
-   "file": "4b07126f0131.wav"
+   "file": "3153565bdbea.wav"
   },
   {
-   "text": "When the cabin was full, they tied survivors onto the wings.",
-   "start": 363.189,
-   "end": 366.791,
+   "text": "When the cabin was full, they tied survivors onto the wings and kept them there into the night, until a ship could take them off.",
+   "start": 448.755,
+   "end": 456.009,
    "chapter": "c06",
-   "para": 13,
+   "para": 15,
    "speed": 0.92,
-   "file": "5a0597c6234c.wav"
+   "file": "929e18575520.wav"
   },
   {
    "text": "That night, the destroyer escort Cecil J.",
-   "start": 367.491,
-   "end": 370.083,
+   "start": 456.709,
+   "end": 459.301,
    "chapter": "c06",
-   "para": 14,
+   "para": 16,
    "speed": 0.92,
    "file": "39833b8d4ba4.wav"
   },
   {
-   "text": "Doyle arrived and turned her searchlight straight up into the sky, so that every man in the water could see that help had come.",
-   "start": 370.383,
-   "end": 377.457,
+   "text": "Doyle arrived first.",
+   "start": 459.601,
+   "end": 460.972,
    "chapter": "c06",
-   "para": 14,
+   "para": 16,
    "speed": 0.92,
-   "file": "bf539b8753a4.wav"
+   "file": "be72ee2b0013.wav"
   },
   {
-   "text": "Over the next days, ships and planes searched the area.",
-   "start": 377.757,
-   "end": 380.887,
+   "text": "Her captain, Graham Claytor, made a decision of his own.",
+   "start": 461.272,
+   "end": 464.604,
    "chapter": "c06",
-   "para": 14,
+   "para": 16,
    "speed": 0.92,
-   "file": "de0300c29c37.wav"
+   "file": "472bbad78449.wav"
   },
   {
-   "text": "When it was over, three hundred and sixteen men had come out of the sea alive.",
-   "start": 381.187,
-   "end": 385.431,
+   "text": "He pointed her big searchlight straight up into the sky, so that every man in the water could see that help had come.",
+   "start": 464.904,
+   "end": 471.285,
    "chapter": "c06",
-   "para": 14,
+   "para": 16,
    "speed": 0.92,
-   "file": "bc4c07df5fdd.wav"
+   "file": "a8252635f63d.wav"
+  },
+  {
+   "text": "Four nights earlier, the moon had shown her to a submarine.",
+   "start": 471.585,
+   "end": 474.835,
+   "chapter": "c06",
+   "para": 16,
+   "speed": 0.92,
+   "file": "0a0c5639506f.wav"
+  },
+  {
+   "text": "Now a light in the sky was bringing them home.",
+   "start": 475.135,
+   "end": 477.904,
+   "chapter": "c06",
+   "para": 16,
+   "speed": 0.92,
+   "file": "e6c4a1dfc9e8.wav"
+  },
+  {
+   "text": "The Doyle sent the first message saying who these men were.",
+   "start": 478.204,
+   "end": 481.54,
+   "chapter": "c06",
+   "para": 16,
+   "speed": 0.92,
+   "file": "81480483abb0.wav"
+  },
+  {
+   "text": "She took aboard more than ninety survivors, including the men from Marks's seaplane.",
+   "start": 481.84,
+   "end": 486.669,
+   "chapter": "c06",
+   "para": 16,
+   "speed": 0.92,
+   "file": "b94d0b1362d3.wav"
+  },
+  {
+   "text": "The plane itself was too damaged to fly again, so the Doyle sank it with gunfire.",
+   "start": 486.969,
+   "end": 492.211,
+   "chapter": "c06",
+   "para": 16,
+   "speed": 0.92,
+   "file": "dc4debe1a6e1.wav"
+  },
+  {
+   "text": "Through the next day, the ships pulled the last living men from the sea.",
+   "start": 492.911,
+   "end": 496.578,
+   "chapter": "c06",
+   "para": 17,
+   "speed": 0.92,
+   "file": "93f9365b539e.wav"
+  },
+  {
+   "text": "Of the one thousand one hundred and ninety-five men who sailed, eight hundred and seventy-nine were lost.",
+   "start": 496.878,
+   "end": 502.924,
+   "chapter": "c06",
+   "para": 17,
+   "speed": 0.92,
+   "file": "706d9e626993.wav"
+  },
+  {
+   "text": "Three hundred and sixteen came home.",
+   "start": 503.224,
+   "end": 505.617,
+   "chapter": "c06",
+   "para": 17,
+   "speed": 0.92,
+   "file": "7087e69958f7.wav"
   },
   {
    "text": "Harold Bray was one of them.",
-   "start": 385.731,
-   "end": 387.488,
+   "start": 505.917,
+   "end": 507.675,
    "chapter": "c06",
-   "para": 14,
+   "para": 17,
    "speed": 0.92,
    "file": "f7d71b48f4e3.wav"
   },
   {
-   "text": "Four days after the rescue, on the sixth of August, a B-29 took off from Tinian and dropped the bomb on Hiroshima.",
-   "start": 388.188,
-   "end": 395.838,
+   "text": "Four days after they were found, on the sixth of August, a B-29 took off from Tinian and dropped the bomb on Hiroshima.",
+   "start": 508.375,
+   "end": 516.15,
    "chapter": "c06",
-   "para": 15,
+   "para": 18,
    "speed": 0.92,
-   "file": "d8def0e1deba.wav"
+   "file": "634f4516050f.wav"
   },
   {
-   "text": "Inside it was the cargo the Indianapolis had carried.",
-   "start": 396.138,
-   "end": 399.633,
+   "text": "Inside it was uranium the Indianapolis had carried.",
+   "start": 516.45,
+   "end": 519.952,
    "chapter": "c06",
-   "para": 15,
+   "para": 18,
    "speed": 0.92,
-   "file": "f50baaf8f540.wav"
+   "file": "f5cbdbbf621b.wav"
   },
   {
-   "text": "When the Navy finally announced her loss, it was the same day Japan's surrender was announced.",
-   "start": 399.933,
-   "end": 405.317,
+   "text": "Her survivors were in hospital when it fell.",
+   "start": 520.252,
+   "end": 522.795,
    "chapter": "c06",
-   "para": 15,
+   "para": 18,
    "speed": 0.92,
-   "file": "f42f2cee834d.wav"
+   "file": "23a6767cb659.wav"
+  },
+  {
+   "text": "And when the Navy finally announced her loss, on the fourteenth of August, it was the same day the world learned that Japan had surrendered.",
+   "start": 523.095,
+   "end": 530.96,
+   "chapter": "c06",
+   "para": 18,
+   "speed": 0.92,
+   "file": "2c5a58d139e1.wav"
   },
   {
    "text": "Her story was buried under the biggest news of the war.",
-   "start": 405.617,
-   "end": 408.864,
+   "start": 531.26,
+   "end": 534.506,
    "chapter": "c06",
-   "para": 15,
+   "para": 18,
    "speed": 0.92,
    "file": "e74063831276.wav"
   },
   {
-   "text": "Then the Navy went looking for someone to blame.",
-   "start": 409.864,
-   "end": 412.435,
+   "text": "Then came the question of blame.",
+   "start": 535.506,
+   "end": 537.511,
    "chapter": "c07",
-   "para": 16,
+   "para": 19,
    "speed": 0.92,
-   "file": "9ad0333950a6.wav"
+   "file": "22cb06a92bb9.wav"
   },
   {
    "text": "In December 1945, Charles McVay stood before a court-martial at the Washington Navy Yard.",
-   "start": 412.735,
-   "end": 419.431,
+   "start": 537.811,
+   "end": 544.507,
    "chapter": "c07",
-   "para": 16,
+   "para": 19,
    "speed": 0.92,
    "file": "d3eb1d0167c7.wav"
   },
   {
-   "text": "Hundreds of American warships were lost in combat during the war.",
-   "start": 419.731,
-   "end": 423.825,
+   "text": "Congress later found that the Navy's top commanders in the Pacific, Nimitz and Spruance, had opposed a trial.",
+   "start": 544.807,
+   "end": 551.757,
    "chapter": "c07",
-   "para": 16,
+   "para": 19,
    "speed": 0.92,
-   "file": "035e00e77ec2.wav"
+   "file": "2547ca71af32.wav"
   },
   {
-   "text": "He was the only captain court-martialed for losing his ship to an enemy attack.",
-   "start": 424.125,
-   "end": 428.574,
+   "text": "It went ahead anyway.",
+   "start": 552.057,
+   "end": 553.477,
    "chapter": "c07",
-   "para": 16,
+   "para": 19,
    "speed": 0.92,
-   "file": "dc699cacb59a.wav"
+   "file": "f197c510d936.wav"
   },
   {
    "text": "He faced two charges.",
-   "start": 428.874,
-   "end": 430.556,
+   "start": 553.777,
+   "end": 555.459,
    "chapter": "c07",
-   "para": 16,
+   "para": 19,
    "speed": 0.92,
    "file": "9386b32fd3ab.wav"
   },
   {
    "text": "Failing to order abandon ship in time.",
-   "start": 430.856,
-   "end": 433.319,
+   "start": 555.759,
+   "end": 558.222,
    "chapter": "c07",
-   "para": 16,
+   "para": 19,
    "speed": 0.92,
    "file": "7c1f9683ec0e.wav"
   },
   {
    "text": "And hazarding his ship by failing to zigzag.",
-   "start": 433.619,
-   "end": 436.334,
+   "start": 558.522,
+   "end": 561.237,
    "chapter": "c07",
-   "para": 16,
+   "para": 19,
    "speed": 0.92,
    "file": "259bed5f8497.wav"
   },
   {
    "text": "He was cleared of the first.",
-   "start": 437.034,
-   "end": 438.567,
+   "start": 561.937,
+   "end": 563.47,
    "chapter": "c07",
-   "para": 17,
+   "para": 20,
    "speed": 0.92,
    "file": "e743c9828b06.wav"
   },
   {
-   "text": "On the second, the Navy brought an unusual witness.",
-   "start": 438.867,
-   "end": 442.022,
+   "text": "The second was harder to answer, even though his orders had left zigzagging up to him.",
+   "start": 563.77,
+   "end": 568.914,
    "chapter": "c07",
-   "para": 17,
+   "para": 20,
    "speed": 0.92,
-   "file": "54cc6f3f27ee.wav"
+   "file": "5097d7c10134.wav"
   },
   {
-   "text": "Mochitsura Hashimoto, the man who had sunk the Indianapolis, was brought from Japan to testify.",
-   "start": 442.322,
-   "end": 448.901,
+   "text": "For that charge, the Navy brought in a witness unlike any before.",
+   "start": 569.214,
+   "end": 573.129,
    "chapter": "c07",
-   "para": 17,
+   "para": 20,
    "speed": 0.92,
-   "file": "e6ecc7ac5e95.wav"
+   "file": "aaaaf4bef7bf.wav"
   },
   {
-   "text": "He told the court that zigzagging would not have stopped him.",
-   "start": 449.201,
-   "end": 452.267,
+   "text": "On the thirteenth of December, the man who had sunk the Indianapolis took the stand.",
+   "start": 573.429,
+   "end": 578.144,
    "chapter": "c07",
-   "para": 17,
+   "para": 20,
    "speed": 0.92,
-   "file": "0563363bb210.wav"
+   "file": "317eab592fa4.wav"
+  },
+  {
+   "text": "Mochitsura Hashimoto, brought from Japan, told the court that zigzagging would not have saved her.",
+   "start": 578.444,
+   "end": 584.531,
+   "chapter": "c07",
+   "para": 20,
+   "speed": 0.92,
+   "file": "95da8ec0916e.wav"
+  },
+  {
+   "text": "An American submarine commander said the same.",
+   "start": 584.831,
+   "end": 587.6,
+   "chapter": "c07",
+   "para": 20,
+   "speed": 0.92,
+   "file": "62873413ddff.wav"
   },
   {
    "text": "The court convicted McVay anyway.",
-   "start": 452.567,
-   "end": 454.961,
+   "start": 587.9,
+   "end": 590.294,
    "chapter": "c07",
-   "para": 17,
+   "para": 20,
    "speed": 0.92,
    "file": "04d3ec06f22a.wav"
   },
   {
-   "text": "It looked like the end of the matter.",
-   "start": 455.661,
-   "end": 457.413,
+   "text": "Congress later found that, out of hundreds of American warships lost in combat in the war, he was the only captain court-martialed for losing his ship to the enemy.",
+   "start": 590.594,
+   "end": 600.411,
    "chapter": "c07",
-   "para": 18,
+   "para": 20,
+   "speed": 0.92,
+   "file": "243ecf3820da.wav"
+  },
+  {
+   "text": "It looked like the end of the matter.",
+   "start": 601.111,
+   "end": 602.863,
+   "chapter": "c07",
+   "para": 21,
    "speed": 0.92,
    "file": "061f81de660f.wav"
   },
   {
    "text": "It wasn't.",
-   "start": 457.713,
-   "end": 458.598,
+   "start": 603.163,
+   "end": 604.048,
    "chapter": "c07",
-   "para": 18,
+   "para": 21,
    "speed": 0.92,
    "file": "62b46da24ac0.wav"
   },
   {
-   "text": "The Navy Secretary set aside his sentence, and McVay went back to duty.",
-   "start": 458.898,
-   "end": 463.416,
+   "text": "The court itself recommended mercy, and the Navy Secretary remitted the sentence in full.",
+   "start": 604.348,
+   "end": 609.742,
    "chapter": "c07",
-   "para": 18,
+   "para": 21,
    "speed": 0.92,
-   "file": "eac8a12f5436.wav"
+   "file": "f5ec1f33aff5.wav"
   },
   {
-   "text": "He retired as a rear admiral.",
-   "start": 463.716,
-   "end": 465.953,
+   "text": "McVay went back to duty.",
+   "start": 610.042,
+   "end": 611.67,
    "chapter": "c07",
-   "para": 18,
+   "para": 21,
    "speed": 0.92,
-   "file": "a88171438a36.wav"
+   "file": "c05b1cf7148f.wav"
   },
   {
-   "text": "But the conviction stayed on his record, and for years some grieving families blamed him.",
-   "start": 466.253,
-   "end": 471.199,
+   "text": "In February 1946, the Navy even said in a public release that he had been neither charged with, nor tried for, losing his ship.",
+   "start": 611.97,
+   "end": 621.089,
    "chapter": "c07",
-   "para": 18,
+   "para": 21,
    "speed": 0.92,
-   "file": "9959066d8d31.wav"
+   "file": "c338f73fe1a7.wav"
   },
   {
-   "text": "In 1968, at his home in Connecticut, Charles McVay took his own life.",
-   "start": 471.499,
-   "end": 477.136,
+   "text": "But the guilty verdict stayed on his record.",
+   "start": 621.389,
+   "end": 623.723,
    "chapter": "c07",
-   "para": 18,
+   "para": 21,
    "speed": 0.92,
-   "file": "2304db66dee7.wav"
+   "file": "e4dbac607d05.wav"
+  },
+  {
+   "text": "He retired in 1949 as a rear admiral.",
+   "start": 624.023,
+   "end": 627.977,
+   "chapter": "c07",
+   "para": 21,
+   "speed": 0.92,
+   "file": "08aaa2ba6596.wav"
+  },
+  {
+   "text": "Congress would later find that he never recovered from the stigma of the court-martial.",
+   "start": 628.277,
+   "end": 633.095,
+   "chapter": "c07",
+   "para": 21,
+   "speed": 0.92,
+   "file": "6914925a41b3.wav"
+  },
+  {
+   "text": "In 1968, Charles McVay took his own life.",
+   "start": 633.395,
+   "end": 637.302,
+   "chapter": "c07",
+   "para": 21,
+   "speed": 0.92,
+   "file": "73609f03e08b.wav"
   },
   {
    "text": "Seven years later came the film.",
-   "start": 478.136,
-   "end": 480.104,
+   "start": 638.302,
+   "end": 640.27,
    "chapter": "c08",
-   "para": 19,
+   "para": 22,
    "speed": 0.92,
    "file": "5e87d3b3cb5c.wav"
   },
   {
    "text": "In the 1975 movie Jaws, a shark hunter named Quint tells the story in one long scene.",
-   "start": 480.404,
-   "end": 487.479,
+   "start": 640.57,
+   "end": 647.645,
    "chapter": "c08",
-   "para": 19,
+   "para": 22,
    "speed": 0.92,
    "file": "e2dce9cde1f5.wav"
   },
   {
    "text": "For millions of people, that speech was the first time they heard the name Indianapolis.",
-   "start": 487.779,
-   "end": 492.713,
+   "start": 647.945,
+   "end": 652.879,
    "chapter": "c08",
-   "para": 19,
+   "para": 22,
    "speed": 0.92,
    "file": "7f8d678b73e8.wav"
   },
   {
-   "text": "But the film got the date wrong, it put far more men in the water than the records show, and it left the impression that sharks killed most of the crew.",
-   "start": 493.013,
-   "end": 501.355,
+   "text": "But he dates the sinking to June.",
+   "start": 653.179,
+   "end": 655.041,
    "chapter": "c08",
-   "para": 19,
+   "para": 22,
    "speed": 0.92,
-   "file": "fa759e4a6ab2.wav"
+   "file": "f33b6ec2fd50.wav"
+  },
+  {
+   "text": "He puts eleven hundred men in the water, when the real number was close to nine hundred.",
+   "start": 655.341,
+   "end": 660.363,
+   "chapter": "c08",
+   "para": 22,
+   "speed": 0.92,
+   "file": "446db2e78444.wav"
+  },
+  {
+   "text": "And he leaves the impression that the sharks took almost everyone else.",
+   "start": 660.663,
+   "end": 664.525,
+   "chapter": "c08",
+   "para": 22,
+   "speed": 0.92,
+   "file": "1514cafb43cd.wav"
   },
   {
    "text": "They did not.",
-   "start": 501.655,
-   "end": 502.702,
+   "start": 664.825,
+   "end": 665.871,
    "chapter": "c08",
-   "para": 19,
+   "para": 22,
    "speed": 0.92,
    "file": "9a49f4a05eab.wav"
   },
   {
-   "text": "Still, the speech did one thing the records could not.",
-   "start": 503.402,
-   "end": 506.415,
+   "text": "Still, the speech did something the records had not done.",
+   "start": 666.571,
+   "end": 669.616,
    "chapter": "c08",
-   "para": 20,
+   "para": 23,
    "speed": 0.92,
-   "file": "70f8e0a8e825.wav"
+   "file": "84a9eb703aec.wav"
   },
   {
-   "text": "In 1996, an eleven-year-old boy in Florida named Hunter Scott watched Jaws with his father and chose the Indianapolis for a school history project.",
-   "start": 506.715,
-   "end": 517.213,
+   "text": "Years later, a sixth-grader in Pensacola, Florida, named Hunter Scott saw the film and chose the Indianapolis for a school history project.",
+   "start": 669.916,
+   "end": 679.059,
    "chapter": "c08",
-   "para": 20,
+   "para": 23,
    "speed": 0.92,
-   "file": "36e5e3cf9529.wav"
+   "file": "12e6f43c1222.wav"
   },
   {
-   "text": "He wrote to the survivors.",
-   "start": 517.513,
-   "end": 519.213,
+   "text": "He sent questions to the survivors.",
+   "start": 679.359,
+   "end": 681.578,
    "chapter": "c08",
-   "para": 20,
+   "para": 23,
    "speed": 0.92,
-   "file": "2a7d7660c5cd.wav"
+   "file": "546db7c3a70d.wav"
   },
   {
-   "text": "He collected their accounts, and their accounts said the same thing.",
-   "start": 519.513,
-   "end": 523.003,
+   "text": "Their answers kept saying the same thing.",
+   "start": 681.878,
+   "end": 684.025,
    "chapter": "c08",
-   "para": 20,
+   "para": 23,
    "speed": 0.92,
-   "file": "b314af859394.wav"
+   "file": "c4b942151dac.wav"
   },
   {
    "text": "Their captain had been made to carry the blame.",
-   "start": 523.303,
-   "end": 525.711,
+   "start": 684.325,
+   "end": 686.733,
    "chapter": "c08",
-   "para": 20,
+   "para": 23,
    "speed": 0.92,
    "file": "f791ffa120fa.wav"
   },
   {
    "text": "The project went further than anyone expected.",
-   "start": 526.411,
-   "end": 529.151,
+   "start": 687.433,
+   "end": 690.173,
    "chapter": "c08",
-   "para": 21,
+   "para": 24,
    "speed": 0.92,
    "file": "547c118095d1.wav"
   },
   {
    "text": "It reached Congress.",
-   "start": 529.451,
-   "end": 530.744,
+   "start": 690.473,
+   "end": 691.766,
    "chapter": "c08",
-   "para": 21,
+   "para": 24,
    "speed": 0.92,
    "file": "bf78746a31ae.wav"
   },
   {
-   "text": "In 1999 the boy and the survivors went to Washington, and senators listened.",
-   "start": 531.044,
-   "end": 536.817,
+   "text": "In September 1999, the boy and the survivors went to Washington, and the Senate Armed Services Committee listened.",
+   "start": 692.066,
+   "end": 699.888,
    "chapter": "c08",
-   "para": 21,
+   "para": 24,
    "speed": 0.92,
-   "file": "84812ff33912.wav"
+   "file": "c8b5659cf4b7.wav"
   },
   {
-   "text": "Even Hashimoto, by then an old man, wrote in support of the captain he had defeated.",
-   "start": 537.117,
-   "end": 542.547,
+   "text": "Two months later came a letter from Japan.",
+   "start": 700.188,
+   "end": 702.52,
    "chapter": "c08",
-   "para": 21,
+   "para": 24,
    "speed": 0.92,
-   "file": "5635506172ff.wav"
+   "file": "d5af813aa913.wav"
   },
   {
-   "text": "In October 2000, Congress passed a resolution in a defense law, saying that McVay's record should state that he was exonerated for the loss of his ship.",
-   "start": 543.247,
-   "end": 552.931,
+   "text": "Hashimoto, by then an old man, wrote to the committee that he could have sunk the Indianapolis whether she zigzagged or not.",
+   "start": 702.82,
+   "end": 710.245,
    "chapter": "c08",
-   "para": 22,
+   "para": 24,
    "speed": 0.92,
-   "file": "3b5c26271c90.wav"
+   "file": "ac81370efd3b.wav"
   },
   {
-   "text": "In July 2001, the Secretary of the Navy placed a letter in his official record.",
-   "start": 553.231,
-   "end": 558.854,
+   "text": "In October 2000, Congress put a section into a defense law.",
+   "start": 710.945,
+   "end": 715.136,
    "chapter": "c08",
-   "para": 22,
+   "para": 25,
    "speed": 0.92,
-   "file": "e56a412efb5d.wav"
+   "file": "8ba961349465.wav"
   },
   {
-   "text": "It said the same thing.",
-   "start": 559.154,
-   "end": 560.486,
+   "text": "It said McVay's record should now reflect that he is exonerated for the loss of his ship.",
+   "start": 715.436,
+   "end": 720.75,
    "chapter": "c08",
-   "para": 22,
+   "para": 25,
    "speed": 0.92,
-   "file": "545744993041.wav"
+   "file": "1fce9d383832.wav"
   },
   {
-   "text": "Fifty-six years after the sinking, the captain was cleared.",
-   "start": 560.786,
-   "end": 564.329,
+   "text": "In July 2001, the Secretary of the Navy placed those words in his official file.",
+   "start": 721.05,
+   "end": 726.804,
    "chapter": "c08",
-   "para": 22,
+   "para": 25,
    "speed": 0.92,
-   "file": "b75a54125dd0.wav"
+   "file": "9f3dc6dffd87.wav"
+  },
+  {
+   "text": "The guilty verdict was never formally overturned.",
+   "start": 727.104,
+   "end": 730.312,
+   "chapter": "c08",
+   "para": 25,
+   "speed": 0.92,
+   "file": "93c7ce776f1d.wav"
+  },
+  {
+   "text": "But fifty-six years after the sinking, the word exonerated was in his record.",
+   "start": 730.612,
+   "end": 735.344,
+   "chapter": "c08",
+   "para": 25,
+   "speed": 0.92,
+   "file": "52cbe1b61ed5.wav"
+  },
+  {
+   "text": "Congress asked the Navy to honour the crew, and later voted them the Congressional Gold Medal.",
+   "start": 735.644,
+   "end": 741.042,
+   "chapter": "c08",
+   "para": 25,
+   "speed": 0.92,
+   "file": "a0c8393dd914.wav"
   },
   {
    "text": "There was still one thing missing.",
-   "start": 565.329,
-   "end": 567.114,
+   "start": 742.042,
+   "end": 743.827,
    "chapter": "c09",
-   "para": 23,
+   "para": 26,
    "speed": 0.92,
    "file": "3c4024443713.wav"
   },
   {
    "text": "The ship herself.",
-   "start": 567.414,
-   "end": 568.677,
+   "start": 744.127,
+   "end": 745.39,
    "chapter": "c09",
-   "para": 23,
+   "para": 26,
    "speed": 0.92,
    "file": "264c4d95bffc.wav"
   },
   {
    "text": "For seventy-two years, nobody knew exactly where she lay.",
-   "start": 568.977,
-   "end": 572.538,
+   "start": 745.69,
+   "end": 749.251,
    "chapter": "c09",
-   "para": 23,
+   "para": 26,
    "speed": 0.92,
    "file": "3da11c692f8c.wav"
   },
   {
-   "text": "In August 2017, a research team found the Indianapolis more than five kilometres down, on the floor of the Philippine Sea.",
-   "start": 572.838,
-   "end": 581.673,
-   "chapter": "c09",
-   "para": 23,
-   "speed": 0.92,
-   "file": "f9d16ebbaceb.wav"
-  },
-  {
-   "text": "The wreck is a war grave.",
-   "start": 581.973,
-   "end": 583.726,
-   "chapter": "c09",
-   "para": 23,
-   "speed": 0.92,
-   "file": "a4199cf4723a.wav"
-  },
-  {
-   "text": "It is protected by law.",
-   "start": 584.026,
-   "end": 585.685,
-   "chapter": "c09",
-   "para": 23,
-   "speed": 0.92,
-   "file": "94d5579f79b5.wav"
-  },
-  {
-   "text": "And the survivors kept growing fewer.",
-   "start": 586.385,
-   "end": 588.552,
-   "chapter": "c09",
-   "para": 24,
-   "speed": 0.92,
-   "file": "90c03001c5ee.wav"
-  },
-  {
-   "text": "Their reunions grew smaller every summer.",
-   "start": 588.852,
-   "end": 591.412,
-   "chapter": "c09",
-   "para": 24,
-   "speed": 0.92,
-   "file": "1ffef77b3860.wav"
-  },
-  {
-   "text": "In November 2026, researchers working with the survivors' organization announced that the last eight of her lost sailors had been identified to their families, eighty-one years late.",
-   "start": 591.712,
-   "end": 603.626,
-   "chapter": "c09",
-   "para": 24,
-   "speed": 0.92,
-   "file": "140770cfe74f.wav"
-  },
-  {
-   "text": "Today, Harold Bray is the last.",
-   "start": 604.326,
-   "end": 606.497,
-   "chapter": "c09",
-   "para": 25,
-   "speed": 0.92,
-   "file": "2f14fa8730e1.wav"
-  },
-  {
-   "text": "In June he turned ninety-nine, in the California town where he has lived for more than seventy years.",
-   "start": 606.797,
-   "end": 612.859,
-   "chapter": "c09",
-   "para": 25,
-   "speed": 0.92,
-   "file": "cdc72d3cc8d9.wav"
-  },
-  {
-   "text": "A bronze statue of him stands there now.",
-   "start": 613.159,
-   "end": 615.446,
-   "chapter": "c09",
-   "para": 25,
-   "speed": 0.92,
-   "file": "6491fee4a3b5.wav"
-  },
-  {
-   "text": "So how did nearly twelve hundred men become one?",
-   "start": 616.146,
-   "end": 619.069,
+   "text": "Then a Navy historian, Richard Hulver, went back to the logbook of that small landing ship, LST seven hundred seventy-nine, which had passed her on her final day.",
+   "start": 749.551,
+   "end": 759.691,
    "chapter": "c09",
    "para": 26,
+   "speed": 0.92,
+   "file": "dbe0be189ca4.wav"
+  },
+  {
+   "text": "Its position moved the search.",
+   "start": 759.991,
+   "end": 761.815,
+   "chapter": "c09",
+   "para": 26,
+   "speed": 0.92,
+   "file": "6f32e227cfdc.wav"
+  },
+  {
+   "text": "In August 2017, a research team found the Indianapolis more than three miles down, on the floor of the Philippine Sea, dozens of miles from where the Navy had placed her.",
+   "start": 762.115,
+   "end": 773.83,
+   "chapter": "c09",
+   "para": 26,
+   "speed": 0.92,
+   "file": "389a359c0d43.wav"
+  },
+  {
+   "text": "The wreck is a war grave, and it still belongs to the Navy.",
+   "start": 774.13,
+   "end": 777.54,
+   "chapter": "c09",
+   "para": 26,
+   "speed": 0.92,
+   "file": "323f7349d17b.wav"
+  },
+  {
+   "text": "Harold Bray told the Navy that the discovery was a day he had been looking forward to for seventy-two years.",
+   "start": 778.24,
+   "end": 784.955,
+   "chapter": "c09",
+   "para": 27,
+   "speed": 0.92,
+   "file": "b9a4f0d9b782.wav"
+  },
+  {
+   "text": "A year later, only fourteen survivors were left.",
+   "start": 785.655,
+   "end": 788.653,
+   "chapter": "c09",
+   "para": 28,
+   "speed": 0.92,
+   "file": "eebbf477c7c9.wav"
+  },
+  {
+   "text": "In 2022, the Navy changed the status of thirteen of her lost sailors from unaccounted for to buried at sea.",
+   "start": 788.953,
+   "end": 796.898,
+   "chapter": "c09",
+   "para": 28,
+   "speed": 0.92,
+   "file": "fb85d294bc14.wav"
+  },
+  {
+   "text": "And in November 2026, researchers working with the ship's Legacy Organization said they had traced the last eight men buried at sea, whose families may never have been told, and were looking for those families, eighty-one years late.",
+   "start": 797.198,
+   "end": 811.852,
+   "chapter": "c09",
+   "para": 28,
+   "speed": 0.92,
+   "file": "11d313008d40.wav"
+  },
+  {
+   "text": "The reunions grew smaller every summer.",
+   "start": 812.552,
+   "end": 815.025,
+   "chapter": "c09",
+   "para": 29,
+   "speed": 0.92,
+   "file": "015998c6ff7f.wav"
+  },
+  {
+   "text": "Since 2022, Harold Bray has been the last.",
+   "start": 815.325,
+   "end": 819.049,
+   "chapter": "c09",
+   "para": 29,
+   "speed": 0.92,
+   "file": "df21824eda53.wav"
+  },
+  {
+   "text": "A Navy caption credits him with helping to save eighteen of his shipmates in the water.",
+   "start": 819.349,
+   "end": 824.338,
+   "chapter": "c09",
+   "para": 29,
+   "speed": 0.92,
+   "file": "e126822c4fa7.wav"
+  },
+  {
+   "text": "In June he turned ninety-nine, in the California town where he has lived for more than seventy years, and the town dedicated a monument to him.",
+   "start": 824.638,
+   "end": 833.404,
+   "chapter": "c09",
+   "para": 29,
+   "speed": 0.92,
+   "file": "853d89f2580c.wav"
+  },
+  {
+   "text": "So how did nearly twelve hundred men come down to one?",
+   "start": 834.104,
+   "end": 837.395,
+   "chapter": "c09",
+   "para": 30,
    "speed": 0.8522,
-   "file": "9bdc5c0adb83.wav"
+   "file": "3ed366a80b97.wav"
   },
   {
-   "text": "Because the ship sailed alone, with a warning that never reached her captain.",
-   "start": 619.369,
-   "end": 623.495,
+   "text": "Because the ship sailed alone, and Congress found that a warning never reached her captain.",
+   "start": 837.695,
+   "end": 842.595,
    "chapter": "c09",
-   "para": 26,
+   "para": 30,
    "speed": 0.92,
-   "file": "1d62d886749e.wav"
+   "file": "7d4f88e8f9f3.wav"
   },
   {
    "text": "Because when she did not arrive, nobody reported her missing.",
-   "start": 623.795,
-   "end": 627.331,
+   "start": 842.895,
+   "end": 846.431,
    "chapter": "c09",
-   "para": 26,
+   "para": 30,
    "speed": 0.92,
    "file": "932894975feb.wav"
   },
   {
-   "text": "Because the Navy needed someone to blame, and chose the man who survived.",
-   "start": 627.631,
-   "end": 632.009,
+   "text": "Because afterwards, as the survivors always said, the Navy needed someone to blame.",
+   "start": 846.731,
+   "end": 852.018,
    "chapter": "c09",
-   "para": 26,
+   "para": 30,
    "speed": 0.92,
-   "file": "b4a59054a637.wav"
+   "file": "35a5ebd500dd.wav"
   },
   {
-   "text": "And underneath even that, because for decades the story was told by a movie before it was told by the record.",
-   "start": 632.309,
-   "end": 638.968,
+   "text": "And underneath even that, because for decades most people heard this story from a movie, not from the record.",
+   "start": 852.318,
+   "end": 858.804,
    "chapter": "c09",
-   "para": 26,
+   "para": 30,
    "speed": 0.92,
-   "file": "7c345de46b90.wav"
+   "file": "5795bc8e8902.wav"
   },
   {
    "text": "What do you think?",
-   "start": 639.668,
-   "end": 640.848,
+   "start": 859.504,
+   "end": 860.685,
    "chapter": "c09",
-   "para": 27,
+   "para": 31,
    "speed": 0.8522,
    "file": "51fc1731f950.wav"
   },
   {
    "text": "Should a captain carry the blame for a warning that never reached him?",
-   "start": 641.148,
-   "end": 644.853,
+   "start": 860.985,
+   "end": 864.689,
    "chapter": "c09",
-   "para": 27,
+   "para": 31,
    "speed": 0.8522,
    "file": "6fe969267f02.wav"
   },
   {
    "text": "Tell me in the comments.",
-   "start": 645.153,
-   "end": 646.556,
+   "start": 864.989,
+   "end": 866.392,
    "chapter": "c09",
-   "para": 27,
+   "para": 31,
    "speed": 0.92,
    "file": "34d606d8aa27.wav"
   },
   {
    "text": "Nearly twelve hundred men sailed on her last voyage.",
-   "start": 647.556,
-   "end": 650.709,
+   "start": 867.392,
+   "end": 870.545,
    "chapter": "c01",
-   "para": 28,
+   "para": 32,
    "speed": 0.92,
    "file": "42cfb16fce26.wav"
   },
   {
    "text": "One of them is still alive.",
-   "start": 651.009,
-   "end": 652.764,
+   "start": 870.845,
+   "end": 872.6,
    "chapter": "c01",
-   "para": 28,
+   "para": 32,
    "speed": 0.92,
    "file": "8430d0c818ce.wav"
   }

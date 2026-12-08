@@ -1,0 +1,362 @@
+[
+ {
+  "id": "m01",
+  "ch": "c01 hook",
+  "words": "Days earlier, that ship had carried parts of the first atomic bomb used in war.",
+  "A": {
+   "scene": "indy-plan",
+   "look": "line",
+   "t": 3.2
+  },
+  "B": {
+   "scene": "indy-cut",
+   "look": "line",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m02",
+  "ch": "c01 hook",
+  "words": "two Japanese torpedoes hit her, and she sank in about twelve minutes",
+  "A": {
+   "scene": "indy-sink",
+   "look": "sink",
+   "t": 5.6
+  },
+  "B": {
+   "scene": "indy-plan",
+   "look": "line",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m03",
+  "ch": "c01 hook",
+  "words": "Close to nine hundred men went into the sea. For days, nobody came. Three hundred and sixteen came home.",
+  "A": {
+   "scene": "indy-count",
+   "look": "count",
+   "t": 3.8
+  },
+  "B": {
+   "scene": "indy-bars",
+   "look": "bars",
+   "t": 3.0
+  }
+ },
+ {
+  "id": "m04",
+  "ch": "c02 roadmap",
+  "words": "a secret cargo, a warning that never reached her captain, and a schoolboy's history project",
+  "A": {
+   "scene": "indy-light",
+   "look": "light",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "indy-board",
+   "look": "board",
+   "t": 3.8
+  }
+ },
+ {
+  "id": "m05",
+  "ch": "c02",
+  "words": "off Okinawa, a Japanese suicide plane hit the Indianapolis. Its bomb went straight through her and killed nine",
+  "A": {
+   "scene": "indy-cut",
+   "look": "cut",
+   "t": 2.2
+  },
+  "B": {
+   "scene": "indy-plan",
+   "look": "line",
+   "t": 2.2
+  }
+ },
+ {
+  "id": "m06",
+  "ch": "c02",
+  "words": "a large wooden crate ... lashed down on her hangar deck. A smaller, heavy canister was bolted to the floor of an officer's cabin",
+  "A": {
+   "scene": "indy-plan",
+   "look": "line",
+   "t": 3.0
+  },
+  "B": {
+   "scene": "indy-plan",
+   "look": "paper",
+   "t": 3.0
+  }
+ },
+ {
+  "id": "m07",
+  "ch": "c02",
+  "words": "By the estimate of the Navy's own historians, it was about half of all the bomb-grade uranium America had.",
+  "A": {
+   "scene": "indy-bars",
+   "look": "bars",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "indy-count",
+   "look": "count",
+   "t": 3.0
+  }
+ },
+ {
+  "id": "m08",
+  "ch": "c02",
+  "words": "She ran to Pearl Harbor in seventy-four and a half hours, a record ... to Tinian ... arrived on the twenty-sixth of July",
+  "A": {
+   "scene": "indy-route",
+   "look": "route",
+   "t": 5.6
+  },
+  "B": {
+   "scene": "indy-bars",
+   "look": "bars",
+   "t": 3.0
+  }
+ },
+ {
+  "id": "m09",
+  "ch": "c03",
+  "words": "from Guam she was ordered west, to Leyte ... She would go alone. No destroyer would escort her.",
+  "A": {
+   "scene": "indy-route",
+   "look": "route",
+   "t": 3.4
+  },
+  "B": {
+   "scene": "indy-top",
+   "look": "top",
+   "t": 2.5
+  }
+ },
+ {
+  "id": "m10",
+  "ch": "c03",
+  "words": "the Underhill sunk four days before; Congress later found code-breakers knew I-58 was operating in the area of her course, and that McVay was not told",
+  "A": {
+   "scene": "indy-board",
+   "look": "board",
+   "t": 3.4
+  },
+  "B": {
+   "scene": "indy-case",
+   "look": "case",
+   "t": 2.2
+  }
+ },
+ {
+  "id": "m11",
+  "ch": "c03",
+  "words": "zigzagging, the steering pattern that makes a ship harder to hit ... the Indianapolis was sailing a straight course",
+  "A": {
+   "scene": "indy-top",
+   "look": "top",
+   "t": 2.5
+  },
+  "B": {
+   "scene": "indy-top",
+   "look": "top-paper",
+   "t": 2.5
+  }
+ },
+ {
+  "id": "m12",
+  "ch": "c03",
+  "words": "the moon came out from behind the clouds, and his lookouts saw a dark shape on the horizon",
+  "A": {
+   "scene": "indy-eras",
+   "look": "night",
+   "t": 3.6
+  },
+  "B": {
+   "scene": "indy-eras",
+   "look": "night-scope",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m13",
+  "ch": "c04",
+  "words": "Hashimoto fired six torpedoes ... two of them hit her starboard side, forward. The first tore away her bow.",
+  "A": {
+   "scene": "indy-top",
+   "look": "top",
+   "t": 4.4
+  },
+  "B": {
+   "scene": "indy-cut",
+   "look": "line",
+   "t": 3.6
+  }
+ },
+ {
+  "id": "m14",
+  "ch": "c04",
+  "words": "Her bow went down and her stern rose out of the water. About twelve minutes after the first hit, she was gone.",
+  "A": {
+   "scene": "indy-sink",
+   "look": "sink",
+   "t": 4.6
+  },
+  "B": {
+   "scene": "indy-sink",
+   "look": "sink-paper",
+   "t": 4.6
+  }
+ },
+ {
+  "id": "m15",
+  "ch": "c05",
+  "words": "Their life jackets, rated to keep a man afloat for only a few days, slowly soaked through. (days in the water)",
+  "A": {
+   "scene": "indy-bars",
+   "look": "bars",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "indy-tele",
+   "look": "tele",
+   "t": 3.0
+  }
+ },
+ {
+  "id": "m16",
+  "ch": "c05",
+  "words": "the Indianapolis was due at Leyte on the thirty-first of July. She did not arrive. And nobody reported it.",
+  "A": {
+   "scene": "indy-route",
+   "look": "route",
+   "t": 5.2
+  },
+  "B": {
+   "scene": "indy-board",
+   "look": "board",
+   "t": 4.6
+  }
+ },
+ {
+  "id": "m17",
+  "ch": "c06",
+  "words": "Of the 1,195 men who sailed, 879 were lost. 316 came home.",
+  "A": {
+   "scene": "indy-count",
+   "look": "count",
+   "t": 3.8
+  },
+  "B": {
+   "scene": "indy-bars",
+   "look": "bars",
+   "t": 3.0
+  }
+ },
+ {
+  "id": "m18",
+  "ch": "c07",
+  "words": "a court-martial, December 1945: two charges. Cleared of the first ... convicted of the second",
+  "A": {
+   "scene": "indy-board",
+   "look": "board",
+   "t": 3.9
+  },
+  "B": {
+   "scene": "indy-case",
+   "look": "case",
+   "t": 2.2
+  }
+ },
+ {
+  "id": "m19",
+  "ch": "c07",
+  "words": "On the thirteenth of December, the man who had sunk the Indianapolis took the stand.",
+  "A": {
+   "scene": "indy-board",
+   "look": "board",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "indy-case",
+   "look": "case",
+   "t": 1.8
+  }
+ },
+ {
+  "id": "m20",
+  "ch": "c08",
+  "words": "Jaws: he dates the sinking to June, puts eleven hundred men in the water, when the real number was close to nine hundred",
+  "A": {
+   "scene": "indy-board",
+   "look": "board",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "indy-bars",
+   "look": "bars",
+   "t": 2.4
+  }
+ },
+ {
+  "id": "m21",
+  "ch": "c08",
+  "words": "September 1999 hearing; October 2000 law: 'exonerated'; July 2001 the words placed in his official file",
+  "A": {
+   "scene": "indy-tele",
+   "look": "tele",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "indy-case",
+   "look": "case",
+   "t": 2.2
+  }
+ },
+ {
+  "id": "m22",
+  "ch": "c09",
+  "words": "LST-779's logbook moved the search. August 2017: found more than three miles down, dozens of miles from where the Navy had placed her",
+  "A": {
+   "scene": "indy-depth",
+   "look": "depth",
+   "t": 4.4
+  },
+  "B": {
+   "scene": "indy-route",
+   "look": "route",
+   "t": 3.6
+  }
+ },
+ {
+  "id": "m23",
+  "ch": "c09",
+  "words": "A year later [2018], only fourteen survivors were left ... Since 2022, Harold Bray has been the last.",
+  "A": {
+   "scene": "indy-tele",
+   "look": "tele",
+   "t": 2.4
+  },
+  "B": {
+   "scene": "indy-count",
+   "look": "count",
+   "t": 3.6
+  }
+ },
+ {
+  "id": "m24",
+  "ch": "ending",
+  "words": "Because she sailed alone ... Because nobody reported her missing. Because ... someone to blame. And underneath even that ... a movie, not the record.",
+  "A": {
+   "scene": "indy-light",
+   "look": "light",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "indy-board",
+   "look": "board",
+   "t": 3.7
+  }
+ }
+]

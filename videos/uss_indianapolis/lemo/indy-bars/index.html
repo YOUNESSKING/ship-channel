@@ -9,7 +9,7 @@ html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 // Paper timeline chart of the days in the water (bars on a day grid), on a paper sheet over a dimmed moving photo. Each item is a bar
 // from day `from` to day `to` (days as numbers, 0 = the night of the sinking, 5 = end) that grows on its word; `marker` items are a
 // single red tick (e.g. SPOTTED BY CHANCE); the hero item is red. Short labels sit above their bars.
-// Params: dur, bg, title, kicker, days [{label, sub}], items [{label, sub, from, to, at, dur, hero, marker}], src (small source line)
+// Params: dur, bg, title, kicker, days [{label, sub}] | max + ticks [values] + tick_fmt ('{v}%') for a value axis instead of days, items [{label, sub, from, to, at, dur, hero, marker}], src (small source line)
 import { params, seg, eo, clamp } from './acr1.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 6, bg: 'bg.jpg', title: 'FOUR DAYS IN THE WATER', kicker: 'TIMES APPROXIMATE · SURVIVOR ACCOUNTS AND NAVY RECORDS', src: '',
@@ -20,7 +20,7 @@ window.DUR = P.dur;
 const bgi = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = P.bg; });
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 const INK = '#0B1A2C', GREY = '#5a6a78', RED = '#D9572B', BAR = '#1f3d58';
-const SX = 90, SY = 70, SW = W - 180, SH = H - 140, XA = 170, XB = 1730, ND = P.days.length, DX = (d) => XA + (XB - XA) * d / ND;
+const SX = 90, SY = 70, SW = W - 180, SH = H - 140, XA = 170, XB = 1730, ND = P.max || P.days.length, DX = (d) => XA + (XB - XA) * d / ND;
 let TX = []; const push = (id, text, x0, y0, x1, y1) => TX.push({ id, text, x0, y0, x1, y1 });
 function txt(id, s, x, y, font, col, align = 'left') { if (!s) return; g.font = font; g.fillStyle = col; g.textAlign = align; g.fillText(s, x, y); const w = g.measureText(s).width, h = parseInt(font.match(/(\d+)px/)[1]); const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; push(id, s, x0, y - h * 0.85, x0 + w, y + h * 0.15); g.textAlign = 'left'; }
 window.render = (t) => {
@@ -33,9 +33,11 @@ window.render = (t) => {
   g.fillStyle = RED; g.fillRect(XA, 250, XB - XA, 4);
   // day grid
   const ga = eo(seg(t, 0, 0.5));
-  P.days.forEach((d, i) => { const x = DX(i); g.globalAlpha = ga; g.strokeStyle = 'rgba(11,26,44,0.18)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x, 290); g.lineTo(x, 900); g.stroke();
+  if (P.max) (P.ticks || []).forEach((v, i) => { const x = DX(v); g.globalAlpha = ga; g.strokeStyle = 'rgba(11,26,44,0.18)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x, 330); g.lineTo(x, 900); g.stroke();
+    txt('d' + i, (P.tick_fmt || '{v}').replace('{v}', v.toLocaleString('en-US')), x, 322, '700 34px IB', INK, i === 0 ? 'left' : 'center'); g.globalAlpha = 1; });
+  else P.days.forEach((d, i) => { const x = DX(i); g.globalAlpha = ga; g.strokeStyle = 'rgba(11,26,44,0.18)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x, 290); g.lineTo(x, 900); g.stroke();
     txt('d' + i, d.label, x + (XB - XA) / ND / 2, 322, '700 36px IB', INK, 'center'); txt('ds' + i, d.sub, x + (XB - XA) / ND / 2, 360, '500 28px JM', GREY, 'center'); g.globalAlpha = 1; });
-  g.globalAlpha = ga; g.strokeStyle = 'rgba(11,26,44,0.18)'; g.beginPath(); g.moveTo(XB, 290); g.lineTo(XB, 900); g.stroke(); g.globalAlpha = 1;
+  if (!P.max) { g.globalAlpha = ga; g.strokeStyle = 'rgba(11,26,44,0.18)'; g.beginPath(); g.moveTo(XB, 290); g.lineTo(XB, 900); g.stroke(); g.globalAlpha = 1; }
   const n = P.items.length, gap = Math.min(100, 500 / Math.max(1, n - 1)), y0 = 440;
   P.items.forEach((it, i) => { const a = eo(seg(t, it.at - 0.15, it.at + 0.1)); if (a <= 0) return; const y = y0 + i * gap, col = it.hero ? RED : INK; g.globalAlpha = a;
     if (it.marker) { const x = DX(it.from), k = eo(seg(t, it.at, it.at + 0.4)); g.strokeStyle = col; g.lineWidth = 5; g.beginPath(); g.moveTo(x, y + 18); g.lineTo(x, y + 18 + 40 * k); g.stroke(); g.fillStyle = col; g.beginPath(); g.arc(x, y + 58, 10 * k, 0, 7); g.fill();

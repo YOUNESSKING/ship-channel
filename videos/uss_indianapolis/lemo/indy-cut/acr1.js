@@ -176,3 +176,13 @@ export function hole(g, x0, y0, s, k, { id = null, x = HOLE.x, w = HOLE.w, y0h =
   g.save(); g.beginPath(); for (let i = 0; i <= 28; i++) { const a = i / 28 * Math.PI * 2, j = 0.82 + 0.18 * Math.sin(i * 7.3) * Math.cos(i * 3.1); const px = cx + Math.cos(a) * rx * j, py = cy + Math.sin(a) * ry * j; i ? g.lineTo(px, py) : g.moveTo(px, py); }
   g.closePath(); g.fillStyle = 'rgba(5,13,24,0.92)'; g.fill(); g.strokeStyle = C.red; g.lineWidth = 4; g.shadowColor = C.red; g.shadowBlur = 16; g.stroke(); g.restore();
 }
+// a bomb's path straight down through the hull (kamikaze, 31 Mar 1945; POSITION APPROXIMATE): a red dashed line from above the
+// deck to below the keel with an arrowhead, drawn with k (0..1); entry mark on the deck
+export function through(g, x0, y0, s, k, { x = 80, top = 60, deck = 18, bot = -46 } = {}) {
+  if (k <= 0) return; const [px, ya] = pt(x0, y0, s, x, top), [, yb] = pt(x0, y0, s, x, bot), [, yd] = pt(x0, y0, s, x, deck); const y = ya + (yb - ya) * k;
+  g.save(); g.strokeStyle = C.red; g.fillStyle = C.red; g.lineWidth = 5; g.shadowColor = C.red; g.shadowBlur = 14; g.setLineDash([16, 10]);
+  g.beginPath(); g.moveTo(px, ya); g.lineTo(px, y); g.stroke(); g.setLineDash([]);
+  g.beginPath(); g.moveTo(px - 14, y - 22); g.lineTo(px, y); g.lineTo(px + 14, y - 22); g.stroke();
+  if (y > yd) { g.lineWidth = 4; g.beginPath(); g.moveTo(px - 16, yd - 6); g.lineTo(px + 16, yd + 6); g.moveTo(px + 16, yd - 6); g.lineTo(px - 16, yd + 6); g.stroke(); }
+  g.restore();
+}

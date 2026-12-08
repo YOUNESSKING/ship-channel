@@ -33,7 +33,7 @@ const IMG = await Promise.all([0, 1, 2, 3, 4].map((i) => new Promise((r) => { co
 const CARDS0 = [['THE BLOCK WAS TOO BIG', 'REACTOR COMPARTMENT ON ITS BARGE (DOE)', 170, 250, -0.05], ['TOO WIDE FOR THE CANAL', 'PANAMA (NASA BLUE MARBLE)', 760, 220, 0.04],
   ['TOO BIG FOR THE TRENCH', 'TRENCH 94, HANFORD (DOE)', 1340, 260, -0.03], ['THE ONLY YARD WAS FULL', 'A NAVAL SHIPYARD, 1968 (NAVY)', 470, 610, 0.03], ['A NEW METHOD, TRIED FIRST', 'MOBILE, NOV 2026 (USACE)', 1060, 620, -0.04]];
 const CARDS = P.cards ? P.cards.map((c, i) => [c.label, c.cap, ...CARDS0[i].slice(2)]) : CARDS0;
-const POSG = (P.cards && P.cards.length <= 3) ? [[420, 560], [960, 540], [1500, 565]] : [[400, 340], [960, 330], [1520, 345], [680, 700], [1240, 705]];
+const POSG = (P.cards && P.cards.length <= 3) ? [[420, 560], [960, 540], [1500, 565]] : (P.cards && P.cards.length === 4) ? [[640, 380], [1280, 370], [640, 750], [1280, 745]] : [[400, 340], [960, 330], [1520, 345], [680, 700], [1240, 705]];
 function cover(im, x, y, w, h, crop) { if (!im) return; let sx = 0, sy = 0, sw = im.width, sh = im.height; if (crop) { [sx, sy, sw, sh] = crop.map((v, i) => v * (i % 2 ? im.height : im.width)); }
   const s = Math.max(w / sw, h / sh); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = 'grayscale(1) contrast(1.1)'; g.drawImage(im, sx, sy, sw, sh, x + (w - sw * s) / 2, y + (h - sh * s) / 2, sw * s, sh * s); g.restore(); }
 window.render = (t) => {
