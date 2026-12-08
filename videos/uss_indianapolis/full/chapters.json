@@ -1,87 +1,87 @@
 {
- "duration": 873.6,
+ "duration": 868.408,
  "fps": 30,
  "chapters": [
   {
    "key": "c01",
    "title": "Hook",
    "start": 0.0,
-   "voice_end": 872.6,
-   "words": 192,
-   "end": 67.613,
-   "duration": 67.613
+   "voice_end": 867.408,
+   "words": 180,
+   "end": 62.687,
+   "duration": 62.687
   },
   {
    "key": "c02",
    "title": "The Secret Cargo",
-   "start": 67.613,
-   "voice_end": 174.134,
+   "start": 62.687,
+   "voice_end": 169.209,
    "words": 284,
-   "end": 174.684,
-   "duration": 107.071
+   "end": 169.759,
+   "duration": 107.072
   },
   {
    "key": "c03",
    "title": "Alone",
-   "start": 174.684,
-   "voice_end": 265.162,
+   "start": 169.759,
+   "voice_end": 260.237,
    "words": 238,
-   "end": 265.712,
+   "end": 260.787,
    "duration": 91.028
   },
   {
    "key": "c04",
    "title": "Twelve Minutes",
-   "start": 265.712,
-   "voice_end": 328.397,
+   "start": 260.787,
+   "voice_end": 323.472,
    "words": 176,
-   "end": 328.947,
+   "end": 324.022,
    "duration": 63.235
   },
   {
    "key": "c05",
    "title": "The Water",
-   "start": 328.947,
-   "voice_end": 411.245,
+   "start": 324.022,
+   "voice_end": 406.319,
    "words": 230,
-   "end": 411.795,
-   "duration": 82.848
+   "end": 406.869,
+   "duration": 82.847
   },
   {
    "key": "c06",
    "title": "Found by Accident",
-   "start": 411.795,
-   "voice_end": 534.506,
+   "start": 406.869,
+   "voice_end": 529.314,
    "words": 352,
-   "end": 535.056,
-   "duration": 123.261
+   "end": 529.864,
+   "duration": 122.995
   },
   {
    "key": "c07",
    "title": "The Court-Martial",
-   "start": 535.056,
-   "voice_end": 637.302,
+   "start": 529.864,
+   "voice_end": 632.109,
    "words": 257,
-   "end": 637.852,
-   "duration": 102.796
+   "end": 632.659,
+   "duration": 102.795
   },
   {
    "key": "c08",
    "title": "Fifty-Five Years",
-   "start": 637.852,
-   "voice_end": 741.042,
+   "start": 632.659,
+   "voice_end": 735.849,
    "words": 268,
-   "end": 741.592,
+   "end": 736.399,
    "duration": 103.74
   },
   {
    "key": "c09",
    "title": "The Last Man",
-   "start": 741.592,
-   "voice_end": 866.392,
+   "start": 736.399,
+   "voice_end": 861.2,
    "words": 327,
-   "end": 873.6,
-   "duration": 132.008
+   "end": 868.408,
+   "duration": 132.009
   }
  ]
 }
