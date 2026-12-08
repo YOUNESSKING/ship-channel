@@ -49,7 +49,7 @@ SHOTS = [
      pins=[{"lon": FOUND[0], "lat": FOUND[1], "text": "THE SURVIVORS", "at": 0.1, "dy": 50},
            {"lon": 134.3, "lat": 11.6, "text": "USS CECIL J. DOYLE", "sub": "FIRST SHIP ON SCENE, ≈MIDNIGHT", "at": "@Doyle", "red": True, "align": "right", "dy": 70}],
      xs=[{"lon": SINK[0], "lat": SINK[1], "text": "SUNK 30 JULY", "at": 0.1, "dy": -60}])),
- ("Her captain, Graham", LT(F("nara_79345", 254.0, ILL + "U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, AUG 1945"),
+ ("Her captain, Graham", LT(F("nara_79345", 257.1, ILL + "U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, AUG 1945"),
      "HER CAPTAIN", "LT CDR W. GRAHAM CLAYTOR JR.", at=0.2)),
  ("He pointed her big searchlight", K(F("nara_79810", 344.2, ILL + "U.S. NAVY FILM · A DESTROYER AT SEA, SEP 1945"),
      [{"text": "HER SEARCHLIGHT", "at": "@searchlight", "size": 100}, {"text": "STRAIGHT UP", "at": "@straight", "size": 120, "color": "#D9572B"}], dim=0.45)),
