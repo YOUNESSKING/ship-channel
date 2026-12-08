@@ -35,8 +35,8 @@ window.render = (t) => {
   CARDS.forEach(([label, cap, x0_, y0_, r], i) => { const POS = POSG[i]; const x = POS[0] - 230, y = POS[1] - 150; g.save(); g.translate(x + 230, y + 150); g.scale(CARDS.length <= 3 ? 1.12 : 0.8, CARDS.length <= 3 ? 1.12 : 0.8); g.rotate(r); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 30; g.fillStyle = '#fbfaf6'; g.fillRect(-250, -170, 500, 425); g.shadowBlur = 0;
     cover(IMG[i], -230, -150, 460, 290, null);
     g.font = '700 42px IB'; { const w = g.measureText(label).width; if (w > 450) g.font = `700 ${Math.floor(42 * 450 / w)}px IB`; } g.fillStyle = C.ink; g.fillText(label, -225, 186); g.font = '30px JM'; { const w = g.measureText(cap).width; if (w > 450) g.font = `${Math.max(26, Math.floor(30 * 450 / w))}px JM`; } g.fillStyle = '#5a6a78'; g.fillText(cap, -225, 226);
-    const tk = eo(seg(t, P.ticks[i], P.ticks[i] + 0.35)); if (tk > 0) { g.strokeStyle = C.red; g.lineWidth = 10; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(150, 120);
-      const p1 = [185, 160], p2 = [255, 70]; if (tk < 0.4) g.lineTo(150 + (p1[0] - 150) * tk / 0.4, 120 + (p1[1] - 120) * tk / 0.4); else { g.lineTo(...p1); const q = (tk - 0.4) / 0.6; g.lineTo(p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q); } g.stroke(); }
+    const tk = eo(seg(t, P.ticks[i], P.ticks[i] + 0.35)); if (tk > 0) { g.strokeStyle = C.red; g.lineWidth = 10; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(150, 60);
+      const p1 = [185, 100], p2 = [255, 10]; if (tk < 0.4) g.lineTo(150 + (p1[0] - 150) * tk / 0.4, 60 + (p1[1] - 60) * tk / 0.4); else { g.lineTo(...p1); const q = (tk - 0.4) / 0.6; g.lineTo(p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q); } g.stroke(); }
     g.restore(); push('c' + i, label, POS[0] - 180, POS[1] + 125, POS[0] + 30, POS[1] + 165); });
   g.restore();
   { const gb = g.createLinearGradient(0, 0, 0, 230); gb.addColorStop(0, 'rgba(11,26,44,0.96)'); gb.addColorStop(0.7, 'rgba(11,26,44,0.88)'); gb.addColorStop(1, 'rgba(11,26,44,0)'); g.fillStyle = gb; g.fillRect(0, 0, W, 230); }

@@ -55,7 +55,7 @@ window.render = (t) => {
   TX = [];
   const cam = 1 + 0.035 * eio(seg(t, 0, P.dur)), bob = P.periscope ? P.bob * Math.sin(t * 1.7) : 0;
   g.save(); g.translate(W / 2, HZ); g.scale(cam, cam); g.translate(-W / 2, -HZ + bob); world(t); g.restore();
-  if (P.periscope) { const R = 450, cx = 960, cy = 590; g.save(); g.fillStyle = C.abyss; g.beginPath(); g.rect(0, 0, W, H); g.arc(cx, cy, R, 0, 7, true); g.fill('evenodd');
+  if (P.periscope) { const R = 450, cx = 960, cy = 590; g.save(); g.fillStyle = C.abyss; g.beginPath(); g.rect(0, 0, W, H); g.moveTo(cx + R, cy); g.arc(cx, cy, R, 0, Math.PI * 2, true); g.closePath(); g.fill('evenodd');
     const v = g.createRadialGradient(cx, cy, R * 0.7, cx, cy, R); v.addColorStop(0, 'rgba(5,13,24,0)'); v.addColorStop(1, 'rgba(5,13,24,0.85)'); g.fillStyle = v; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.fill();
     g.strokeStyle = 'rgba(159,220,240,0.55)'; g.lineWidth = 2; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke();
     g.lineWidth = 1.5; g.beginPath(); g.moveTo(cx - R, cy); g.lineTo(cx + R, cy); g.moveTo(cx, cy - R); g.lineTo(cx, cy + R); g.stroke();

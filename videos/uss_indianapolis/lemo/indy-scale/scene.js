@@ -11,7 +11,7 @@ window.DUR = P.dur; const th = theme(P.theme);
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 const GY = 720; let TX = [];
 const SH = {
-  box: { w: (it) => it.w || 6, draw: (p, it) => { const f = P.ftpx, w = (it.w || 6) * f, h = (it.h || 4) * f; g.beginPath(); g.rect(p, GY - h, w, h); for (let x = 1; x < (it.w || 6) / 1.2; x++) { g.moveTo(p + x * 1.2 * f, GY - h); g.lineTo(p + x * 1.2 * f, GY); } g.moveTo(p, GY - h); g.lineTo(p + w, GY); } },
+  box: { w: (it) => it.w || 6, draw: (p, it) => { const f = P.ftpx, w = (it.w || 6) * f, h = (it.h || 4) * f; g.beginPath(); g.rect(p, GY - h, w, h); for (let x = 1; x < (it.w || 6) / 1.2; x++) { g.moveTo(p + x * 1.2 * f, GY - h); g.lineTo(p + x * 1.2 * f, GY); } } },
   canister: { w: (it) => it.w || 1.7, draw: (p, it) => { const f = P.ftpx, w = (it.w || 1.7) * f, h = (it.h || 2) * f, e = w * 0.16; g.beginPath(); g.moveTo(p, GY - h + e); g.lineTo(p, GY - e); g.ellipse(p + w / 2, GY - e, w / 2, e, 0, Math.PI, 0, true); g.lineTo(p + w, GY - h + e); g.ellipse(p + w / 2, GY - h + e, w / 2, e, 0, 0, Math.PI * 2); } },
   shell8: { w: () => 0.67, draw: (p) => { const f = P.ftpx, w = 0.67 * f, h = 3.1 * f; g.beginPath(); g.moveTo(p, GY); g.lineTo(p, GY - h * 0.62); g.quadraticCurveTo(p, GY - h * 0.92, p + w / 2, GY - h); g.quadraticCurveTo(p + w, GY - h * 0.92, p + w, GY - h * 0.62); g.lineTo(p + w, GY); g.closePath(); } },
   door: { w: () => 2.2, draw: (p) => { const f = P.ftpx, w = 2.2 * f, h = 5.5 * f, r = 0.5 * f; g.beginPath(); g.roundRect(p, GY - h, w, h, r); g.moveTo(p + w - 0.35 * f, GY - h * 0.5 - 0.4 * f); g.lineTo(p + w - 0.35 * f, GY - h * 0.5 + 0.4 * f); for (const y of [0.18, 0.82]) { g.moveTo(p - 0.12 * f, GY - h * y); g.lineTo(p + 0.25 * f, GY - h * y); } } },
