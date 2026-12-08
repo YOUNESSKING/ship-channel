@@ -38,4 +38,6 @@ Facts: `../research/FACT_SHEET.md` + 3 independent fact-checks. Any line a check
 - No photo of the dead; no 2017 Petrel wreck footage; no news footage.
 
 ## Critic pick
-(filled after the 2 critics)
+Both critics picked **A** (critic 1, retention editor: A 38/50 vs B 33/50, accuracy 7 vs 5; critic 2, naval-history viewer: A 39/50 vs B 35/50). Owner pre-approval (V10 brief) stands; picks logged in BUILD_NOTES.md.
+Edits applied (NARRATION_v1.txt): hook trimmed for the title question by ~0:45 (two weeks line merged; "thirtieth of July", "Japanese torpedoes"; "around nine hundred"; "three hundred and sixteen came out alive"); Jaws named with its two documented errors (date, numbers); "put the word exonerated in his record" (the verdict was never formally overturned); title question "come down to one last man"; "why no one even reported her missing"; "a warning that never reached her captain".
+Draft fixes from critic 2: Pearl Harbor = refuelling stop; sentence "remitted"; "word exonerated in his record"; the movie-before-the-record line rewritten (Newcomb's 1958 book existed); "chose the man who survived" attributed to the survivors; "bronze statue" -> monument dedicated (June 2026); I-58 "without finding a target" removed (kaiten launches 28 Jul to be checked); the 2026 identifications to be re-worded after the fact sheet (no remains recovered).
