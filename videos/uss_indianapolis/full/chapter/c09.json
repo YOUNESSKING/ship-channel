@@ -1,0 +1,839 @@
+{
+ "key": "c09",
+ "title": "USS Indianapolis · The Last Man",
+ "words": "../build/words.json",
+ "audio_offset": 736.399,
+ "clips_dir": "../segments",
+ "duration": 144.009,
+ "fade_out": 0.6,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t3.98",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s02.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "NOBODY KNEW EXACTLY WHERE SHE LAY",
+    "number": "72",
+    "number_at": "@seventy",
+    "unit": "YEARS"
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t7.84",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s03.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "A NAVY HISTORIAN · NHHC",
+    "text": "RICHARD HULVER",
+    "at": 0.4
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t10.90",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.94",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t20.40",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "AUGUST 2017<small>A RESEARCH TEAM FINDS HER · THE PHILIPPINE SEA</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>THE 1945 POSITION · THE WRECK'S POSITION IS NOT PUBLISHED",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 136.2,
+       "lat": 9.0,
+       "alt": 700,
+       "look": [
+        134.8,
+        12.03
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.5,
+       "lon": 135.8,
+       "lat": 9.8,
+       "alt": 560,
+       "look": [
+        134.8,
+        12.03
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "color": 14243627,
+       "radius": 8,
+       "at": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t24.74",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t29.52",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t32.42",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A WAR GRAVE",
+      "at": "@war",
+      "size": 120
+     },
+     {
+      "text": "STILL NAVY PROPERTY",
+      "at": "@belongs",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t36.53",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t39.45",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s11.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "“A DAY I HAD BEEN LOOKING",
+      "at": 0.1,
+      "size": 80
+     },
+     {
+      "text": "FORWARD TO FOR 72 YEARS”",
+      "at": "@seventy",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "HAROLD BRAY ON THE FIND · NHHC, 2018"
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t43.94",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s12.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SURVIVORS STILL ALIVE, JULY 2018",
+    "number": "14",
+    "number_at": "@fourteen"
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t47.24",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t50.92",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s14.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "SAILORS: 'UNACCOUNTED FOR' TO 'BURIED AT SEA', 2022",
+    "number": "13",
+    "number_at": "@thirteen"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t55.49",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t58.21",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t63.03",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s17.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THEIR FAMILIES",
+      "at": "@families",
+      "size": 100
+     },
+     {
+      "text": "MAY NEVER HAVE BEEN TOLD",
+      "at": "@never",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "AS REPORTED, NOV 2026"
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t67.01",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s18.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "LOOKING FOR THE FAMILIES",
+    "number": "81",
+    "number_at": "@eighty",
+    "unit": "YEARS LATE"
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t70.84",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t73.61",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t77.64",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s21.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "A NAVY CAPTION (2023): HE HELPED SAVE",
+    "number": "18",
+    "number_at": "@eighteen",
+    "unit": "SHIPMATES"
+   }
+  },
+  {
+   "id": "s22",
+   "start": "t82.93",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "JUNE 2026<small>HAROLD BRAY TURNS 99</small>",
+      "cls": "banner"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -120.6,
+       "lat": 35.2,
+       "alt": 650,
+       "look": [
+        -122.2,
+        37.9
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.0,
+       "lon": -120.9,
+       "lat": 35.7,
+       "alt": 560,
+       "look": [
+        -122.2,
+        37.95
+       ],
+       "fov": 39
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t85.11",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "BENICIA, CALIFORNIA<small>HIS HOME FOR MORE THAN 70 YEARS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>BENICIA",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -121.7,
+       "lat": 37.0,
+       "alt": 280,
+       "look": [
+        -122.16,
+        38.05
+       ],
+       "fov": 37
+      },
+      {
+       "t": 4.0,
+       "lon": -121.85,
+       "lat": 37.3,
+       "alt": 220,
+       "look": [
+        -122.16,
+        38.05
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.16,
+       "lat": 38.05,
+       "at": "@town"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -122.16,
+       "lat": 38.05,
+       "color": 14243627,
+       "radius": 4,
+       "at": "@town"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t89.31",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "BENICIA<small>JUNE 2026 · AS REPORTED</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>A MONUMENT TO HIM",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.0,
+       "lat": 37.55,
+       "alt": 190,
+       "look": [
+        -122.16,
+        38.05
+       ],
+       "fov": 35
+      },
+      {
+       "t": 3.5,
+       "lon": -122.05,
+       "lat": 37.65,
+       "alt": 160,
+       "look": [
+        -122.16,
+        38.05
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.16,
+       "lat": 38.05,
+       "at": "@monument"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t92.39",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s25.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "NEARLY 1,200 MEN, DOWN TO",
+    "number": "1",
+    "number_at": "@one"
+   }
+  },
+  {
+   "id": "s26",
+   "start": "t95.98",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t101.18",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s27.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SHE DID NOT ARRIVE.",
+      "at": "@arrive",
+      "size": 96
+     },
+     {
+      "text": "NOBODY REPORTED HER MISSING",
+      "at": "@reported",
+      "size": 84,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5,
+    "kicker": "BECAUSE · NAVY COURT OF INQUIRY"
+   }
+  },
+  {
+   "id": "s28",
+   "start": "t105.02",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t110.61",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t112.43",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t117.79",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s31.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SHOULD A CAPTAIN CARRY THE BLAME",
+      "at": "@captain",
+      "size": 76
+     },
+     {
+      "text": "FOR A WARNING THAT NEVER REACHED HIM?",
+      "at": "@warning",
+      "size": 72,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s32",
+   "start": "t123.28",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t125.68",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s33.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s34",
+   "start": "t131.33",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t135.56",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s35.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s36",
+   "start": "t139.78",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s36.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

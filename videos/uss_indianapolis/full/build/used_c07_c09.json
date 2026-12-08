@@ -1,0 +1,394 @@
+[
+ {
+  "ch": "c07",
+  "src": "ia_NPC_8708",
+  "ss": 173.0,
+  "t_abs": 529.86,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_8708",
+  "ss": 160.5,
+  "t_abs": 539.49,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "cm_80_G_287121",
+  "ss": null,
+  "t_abs": 543.63,
+  "kind": "photo"
+ },
+ {
+  "ch": "c07",
+  "src": "nara_79804",
+  "ss": 57.0,
+  "t_abs": 546.74,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_4796a",
+  "ss": 5.0,
+  "t_abs": 558.45,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_4796a",
+  "ss": 117.0,
+  "t_abs": 560.69,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_15446",
+  "ss": 137.0,
+  "t_abs": 563.9,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "nara_79867",
+  "ss": 53.0,
+  "t_abs": 573.13,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_15514",
+  "ss": 2.0,
+  "t_abs": 579.51,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_11755",
+  "ss": 201.0,
+  "t_abs": 585.28,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_11755",
+  "ss": 181.0,
+  "t_abs": 587.42,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "nara_148727936",
+  "ss": null,
+  "t_abs": 591.22,
+  "kind": "photo"
+ },
+ {
+  "ch": "c07",
+  "src": "nara_79810",
+  "ss": 397.0,
+  "t_abs": 595.79,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_8708",
+  "ss": 317.0,
+  "t_abs": 604.73,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "nara_79804",
+  "ss": 129.0,
+  "t_abs": 606.65,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC__5211",
+  "ss": 3.0,
+  "t_abs": 611.43,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "ia_NPC_8708",
+  "ss": 372.4,
+  "t_abs": 622.96,
+  "kind": "film"
+ },
+ {
+  "ch": "c07",
+  "src": "nara_148727934",
+  "ss": null,
+  "t_abs": 628.08,
+  "kind": "photo"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_640884",
+  "ss": 21.0,
+  "t_abs": 632.66,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_640884",
+  "ss": 49.0,
+  "t_abs": 638.34,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_760743",
+  "ss": 68.5,
+  "t_abs": 642.63,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_420971",
+  "ss": 52.0,
+  "t_abs": 645.31,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "derived_sea_505631723",
+  "ss": null,
+  "t_abs": 647.87,
+  "kind": "photo"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_420971",
+  "ss": 304.5,
+  "t_abs": 661.26,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_719008",
+  "ss": 60.2,
+  "t_abs": 668.6,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_420971",
+  "ss": 41.0,
+  "t_abs": 674.05,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_719008",
+  "ss": 21.0,
+  "t_abs": 676.57,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_719008",
+  "ss": 68.2,
+  "t_abs": 679.01,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_420942",
+  "ss": 16.5,
+  "t_abs": 682.12,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "ia_NPC_15446",
+  "ss": 161.0,
+  "t_abs": 700.11,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_761118",
+  "ss": 20.0,
+  "t_abs": 705.63,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "ia_NPC__5211",
+  "ss": 85.0,
+  "t_abs": 725.3,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_761118",
+  "ss": 76.0,
+  "t_abs": 730.33,
+  "kind": "film"
+ },
+ {
+  "ch": "c08",
+  "src": "dvids_vid_420971",
+  "ss": 217.0,
+  "t_abs": 733.45,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "cm_Indianapolis_Heavy_CA35_Aerial_Starboard_Bow_Und",
+  "ss": null,
+  "t_abs": 736.4,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_vid_640884",
+  "ss": 4.2,
+  "t_abs": 740.38,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "cm_USS_Indianapolis_last_voyage_chart",
+  "ss": null,
+  "t_abs": 744.24,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_img_6291005",
+  "ss": null,
+  "t_abs": 768.82,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_img_4576813",
+  "ss": null,
+  "t_abs": 772.93,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_vid_761118",
+  "ss": 100.0,
+  "t_abs": 775.85,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_vid_420942",
+  "ss": 32.5,
+  "t_abs": 780.34,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_img_7342872",
+  "ss": null,
+  "t_abs": 783.64,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_img_7342883",
+  "ss": null,
+  "t_abs": 787.32,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_vid_1010719",
+  "ss": 0.0,
+  "t_abs": 791.89,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_img_6673185",
+  "ss": null,
+  "t_abs": 799.43,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_vid_761118",
+  "ss": 5.0,
+  "t_abs": 803.41,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_vid_719008",
+  "ss": 73.0,
+  "t_abs": 807.24,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "nara_79345",
+  "ss": 224.5,
+  "t_abs": 814.04,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "ia_NPC_8708",
+  "ss": 342.0,
+  "t_abs": 828.79,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "nara_77256",
+  "ss": 277.0,
+  "t_abs": 837.58,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "nara_79345",
+  "ss": 252.5,
+  "t_abs": 847.01,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "ia_NPC__5211",
+  "ss": 20.0,
+  "t_abs": 854.19,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "dvids_vid_717176",
+  "ss": 2.0,
+  "t_abs": 859.68,
+  "kind": "film"
+ },
+ {
+  "ch": "c09",
+  "src": "nara_505631723",
+  "ss": null,
+  "t_abs": 867.73,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "nara_148727934",
+  "ss": null,
+  "t_abs": 871.96,
+  "kind": "photo"
+ },
+ {
+  "ch": "c09",
+  "src": "nara_148727930",
+  "ss": null,
+  "t_abs": 876.18,
+  "kind": "photo"
+ }
+]

@@ -1,7 +1,7 @@
 """c07 The Court-Martial (8:50-10:33): Washington Navy Yard, Dec 1945; two charges; Hashimoto on the stand; convicted; the only captain;
 mercy and remission; the Feb 1946 release; the verdict stays; retired 1949; 1968.
-No photo or film of the court-martial exists: the evidence board (m18), the case file (m19), the chesapeake map, McVay's Guam photo
-(NARA 148728704, used once here and once as the m21 background in c08, 180 s apart) and 1945 Navy film (ILLUSTRATIVE where not this ship).
+No photo or film of the court-martial exists: the evidence board (m18), the case file (m19), the chesapeake map and 1945 Navy film
+(McVay's Guam photo NARA 148728704 is NOT used here: c01 and c03 already use it twice) (ILLUSTRATIVE where not this ship).
 His death: no picture that dramatises it, only the ship he commanded."""
 from shots_common import *
 
@@ -25,7 +25,7 @@ TELE7 = dict(title="CHARLES B. McVAY III", ph="ANIMATION · PHOTO: HIS SHIP AT M
              assets={"bg.jpg": PH("nara_148727932")})
 
 SHOTS = [
- ("Then came the question of blame", P("nara_148728704", "CAPT. CHARLES B. McVAY III TALKS TO CORRESPONDENTS AFTER THE SINKING, GUAM, AUG 1945 (U.S. NAVY / NARA)", "in", [0.32, 0.22])),
+ ("Then came the question of blame", F("ia_NPC_8708", 173.0, "ADM. NIMITZ CLIMBS ABOARD USS INDIANAPOLIS, IWO JIMA, 1945 · U.S. NAVY FILM (NARA)")),
  ("In December 1945, Charles McVay", [
    mapshot("chesapeake",
      [{"t": 0, "lon": -76.4, "lat": 36.7, "alt": 420, "look": [-76.99, 38.6], "fov": 40}, {"t": 4.0, "lon": -76.6, "lat": 37.1, "alt": 340, "look": [-76.99, 38.7], "fov": 39}],

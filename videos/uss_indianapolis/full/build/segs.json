@@ -443,14 +443,10 @@
   "dur": 2.96
  },
  {
-  "kind": "photo",
-  "src": "nara_148728704.jpg",
-  "label": "CAPT. CHARLES B. McVAY III TALKS TO CORRESPONDENTS AFTER THE SINKING, GUAM, AUG 1945 (U.S. NAVY / NARA)",
-  "move": "in",
-  "focus": [
-   0.32,
-   0.22
-  ],
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 173.0,
+  "label": "ADM. NIMITZ CLIMBS ABOARD USS INDIANAPOLIS, IWO JIMA, 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c07_s01.mp4",
   "dur": 2.98
@@ -636,17 +632,17 @@
  {
   "kind": "film",
   "src": "dvids_vid_640884.mp4",
-  "ss": 37.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · SUN ON THE PHILIPPINE SEA, 2018 (DVIDS)",
+  "ss": 49.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · SHIPS ON THE PHILIPPINE SEA FROM ABOVE, 2018 (DVIDS)",
   "grade": "none",
   "file": "c08_s02.mp4",
   "dur": 4.64
  },
  {
   "kind": "film",
-  "src": "dvids_vid_761118.mp4",
-  "ss": 74.0,
-  "label": "THE INDIANAPOLIS FLAG ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_760743.mp4",
+  "ss": 68.5,
+  "label": "THE NAME ON THE PLAQUE WALL OF USS INDIANAPOLIS (LCS 17), 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s03.mp4",
   "dur": 3.03
@@ -773,5 +769,244 @@
   "grade": "none",
   "file": "c08_s25.mp4",
   "dur": 3.3
+ },
+ {
+  "kind": "photo",
+  "src": "cm_Indianapolis_Heavy_CA35_Aerial_Starboard_Bow_Und.jpg",
+  "label": "USS INDIANAPOLIS UNDER WAY, 27 SEPT 1939 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s01.mp4",
+  "dur": 4.33
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_640884.mp4",
+  "ss": 4.2,
+  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · THE OPEN PHILIPPINE SEA FROM HIGH ABOVE, 2018 (DVIDS)",
+  "grade": "none",
+  "file": "c09_s02.mp4",
+  "dur": 4.21
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_last_voyage_chart.jpg",
+  "label": "A U.S. NAVY CHART OF HER LAST VOYAGE (U.S. NAVY / NHHC)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c09_s03.mp4",
+  "dur": 3.41
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_6291005.jpg",
+  "label": "SAILORS READY A WREATH FOR THE SEA, 75TH ANNIVERSARY, JULY 2020 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c09_s09.mp4",
+  "dur": 4.46
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_4576813.jpg",
+  "label": "SURVIVOR HAROLD BRAY (LEFT) AT THE 2018 USS INDIANAPOLIS REUNION, 20 JULY 2018 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.3,
+   0.3
+  ],
+  "grade": "ship",
+  "file": "c09_s10.mp4",
+  "dur": 3.27
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 100.0,
+  "label": "THE COLOURS PRESENTED ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s11.mp4",
+  "dur": 4.85
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420942.mp4",
+  "ss": 32.5,
+  "label": "A USS INDIANAPOLIS SURVIVOR SPEAKS AT THE 70TH REUNION, 2015 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s12.mp4",
+  "dur": 3.65
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_7342872.jpg",
+  "label": "A WREATH ON USS INDIANAPOLIS (LCS 17), REMEMBRANCE CEREMONY, 29 JULY 2022 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s13.mp4",
+  "dur": 4.03
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_7342883.jpg",
+  "label": "SAILORS PREPARE TO LAY A WREATH FOR USS INDIANAPOLIS, MAYPORT, 29 JULY 2022 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c09_s14.mp4",
+  "dur": 4.92
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_1010719.mp4",
+  "ss": 0.0,
+  "label": "THE USS INDIANAPOLIS MEMORIAL WALL OF NAMES · NHHC VIDEO, 2026 (DVIDS)",
+  "grade": "none",
+  "file": "c09_s15.mp4",
+  "dur": 3.07
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_6673185.jpg",
+  "label": "SAILORS LAY A WREATH AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s17.mp4",
+  "dur": 4.33
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 5.0,
+  "label": "OFFICERS SALUTE ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s18.mp4",
+  "dur": 4.18
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 73.0,
+  "label": "SAILORS GIVE ROSES TO SURVIVORS AT THEIR REUNION, 2015 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s19.mp4",
+  "dur": 3.12
+ },
+ {
+  "kind": "film",
+  "src": "nara_79345.mp4",
+  "ss": 224.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SHIP'S BOAT IN HEAVY SWELL, RESCUE AT SEA, AUG 1945",
+  "grade": "ship",
+  "file": "c09_s21.mp4",
+  "dur": 5.64
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 342.0,
+  "label": "OFFICERS POSED ON USS INDIANAPOLIS' DECK, 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c09_s25.mp4",
+  "dur": 3.94
+ },
+ {
+  "kind": "film",
+  "src": "nara_77256.mp4",
+  "ss": 277.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A FLEET ANCHORAGE, 1944",
+  "grade": "ship",
+  "file": "c09_s27.mp4",
+  "dur": 4.19
+ },
+ {
+  "kind": "film",
+  "src": "nara_79345.mp4",
+  "ss": 252.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, AUG 1945",
+  "grade": "ship",
+  "file": "c09_s29.mp4",
+  "dur": 2.17
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC__5211.mp4",
+  "ss": 20.0,
+  "label": "ADMIRALS AT USS INDIANAPOLIS' RAIL, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)",
+  "grade": "ship",
+  "crop": "1120:630:80:0",
+  "file": "c09_s31.mp4",
+  "dur": 5.84
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_717176.mp4",
+  "ss": 2.0,
+  "label": "USS INDIANAPOLIS (LCS 17), TODAY'S SHIP OF THE NAME, 2019 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c09_s32.mp4",
+  "dur": 2.75
+ },
+ {
+  "kind": "photo",
+  "src": "nara_505631723.jpg",
+  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945 (U.S. NAVY / NARA)",
+  "move": "out",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s34.mp4",
+  "dur": 4.57
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148727934.jpg",
+  "label": "USS INDIANAPOLIS AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "move": "out",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c09_s35.mp4",
+  "dur": 4.58
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148727930.jpg",
+  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945, SIX DAYS BEFORE HER LAST VOYAGE (U.S. NAVY / NARA)",
+  "move": "out",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c09_s36.mp4",
+  "dur": 4.57
  }
 ]

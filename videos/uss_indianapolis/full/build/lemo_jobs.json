@@ -1344,7 +1344,7 @@
      "lat": 38.89,
      "text": "WASHINGTON",
      "sub": "TO THE SENATE COMMITTEE",
-     "at": 5.872,
+     "at": 2.8,
      "red": true,
      "dy": 40
     }
@@ -1376,7 +1376,7 @@
     }
    ],
    "title": "THE WORD 'EXONERATED'",
-   "ph": "ANIMATION · PHOTO: CAPT. McVAY AT GUAM, AUGUST 1945 (U.S. NAVY / NARA)",
+   "ph": "ANIMATION · PHOTO: INDIANAPOLIS SURVIVORS MEET THE NEW SHIP'S CREW, 2019 (U.S. NAVY)",
    "even": true,
    "alt": false,
    "dim": 0.5,
@@ -1384,7 +1384,7 @@
    "dur": 5.96
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_148728704.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_5024694.jpg"
   }
  },
  {
@@ -1420,7 +1420,7 @@
     }
    ],
    "title": "THE WORD 'EXONERATED'",
-   "ph": "ANIMATION · PHOTO: CAPT. McVAY AT GUAM, AUGUST 1945 (U.S. NAVY / NARA)",
+   "ph": "ANIMATION · PHOTO: INDIANAPOLIS SURVIVORS MEET THE NEW SHIP'S CREW, 2019 (U.S. NAVY)",
    "even": true,
    "alt": false,
    "dim": 0.5,
@@ -1428,7 +1428,7 @@
    "dur": 4.41
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_148728704.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_5024694.jpg"
   }
  },
  {
@@ -1471,7 +1471,7 @@
     "at": 4.454
    },
    "title": "THE WORD 'EXONERATED'",
-   "ph": "ANIMATION · PHOTO: CAPT. McVAY AT GUAM, AUGUST 1945 (U.S. NAVY / NARA)",
+   "ph": "ANIMATION · PHOTO: INDIANAPOLIS SURVIVORS MEET THE NEW SHIP'S CREW, 2019 (U.S. NAVY)",
    "even": true,
    "alt": false,
    "dim": 0.5,
@@ -1479,7 +1479,445 @@
    "dur": 5.85
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_148728704.jpg"
+   "bg.jpg": "footage/src/photos/dvids_img_5024694.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s04.mp4",
+  "scene": "indy-route",
+  "p": {
+   "tracks": [
+    {
+     "pts": [
+      [
+       144.75,
+       13.45
+      ],
+      [
+       134.8,
+       12.03
+      ]
+     ],
+     "dur": 1.2,
+     "at": 0.1
+    }
+   ],
+   "pins": [
+    {
+     "lon": 144.75,
+     "lat": 13.45,
+     "text": "GUAM",
+     "align": "right",
+     "dy": -56,
+     "at": 0.05
+    },
+    {
+     "lon": 138.6,
+     "lat": 12.6,
+     "text": "LST-779",
+     "sub": "PASSED HER ON HER LAST DAY",
+     "dy": -70,
+     "at": 3.04
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "THE 1945 POSITION",
+     "sub": "WHERE THE NAVY HAD PLACED HER",
+     "dy": 40,
+     "at": 0.9
+    }
+   ],
+   "notes": [
+    {
+     "text": "LST-779'S LOGBOOK",
+     "x": 1040,
+     "y": 700,
+     "at": 0.3
+    }
+   ],
+   "title": "THE SEARCH FOR THE WRECK",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 138.5,
+    "lat": 12,
+    "ppd": 68
+   },
+   "dur": 5.39
+  }
+ },
+ {
+  "file": "l_c09_s05.mp4",
+  "scene": "indy-route",
+  "p": {
+   "tracks": [
+    {
+     "pts": [
+      [
+       144.75,
+       13.45
+      ],
+      [
+       134.8,
+       12.03
+      ]
+     ],
+     "dur": 1.2,
+     "at": -2
+    }
+   ],
+   "pins": [
+    {
+     "lon": 144.75,
+     "lat": 13.45,
+     "text": "GUAM",
+     "align": "right",
+     "dy": -56,
+     "at": -1
+    },
+    {
+     "lon": 138.6,
+     "lat": 12.6,
+     "text": "LST-779",
+     "sub": "PASSED HER ON HER LAST DAY",
+     "dy": -70,
+     "at": -1
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "THE 1945 POSITION",
+     "sub": "WHERE THE NAVY HAD PLACED HER",
+     "dy": 40,
+     "at": -1
+    }
+   ],
+   "notes": [
+    {
+     "text": "LST-779'S LOGBOOK",
+     "x": 1040,
+     "y": 700,
+     "at": -1
+    },
+    {
+     "text": "ITS POSITION MOVED THE SEARCH",
+     "x": 1040,
+     "y": 775,
+     "at": 3.119
+    }
+   ],
+   "title": "THE SEARCH FOR THE WRECK",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 138.5,
+    "lat": 12,
+    "ppd": 68
+   },
+   "dur": 4.81
+  }
+ },
+ {
+  "file": "l_c09_s07.mp4",
+  "scene": "indy-depth",
+  "p": {
+   "title": "MORE THAN THREE MILES DOWN",
+   "depth_text": "MORE THAN 3 MILES",
+   "depth_sub": "≈18,000 FT",
+   "draw_at": 0.05,
+   "drop": {
+    "at": 0.9,
+    "dur": 1.2
+   },
+   "comps": [],
+   "found": {
+    "at": 3.4,
+    "text": "FOUND AUG 2017",
+    "sub": "A WAR GRAVE · STILL NAVY PROPERTY"
+   },
+   "dur": 5.13
+  }
+ },
+ {
+  "file": "l_c09_s08.mp4",
+  "scene": "indy-route",
+  "p": {
+   "tracks": [
+    {
+     "pts": [
+      [
+       144.75,
+       13.45
+      ],
+      [
+       134.8,
+       12.03
+      ]
+     ],
+     "dur": 1.2,
+     "at": -2
+    }
+   ],
+   "pins": [
+    {
+     "lon": 144.75,
+     "lat": 13.45,
+     "text": "GUAM",
+     "align": "right",
+     "dy": -56,
+     "at": -1
+    },
+    {
+     "lon": 138.6,
+     "lat": 12.6,
+     "text": "LST-779",
+     "sub": "PASSED HER ON HER LAST DAY",
+     "dy": -70,
+     "at": -1
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "THE 1945 POSITION",
+     "sub": "WHERE THE NAVY HAD PLACED HER",
+     "dy": 40,
+     "at": -1
+    }
+   ],
+   "notes": [
+    {
+     "text": "LST-779'S LOGBOOK",
+     "x": 1040,
+     "y": 700,
+     "at": -1
+    },
+    {
+     "text": "ITS POSITION MOVED THE SEARCH",
+     "x": 1040,
+     "y": 775,
+     "at": -1
+    },
+    {
+     "text": "FOUND DOZENS OF MILES AWAY",
+     "sub": "MORE THAN THREE MILES DOWN · A WAR GRAVE",
+     "x": 1040,
+     "y": 865,
+     "red": true,
+     "at": 0.12
+    }
+   ],
+   "title": "THE SEARCH FOR THE WRECK",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 138.5,
+    "lat": 12,
+    "ppd": 68
+   },
+   "dur": 3.25
+  }
+ },
+ {
+  "file": "l_c09_s16.mp4",
+  "scene": "indy-board",
+  "p": {
+   "head": "NOVEMBER 2026",
+   "head_red": "",
+   "kicker": "ANIMATION · PRESS REPORT (NAVY TIMES, 9 NOV 2026) · NOT A NAVY ANNOUNCEMENT",
+   "cards": [
+    {
+     "tag": "RESEARCHERS WITH THE LEGACY ORGANIZATION",
+     "kind": "number",
+     "lines": [
+      "8",
+      "THE LAST MEN BURIED AT SEA,",
+      "TRACED FROM RECORDS"
+     ],
+     "at": 4.42,
+     "red": true
+    }
+   ],
+   "dur": 5.17
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_9232828.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s20.mp4",
+  "scene": "indy-tele",
+  "p": {
+   "title": "316 CAME HOME",
+   "ph": "ANIMATION · PHOTO: HAROLD BRAY WITH NAVY CHIEF SELECTEES, BENICIA, 2023 (U.S. NAVY)",
+   "even": true,
+   "alt": false,
+   "dim": 0.6,
+   "items": [
+    {
+     "year": 1945,
+     "label": "316 CAME HOME",
+     "at": 0.1
+    },
+    {
+     "year": 2018,
+     "label": "14 SURVIVORS LEFT",
+     "at": 0.5
+    },
+    {
+     "year": 2022,
+     "label": "ONE: HAROLD BRAY",
+     "at": 3.3,
+     "red": true
+    }
+   ],
+   "dur": 4.37
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_8052293.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s26.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "BECAUSE · CONGRESS LATER FOUND (2000)",
+     "kind": "text",
+     "lines": [
+      "SHE SAILED ALONE;",
+      "A WARNING NEVER",
+      "REACHED HER CAPTAIN"
+     ],
+     "at": 0.76
+    }
+   ],
+   "head": "NEARLY 1,200 MEN, DOWN TO ONE",
+   "head_red": "",
+   "kicker": "ANIMATION · THE ANSWER",
+   "dur": 5.55
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_underway_in_1944_stbd.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s28.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "BECAUSE · CONGRESS LATER FOUND (2000)",
+     "kind": "text",
+     "lines": [
+      "SHE SAILED ALONE;",
+      "A WARNING NEVER",
+      "REACHED HER CAPTAIN"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "BECAUSE · NHHC",
+     "kind": "text",
+     "lines": [
+      "NOBODY REPORTED",
+      "HER MISSING"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "BECAUSE · AS THE SURVIVORS SAID",
+     "kind": "text",
+     "lines": [
+      "THE NAVY NEEDED",
+      "SOMEONE TO BLAME"
+     ],
+     "at": 1.76
+    }
+   ],
+   "head": "NEARLY 1,200 MEN, DOWN TO ONE",
+   "head_red": "",
+   "kicker": "ANIMATION · THE ANSWER",
+   "dur": 5.94
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_underway_in_1944_stbd.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s30.mp4",
+  "scene": "indy-board",
+  "p": {
+   "cards": [
+    {
+     "tag": "BECAUSE · CONGRESS LATER FOUND (2000)",
+     "kind": "text",
+     "lines": [
+      "SHE SAILED ALONE;",
+      "A WARNING NEVER",
+      "REACHED HER CAPTAIN"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "BECAUSE · NHHC",
+     "kind": "text",
+     "lines": [
+      "NOBODY REPORTED",
+      "HER MISSING"
+     ],
+     "at": -1
+    },
+    {
+     "tag": "BECAUSE · AS THE SURVIVORS SAID",
+     "kind": "text",
+     "lines": [
+      "THE NAVY NEEDED",
+      "SOMEONE TO BLAME"
+     ],
+     "at": -1
+    }
+   ],
+   "verdict": "A MOVIE, NOT THE RECORD",
+   "verdict_at": 2.96,
+   "head": "NEARLY 1,200 MEN, DOWN TO ONE",
+   "head_red": "",
+   "kicker": "ANIMATION · THE ANSWER",
+   "dur": 5.72
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_underway_in_1944_stbd.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s33.mp4",
+  "scene": "indy-count",
+  "p": {
+   "rate": 1400,
+   "kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING",
+   "phases": [
+    {
+     "at": 0.2,
+     "show": "all",
+     "big": "1,195",
+     "sub": "SAILED ON HER LAST VOYAGE"
+    },
+    {
+     "at": 3.572,
+     "show": "saved",
+     "lit": 1,
+     "big": "1",
+     "sub": "STILL ALIVE · HAROLD BRAY, 99"
+    }
+   ],
+   "dur": 6.0
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/derived_sea_505631723.jpg"
   }
  }
 ]

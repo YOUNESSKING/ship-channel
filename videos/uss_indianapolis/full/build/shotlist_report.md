@@ -1,6 +1,6 @@
 # Shot list report (make_chapters.py)
 
-128 shots; 76 film/photo segments; 38 Lemo scenes
+164 shots; 98 film/photo segments; 48 Lemo scenes
 
 | ch | shot | start | dur | template | clip |
 |---|---|---|---|---|---|
@@ -132,6 +132,42 @@
 | c08 | s23 | 725.3 | 5.03 | number_clip | c08_s23.mp4 |
 | c08 | s24 | 730.33 | 3.12 | clip_plain | c08_s24.mp4 |
 | c08 | s25 | 733.45 | 2.95 | kinetic | c08_s25.mp4 |
+| c09 | s01 | 736.4 | 3.98 | clip_plain | c09_s01.mp4 |
+| c09 | s02 | 740.38 | 3.86 | number_clip | c09_s02.mp4 |
+| c09 | s03 | 744.24 | 3.06 | lower_third | c09_s03.mp4 |
+| c09 | s04 | 747.3 | 5.04 | clip_plain | l_c09_s04.mp4 |
+| c09 | s05 | 752.34 | 4.46 | clip_plain | l_c09_s05.mp4 |
+| c09 | s06 | 756.8 | 4.34 | three_scene |  |
+| c09 | s07 | 761.14 | 4.78 | clip_plain | l_c09_s07.mp4 |
+| c09 | s08 | 765.92 | 2.9 | clip_plain | l_c09_s08.mp4 |
+| c09 | s09 | 768.82 | 4.11 | kinetic | c09_s09.mp4 |
+| c09 | s10 | 772.93 | 2.92 | clip_plain | c09_s10.mp4 |
+| c09 | s11 | 775.85 | 4.49 | kinetic | c09_s11.mp4 |
+| c09 | s12 | 780.34 | 3.3 | number_clip | c09_s12.mp4 |
+| c09 | s13 | 783.64 | 3.68 | clip_plain | c09_s13.mp4 |
+| c09 | s14 | 787.32 | 4.57 | number_clip | c09_s14.mp4 |
+| c09 | s15 | 791.89 | 2.72 | clip_plain | c09_s15.mp4 |
+| c09 | s16 | 794.61 | 4.82 | clip_plain | l_c09_s16.mp4 |
+| c09 | s17 | 799.43 | 3.98 | kinetic | c09_s17.mp4 |
+| c09 | s18 | 803.41 | 3.83 | number_clip | c09_s18.mp4 |
+| c09 | s19 | 807.24 | 2.77 | clip_plain | c09_s19.mp4 |
+| c09 | s20 | 810.01 | 4.03 | clip_plain | l_c09_s20.mp4 |
+| c09 | s21 | 814.04 | 5.29 | number_clip | c09_s21.mp4 |
+| c09 | s22 | 819.33 | 2.18 | three_scene |  |
+| c09 | s23 | 821.51 | 4.2 | three_scene |  |
+| c09 | s24 | 825.71 | 3.08 | three_scene |  |
+| c09 | s25 | 828.79 | 3.59 | number_clip | c09_s25.mp4 |
+| c09 | s26 | 832.38 | 5.2 | clip_plain | l_c09_s26.mp4 |
+| c09 | s27 | 837.58 | 3.84 | kinetic | c09_s27.mp4 |
+| c09 | s28 | 841.42 | 5.59 | clip_plain | l_c09_s28.mp4 |
+| c09 | s29 | 847.01 | 1.82 | clip_plain | c09_s29.mp4 |
+| c09 | s30 | 848.83 | 5.36 | clip_plain | l_c09_s30.mp4 |
+| c09 | s31 | 854.19 | 5.49 | kinetic | c09_s31.mp4 |
+| c09 | s32 | 859.68 | 2.4 | clip_plain | c09_s32.mp4 |
+| c09 | s33 | 862.08 | 5.65 | clip_plain | l_c09_s33.mp4 |
+| c09 | s34 | 867.73 | 4.23 | clip_plain | c09_s34.mp4 |
+| c09 | s35 | 871.96 | 4.22 | clip_plain | c09_s35.mp4 |
+| c09 | s36 | 876.18 | 4.23 | clip_plain | c09_s36.mp4 |
 
 ## Pacing flags (> 6 s or < 1.2 s)
 

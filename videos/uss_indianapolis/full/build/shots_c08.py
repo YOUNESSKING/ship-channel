@@ -1,15 +1,15 @@
 """c08 Fifty-Five Years (10:33-12:16): Jaws (1975) NAMED ONLY - no film material, Quint's errors as cards vs the record (m20 board);
 Hunter Scott (no photo exists: a chart pin, cards, survivors' official 2015 interviews); Washington, Sept 1999 (chesapeake map);
-Hashimoto's letter (route chart); Public Law 106-398 and the 2001 file (m21 telestrator over McVay's Guam photo, 180 s after its
-only other use at the start of c07); the Gold Medal."""
+Hashimoto's letter (route chart); Public Law 106-398 and the 2001 file (m21 telestrator; background = survivors with the new ship's
+crew, 2019, because McVay's Guam photo is already used twice in c01/c03); the Gold Medal."""
 from shots_common import *
 
 RED_ = "#D9572B"
 SEA_P = "derived_sea_505631723"
 QB = dict(head="THE SPEECH VS ", head_red="THE RECORD", kicker="ANIMATION · JAWS (1975), A FICTIONAL CHARACTER'S SPEECH · NAMED ONLY", assets={"bg.jpg": PH("nara_496082668")})
 Q_REC = "THE RECORD · NHHC FINAL ACCOUNTING"
-TELE8 = dict(title="THE WORD 'EXONERATED'", ph="ANIMATION · PHOTO: CAPT. McVAY AT GUAM, AUGUST 1945 (U.S. NAVY / NARA)", even=True, alt=False, dim=0.5, lfs=32,
-             assets={"bg.jpg": PH("nara_148728704")})
+TELE8 = dict(title="THE WORD 'EXONERATED'", ph="ANIMATION · PHOTO: INDIANAPOLIS SURVIVORS MEET THE NEW SHIP'S CREW, 2019 (U.S. NAVY)", even=True, alt=False, dim=0.5, lfs=32,
+             assets={"bg.jpg": PH("dvids_img_5024694")})
 I99 = dict(year=1999, text="SEPT 1999", label="SENATE HEARING", at=-1)
 I00 = dict(year=2000, text="OCT 2000", label="A LAW SAYS HIS RECORD", quote=["“should now reflect that", "he is exonerated”"], sub="PUBLIC LAW 106-398, 2000")
 I01 = dict(year=2001, text="JULY 2001", label=["THE NAVY PUT", "THOSE WORDS IN HIS FILE"])
@@ -19,9 +19,9 @@ TOKYO, CAPITOL, PENSACOLA = [139.7, 35.7], [-77.009, 38.89], [-87.22, 30.42]
 SHOTS = [
  ("Seven years later came the film", N(F("dvids_vid_640884", 21.0, ILL + "U.S. NAVY VIDEO · SHIPS ON THE OPEN PHILIPPINE SEA, 2018 (DVIDS)"),
      "SEVEN YEARS LATER: A MOVIE, JAWS", "1975", "@1975")),
- ("a shark hunter named Quint", K(F("dvids_vid_640884", 37.0, ILL + "U.S. NAVY VIDEO · SUN ON THE PHILIPPINE SEA, 2018 (DVIDS)"),
+ ("a shark hunter named Quint", K(F("dvids_vid_640884", 49.0, ILL + "U.S. NAVY VIDEO · SHIPS ON THE PHILIPPINE SEA FROM ABOVE, 2018 (DVIDS)"),
      [{"text": "QUINT,", "at": "@Quint", "size": 110}, {"text": "A FICTIONAL CHARACTER", "at": "@tells", "size": 84}], kicker="JAWS (1975) · NAMED ONLY", dim=0.5)),
- ("For millions of people, that speech", [F("dvids_vid_761118", 74.0, "THE INDIANAPOLIS FLAG ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)"),
+ ("For millions of people, that speech", [F("dvids_vid_760743", 68.5, "THE NAME ON THE PLAQUE WALL OF USS INDIANAPOLIS (LCS 17), 2020 · U.S. NAVY (DVIDS)"),
      F("dvids_vid_420971", 52.0, "THE SHIP'S BELL, U.S.S. INDIANAPOLIS 1932 · U.S. NAVY VIDEO, 2015 (DVIDS)")]),
  ("But he dates the sinking to June", K(P(SEA_P, "THE OPEN SEA (CROPPED FROM A U.S. NAVY PHOTO, 10 JULY 1945, NARA)", "right", [0.5, 0.5]),
      [{"text": "QUINT: JUNE", "at": "@dates", "size": 96}, {"text": "THE RECORD: 30 JULY 1945", "at": "@June", "size": 90, "color": RED_}], kicker="THE SPEECH VS THE RECORD", dim=0.5)),
@@ -53,7 +53,7 @@ SHOTS = [
  ("Two months later came a letter", L("indy-route", title="A LETTER FROM JAPAN, NOVEMBER 1999", kicker="ANIMATION · ROUTE SCHEMATIC · MAP: NATURAL EARTH · SOURCE: CONGRESS (2000)",
      view0={"lon": -150, "lat": 33, "ppd": 7.2}, tracks=[dict(pts=[TOKYO, [-160, 46], [-110, 47], CAPITOL], at="@letter", dur=2.4)],
      pins=[dict(lon=TOKYO[0], lat=TOKYO[1], text="JAPAN", sub="FROM HASHIMOTO", at="@Japan", align="right", dy=-40),
-           dict(lon=CAPITOL[0], lat=CAPITOL[1], text="WASHINGTON", sub="TO THE SENATE COMMITTEE", at="@committee", red=True, dy=40)])),
+           dict(lon=CAPITOL[0], lat=CAPITOL[1], text="WASHINGTON", sub="TO THE SENATE COMMITTEE", at=2.8, red=True, dy=40)])),
  ("wrote to the committee that he could", K(F("ia_NPC_15446", 161.0, ILL + "U.S. NAVY FILM · JAPANESE SUBMARINES MOORED AT KURE, 1945 (NOT I-58)", crop="1120:630:80:0"),
      [{"text": "HE COULD HAVE SUNK HER", "at": "@could", "size": 92}, {"text": "ZIGZAG OR NOT", "at": "@whether", "size": 110, "color": RED_}],
      kicker="HASHIMOTO'S LETTER, 24 NOV 1999, PARAPHRASED · CONGRESS (2000)", dim=0.5)),
