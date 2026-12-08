@@ -1,0 +1,489 @@
+{
+ "critic": "1 retention editor",
+ "date": "2026-12-08",
+ "sequence_of_picks": "m01 A line | m02 B line (step 2 of the m01 plan) | m03 B bars | m04 B board | m05 A cut | m06 B paper | m07 A bars | m08 A route | m09 A route (next step of the same voyage map) | m10 A board | m11 B top-paper | m12 B night-scope | m13 A top | m14 A sink | m15 A bars | m16 A route | m17 A count | m18 A board | m19 B case | m20 A board | m21 A tele | m22 A depth | m23 A tele | m24 B board",
+ "variety_notes": "14 different looks, well over the 4 required. Two pairs of neighbours share a look, and both are steps of one scene: m01-m02 (the plan, then the hits) and m08-m09 (the voyage map panning west). No look runs three in a row. The board look is used five times (m04, m10, m18, m20, m24), never back to back; m04/m24 is a deliberate bookend. Reuse: the indy-plan dark drawing appears only in m01-m02 (m06 switched to paper). The Guam-Leyte map appears in m09 and m16 only, more than 3 min apart and in a new state (B for m22 would have been a third use). The dark top view appears only in m13 (m11 is on paper). The count grid appears in m17 and is not picked for m03 or m23.",
+ "global_defects": "1) Red X markers on tele timelines (m21, m23) and the red 'SUNK' X (m16): an X on Bray's living name, and red marking the place of the dead, break the respect rules - use dots and cyan. 2) The ANIMATION label is missing on several picks (m01, m02, m03, m06, m07, m21); SCHEMATIC alone is not enough for animated scenes. 3) Wording: m21 'A LAW: EXONERATED' reads as an overturned verdict; m09 'OFFICERS AT GUAM JUDGED ONE NOT NECESSARY' uses the contested escort claim; m10 never shows Underhill (I-53's kaiten, not I-58), and its 'THE ROUTE WAS NOT SAFE' is our own voice; m12 A's '29 JULY' (not picked). 4) Overlaps: leader lines cut through sub-labels (m06); the dark timeline panel covers the sinking hull (m14); '0 FT' is struck through (m22); text over busy photos (m21, m23). 5) Photo misuse across the unpicked looks: the McVay-at-Guam August 1945 photo is used for July 1945 and for the Washington court-martial, and the Saipan 1944 combat photo is used as 'sea'. Never use either for a different event. No drawn people, sharks or wreck in any pick.",
+ "picks": [
+  {
+   "id": "m01",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 7,
+     "style": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 8,
+     "phone": 6,
+     "style": 8,
+     "trust": 7
+    }
+   },
+   "why": "A shows the whole ship, bow right, with both cargo spots called out by name; B is zoomed and crops bow and stern, and its smaller labels read worse at phone size.",
+   "defects": "Add 'ANIMATION' to the kicker (only SCHEMATIC now). Canister label sits right of its leader line (known); make sure it does not read as pointing at the funnel. Label says 'parts of the first atomic bomb' - correct wording kept. Respect: pass."
+  },
+  {
+   "id": "m02",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 5,
+     "phone": 7,
+     "style": 8,
+     "trust": 7
+    },
+    "B": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "B lands both spoken facts in one frame: two torpedoes on the starboard side forward plus 'about 12 minutes'; A's still shows only an empty sea and a timer, and the hits never appear.",
+   "defects": "Add 'ANIMATION' to the kicker. In the hook this works as step 2 of the m01 plan (same drawing): the hits must animate in on 'hit her', not be pre-drawn. Starburst marks are fine; no explosion SFX beyond the approved set. Respect: pass."
+  },
+  {
+   "id": "m03",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 6,
+     "phone": 7,
+     "style": 7,
+     "trust": 7
+    },
+    "B": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "The words are three numbers ('close to 900' into the sea, 'for days', 316 home); B shows sailed / into the sea / came home as one comparison, while A shows only 316 and saves the count look for m17.",
+   "defects": "Bars must grow on their spoken words (900 on 'close to nine hundred', 316 on 'three hundred and sixteen'). Add 'ANIMATION' to the kicker. The paper card's lower third is empty: tighten it or push in. Red marks the survivors, not the dead - correct. Respect: pass."
+  },
+  {
+   "id": "m04",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 6,
+     "style": 7,
+     "trust": 5
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "B is a clean three-card roadmap that pays off in m24 (same board, bookend). A's Little Boy photo captioned 'A SECRET CARGO' implies the whole bomb was the cargo. Its middle photo is McVay at Guam AFTER the sinking, and its schoolboy photo is the 2019 reunion stand-in, so all three photos mislead.",
+   "defects": "THREAD 1-3 kickers are about 28 px: keep them at least that size. The background ship photo (hull 35) is fine. Camera should move card to card on each spoken thread. Respect: pass."
+  },
+  {
+   "id": "m05",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "style": 7,
+     "trust": 6
+    }
+   },
+   "why": "A's cutaway compartments show the bomb going 'straight through her'; B is a plain profile.",
+   "defects": "B's kicker says 'STARBOARD SIDE', but the 31 March 1945 kamikaze hit was aft on the port side, so it misleads. A has no side label - keep it that way, or say PORT QUARTER. Check the arrow sits aft (stern = left) - it does. Respect: pass ('9 killed' in steel, not red)."
+  },
+  {
+   "id": "m06",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 7,
+     "style": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "Same content in both. B (paper) avoids a third use of the m01 dark plan drawing (reuse rule 2a-8) and gives the chapter a new look.",
+   "defects": "Both crate and canister leader lines cut through their own sub-labels ('LASHED DOWN ON THE HANGAR DECK', 'BOLTED TO THE FLOOR...'): start the leader below the sub-label or offset it. Add 'ANIMATION' to the kicker. Respect: pass."
+  },
+  {
+   "id": "m07",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 6,
+     "phone": 7,
+     "style": 7,
+     "trust": 7
+    }
+   },
+   "why": "A makes 'about half' a measurable bar with the Navy historians' attribution in the kicker. In B's still the lit marks are scattered, not 50 of 100, so it does not prove 'half'.",
+   "defects": "Add 'ANIMATION' to the kicker. The lower half of the card is empty: crop the card or push in. The background is the Little Boy photo; keep the bar labelled 'IN THE CANISTER', never 'the bomb'. Respect: pass."
+  },
+  {
+   "id": "m08",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "Places and dates mean a map (channel rule): A draws the San Francisco - Pearl - Tinian route with 74.5 hours as the point. B is a good chart, but m07 is already bars.",
+   "defects": "The map is a flat Natural Earth paper map, not the Blue Marble documentary kit - acceptable for an animation, but keep it consistent with m09/m16. 'SAILED 16 JULY, 08:00' matches fact 11. Respect: pass."
+  },
+  {
+   "id": "m09",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 7
+    },
+    "B": {
+     "words": 7,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "A shows Guam to Leyte as places on a map plus NO ESCORT; B is an abstract top view. Read A as the next step of the m08 voyage map (camera pans west), which is why two route shots sit side by side.",
+   "defects": "Fix wording: 'OFFICERS AT GUAM JUDGED ONE NOT NECESSARY' leans on the contested escort claim (fact 25). Use 'ROUTE JUDGED LOW-RISK' (fact 24) or attribute it ('CONGRESS LATER FOUND...'). Respect: pass."
+  },
+  {
+   "id": "m10",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 9,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 5,
+     "phone": 7,
+     "style": 7,
+     "trust": 5
+    }
+   },
+   "why": "A states both Congress findings, attributed, in big type. B omits I-58 and the code-breakers, uses an August 1945 photo for a July 1945 warning, and its timeline repeats 'JULY 1945' twice.",
+   "defects": "Underhill is in the words but on no card: add a third card 'USS UNDERHILL SUNK 24 JULY - BY A SUICIDE TORPEDO FROM ANOTHER SUBMARINE' (never I-58). The headline 'THE ROUTE WAS NOT SAFE' is our own voice; change it to 'WHAT CONGRESS LATER FOUND' or keep it attributed. Respect: pass."
+  },
+  {
+   "id": "m11",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    }
+   },
+   "why": "Equal on content (bow west, straight course against the zigzag). B (paper) keeps the dark top-view drawing fresh for m13, which follows within two minutes (reuse rule 2a-8).",
+   "defects": "The zigzag label is steel on paper and low-contrast: darken it. The dotted zigzag lines are thin for a phone: thicken them. Respect: pass (does not blame McVay)."
+  },
+  {
+   "id": "m12",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 6
+    }
+   },
+   "why": "B's periscope frame instantly says 'the view from I-58' and has no date; A's title 'JUST BEFORE MIDNIGHT, 29 JULY' breaks the 'never 29 July' rule as viewers will read it.",
+   "defects": "The lookouts first saw her from the surfaced boat; the periscope came after. Keep 'THE VIEW FROM I-58' (do not say 'periscope'). Bow points right as seen from the north (correct). Large empty left side: fine for a beat. Respect: pass."
+  },
+  {
+   "id": "m13",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 7,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 6
+    }
+   },
+   "why": "A proves 'six fired, two hit' and the geometry (I-58 to the north, starboard side, hits forward) that a naval viewer checks. B's 'FUEL TANK / MAGAZINE' labels are not in the fact sheet.",
+   "defects": "Add a beat for 'the first tore away her bow' (pulse the bow hit and label it). The 'SIX FIRED · TWO HIT' label sits near the torpedo lines: keep it clear at the frame check. Add 'POSITIONS APPROXIMATE'. Respect: pass."
+  },
+  {
+   "id": "m14",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 7,
+     "style": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 9,
+     "phone": 7,
+     "style": 7,
+     "trust": 8
+    }
+   },
+   "why": "Same drawing in both. The dark version holds the locked cyan-on-navy look, and B's paper sink would sit next to m15's paper card.",
+   "defects": "The dark timeline panel covers the sinking hull: move the timeline lower or make its panel transparent. The timer must reach 12 on 'she was gone'. No sinking SFX (owner rule). Respect: pass, no people drawn."
+  },
+  {
+   "id": "m15",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 7,
+     "phone": 8,
+     "style": 7,
+     "trust": 5
+    }
+   },
+   "why": "A sets 'nearly five days' in the water against a jacket 'rated for only a few days'. B uses the Saipan 1944 combat photo (smoke, under fire) as 'sea' - misleading - and stops at 2 AUG.",
+   "defects": "'KAPOK LIFE JACKET' in red: red is fine here as the point. The life-jacket bar end (day 3) is a soft claim: keep 'RATED FOR ONLY A FEW DAYS' and do not imply an exact day. Respect: pass."
+  },
+  {
+   "id": "m16",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "A shows 'due 31 July' as the dotted track running on past the sinking X to Leyte, a strong picture. This is the second use of the m09 map with a new state, more than 3 min later. B is fine, but the board look is already used five times.",
+   "defects": "Red X 'SUNK 30 JULY' marks where men died; the brief says red never marks the dead. Make the X cyan/ice and keep red for 'DUE AT LEYTE 31 JULY'. Mark the X 'POSITION APPROXIMATE'. Respect: fix needed."
+  },
+  {
+   "id": "m17",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    }
+   },
+   "why": "Both are word-exact. A uses one mark per man over the memorial wall: an emotional peak and a new look, where B would repeat m03's chart.",
+   "defects": "The lost marks are dim, not red - keep it so. Raise the '1,195 ABOARD · 879 LOST · 316 CAME HOME' line to 32 px or more. The 316 must land on its spoken word. Respect: pass."
+  },
+  {
+   "id": "m18",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 6,
+     "phone": 7,
+     "style": 7,
+     "trust": 6
+    }
+   },
+   "why": "A shows both charges with acquitted / convicted, which is exactly the words. B drops charge 1, has a broken 'DEC 1945 - DEC 1945' timeline, and captions an August 1945 Guam photo under a Washington Navy Yard title.",
+   "defects": "The 'CONVICTED' stamp in red is the point and is fine (fact). Add 'COURT-MARTIAL, WASHINGTON NAVY YARD' context. Do not call McVay guilty in our own voice. Respect: pass."
+  },
+  {
+   "id": "m19",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "B gives a new look after m18's board, with a correct photo caption ('the ship he sank') and the 13 Dec date. A's testimony paraphrase is right, but it gets ahead of these words and makes three boards in a row (m18-m20).",
+   "defects": "Red on the Japanese commander's name is the point; fine. The timeline with a single dot is meaningless: drop it or show 3-19 Dec with 13 Dec marked. Respect: pass."
+  },
+  {
+   "id": "m20",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    }
+   },
+   "why": "A sets both of Quint's errors (June, 1,100) against the record as text only - the Jaws-as-text rule - and labels it 'spoken by a fictional character'.",
+   "defects": "'JUNE 1945' is fine; do not quote 'June the 29th' unless the exact film wording is checked. Background sea photo: confirm it is not the Saipan stand-in. Respect: pass (no film images)."
+  },
+  {
+   "id": "m21",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 6,
+     "style": 7,
+     "trust": 6
+    },
+    "B": {
+     "words": 6,
+     "phone": 7,
+     "style": 7,
+     "trust": 6
+    }
+   },
+   "why": "A shows all three dated steps. B shows only 2001, and its red 'EXONERATED' rubber stamp looks like an official verdict.",
+   "defects": "'A LAW: EXONERATED' reads like an overturned verdict: change to 'A LAW: RECORD SHOULD SAY EXONERATED' and add the kicker 'THE VERDICT WAS NEVER FORMALLY OVERTURNED'. Replace the red X markers with dots. Dim the photo more: the white labels sit over busy shirts. Respect: fix needed."
+  },
+  {
+   "id": "m22",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 8,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 8,
+     "phone": 7,
+     "style": 8,
+     "trust": 8
+    }
+   },
+   "why": "A's 'more than three miles down' with Titanic for scale is the act's wow and never shows the wreck. B would be the third use of the Guam-Leyte map.",
+   "defects": "LST-779 and 'dozens of miles' are spoken but not shown: add them as a second beat or caption. '0 FT' is struck through by the surface line: nudge it up. The red dot on the floor marks the depth point (OK); keep it small. Respect: pass."
+  },
+  {
+   "id": "m23",
+   "pick": "A",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 6,
+     "style": 8,
+     "trust": 8
+    },
+    "B": {
+     "words": 7,
+     "phone": 7,
+     "style": 8,
+     "trust": 9
+    }
+   },
+   "why": "A puts the real man (Bray, 2023 Navy photo) and the 1945 / 2018 / 2022 steps on screen together; B's lone mark is tiny in a still and drops the 2018 figure of 14.",
+   "defects": "Red X markers on a timeline that ends on a living man read as crossed out: use dots. Timeline text sits over faces and camouflage: add a dim band. Title '316 CAME HOME' over a 2023 photo - keep the caption visible. Respect: fix needed (X on Bray)."
+  },
+  {
+   "id": "m24",
+   "pick": "B",
+   "scores": {
+    "A": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    },
+    "B": {
+     "words": 9,
+     "phone": 8,
+     "style": 8,
+     "trust": 9
+    }
+   },
+   "why": "B echoes the m04 roadmap board (the hook image comes back) and keeps every attribution ('Congress later found', 'as the survivors said'). A's red check-marks tick off the causes of 879 deaths like a checklist, and its photos are stand-ins (ship plans for 'a movie').",
+   "defects": "Phone: fine. Keep 'NEARLY 1,200 MEN' (1,195) or use 'EVERY ONE OF 1,195'. Respect: pass in B; A's tick-marks would fail on tone."
+  }
+ ]
+}
