@@ -56,7 +56,7 @@ SHOTS = [
      cards=[dict(tag="RESEARCHERS WITH THE LEGACY ORGANIZATION", kind="number", lines=["8", "THE LAST MEN BURIED AT SEA,", "TRACED FROM RECORDS"], at="@eight", red=True)])),
  ("buried at sea, whose families may never|+1.1", K(P("dvids_img_6673185", "SAILORS LAY A WREATH AT THE USS INDIANAPOLIS MEMORIAL, MAY 2021 (U.S. NAVY / DVIDS)", "in", [0.5, 0.5]),
      [{"text": "THEIR FAMILIES", "at": "@families", "size": 100}, {"text": "MAY NEVER HAVE BEEN TOLD", "at": "@never", "size": 90, "color": RED_}], kicker="AS REPORTED, NOV 2026", dim=0.5)),
- ("and were looking for those families", N(F("dvids_vid_761118", 5.0, "OFFICERS SALUTE ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)"),
+ ("and were looking for those families", N(F("dvids_vid_761118", 5.8, "OFFICERS SALUTE ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)"),
      "LOOKING FOR THE FAMILIES", "81", "@eighty", "YEARS LATE")),
  ("The reunions grew smaller", P("dvids_img_5863327", "SURVIVOR DICK THELEN AT LCS 17'S COMMISSIONING, BURNS HARBOR, OCT 2019 · U.S. NAVY (DVIDS)", "in", [0.5, 0.4])),
  ("Since 2022, Harold Bray has been", L("indy-tele", title="316 CAME HOME", ph="ANIMATION · PHOTO: HAROLD BRAY WITH NAVY CHIEF SELECTEES, BENICIA, 2023 (U.S. NAVY)",

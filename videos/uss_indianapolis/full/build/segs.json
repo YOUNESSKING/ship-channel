@@ -1128,7 +1128,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_420971.mp4",
-  "ss": 52.2,
+  "ss": 52.0,
   "label": "THE SHIP'S BELL, U.S.S. INDIANAPOLIS 1932 · U.S. NAVY VIDEO, 2015 (DVIDS)",
   "grade": "none",
   "file": "c08_s03.mp4",
@@ -1194,8 +1194,8 @@
  {
   "kind": "film",
   "src": "dvids_vid_719008.mp4",
-  "ss": 92.0,
-  "label": "SURVIVOR CLEATUS LEBOW, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
+  "ss": 67.1,
+  "label": "SURVIVOR EDGAR HARRELL, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s12.mp4",
   "dur": 2.8
@@ -1203,8 +1203,8 @@
  {
   "kind": "film",
   "src": "dvids_vid_719008.mp4",
-  "ss": 68.2,
-  "label": "A USS INDIANAPOLIS SURVIVOR, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
+  "ss": 90.8,
+  "label": "SURVIVOR CLEATUS LEBOW, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s13.mp4",
   "dur": 3.46
@@ -1399,7 +1399,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_761118.mp4",
-  "ss": 5.0,
+  "ss": 5.8,
   "label": "OFFICERS SALUTE ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c09_s18.mp4",
