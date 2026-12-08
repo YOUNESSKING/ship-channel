@@ -92,7 +92,7 @@ if __name__ == "__main__":
                 u = thumb_url(t, ww)
                 if not u: break
                 tmp = f + ".part"
-                rc = subprocess.run(["curl", "-sS", "-L", "-m", "90", "--retry", "1", "--retry-delay", "10", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
+                rc = subprocess.run(["curl", "-sS", "-L", "-m", "60", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
                 time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
                 if rc.stdout.strip() == "200" and os.path.getsize(tmp) > 3000:
                     try:
@@ -105,7 +105,7 @@ if __name__ == "__main__":
                 cands = [f"https://upload.wikimedia.org/wikipedia/commons/{md5[0]}/{md5[:2]}/{q}"]
                 for u in cands:
                     tmp = f + ".part"
-                    rc = subprocess.run(["curl", "-sS", "-L", "-m", "90", "--retry", "1", "--retry-delay", "10", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
+                    rc = subprocess.run(["curl", "-sS", "-L", "-m", "60", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
                     time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
                     if rc.stdout.strip() == "200" and os.path.getsize(tmp) > 3000:
                         try:

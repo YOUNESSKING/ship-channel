@@ -1,9 +1,10 @@
 // ANIMATION · SCHEMATIC: USS Indianapolis (CA-35) starboard profile draws on (Portland-class line art, 1945); callouts land on their
 // words (cargo: 'crate' | 'canister' place the dot at CARGO positions), red torpedo hit points / holes at HITS (t1 bow, t2 forward),
 // optional red highlight of a part (hl), a scale bar, a push-in toward fx/fy (ship feet).
-// Params: dur, theme ('line'|'paper'), title, kicker, draw, hl, hl_at, callouts [{text, sub, x, y | cargo, at, up, red, dx}],
+// Params: dur, theme ('line'|'paper'), title, kicker, draw, hl, hl_at, callouts [{text, sub, x, y | cargo, at, up, red, dx, elbow (px above the point where
+// the leader turns toward dx; keeps it clear of masts)}],
 // hits [{id:'t1'|'t2', at, text, sub, hole}], through {x, at, dur, text, sub, dx, dy, align} (a bomb straight through the hull), zoom, zoom_at, fx, fy, scale {at, text}
-import { C, L, params, theme, sheet, T, setHalo, profile, hole, hit, through, CARGO, pt, seg, eo, eio } from './acr1.js';
+import { C, L, params, theme, sheet, T, setHalo, pline, profile, hole, hit, through, CARGO, pt, seg, eo, eio } from './acr1.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 5, theme: 'line', title: 'USS INDIANAPOLIS (CA-35)', kicker: 'SCHEMATIC · PORTLAND CLASS · STARBOARD SIDE · 1945', draw: 1.2, hl: 0, hl_at: 0,
   callouts: [], hits: [], through: null, zoom: 1, zoom_at: 0, fx: 330, fy: 0, scale: null });
@@ -23,8 +24,10 @@ window.render = (t) => {
   if (P.through) through(g, X0, Y0, S, eio(seg(t, P.through.at, P.through.at + (P.through.dur || 0.8))), { x: P.through.x ?? 80 });
   // callout leaders in the zoomed space
   const CO = (P.callouts || []).map((c) => { const q = c.cargo ? CARGO[c.cargo] : c; return Object.assign({ text: c.cargo ? q.label : '' }, c, { x: q.x, y: q.y }); });
-  for (const c of CO) { const a = eo(seg(t, c.at, c.at + 0.35)); if (a <= 0) continue; const [x, y] = pt(X0, Y0, S, c.x, c.y); const up = (c.up ?? 200) / z;
-    g.save(); g.globalAlpha = a; g.strokeStyle = c.red ? C.red : th.line; g.lineWidth = 2 / z; g.beginPath(); g.moveTo(x, y); g.lineTo(x, y - up * a); g.stroke(); g.fillStyle = c.red ? C.red : th.line; g.beginPath(); g.arc(x, y, 6 / z, 0, 7); g.fill(); g.restore(); }
+  // leaders stop BELOW the label block (title + sub), so they never cut through the sub-label; with dx they turn (elbow) toward the label
+  for (const c of CO) { const a = eo(seg(t, c.at, c.at + 0.35)); if (a <= 0) continue; const [x, y] = pt(X0, Y0, S, c.x, c.y); const top = ((c.up ?? 200) - (c.sub ? 40 : 4)) / z, dx = (c.dx || 0) / z;
+    const el = c.elbow != null ? c.elbow / z : top, pts = Math.abs(dx) > 1 ? [[x, y], [x, y - el], [x + dx, y - el], [x + dx, y - top]] : [[x, y], [x, y - top]];
+    g.save(); g.globalAlpha = Math.min(1, a * 3); g.strokeStyle = c.red ? C.red : th.line; g.lineWidth = 2.4 / z; g.shadowBlur = 0; pline(g, pts, a); g.fillStyle = c.red ? C.red : th.line; g.beginPath(); g.arc(x, y, 6 / z, 0, 7); g.fill(); g.restore(); }
   if (P.scale) { const a = eo(seg(t, P.scale.at, P.scale.at + 0.5)); if (a > 0) { const [xa, y] = pt(X0, Y0, S, 0, -72), [xb] = pt(X0, Y0, S, L, -72); g.save(); g.globalAlpha = a; g.strokeStyle = th.line; g.lineWidth = 2;
     g.beginPath(); g.moveTo(xa, y - 14); g.lineTo(xa, y + 14); g.moveTo(xa, y); g.lineTo(xa + (xb - xa) * a, y); g.moveTo(xb, y - 14); g.lineTo(xb, y + 14); g.stroke(); g.restore(); } }
   g.restore();

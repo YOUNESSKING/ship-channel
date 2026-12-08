@@ -2,7 +2,7 @@
 // photo. Each shot shows card `focus` (its own photo img<focus>.jpg on the left, halftone, slow push; the source and its words on the
 // right, quotes in a document serif only when `quote` is true), a dated strip along the bottom; a stamp can land on its word.
 // Params: dur, focus, from (slide from card), slide, at, stamp, stamp_at, stamp_red (default true), title, kicker,
-// cards [{date, tag, lines[], red, quote, small, cap}]
+// cards [{date, tag, lines[], red, quote, small, cap}], strip (false = no dated strip, e.g. a single-date card)
 import { sheet, params, seg, eo, clamp } from './acr1.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
 const C = { cyan: '#9FDCF0', ice: '#CFE8F2', steel: '#7FA6BA', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
@@ -17,7 +17,7 @@ function poly(pts, k = 1, col = C.cyan, lw = 2.6, blur = 14, close = false) {
   for (const [a, b, d] of L) { if (left <= 0) break; const f = Math.min(1, left / d); g.lineTo(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f); left -= d; }
   g.stroke(); g.restore(); }
 function heads(t, title, kicker) { txt('t', title, 120, 130, '700 44px IB', C.ice); txt('k', kicker, 120, 178, '30px JM', C.steel); }
-const P = params({ dur: 4, focus: 0, from: -1, slide: 0.6, at: 0.15, stamp: '', stamp_at: 99, title: 'THE RECORD OF CAPT. CHARLES B. McVAY III', kicker: 'SOURCES: U.S. CONGRESS (PUBLIC LAW 106-398), U.S. NAVY', stamp_red: true, cards: [] });
+const P = params({ dur: 4, focus: 0, from: -1, slide: 0.6, at: 0.15, stamp: '', stamp_at: 99, title: 'THE RECORD OF CAPT. CHARLES B. McVAY III', kicker: 'SOURCES: U.S. CONGRESS (PUBLIC LAW 106-398), U.S. NAVY', stamp_red: true, cards: [], strip: true });
 window.DUR = P.dur;
 // cards: [{date, tag, lines[], red}] ; every shot passes the whole list; cards up to `focus` are shown, `focus` appears at `at`.
 // visual-investigation look (critics 2026-12-04): dark page, the card's own real photo (halftone, slow push) on the left, the source and
@@ -40,9 +40,9 @@ window.render = (t) => {
     c.lines.forEach((l, j) => txt('l' + j, l, X + 40, 470 + j * 92 + dy, q ? `italic ${fs}px SI` : `700 ${fs}px IB`, q ? C.paper : ((c.red && j === 0) ? C.red : C.ice), a)); }
   if (c.small) txt('sm', c.small, X + 40, 470 + c.lines.length * 92 + 10 + dy, '30px JM', C.steel, a);
   // the dated strip
-  const n = P.cards.length, x0 = 160, x1 = 1760, ys = 888; g.save(); g.strokeStyle = 'rgba(127,166,186,0.5)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x0, ys); g.lineTo(x1, ys); g.stroke(); g.restore();
+  const n = P.cards.length, x0 = 160, x1 = 1760, ys = 888; if (P.strip !== false) { g.save(); g.strokeStyle = 'rgba(127,166,186,0.5)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x0, ys); g.lineTo(x1, ys); g.stroke(); g.restore();
   P.cards.forEach((cc, i) => { if (i > P.focus) return; const x = n > 1 ? x0 + (x1 - x0) * i / (n - 1) : (x0 + x1) / 2, on = i === P.focus; g.save(); g.fillStyle = on ? C.red : C.steel; g.beginPath(); g.arc(x, ys, on ? 12 : 8, 0, 7); g.fill(); g.restore();
-    txt('sd' + i, cc.date, x, ys + 44, on ? '700 28px IB' : '24px JM', on ? C.ice : C.steel, 1, 'center'); });
+    txt('sd' + i, cc.date, x, ys + 44, on ? '700 28px IB' : '28px JM', on ? C.ice : C.steel, 1, 'center'); }); }
   if (P.stamp && t >= P.stamp_at) { const sa = clamp((t - P.stamp_at) / 0.12), sc = 1 + 0.35 * (1 - eo(seg(t, P.stamp_at, P.stamp_at + 0.3)));
     g.save(); g.globalAlpha = sa; g.translate(1440, 760); g.rotate(-0.1); g.scale(sc, sc); g.strokeStyle = P.stamp_red ? C.red : C.ice; g.lineWidth = 6; g.font = '700 66px IB';
     const w = g.measureText(P.stamp).width; g.strokeRect(-w / 2 - 24, -62, w + 48, 88); g.fillStyle = P.stamp_red ? C.red : C.ice; g.textAlign = 'center'; g.fillText(P.stamp, 0, 0); g.restore();

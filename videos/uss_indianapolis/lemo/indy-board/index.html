@@ -11,11 +11,12 @@ html,body{margin:0;background:#0B1A2C;overflow:hidden}canvas{display:block}
 // Card kinds: 'quote' (document serif italic, only for real quotations), 'text' (Oswald lines: a charge, a fact, a paraphrase),
 // 'number' (a big figure). A stamp lands on a card (stamp, stamp_at); stamp_red false = ink stamp (e.g. NOT GUILTY), true = red (GUILTY).
 // Params (?p=json): dur, bg (image file), head, head_red, cards [{tag, at, kind, lines[], small, stamp, stamp_at, stamp_red, strike, red}],
-// verdict, verdict_at, verdict_red (default true)
+// verdict, verdict_at, verdict_red (default true), kicker (small line under the head: ANIMATION / place / source), wide_at (no verdict:
+// the camera pulls back to the whole board from this time, so every card is on screen together)
 import { params, seg, eo, clamp } from './acr1.js';
 // owner rule: no drawn people; the board shows paper only
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d'); const lerp = (a, b, k) => a + (b - a) * k;
-const P = params({ dur: 6, bg: 'bg.jpg', head: 'THE COURT-MARTIAL, ', head_red: 'DEC 1945', cards: [], verdict: '', verdict_at: 5, verdict_red: true });
+const P = params({ dur: 6, bg: 'bg.jpg', head: 'THE COURT-MARTIAL, ', head_red: 'DEC 1945', cards: [], verdict: '', verdict_at: 5, verdict_red: true, kicker: '', wide_at: null });
 window.DUR = P.dur;
 const COL = { text: '#CFE8F2', red: '#D9572B', paper: '#F4F1EA', ink: '#1D1D1B' };
 const img = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = P.bg; });
@@ -29,9 +30,10 @@ window.render = (t) => {
   else { g.fillStyle = '#0B1A2C'; g.fillRect(0, 0, W, H); }
   g.fillStyle = 'rgba(8,16,28,0.74)'; g.fillRect(0, 0, W, H);
   g.font = '700 74px IB'; { const hw = g.measureText(P.head + P.head_red).width; if (hw > 1440) g.font = `700 ${Math.floor(74 * 1440 / hw)}px IB`; } g.fillStyle = COL.text; g.fillText(P.head, 70, 150); const w1 = g.measureText(P.head).width; g.fillStyle = COL.red; g.fillText(P.head_red, 70 + w1, 150); push('h', P.head + P.head_red, 70, 90, 70 + w1 + g.measureText(P.head_red).width, 160);
+  if (P.kicker) { g.font = '30px JM'; g.fillStyle = '#9FB8C8'; g.fillText(P.kicker, 72, 200); push('k', P.kicker, 72, 174, 72 + g.measureText(P.kicker).width, 206); }
   // camera: onto each card while it is read, back out for the verdict
-  const K = []; P.cards.forEach((c, i) => { const nx = P.cards[i + 1] ? P.cards[i + 1].at - 0.3 : (P.verdict ? P.verdict_at - 0.35 : P.dur); const cx = i ? (CX[i - 1] + CX[i] + CW) / 2 : CX[i] + CW / 2, z = i ? 1.5 : 1.55; K.push([c.at, cx, 460, z], [nx, cx, 460, z]); });   // Maine r1: from the 2nd card on, frame the previous card too (no half-cropped card)
-  K.push([P.verdict ? P.verdict_at : P.dur, 960, 560, 1.0]);
+  const K = []; P.cards.forEach((c, i) => { const nx = P.cards[i + 1] ? P.cards[i + 1].at - 0.3 : (P.verdict ? P.verdict_at - 0.35 : (P.wide_at ?? P.dur)); const cx = i ? (CX[i - 1] + CX[i] + CW) / 2 : CX[i] + CW / 2, z = i ? 1.5 : 1.55; K.push([c.at, cx, 460, z], [nx, cx, 460, z]); });   // Maine r1: from the 2nd card on, frame the previous card too (no half-cropped card)
+  K.push([P.verdict ? P.verdict_at : (P.wide_at != null ? P.wide_at + 0.7 : P.dur), 960, 560, 1.0]);
   let cam = [0, K[0] ? K[0][1] : 960, 460, 1.55];
   for (let i = 0; i < K.length - 1; i++) { const [t0, x0, y0, z0] = K[i], [t1, x1, y1, z1] = K[i + 1]; if (t >= t0 && t < t1) { const k = eo(seg(t, t0, t1)); cam = [t, lerp(x0, x1, k), lerp(y0, y1, k), lerp(z0, z1, k)]; break; } if (t >= t1) cam = [t, x1, y1, z1]; }
   g.save(); g.translate(960, 560); g.scale(cam[3], cam[3]); g.translate(-cam[1], -cam[2]);

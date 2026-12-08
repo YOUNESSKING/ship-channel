@@ -141,7 +141,7 @@
   "A": {
    "scene": "indy-board",
    "look": "board",
-   "t": 3.4
+   "t": 4.7
   },
   "B": {
    "scene": "indy-case",
@@ -186,7 +186,7 @@
   "A": {
    "scene": "indy-top",
    "look": "top",
-   "t": 4.4
+   "t": 4.6
   },
   "B": {
    "scene": "indy-cut",
@@ -306,7 +306,7 @@
   "A": {
    "scene": "indy-tele",
    "look": "tele",
-   "t": 2.6
+   "t": 3.0
   },
   "B": {
    "scene": "indy-case",

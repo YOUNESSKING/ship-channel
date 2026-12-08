@@ -1,0 +1,87 @@
+{
+ "duration": 873.6,
+ "fps": 30,
+ "chapters": [
+  {
+   "key": "c01",
+   "title": "Hook",
+   "start": 0.0,
+   "voice_end": 872.6,
+   "words": 192,
+   "end": 67.613,
+   "duration": 67.613
+  },
+  {
+   "key": "c02",
+   "title": "The Secret Cargo",
+   "start": 67.613,
+   "voice_end": 174.134,
+   "words": 284,
+   "end": 174.684,
+   "duration": 107.071
+  },
+  {
+   "key": "c03",
+   "title": "Alone",
+   "start": 174.684,
+   "voice_end": 265.162,
+   "words": 238,
+   "end": 265.712,
+   "duration": 91.028
+  },
+  {
+   "key": "c04",
+   "title": "Twelve Minutes",
+   "start": 265.712,
+   "voice_end": 328.397,
+   "words": 176,
+   "end": 328.947,
+   "duration": 63.235
+  },
+  {
+   "key": "c05",
+   "title": "The Water",
+   "start": 328.947,
+   "voice_end": 411.245,
+   "words": 230,
+   "end": 411.795,
+   "duration": 82.848
+  },
+  {
+   "key": "c06",
+   "title": "Found by Accident",
+   "start": 411.795,
+   "voice_end": 534.506,
+   "words": 352,
+   "end": 535.056,
+   "duration": 123.261
+  },
+  {
+   "key": "c07",
+   "title": "The Court-Martial",
+   "start": 535.056,
+   "voice_end": 637.302,
+   "words": 257,
+   "end": 637.852,
+   "duration": 102.796
+  },
+  {
+   "key": "c08",
+   "title": "Fifty-Five Years",
+   "start": 637.852,
+   "voice_end": 741.042,
+   "words": 268,
+   "end": 741.592,
+   "duration": 103.74
+  },
+  {
+   "key": "c09",
+   "title": "The Last Man",
+   "start": 741.592,
+   "voice_end": 866.392,
+   "words": 327,
+   "end": 873.6,
+   "duration": 132.008
+  }
+ ]
+}

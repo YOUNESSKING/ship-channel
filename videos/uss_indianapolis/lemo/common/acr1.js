@@ -3,7 +3,8 @@
 // turrets (two forward, No. 2 superfiring, one aft), bridge and tripod foremast, two funnels amidships, aircraft catapult, crane and
 // hangar abaft the funnels, single 5-inch guns on the boat deck, mainmast aft. NOT traced from a plan: shapes are simplified for
 // explanation. Compartment, hit and cargo positions are APPROXIMATE, after published accounts (torpedo 1 tore away part of the
-// starboard bow; torpedo 2 hit forward of amidships near fuel tanks and a powder magazine; the crate was lashed in the hangar, the
+// starboard bow; torpedo 2 struck further aft, amidships-forward under the forward part of the bridge / No. 1 funnel area, near a
+// fuel tank and a powder magazine; the kamikaze of 31 March 1945 struck her PORT quarter, aft, i.e. the hidden side in this view; the crate was lashed in the hangar, the
 // canister bolted down in an officer's cabin).
 // x = feet from the stern, y = feet above the waterline. Drawn as seen from STARBOARD (bow to the RIGHT): screen x = x0 + x * s.
 // Themes: 'line' = glowing cyan line art on a navy drafting grid; 'paper' = navy ink on paper. Red #D9572B = the ONE point.
@@ -85,10 +86,10 @@ const LINES = [   // masts, crane, catapult, yards: [id, [x1,y1], [x2,y2], lw]
 ];
 export const GUNS5 = [356, 316, 270];   // single 5-inch mounts on the boat deck (schematic: three shown on this side)
 export const CARGO = { crate: { x: 228, y: 33, label: 'A WOODEN CRATE · HANGAR DECK' }, canister: { x: 385, y: 21, label: "A LEAD-LINED CANISTER · OFFICER'S CABIN" } };
-// torpedo hits (APPROXIMATE): t1 at the bow (about frame 10), t2 forward of amidships by the forward fuel tanks and magazine
+// torpedo hits (APPROXIMATE): t1 at the bow (about frame 10), t2 further aft, under the forward part of the bridge (fuel tank + magazine)
 export const HITS = [
   { id: 't1', x: 570, y: -8, w: 38, y0: -18, y1: 4, label: 'TORPEDO 1 · BOW' },
-  { id: 't2', x: 440, y: -10, w: 30, y0: -20, y1: 0, label: 'TORPEDO 2' },
+  { id: 't2', x: 398, y: -10, w: 30, y0: -20, y1: 0, label: 'TORPEDO 2' },
 ];
 export const HOLE = HITS[1];
 export const hit = (id) => HITS.find((h) => h.id === id) || HITS[0];
@@ -145,9 +146,9 @@ export const ROOMS = [
   ['bow', 'BOW COMPARTMENTS', 540, 592, -16, 24],
   ['berth', 'FORWARD BERTHING', 445, 540, 4, 26],
   ['fuel', 'FUEL TANKS', 515, 540, -21, 2],
-  ['mag', 'FORWARD MAGAZINES', 448, 515, -21, 2],
-  ['fuel2', 'FUEL TANKS', 414, 448, -21, 2],
-  ['boiler', 'BOILER ROOMS', 300, 414, -21, 10],
+  ['mag', 'FORWARD MAGAZINES', 414, 515, -21, 2],
+  ['fuel2', 'FUEL TANKS', 378, 414, -21, 2],
+  ['boiler', 'BOILER ROOMS', 300, 378, -21, 10],
   ['engine', 'ENGINE ROOMS', 200, 300, -21, 10],
   ['magaft', 'AFTER MAGAZINE', 112, 168, -19, 2],
   ['cabin', "OFFICER'S CABIN", 375, 395, 16, 26],
@@ -177,12 +178,13 @@ export function hole(g, x0, y0, s, k, { id = null, x = HOLE.x, w = HOLE.w, y0h =
   g.closePath(); g.fillStyle = 'rgba(5,13,24,0.92)'; g.fill(); g.strokeStyle = C.red; g.lineWidth = 4; g.shadowColor = C.red; g.shadowBlur = 16; g.stroke(); g.restore();
 }
 // a bomb's path straight down through the hull (kamikaze, 31 Mar 1945; POSITION APPROXIMATE): a red dashed line from above the
-// deck to below the keel with an arrowhead, drawn with k (0..1); entry mark on the deck
+// deck to below the keel with an arrowhead, drawn with k (0..1); an entry ring on the deck (a ring, never an X: respect rule). The hit
+// was on her PORT quarter, aft: in this starboard view it is on the hidden side, so labels must say so.
 export function through(g, x0, y0, s, k, { x = 80, top = 60, deck = 18, bot = -46 } = {}) {
   if (k <= 0) return; const [px, ya] = pt(x0, y0, s, x, top), [, yb] = pt(x0, y0, s, x, bot), [, yd] = pt(x0, y0, s, x, deck); const y = ya + (yb - ya) * k;
   g.save(); g.strokeStyle = C.red; g.fillStyle = C.red; g.lineWidth = 5; g.shadowColor = C.red; g.shadowBlur = 14; g.setLineDash([16, 10]);
   g.beginPath(); g.moveTo(px, ya); g.lineTo(px, y); g.stroke(); g.setLineDash([]);
   g.beginPath(); g.moveTo(px - 14, y - 22); g.lineTo(px, y); g.lineTo(px + 14, y - 22); g.stroke();
-  if (y > yd) { g.lineWidth = 4; g.beginPath(); g.moveTo(px - 16, yd - 6); g.lineTo(px + 16, yd + 6); g.moveTo(px + 16, yd - 6); g.lineTo(px - 16, yd + 6); g.stroke(); }
+  if (y > yd) { g.lineWidth = 4; g.setLineDash([]); g.beginPath(); g.ellipse(px, yd, 18, 8, 0, 0, 7); g.stroke(); }
   g.restore();
 }

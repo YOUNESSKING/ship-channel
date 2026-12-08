@@ -1,8 +1,8 @@
 // ANIMATION (paper chart look): a voyage on a Pacific-centred chart (Natural Earth 1:50m land + 1:10m minor islands, public domain).
 // The chart is drawn across the dateline: longitudes are taken east-positive 0..360 (west longitudes get +360), so San Francisco
-// (-122.4) sits at 237.6. Dashed red tracks draw on along waypoints with a ship marker; pins land on their words; red X marks
-// (the sinking point); dashed steel "ghost" legs (the leg never finished); the camera can drift between two views.
-// Params: dur, title, kicker, route [[lon,lat],...] + draw [at, dur] (one track), or tracks [{pts, at, dur, ghost, marker}],
+// (-122.4) sits at 237.6. Dashed navy tracks (red only with `red: true`) draw on along waypoints with a ship marker; pins land on their words;
+// a navy ring with a cyan core marks the sinking point (never a red X: red never marks the dead); dashed steel "ghost" legs (the leg never finished); the camera can drift between two views.
+// Params: dur, title, kicker, route [[lon,lat],...] + draw [at, dur] (one track), or tracks [{pts, at, dur, ghost, marker, red}],
 // pins [{lon, lat, text, sub, at, red, dx, dy, align}], xs [{lon, lat, text, sub, at, dx, dy, align}],
 // view0 {lon, lat, ppd} -> view1 at [v_at, v_dur], notes [{text, sub, x, y, at, red, align}] (screen-placed labels)
 import { C, params, T, seg, eo, eio, lerp } from './acr1.js';
@@ -20,7 +20,7 @@ function pathLen(pts) { let s = 0; const d = [0]; for (let i = 1; i < pts.length
 const TRACKS = P.tracks || (P.route.length > 1 ? [{ pts: P.route, at: P.draw[0], dur: P.draw[1], marker: true }] : []);
 function track(tr, t) {
   const pts = tr.pts.map(([lo, la]) => pr(E(lo), la)), d = pathLen(pts), tot = d[d.length - 1]; const k = eio(seg(t, tr.at, tr.at + (tr.dur || 2))); const L_ = tot * k; if (k <= 0) return;
-  g.save(); g.strokeStyle = tr.ghost ? C.inkSoft : C.red; g.lineWidth = tr.ghost ? 3.5 : 5; g.setLineDash(tr.ghost ? [8, 12] : [16, 10]); g.beginPath(); g.moveTo(...pts[0]); let hx = pts[0][0], hy = pts[0][1], ang = 0;
+  g.save(); g.strokeStyle = tr.ghost ? C.inkSoft : tr.red ? C.red : C.navy2; g.lineWidth = tr.ghost ? 3.5 : 5; g.setLineDash(tr.ghost ? [8, 12] : [16, 10]); g.beginPath(); g.moveTo(...pts[0]); let hx = pts[0][0], hy = pts[0][1], ang = 0;
   for (let i = 1; i < pts.length; i++) { if (d[i] <= L_) { g.lineTo(...pts[i]); hx = pts[i][0]; hy = pts[i][1]; ang = Math.atan2(pts[i][1] - pts[i - 1][1], pts[i][0] - pts[i - 1][0]); } else { const f = (L_ - d[i - 1]) / (d[i] - d[i - 1]); hx = lerp(pts[i - 1][0], pts[i][0], f); hy = lerp(pts[i - 1][1], pts[i][1], f); ang = Math.atan2(pts[i][1] - pts[i - 1][1], pts[i][0] - pts[i - 1][0]); g.lineTo(hx, hy); break; } }
   g.stroke(); g.setLineDash([]); if (tr.marker !== false && !tr.ghost && k < 1) { g.translate(hx, hy); g.rotate(ang); g.fillStyle = C.ink; g.beginPath(); g.moveTo(16, 0); g.lineTo(-12, -9); g.lineTo(-12, 9); g.closePath(); g.fill(); } g.restore();
 }
@@ -42,9 +42,10 @@ window.render = (t) => {
   for (const p of P.pins || []) { const a = eo(seg(t, p.at, p.at + 0.35)); if (a <= 0) continue; const [x, y] = pr(E(p.lon), p.lat);
     g.save(); g.globalAlpha = a; g.fillStyle = p.red ? C.red : C.ink; g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill(); g.restore(); label(p, x, y, a, p.red ? C.red : C.ink); }
   for (const p of P.xs || []) { const a = eo(seg(t, p.at, p.at + 0.35)); if (a <= 0) continue; const [x, y] = pr(E(p.lon), p.lat), r = 18 * (1.6 - 0.6 * a);
-    g.save(); g.globalAlpha = a; g.strokeStyle = C.red; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - r, y - r); g.lineTo(x + r, y + r); g.moveTo(x + r, y - r); g.lineTo(x - r, y + r); g.stroke(); g.restore(); label(p, x + 8, y, a, C.red); }
+    g.save(); g.globalAlpha = a; g.strokeStyle = C.navy2; g.lineWidth = 5; g.beginPath(); g.arc(x, y, r, 0, 7); g.stroke(); g.fillStyle = C.navy2; g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill();
+    g.fillStyle = C.cyan; g.beginPath(); g.arc(x, y, 5, 0, 7); g.fill(); g.restore(); label(p, x + 8, y, a, C.ink); }
   for (const n of P.notes || []) { const a = eo(seg(t, n.at, n.at + 0.35)); if (a <= 0) continue; g.globalAlpha = a; T(g, n.text, n.x, n.y, `700 ${n.size || 44}px IB`, n.red ? C.red : C.ink, n.align || 'left', TX); if (n.sub) T(g, n.sub, n.x, n.y + 44, '500 30px JM', C.inkSoft, n.align || 'left', TX); g.globalAlpha = 1; }
-  { const gr = g.createLinearGradient(0, 0, 0, 220); gr.addColorStop(0, 'rgba(244,241,234,0.96)'); gr.addColorStop(1, 'rgba(244,241,234,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, 220); }
+  { const gr = g.createLinearGradient(0, 0, 0, 250); gr.addColorStop(0, 'rgba(244,241,234,0.97)'); gr.addColorStop(0.72, 'rgba(244,241,234,0.9)'); gr.addColorStop(1, 'rgba(244,241,234,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, 250); }   // a plate under the title: no coastline through the type
   T(g, P.title, 120, 130, '700 56px IB', C.ink, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', C.inkSoft, 'left', TX);
 };
 window.TEXTS = (t) => { window.render(t); return TX; };
