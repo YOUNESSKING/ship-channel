@@ -7,7 +7,7 @@ META = dict(name='number_clip',
           'number': 'the big number text, e.g. "0°C" or "15-30" (use ° for degrees)', 'unit': 'italic word after the number, e.g. "minutes"',
           'subline': 'small line under the number', 'number_at': 'when the number appears (time spec; default 0.6 s after shot start)',
           'subline_at': 'when the subline appears', 'size': 'number size in px', 'sub_size': 'right variant: subline size in px (default 34)',
-          'side': 'variant right: "right" (default) or "left"',
+          'y': 'variant right: top of the number block in px (default 440; raise it so a subline clears a burned-in source label)', 'side': 'variant right: "right" (default) or "left"',
           'count': '{"from":0,"to":-1.8,"decimals":1,"dur":1.2,"suffix":"°C"} - animate the number instead of showing it fixed. '
                    'Extra keys: "land_at": time spec (e.g. "@minutes") = the count ENDS exactly there (starts land_at - dur); '
                    '"unit_mode": "plural" (default: the unit follows the shown number, "1 minute" / "2 minutes"; "unit_one" overrides the singular) '
@@ -37,7 +37,7 @@ def build(ctx):
         size = ctx.p('size', 112); side = ctx.p('side', 'right')
         scrim = 'scrimR' if side == 'right' else 'scrimLB'
         x, al = (760, 'right') if side == 'right' else (80, 'left')
-        inner = f'<div class="{scrim}"></div>' + block(f'{p}-blk', x, 440, 440 if side == 'right' else 520,
+        inner = f'<div class="{scrim}"></div>' + block(f'{p}-blk', x, ctx.p('y', 440), 440 if side == 'right' else 520,
             (f'<div class="jo gold">{rich(kick)}</div>' if kick else '') + num(f'{p}-n', shown, unit, size, int(size * .7), 'margin-top:10px')
             + (f'<div class="gr{" l" if side=="left" else ""}"></div><div id="{p}-sub" class="it" style="font-size:{ctx.p('sub_size', 34)}px">{rich(sub)}</div>' if sub else ''), al)
         h = ctx.video((1.0, 1.08, '30% 50%')) + ctx.overlay(inner)

@@ -51,12 +51,13 @@ def music():
     # owner 2026-12-03 (option 2): planned music silences on the two biggest lines; out 0.4 s before the beat, back after HOLD s over 1.2 s
     pl = json.load(open(os.path.join(HERE, "sfx_placed.json")))["cues"]
     for key in json.load(open(os.path.join(HERE, "music_plan.json")))["silences"]:
+        key, _, hold = key.partition("|"); HOLD = float(hold) if hold else 2.6   # Indianapolis: 'phrase|seconds' = per-silence hold
         if key.startswith("@"):   # Iowa: a silence keyed to a spoken phrase (no sound cue there, e.g. over the 1989 photo)
             ws = json.load(open(os.path.join(HERE, "words.json"))); toks = key[1:].lower().split()
             ev = next((ws[i]["start"] for i in range(len(ws) - len(toks)) if [w["w"].lower().strip(",.:;") for w in ws[i:i + len(toks)]] == toks), None)
         else: ev = next((c["event"] for c in pl if c["note"].startswith(key) or key in c["note"]), None)
         if ev is None: continue
-        HOLD = 2.6; env = np.ones(n, np.float32)
+        env = np.ones(n, np.float32)
         a, b = ev - 0.4, ev
         env = np.minimum(env, np.clip((a + 0.4 - t) / 0.4, 0, 1) + np.clip((t - (ev + HOLD)) / 1.2, 0, 1))
         bed *= np.clip(env, 0, 1)[:, None]

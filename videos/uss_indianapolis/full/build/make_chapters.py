@@ -58,13 +58,13 @@ def M(tag="MAP: NASA BLUE MARBLE / AWS TERRAIN TILES", hpins=None, **opts): retu
 def K(clip, lines, kicker=None, dim=.55, top=None):
     d = dict(clip, _tpl=("kinetic", "lines", dict(lines=lines, dim=dim, **({"kicker": kicker} if kicker else {}), **({"top": top} if top else {}))))
     return d
-def N(clip, kicker, number, at, unit=None, sub=None):
-    p = {"kicker": kicker, "number": number, "number_at": at}
+def N(clip, kicker, number, at, unit=None, sub=None, y=370, **extra):
+    p = {"kicker": kicker, "number": number, "number_at": at, "y": y, **extra}   # critic r1: y 440 -> 370 so the subline clears the burned-in source label
     if unit: p["unit"] = unit
     if sub: p["subline"] = sub
     return dict(clip, _tpl=("number_clip", "right", p))
 def DQ(image, boxes, kicker, **p): return {"_tpl": ("doc_quote", "page", dict(image=image, boxes=boxes, kicker=kicker, **p))}
-def LT(clip, kicker, text, at=0.3): return dict(clip, _tpl=("lower_third", "kicker_line", dict(kicker=kicker, text=text, at=at)))
+def LT(clip, kicker, text, at=0.3, y=465): return dict(clip, _tpl=("lower_third", "kicker_line", dict(kicker=kicker, text=text, at=at, y=y)))   # critic r1: y 540 -> 465 clears the source label
 def T(clip, tag): return dict(clip, _tag=tag)          # an extra source tag drawn on top (e.g. map credit)
 
 def expand(ck, shots):

@@ -57,12 +57,14 @@ Numbering kept from the first draft so it lines up with the fact-check files; 11
 | # | claim | source | status |
 |---|---|---|---|
 | 41 | Most men had only kapok life jackets; there were a few rafts and floater nets. | [PL115-338] | confirmed |
+| 41a | The kapok jacket was "rated to be used as a flotation device for up to three days" (script: "rated to keep a man afloat for only a few days"). | All Hands (navy.mil) 2019, https://allhands.navy.mil/Stories/Display-Story/Article/1839988/survivors-of-the-sinking-of-the-uss-indianapolis/ (FACTCHECK_B_script #5) | confirmed (added after critic round 1) |
 | 42 | They spent about four and a half days in the water (30 Jul to 2–3 Aug). | [PL106-398] | confirmed (SAFE: "four and a half days" / "nearly five days") |
 | 43 | Men died of wounds, burns, drowning, exposure, dehydration, saltwater drinking and shark attacks. | [PL106-398] [PL115-338] [DVIDS-2022] | confirmed |
 | 44 | Sharks attacked men in the water. | [PL106-398] [PL115-338] | confirmed (SAFE: "survivors described shark attacks") |
 | 45 | The number killed by sharks is unknown; most deaths were from other causes. | [NATGEO-JAWS] [NWW2M-JAWS] | contested (SAFE: "no one knows how many the sharks took; most men died of thirst, exposure and wounds") |
 | 48 | Her failure to arrive at Leyte on 31 July was not reported or acted on. | [NHHC-COI] [DVIDS-2022] | confirmed |
 | 49 | The Court of Inquiry blamed this mainly on "a faulty system"; Nimitz reprimanded Lt Stewart Gibson and admonished Lt Cdr Jules Sancho. | [NHHC-COI] | confirmed |
+| 49a | Four officers were disciplined for failing to report her missing: letters of reprimand to Commodore Gillette, Capt. Granum and Lt Gibson, a letter of admonition to Lt Cdr Sancho; withdrawn in Dec 1946. | Narrative of the Circumstances (NHHC); Nimitz letter (FACTCHECK_B_script #10) | confirmed (added after critic round 1) |
 | 50 | The survivors drifted more than 100 miles before rescue. | [DVIDS-2022] | contested (SAFE: "the current carried them for miles"; NHHC says >100 mi) |
 
 ## Rescue
