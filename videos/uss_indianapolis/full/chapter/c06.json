@@ -1,0 +1,740 @@
+{
+ "key": "c06",
+ "title": "USS Indianapolis · Found by Accident",
+ "words": "../build/words.json",
+ "audio_offset": 406.869,
+ "clips_dir": "../segments",
+ "duration": 122.995,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE PHILIPPINE SEA<small>2 AUGUST 1945 · DAY 4 · LATE MORNING</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "PELELIU",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>THE SURVIVORS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 134.3,
+       "lat": 6.6,
+       "alt": 1000,
+       "look": [
+        134.5,
+        10.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": 134.4,
+       "lat": 7.4,
+       "alt": 820,
+       "look": [
+        134.5,
+        10.3
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 134.24,
+       "lat": 7.0,
+       "at": 0.3
+      },
+      {
+       "lon": 134.65,
+       "lat": 11.75,
+       "at": "@fourth"
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.65,
+       "lat": 11.75,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@fourth"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t4.05",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t8.43",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s03.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "THE PILOT",
+    "text": "LT (JG) WILBUR C. GWINN",
+    "at": 0.2
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t10.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t14.44",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t16.01",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "FOUND",
+      "at": "@found",
+      "size": 110
+     },
+     {
+      "text": "BY ACCIDENT",
+      "at": "@accident",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t18.47",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t20.53",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t22.79",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t25.13",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t26.83",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t29.11",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s12.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AGAINST",
+      "at": "@against",
+      "size": 110
+     },
+     {
+      "text": "STANDING ORDERS",
+      "at": "@standing",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t31.78",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t34.29",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s14.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "MARKS' CREW PULLED IN",
+    "number": "50+",
+    "number_at": "@fifty",
+    "unit": "MEN"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t36.84",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t39.62",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t42.02",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t44.79",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t49.09",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s19.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "HER CAPTAIN",
+    "text": "LT CDR W. GRAHAM CLAYTOR JR.",
+    "at": 0.2
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t52.72",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HER SEARCHLIGHT",
+      "at": "@searchlight",
+      "size": 100
+     },
+     {
+      "text": "STRAIGHT UP",
+      "at": "@straight",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.45
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t56.06",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t59.40",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t62.95",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t66.02",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s24.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s25",
+   "start": "t69.66",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s25.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "USS CECIL J. DOYLE TOOK ABOARD",
+    "number": "90+",
+    "number_at": "@ninety",
+    "unit": "SURVIVORS"
+   }
+  },
+  {
+   "id": "s26",
+   "start": "t74.79",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t77.79",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t80.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s28.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s29",
+   "start": "t84.70",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t88.46",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t91.04",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t93.74",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t96.19",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "TINIAN, MARIANA ISLANDS<small>6 AUGUST 1945 · FOUR DAYS AFTER THE SURVIVORS WERE FOUND</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>TINIAN",
+      "cls": ""
+     },
+     {
+      "text": "SAIPAN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 145.4,
+       "lat": 13.6,
+       "alt": 420,
+       "look": [
+        145.63,
+        15.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.6,
+       "lon": 145.5,
+       "lat": 14.1,
+       "alt": 300,
+       "look": [
+        145.63,
+        15.02
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "at": 0.4
+      },
+      {
+       "lon": 145.75,
+       "lat": 15.18,
+       "at": 0.7
+      }
+     ],
+     "rings": [
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@sixth"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s34",
+   "start": "t99.85",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t102.15",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s35.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s36",
+   "start": "t108.07",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s36.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s37",
+   "start": "t110.91",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s37.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s38",
+   "start": "t115.35",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s38.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s39",
+   "start": "t119.08",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s39.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "HER STORY",
+      "at": "@story",
+      "size": 100
+     },
+     {
+      "text": "BURIED",
+      "at": "@buried",
+      "size": 120,
+      "color": "#D9572B"
+     },
+     {
+      "text": "UNDER THE BIGGEST NEWS OF THE WAR",
+      "at": "@biggest",
+      "size": 60
+     }
+    ],
+    "dim": 0.55
+   }
+  }
+ ]
+}

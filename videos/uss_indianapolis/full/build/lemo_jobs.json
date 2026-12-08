@@ -743,6 +743,1212 @@
   }
  },
  {
+  "file": "l_c04_s03.mp4",
+  "scene": "indy-top",
+  "p": {
+   "ship": {
+    "x0": 1580,
+    "x1": 1140,
+    "at": 0,
+    "dur": 5.5
+   },
+   "spread": {
+    "at": 0.05,
+    "dur": 0.9,
+    "fan": [
+     1010,
+     880,
+     750,
+     570,
+     398,
+     -140
+    ],
+    "hits": [
+     3,
+     4
+    ],
+    "text": "",
+    "hit_text": [
+     {
+      "text": "1: TORE AWAY HER BOW",
+      "at": 3.9,
+      "dx": -30,
+      "dy": 50,
+      "align": "right"
+     },
+     {
+      "text": "",
+      "at": 99
+     }
+    ]
+   },
+   "labels": [
+    {
+     "text": "USS INDIANAPOLIS",
+     "sub": "STARBOARD SIDE TO I-58",
+     "x": 1580,
+     "y": 540,
+     "at": 0.3
+    },
+    {
+     "text": "SIX FIRED · TWO HIT",
+     "x": 1250,
+     "y": 330,
+     "at": 1.42
+    }
+   ],
+   "title": "30 JULY 1945 · JUST AFTER MIDNIGHT",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
+   "dur": 5.79
+  }
+ },
+ {
+  "file": "l_c04_s04.mp4",
+  "scene": "indy-cut",
+  "p": {
+   "holes": [
+    {
+     "id": "t1",
+     "at": -2,
+     "text": "TORPEDO 1"
+    },
+    {
+     "id": "t2",
+     "at": 0.52,
+     "text": "TORPEDO 2"
+    }
+   ],
+   "lit": [
+    {
+     "id": "bow",
+     "at": -2
+    },
+    {
+     "id": "fuel2",
+     "at": 2.42
+    },
+    {
+     "id": "mag",
+     "at": 3.28
+    }
+   ],
+   "flood": [
+    {
+     "id": "bow",
+     "at": -2,
+     "dur": 0.5
+    },
+    {
+     "id": "fuel2",
+     "at": 2.42,
+     "dur": 2
+    },
+    {
+     "id": "mag",
+     "at": 3.28,
+     "dur": 2
+    }
+   ],
+   "labels": [
+    {
+     "id": "bow",
+     "at": 0.2,
+     "text": "BOW TORN AWAY"
+    },
+    {
+     "id": "fuel2",
+     "at": 2.42,
+     "text": "FUEL TANK"
+    },
+    {
+     "id": "mag",
+     "at": 3.28,
+     "text": "MAGAZINE",
+     "red": true
+    }
+   ],
+   "title": "TWO HITS, FORWARD",
+   "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE",
+   "zoom": 1.6,
+   "zoom_at": -2,
+   "fx": 470,
+   "dur": 4.49
+  }
+ },
+ {
+  "file": "l_c04_s09.mp4",
+  "scene": "indy-board",
+  "p": {
+   "head": "NAVY COURT OF INQUIRY, 1945 ",
+   "head_red": "",
+   "kicker": "ANIMATION · THE NAVY'S OWN FINDING",
+   "cards": [
+    {
+     "tag": "HER CALL FOR HELP",
+     "kind": "text",
+     "lines": [
+      "NO STATION ON RECORD",
+      "RECEIVED IT"
+     ],
+     "small": "SOURCE: NAVY COURT OF INQUIRY (NHHC)",
+     "at": 1.22,
+     "red": true
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.5
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148727926.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s10.mp4",
+  "scene": "indy-sink",
+  "p": {
+   "t0": -3.03,
+   "t1": 8.22,
+   "title": "ABOUT TWELVE MINUTES",
+   "kicker": "ANIMATION · SCHEMATIC · 30 JULY 1945 · TIMES APPROXIMATE",
+   "clock0": "",
+   "labels": [
+    {
+     "min": 0,
+     "text": "TWO TORPEDO HITS",
+     "sub": "30 JULY 1945, JUST AFTER MIDNIGHT",
+     "short": "HITS",
+     "red": true
+    },
+    {
+     "min": 4,
+     "text": "LISTING, THEN ROLLING",
+     "short": "LISTING"
+    },
+    {
+     "min": 7.5,
+     "text": "BOW DOWN, STERN RISING",
+     "short": "BOW DOWN"
+    },
+    {
+     "min": 12,
+     "text": "GONE",
+     "sub": "ABOUT 12 MINUTES AFTER THE FIRST HIT",
+     "short": "GONE",
+     "red": true
+    }
+   ],
+   "pose": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0.3,
+     1
+    ],
+    [
+     5,
+     3,
+     0.7,
+     3
+    ],
+    [
+     7,
+     8,
+     1,
+     6
+    ],
+    [
+     9.5,
+     22,
+     1,
+     14
+    ],
+    [
+     11,
+     36,
+     1,
+     30
+    ],
+    [
+     11.5,
+     46,
+     1,
+     70
+    ],
+    [
+     11.85,
+     54,
+     1,
+     260
+    ],
+    [
+     12,
+     56,
+     1,
+     420
+    ]
+   ],
+   "dur": 5.85
+  }
+ },
+ {
+  "file": "l_c04_s11.mp4",
+  "scene": "indy-sink",
+  "p": {
+   "t0": -8.53,
+   "t1": 2.72,
+   "title": "ABOUT TWELVE MINUTES",
+   "kicker": "ANIMATION · SCHEMATIC · 30 JULY 1945 · TIMES APPROXIMATE",
+   "clock0": "",
+   "labels": [
+    {
+     "min": 0,
+     "text": "TWO TORPEDO HITS",
+     "sub": "30 JULY 1945, JUST AFTER MIDNIGHT",
+     "short": "HITS",
+     "red": true
+    },
+    {
+     "min": 4,
+     "text": "LISTING, THEN ROLLING",
+     "short": "LISTING"
+    },
+    {
+     "min": 7.5,
+     "text": "BOW DOWN, STERN RISING",
+     "short": "BOW DOWN"
+    },
+    {
+     "min": 12,
+     "text": "GONE",
+     "sub": "ABOUT 12 MINUTES AFTER THE FIRST HIT",
+     "short": "GONE",
+     "red": true
+    }
+   ],
+   "pose": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0.3,
+     1
+    ],
+    [
+     5,
+     3,
+     0.7,
+     3
+    ],
+    [
+     7,
+     8,
+     1,
+     6
+    ],
+    [
+     9.5,
+     22,
+     1,
+     14
+    ],
+    [
+     11,
+     36,
+     1,
+     30
+    ],
+    [
+     11.5,
+     46,
+     1,
+     70
+    ],
+    [
+     11.85,
+     54,
+     1,
+     260
+    ],
+    [
+     12,
+     56,
+     1,
+     420
+    ]
+   ],
+   "dur": 3.74
+  }
+ },
+ {
+  "file": "l_c05_s07.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "SPREAD BY THE CURRENT",
+   "kicker": "ANIMATION · SCHEMATIC · GROUPS AND DRIFT ILLUSTRATIVE, NOT PLOTTED",
+   "view0": {
+    "lon": 134.8,
+    "lat": 11.95,
+    "ppd": 900
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       134.8,
+       12.03
+      ],
+      [
+       134.62,
+       12.14
+      ]
+     ],
+     "at": 0.76,
+     "dur": 1.2,
+     "ghost": true
+    },
+    {
+     "pts": [
+      [
+       134.8,
+       12.03
+      ],
+      [
+       134.98,
+       12.17
+      ]
+     ],
+     "at": 0.76,
+     "dur": 1.2,
+     "ghost": true
+    },
+    {
+     "pts": [
+      [
+       134.8,
+       12.03
+      ],
+      [
+       134.68,
+       11.88
+      ]
+     ],
+     "at": 0.76,
+     "dur": 1.2,
+     "ghost": true
+    },
+    {
+     "pts": [
+      [
+       134.8,
+       12.03
+      ],
+      [
+       135.0,
+       11.92
+      ]
+     ],
+     "at": 0.76,
+     "dur": 1.2,
+     "ghost": true
+    },
+    {
+     "pts": [
+      [
+       134.2,
+       11.62
+      ],
+      [
+       134.3667,
+       11.62
+      ]
+     ],
+     "at": 0.2,
+     "dur": 0.4,
+     "marker": false
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "WHERE SHE WENT DOWN",
+     "sub": "POSITION APPROXIMATE",
+     "at": 0.1,
+     "align": "right",
+     "dx": -30
+    }
+   ],
+   "pins": [
+    {
+     "lon": 134.62,
+     "lat": 12.14,
+     "text": "A GROUP",
+     "at": 1.48
+    },
+    {
+     "lon": 134.98,
+     "lat": 12.17,
+     "text": "A GROUP",
+     "at": 1.48
+    },
+    {
+     "lon": 134.68,
+     "lat": 11.88,
+     "text": "A GROUP",
+     "at": 1.48
+    },
+    {
+     "lon": 135.0,
+     "lat": 11.92,
+     "text": "A GROUP",
+     "at": 1.48
+    }
+   ],
+   "notes": [
+    {
+     "text": "10 NAUTICAL MILES",
+     "x": 420,
+     "y": 895,
+     "at": 0.3,
+     "size": 32
+    },
+    {
+     "text": "SOME OF THEM MILES APART",
+     "x": 1100,
+     "y": 830,
+     "at": 2.82,
+     "red": true
+    }
+   ],
+   "dur": 4.84
+  }
+ },
+ {
+  "file": "l_c05_s10.mp4",
+  "scene": "indy-board",
+  "p": {
+   "head": "WHAT THE RECORD SHOWS ",
+   "head_red": "",
+   "kicker": "ANIMATION · SURVIVOR ACCOUNTS AND HISTORIANS",
+   "cards": [
+    {
+     "tag": "SURVIVORS' ACCOUNTS",
+     "kind": "text",
+     "lines": [
+      "HOW MANY WERE TAKEN:",
+      "NO ONE KNOWS"
+     ],
+     "small": "NO RELIABLE COUNT EXISTS",
+     "at": 0.62
+    },
+    {
+     "tag": "THE MEN WHO DIED IN THE WATER",
+     "kind": "text",
+     "lines": [
+      "MOST DIED OF",
+      "OTHER CAUSES"
+     ],
+     "small": "SOURCE: NAT'L WWII MUSEUM · NAT GEO",
+     "at": 4.68,
+     "red": true
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 6.01
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_148728702.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s13.mp4",
+  "scene": "indy-bars",
+  "p": {
+   "title": "DAYS IN THE WATER",
+   "kicker": "ANIMATION · TIMES APPROXIMATE · LIFE-JACKET RATING: 'ONLY A FEW DAYS'",
+   "sheet_h": 640,
+   "items": [
+    {
+     "label": "IN THE WATER",
+     "sub": "NEARLY FIVE DAYS",
+     "from": 0,
+     "to": 4.5,
+     "at": 0.3
+    },
+    {
+     "label": "KAPOK LIFE JACKET",
+     "sub": "RATED FOR ONLY A FEW DAYS",
+     "from": 0,
+     "to": 3.0,
+     "soft": 2.0,
+     "at": 1.4,
+     "hero": true
+    }
+   ],
+   "dur": 4.83
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/derived_sea_505631723.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s16.mp4",
+  "scene": "indy-route",
+  "p": {
+   "tracks": [
+    {
+     "pts": [
+      [
+       144.75,
+       13.45
+      ],
+      [
+       134.8,
+       12.03
+      ]
+     ],
+     "at": 0.2,
+     "dur": 1.2
+    },
+    {
+     "pts": [
+      [
+       134.8,
+       12.03
+      ],
+      [
+       125.55,
+       10.75
+      ]
+     ],
+     "at": 1.5,
+     "dur": 1.0,
+     "ghost": true
+    }
+   ],
+   "pins": [
+    {
+     "lon": 144.75,
+     "lat": 13.45,
+     "text": "GUAM",
+     "sub": "SAILED 28 JULY",
+     "at": 0.1,
+     "align": "right",
+     "dy": -56
+    },
+    {
+     "lon": 125.55,
+     "lat": 10.75,
+     "text": "DUE AT LEYTE 31 JULY",
+     "at": 2.5,
+     "dx": 140,
+     "dy": 70,
+     "red": true
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "SUNK 30 JULY, JUST AFTER MIDNIGHT",
+     "sub": "POSITION APPROXIMATE",
+     "at": 1.3,
+     "dy": 50,
+     "dx": 6
+    }
+   ],
+   "title": "DUE AT LEYTE, 31 JULY",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 135,
+    "lat": 12,
+    "ppd": 68
+   },
+   "dur": 4.34
+  }
+ },
+ {
+  "file": "l_c05_s17.mp4",
+  "scene": "indy-route",
+  "p": {
+   "tracks": [
+    {
+     "pts": [
+      [
+       144.75,
+       13.45
+      ],
+      [
+       134.8,
+       12.03
+      ]
+     ],
+     "at": -5,
+     "dur": 1.2
+    },
+    {
+     "pts": [
+      [
+       134.8,
+       12.03
+      ],
+      [
+       125.55,
+       10.75
+      ]
+     ],
+     "at": -5,
+     "dur": 1.0,
+     "ghost": true
+    }
+   ],
+   "pins": [
+    {
+     "lon": 144.75,
+     "lat": 13.45,
+     "text": "GUAM",
+     "sub": "SAILED 28 JULY",
+     "at": -5,
+     "align": "right",
+     "dy": -56
+    },
+    {
+     "lon": 125.55,
+     "lat": 10.75,
+     "text": "DUE AT LEYTE 31 JULY",
+     "at": -5,
+     "dx": 140,
+     "dy": 70
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "SUNK 30 JULY, JUST AFTER MIDNIGHT",
+     "sub": "POSITION APPROXIMATE",
+     "at": -5,
+     "dy": 50,
+     "dx": 6
+    }
+   ],
+   "notes": [
+    {
+     "text": "SHE DID NOT ARRIVE",
+     "x": 1100,
+     "y": 800,
+     "at": 0.7
+    },
+    {
+     "text": "NOBODY REPORTED IT",
+     "x": 1100,
+     "y": 860,
+     "at": 1.897,
+     "red": true
+    }
+   ],
+   "title": "DUE AT LEYTE, 31 JULY",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 135,
+    "lat": 12,
+    "ppd": 68
+   },
+   "dur": 3.95
+  }
+ },
+ {
+  "file": "l_c05_s18.mp4",
+  "scene": "indy-board",
+  "p": {
+   "head": "THE MESSAGE ABOUT HER ",
+   "head_red": "",
+   "kicker": "ANIMATION · SOURCE: THE NAVY'S INQUIRY (NHHC)",
+   "cards": [
+    {
+     "tag": "HER ORDERS TO THE TRAINING GROUP",
+     "kind": "text",
+     "lines": [
+      "ARRIVED",
+      "GARBLED"
+     ],
+     "small": "SOURCE: NAVY INQUIRY (NHHC)",
+     "at": 2.32
+    },
+    {
+     "tag": "THE GROUP'S STAFF",
+     "kind": "text",
+     "lines": [
+      "NEVER",
+      "DECODED THEM"
+     ],
+     "small": "SOURCE: NAVY INQUIRY (NHHC)",
+     "at": 4.76,
+     "red": true
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 6.14
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_at_anchor_in_1944.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s04.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "2 AUGUST: A ROUTINE PATROL",
+   "kicker": "ANIMATION · TRACK AND POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 134.5,
+    "lat": 10.2,
+    "ppd": 95
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       134.24,
+       7.1
+      ],
+      [
+       134.45,
+       9.4
+      ],
+      [
+       134.6,
+       11.4
+      ]
+     ],
+     "at": 0.1,
+     "dur": 1.8
+    }
+   ],
+   "pins": [
+    {
+     "lon": 134.24,
+     "lat": 7.0,
+     "text": "PELELIU",
+     "at": 0.1,
+     "align": "right"
+    },
+    {
+     "lon": 134.65,
+     "lat": 11.75,
+     "text": "AN OIL SLICK",
+     "sub": "THEN MEN IN THE WATER",
+     "at": 2.594,
+     "red": true,
+     "dy": 50
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "SUNK 30 JULY",
+     "sub": "POSITION APPROXIMATE",
+     "at": 0.2,
+     "dy": -60
+    }
+   ],
+   "dur": 4.06
+  }
+ },
+ {
+  "file": "l_c06_s18.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "NIGHT OF 2–3 AUGUST",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 134.5,
+    "lat": 10.6,
+    "ppd": 110
+   },
+   "view1": {
+    "lon": 134.6,
+    "lat": 11.85,
+    "ppd": 260
+   },
+   "v_at": 0,
+   "v_dur": 2.0,
+   "pins": [
+    {
+     "lon": 134.65,
+     "lat": 11.75,
+     "text": "THE SURVIVORS",
+     "at": 0.1,
+     "dy": 50
+    },
+    {
+     "lon": 134.3,
+     "lat": 11.6,
+     "text": "USS CECIL J. DOYLE",
+     "sub": "FIRST SHIP ON SCENE, ≈MIDNIGHT",
+     "at": 2.74,
+     "red": true,
+     "align": "right",
+     "dy": 70
+    }
+   ],
+   "xs": [
+    {
+     "lon": 134.8,
+     "lat": 12.03,
+     "text": "SUNK 30 JULY",
+     "at": 0.1,
+     "dy": -60
+    }
+   ],
+   "dur": 4.65
+  }
+ },
+ {
+  "file": "l_c06_s22.mp4",
+  "scene": "indy-eras",
+  "p": {
+   "title": "NIGHT OF 29–30 JULY 1945",
+   "kicker": "ANIMATION · SCHEMATIC · THE VIEW FROM I-58",
+   "moon": {
+    "at": 1.42,
+    "dur": 1.2,
+    "x": 1380,
+    "y": 300
+   },
+   "labels": [
+    {
+     "text": "FOUR NIGHTS EARLIER",
+     "sub": "THE MOON SHOWED HER TO A SUBMARINE",
+     "at": 0.2,
+     "x": 120,
+     "y": 330
+    }
+   ],
+   "dur": 3.9
+  }
+ },
+ {
+  "file": "l_c06_s24.mp4",
+  "scene": "indy-board",
+  "p": {
+   "head": "USS CECIL J. DOYLE, 2–3 AUG 1945 ",
+   "head_red": "",
+   "kicker": "ANIMATION · SOURCE: NHHC (H-GRAM 051)",
+   "cards": [
+    {
+     "tag": "HER FIRST MESSAGE",
+     "kind": "text",
+     "lines": [
+      "THEY ARE",
+      "INDIANAPOLIS SURVIVORS"
+     ],
+     "small": "SOURCE: NHHC",
+     "at": 1.26,
+     "red": true
+    }
+   ],
+   "verdict": "",
+   "verdict_at": 99,
+   "dur": 3.99
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Cecil_J_Doyle_DE_368_war_diary_1_5_August_19.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s28.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "THROUGH 3 AUGUST",
+   "kicker": "ANIMATION · SCHEMATIC · SHIPS' TRACKS ILLUSTRATIVE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 134.6,
+    "lat": 11.85,
+    "ppd": 260
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       132.6,
+       10.4
+      ],
+      [
+       134.2,
+       11.5
+      ]
+     ],
+     "at": 0.2,
+     "dur": 2.0
+    },
+    {
+     "pts": [
+      [
+       133.0,
+       13.4
+      ],
+      [
+       134.4,
+       12.1
+      ]
+     ],
+     "at": 0.5,
+     "dur": 2.0
+    },
+    {
+     "pts": [
+      [
+       136.4,
+       13.0
+      ],
+      [
+       135.0,
+       12.05
+      ]
+     ],
+     "at": 0.8,
+     "dur": 2.0
+    }
+   ],
+   "pins": [
+    {
+     "lon": 134.65,
+     "lat": 11.75,
+     "text": "THE LAST LIVING MEN",
+     "sub": "PULLED FROM THE SEA",
+     "at": 2.12,
+     "red": true,
+     "dy": 60
+    }
+   ],
+   "notes": [
+    {
+     "text": "RESCUE SHIPS CONVERGE",
+     "x": 1180,
+     "y": 880,
+     "at": 0.6,
+     "size": 40
+    }
+   ],
+   "dur": 4.32
+  }
+ },
+ {
+  "file": "l_c06_s29.mp4",
+  "scene": "indy-count",
+  "p": {
+   "phases": [
+    {
+     "at": 0.512,
+     "show": "all",
+     "big": "1,195",
+     "sub": "SAILED"
+    }
+   ],
+   "rate": 1400,
+   "kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING (2018)",
+   "dur": 4.11
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_9064947.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s30.mp4",
+  "scene": "indy-count",
+  "p": {
+   "at": -5,
+   "phases": [
+    {
+     "at": -3,
+     "show": "all",
+     "big": "1,195",
+     "sub": "SAILED"
+    },
+    {
+     "at": 0.12,
+     "show": "saved",
+     "big": "879",
+     "sub": "LOST"
+    }
+   ],
+   "rate": 1400,
+   "kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING (2018)",
+   "dur": 2.94
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_9064947.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s31.mp4",
+  "scene": "indy-count",
+  "p": {
+   "at": -8,
+   "phases": [
+    {
+     "at": -6,
+     "show": "all",
+     "big": "1,195",
+     "sub": "SAILED"
+    },
+    {
+     "at": -3,
+     "show": "saved",
+     "big": "879",
+     "sub": "LOST"
+    },
+    {
+     "at": 0.12,
+     "show": "saved",
+     "big": "316",
+     "sub": "CAME HOME",
+     "foot": "1,195 SAILED · 879 LOST · 316 CAME HOME"
+    }
+   ],
+   "rate": 1400,
+   "kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING (2018)",
+   "dur": 3.04
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/dvids_img_9064947.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s35.mp4",
+  "scene": "indy-route",
+  "p": {
+   "title": "6 AUGUST 1945",
+   "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 139.5,
+    "lat": 25.5,
+    "ppd": 32
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       145.63,
+       15.0
+      ],
+      [
+       132.45,
+       34.39
+      ]
+     ],
+     "at": 0.22,
+     "dur": 1.2,
+     "red": true
+    },
+    {
+     "pts": [
+      [
+       157.0,
+       17.0
+      ],
+      [
+       145.63,
+       15.0
+      ]
+     ],
+     "at": 3.115,
+     "dur": 1.0,
+     "ghost": true
+    }
+   ],
+   "pins": [
+    {
+     "lon": 145.63,
+     "lat": 15.0,
+     "text": "TINIAN",
+     "at": 0.1,
+     "dy": 20
+    },
+    {
+     "lon": 132.45,
+     "lat": 34.39,
+     "text": "HIROSHIMA",
+     "sub": "6 AUGUST 1945",
+     "at": 1.22,
+     "red": true,
+     "align": "right",
+     "dx": -10,
+     "dy": 0
+    }
+   ],
+   "notes": [
+    {
+     "text": "INSIDE: URANIUM SHE HAD CARRIED",
+     "sub": "DELIVERED TO TINIAN, 26 JULY 1945",
+     "x": 1180,
+     "y": 680,
+     "at": 3.115
+    }
+   ],
+   "dur": 6.27
+  }
+ },
+ {
+  "file": "l_c06_s37.mp4",
+  "scene": "indy-tele",
+  "p": {
+   "items": [
+    {
+     "year": 1945.5767123287671,
+     "text": "30 JUL",
+     "label": "SUNK",
+     "at": 0.1
+    },
+    {
+     "year": 1945.5849315068492,
+     "text": "2 AUG",
+     "label": "FOUND",
+     "at": 0.3
+    },
+    {
+     "year": 1945.5958904109589,
+     "text": "6 AUG",
+     "label": "HIROSHIMA",
+     "at": 0.5
+    },
+    {
+     "year": 1945.6178082191782,
+     "text": "14 AUG",
+     "label": "LOSS ANNOUNCED",
+     "at": 3.06,
+     "red": true
+    }
+   ],
+   "title": "AUGUST 1945",
+   "ph": "ANIMATION · PHOTO: USS TRANQUILLITY BRINGS SURVIVORS TO GUAM, 8 AUG 1945 (U.S. NAVY / NARA)",
+   "even": false,
+   "y0": 1945.565,
+   "y1": 1945.625,
+   "dim": 0.5,
+   "dur": 4.79
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_100311133.jpg"
+  }
+ },
+ {
   "file": "l_c07_s07.mp4",
   "scene": "indy-board",
   "p": {

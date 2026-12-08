@@ -444,6 +444,501 @@
  },
  {
   "kind": "film",
+  "src": "nara_79867.mp4",
+  "ss": 233.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-58) LOW ON THE WATER, AUG 1945",
+  "grade": "ship",
+  "file": "c04_s01.mp4",
+  "dur": 4.17
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_CA_35_19_N_29301.jpg",
+  "label": "HER BRIDGE AND FORWARD FUNNEL, MARE ISLAND, APR 1942 · U.S. NAVY (NHHC VIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.42,
+   0.3
+  ],
+  "grade": "ship",
+  "file": "c04_s05.mp4",
+  "dur": 4.55
+ },
+ {
+  "kind": "film",
+  "src": "nara_78469.mp4",
+  "ss": 252.2,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · OVER THE BOW OF A HEAVY CRUISER OF HER TYPE (USS CHESTER), 1945",
+  "grade": "ship",
+  "file": "c04_s06.mp4",
+  "dur": 3.25
+ },
+ {
+  "kind": "film",
+  "src": "nara_79804.mp4",
+  "ss": 41.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A LADDER ABOARD HER SISTER SHIP USS PORTLAND, SEP 1945",
+  "grade": "ship",
+  "file": "c04_s07.mp4",
+  "dur": 3.1
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_8708.mp4",
+  "ss": 254.5,
+  "label": "SAILORS HANDLE A MAIL BALLOON ON USS INDIANAPOLIS' DECK, FEB 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c04_s08.mp4",
+  "dur": 5.14
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 54.0,
+  "label": "SAILORS OF USS INDIANAPOLIS (LCS 17) HONOR THE CA-35 CREW AT SEA, 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c04_s12.mp4",
+  "dur": 3.16
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_CA_35_19_N_29298.jpg",
+  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 20 APR 1942 · U.S. NAVY (NHHC VIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.52,
+   0.41
+  ],
+  "grade": "ship",
+  "file": "c04_s14.mp4",
+  "dur": 4.91
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 74.0,
+  "label": "USS INDIANAPOLIS (LCS 17) HONORS THE CA-35 CREW, 75TH ANNIVERSARY, 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c04_s15.mp4",
+  "dur": 2.01
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_761118.mp4",
+  "ss": 20.0,
+  "label": "THE CREW OF USS INDIANAPOLIS (LCS 17) AT A MEMORIAL AT SEA, 2020 · U.S. NAVY (DVIDS)",
+  "grade": "none",
+  "file": "c04_s16.mp4",
+  "dur": 5.01
+ },
+ {
+  "kind": "film",
+  "src": "nara_79345.mp4",
+  "ss": 187.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A SMALL RAFT ADRIFT ON THE OPEN SEA",
+  "grade": "ship",
+  "file": "c05_s01.mp4",
+  "dur": 2.9
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 252.2,
+  "label": "A KAPOK LIFE JACKET OF THE KIND THEY WORE (MUSEUM) · U.S. NAVY VIDEO, 2015 (DVIDS)",
+  "grade": "none",
+  "file": "c05_s02.mp4",
+  "dur": 2.85
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11032.mp4",
+  "ss": 264.3,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AIRMEN IN KAPOK LIFE JACKETS, RESCUE EXERCISE, MARIANAS, FEB 1945",
+  "grade": "ship",
+  "file": "c05_s03.mp4",
+  "dur": 2.09
+ },
+ {
+  "kind": "film",
+  "src": "nara_79345.mp4",
+  "ss": 229.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · SMALL RAFTS ON A DARK SEA AT DUSK",
+  "grade": "ship",
+  "file": "c05_s04.mp4",
+  "dur": 2.7
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_895105.mp4",
+  "ss": 52.3,
+  "label": "ILLUSTRATIVE · MODERN · U.S. NAVY VIDEO, 2023 · EYE LEVEL ON THE OPEN PACIFIC",
+  "grade": "none",
+  "file": "c05_s05.mp4",
+  "dur": 3.19
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 326.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE",
+  "grade": "ship",
+  "file": "c05_s06.mp4",
+  "dur": 6.04
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11032.mp4",
+  "ss": 227.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE OPEN SEA OFF THE MARIANAS, FEB 1945",
+  "grade": "ship",
+  "file": "c05_s08.mp4",
+  "dur": 3.82
+ },
+ {
+  "kind": "film",
+  "src": "nara_79722.mp4",
+  "ss": 118.5,
+  "label": "INDIANAPOLIS SURVIVORS COME ASHORE AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c05_s09.mp4",
+  "dur": 4.36
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 441.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · AN EMPTY RAFT ADRIFT",
+  "grade": "ship",
+  "file": "c05_s11.mp4",
+  "dur": 4.48
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11032.mp4",
+  "ss": 238.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN SWIMMING IN THE OPEN SEA, AIR-SEA RESCUE EXERCISE, FEB 1945",
+  "grade": "ship",
+  "file": "c05_s12.mp4",
+  "dur": 4.42
+ },
+ {
+  "kind": "film",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 100.2,
+  "label": "A KAPOK LIFE JACKET (MUSEUM) · U.S. NAVY ALL HANDS VIDEO, 2019 (DVIDS)",
+  "grade": "none",
+  "file": "c05_s14.mp4",
+  "dur": 2.21
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11036.mp4",
+  "ss": 6.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A NAVY SEAPLANE BASE ASHORE, SAIPAN, FEB 1945",
+  "grade": "ship",
+  "file": "c05_s15.mp4",
+  "dur": 2.05
+ },
+ {
+  "kind": "film",
+  "src": "nara_79722.mp4",
+  "ss": 9.0,
+  "label": "APRA HARBOR, GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c05_s20.mp4",
+  "dur": 4.79
+ },
+ {
+  "kind": "film",
+  "src": "nara_78623.mp4",
+  "ss": 200.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · OFFICERS ON A WARSHIP'S DECK (NOT THE MEN NAMED)",
+  "grade": "ship",
+  "file": "c05_s21.mp4",
+  "dur": 2.55
+ },
+ {
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_in_1945_off_Mare_Island_CA.jpg",
+  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JUL 1945 · U.S. NAVY (NARA VIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c05_s23.mp4",
+  "dur": 3.53
+ },
+ {
+  "kind": "photo",
+  "src": "cm_NH_94917.jpg",
+  "label": "ILLUSTRATIVE · A PV-1 VENTURA, THE TYPE OF PATROL BOMBER GWINN FLEW, c.1943 (U.S. NAVY / NHHC)",
+  "move": "in",
+  "focus": [
+   0.55,
+   0.45
+  ],
+  "grade": "ship",
+  "file": "c06_s02.mp4",
+  "dur": 4.73
+ },
+ {
+  "kind": "film",
+  "src": "nara_78371.mp4",
+  "ss": 21.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A PATROL PLANE",
+  "grade": "ship",
+  "file": "c06_s03.mp4",
+  "dur": 2.65
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 360.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN IN A RAFT, SEEN FROM A PATROL PLANE",
+  "grade": "ship",
+  "file": "c06_s05.mp4",
+  "dur": 1.92
+ },
+ {
+  "kind": "film",
+  "src": "nara_78371.mp4",
+  "ss": 42.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · OVER THE SEA FROM A PATROL PLANE",
+  "grade": "ship",
+  "file": "c06_s06.mp4",
+  "dur": 2.81
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_2649.mp4",
+  "ss": 72.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA TAKES OFF, 1944",
+  "grade": "ship",
+  "crop": "1138:640:71:0",
+  "file": "c06_s07.mp4",
+  "dur": 2.41
+ },
+ {
+  "kind": "photo",
+  "src": "nara_520976.jpg",
+  "label": "ILLUSTRATIVE · A PBY-5A CATALINA, THE TYPE MARKS FLEW, ALEUTIANS, MAR 1943 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.58,
+   0.5
+  ],
+  "grade": "ship",
+  "file": "c06_s08.mp4",
+  "dur": 2.61
+ },
+ {
+  "kind": "photo",
+  "src": "nara_404794473_c.jpg",
+  "label": "LT R. ADRIAN MARKS IN FRONT OF HIS PLANE, 6 AUG 1945 · U.S. NAVY (NARA 80-G-346866)",
+  "move": "in",
+  "focus": [
+   0.42,
+   0.3
+  ],
+  "grade": "ship",
+  "file": "c06_s09.mp4",
+  "dur": 2.69
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_16244.mp4",
+  "ss": 305.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA TAXIS AND TAKES OFF, 1942",
+  "grade": "ship",
+  "file": "c06_s10.mp4",
+  "dur": 2.05
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 373.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN ALONE IN A RAFT ON THE OPEN SEA",
+  "grade": "ship",
+  "file": "c06_s11.mp4",
+  "dur": 2.63
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_1940.mp4",
+  "ss": 13.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY'S WING FLOAT ON THE WATER, 1943",
+  "grade": "ship",
+  "crop": "1138:640:71:0",
+  "file": "c06_s12.mp4",
+  "dur": 3.02
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 177.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A NAVY FLYING BOAT (A PBM, NOT A PBY) LANDS ON THE OPEN SEA, 1945",
+  "grade": "ship",
+  "file": "c06_s13.mp4",
+  "dur": 2.85
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 405.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN IN A RAFT HAULED TO A FLYING BOAT'S HULL",
+  "grade": "ship",
+  "file": "c06_s14.mp4",
+  "dur": 2.9
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_16244.mp4",
+  "ss": 217.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE HULL OF A PBY CATALINA, 1942",
+  "grade": "ship",
+  "file": "c06_s15.mp4",
+  "dur": 3.13
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_1940.mp4",
+  "ss": 72.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA'S WING OVER THE WATER, 1943",
+  "grade": "ship",
+  "crop": "1138:640:71:0",
+  "file": "c06_s16.mp4",
+  "dur": 2.75
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_1940.mp4",
+  "ss": 225.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A FLYING BOAT ON THE WATER AT SUNSET, 1943",
+  "grade": "ship",
+  "crop": "1138:640:71:0",
+  "file": "c06_s17.mp4",
+  "dur": 3.12
+ },
+ {
+  "kind": "film",
+  "src": "nara_79345.mp4",
+  "ss": 267.0,
+  "label": "SAILORS AT A SHIP'S RAIL · AUG 1945 RESCUE REEL, U.S. NAVY (NARA) · SHIP NOT IDENTIFIED",
+  "grade": "ship",
+  "file": "c06_s19.mp4",
+  "dur": 3.98
+ },
+ {
+  "kind": "film",
+  "src": "nara_79810.mp4",
+  "ss": 341.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SEA, SEP 1945",
+  "grade": "ship",
+  "file": "c06_s20.mp4",
+  "dur": 3.69
+ },
+ {
+  "kind": "film",
+  "src": "nara_79345.mp4",
+  "ss": 292.3,
+  "label": "SURVIVORS ON A RAFT ALONGSIDE A RESCUE SHIP · AUG 1945 RESCUE REEL, U.S. NAVY (NARA)",
+  "grade": "ship",
+  "file": "c06_s21.mp4",
+  "dur": 3.69
+ },
+ {
+  "kind": "film",
+  "src": "nara_79442.mp4",
+  "ss": 551.0,
+  "label": "THE HOSPITAL SHIP CARRYING INDIANAPOLIS SURVIVORS, PELELIU, AUG 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c06_s23.mp4",
+  "dur": 3.42
+ },
+ {
+  "kind": "film",
+  "src": "nara_79442.mp4",
+  "ss": 131.0,
+  "label": "INDIANAPOLIS SURVIVORS REACH PELELIU, AUG 1945 · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
+  "file": "c06_s25.mp4",
+  "dur": 5.48
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_16244.mp4",
+  "ss": 137.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA'S ENGINE AND HULL, 1942",
+  "grade": "ship",
+  "file": "c06_s26.mp4",
+  "dur": 3.35
+ },
+ {
+  "kind": "film",
+  "src": "nara_78469.mp4",
+  "ss": 184.2,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A SHIP'S GUN FIRES (NOT THE DOYLE)",
+  "grade": "ship",
+  "file": "c06_s27.mp4",
+  "dur": 3.29
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_8052293.jpg",
+  "label": "SURVIVOR HAROLD BRAY WITH NAVY CHIEF SELECTEES, BENICIA, SEP 2023 · U.S. NAVY (DVIDS)",
+  "move": "in",
+  "focus": [
+   0.46,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c06_s32.mp4",
+  "dur": 2.81
+ },
+ {
+  "kind": "film",
+  "src": "ia_InsideEnolaGay.mp4",
+  "ss": 73.0,
+  "label": "A B-29 OF THE 509TH GROUP IN FLIGHT, 1945 · U.S. GOVERNMENT FILM (DOE / NARA)",
+  "grade": "ship",
+  "file": "c06_s34.mp4",
+  "dur": 2.65
+ },
+ {
+  "kind": "photo",
+  "src": "nara_148728696.jpg",
+  "label": "INDIANAPOLIS SURVIVORS IN THE HOSPITAL ON PELELIU, AUG 1945 · U.S. NAVY (NARA)",
+  "move": "in",
+  "focus": [
+   0.62,
+   0.42
+  ],
+  "grade": "ship",
+  "file": "c06_s36.mp4",
+  "dur": 3.19
+ },
+ {
+  "kind": "film",
+  "src": "nara_79804.mp4",
+  "ss": 77.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE OFFICER SIGNS A SURRENDER, USS PORTLAND, 2 SEP 1945",
+  "grade": "ship",
+  "file": "c06_s38.mp4",
+  "dur": 4.08
+ },
+ {
+  "kind": "film",
+  "src": "nara_79810.mp4",
+  "ss": 270.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE CREW OF HER SISTER SHIP USS PORTLAND, 2 SEP 1945",
+  "grade": "ship",
+  "file": "c06_s39.mp4",
+  "dur": 4.27
+ },
+ {
+  "kind": "film",
   "src": "ia_NPC_8708.mp4",
   "ss": 173.0,
   "label": "ADM. NIMITZ CLIMBS ABOARD USS INDIANAPOLIS, IWO JIMA, 1945 · U.S. NAVY FILM (NARA)",

@@ -1,0 +1,451 @@
+{
+ "key": "c04",
+ "title": "USS Indianapolis · Twelve Minutes",
+ "words": "../build/words.json",
+ "audio_offset": 260.787,
+ "clips_dir": "../segments",
+ "duration": 63.235,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s01.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "HASHIMOTO FIRED",
+    "number": "6",
+    "number_at": "@six",
+    "unit": "TORPEDOES"
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t3.82",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE PHILIPPINE SEA<small>30 JULY 1945 · JUST AFTER MIDNIGHT</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS INDIANAPOLIS · TORPEDOED",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 134.6,
+       "lat": 9.4,
+       "alt": 760,
+       "look": [
+        134.8,
+        12.1
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.8,
+       "lon": 134.7,
+       "lat": 10.2,
+       "alt": 520,
+       "look": [
+        134.8,
+        12.05
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "color": 10476784,
+       "radius": 5,
+       "at": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t7.40",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t12.84",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t16.99",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s05.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "FIRES",
+      "at": "@Fires",
+      "size": 110
+     },
+     {
+      "text": "POWER FAILED",
+      "at": "@Power",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t21.19",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t24.09",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t26.83",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s08.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "RADIO ROOMS",
+      "at": "@radio",
+      "size": 96
+     },
+     {
+      "text": "A CALL FOR HELP",
+      "at": "@call",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t31.63",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t34.78",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t40.28",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t43.67",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s12.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "WENT DOWN WITH HER",
+    "number": "≈300",
+    "number_at": "@three",
+    "unit": "MEN"
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t46.47",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE PHILIPPINE SEA<small>30 JULY 1945 · CLOSE TO 900 MEN IN THE WATER</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>≈900 IN THE WATER",
+      "cls": ""
+     },
+     {
+      "text": "GUAM",
+      "cls": "place"
+     },
+     {
+      "text": "LEYTE",
+      "cls": "place"
+     },
+     {
+      "text": "PELELIU",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 134.8,
+       "lat": 9.6,
+       "alt": 800,
+       "look": [
+        134.8,
+        12.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.9,
+       "lon": 134.6,
+       "lat": 8.4,
+       "alt": 1900,
+       "look": [
+        134.2,
+        12.4
+       ],
+       "fov": 40
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "at": "@nine"
+      },
+      {
+       "lon": 144.79,
+       "lat": 13.44,
+       "at": "@middle"
+      },
+      {
+       "lon": 125.2,
+       "lat": 10.9,
+       "at": "@middle"
+      },
+      {
+       "lon": 134.24,
+       "lat": 7.0,
+       "at": "@Philippine"
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "color": 10476784,
+       "radius": 6,
+       "at": "@nine"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t52.35",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s14.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "A HEAVY CRUISER ≈600 FT LONG, GONE IN",
+    "number": "12",
+    "number_at": "@Twelve",
+    "unit": "MINUTES"
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t56.91",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t58.57",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE WORST SEA DISASTER",
+      "at": "@worst",
+      "size": 92
+     },
+     {
+      "text": "IN THE HISTORY OF THE UNITED STATES NAVY",
+      "at": "@history",
+      "size": 66,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "CONGRESS' WORDS · PUBLIC LAW 106-398 (2000)"
+   }
+  }
+ ]
+}
