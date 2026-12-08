@@ -1,0 +1,192 @@
+# Material for review: 529-881 s of a YouTube documentary (draft)
+
+Channel: Fleet's End, faceless naval-history documentaries (14-24 min), AI narration, public-domain imagery only. Video: USS Indianapolis (CA-35), working title “Only One Man Is Left From the USS Indianapolis” (14:40). Sensitive mass-casualty topic: she delivered parts of the Hiroshima bomb to Tinian, was sunk by I-58 just after midnight on 30 July 1945; 1,195 aboard, 879 lost, 316 came home; four to five days in the water. The last living survivor, Harold Bray (99), is a living person: only official Navy/NHHC/DVIDS material, respectful wording. Captain McVay court-martialed, exonerated by Congress in 2000/2001 (verdict never formally overturned). Rules: no shark attack imagery or sensational shark talk, no shark counts; Jaws may be named but never shown or heard; no Petrel 2017 wreck footage, no news interviews, no photos of the dead; no torpedo/explosion sound over crew photos; the sinking and the days in the water get music silences. Owner sound rules: no sound on every cut (long form); no drone/waves beds.
+House style (owner-locked, do not critique the style itself, only how well it is executed): Oswald type, navy/cyan line art with one red accent, documentary 3D maps pre-rendered, labels on every film/photo (ILLUSTRATIVE when not this ship/event), neutral B&W grade on archive film. Sound rules (owner): NO sound effect on every cut (that is short-form style), effects only on moments that earn one; no drone or waves bed; projector bed under archive film only; one quiet music bed under the whole film with 2-3 planned silences.
+
+## Narration (start s, sentence)
+
+-  528.6  of the war.
+-  530.3  Then came the question of blame.
+-  532.6  In December 1945, Charles McVay stood before a court martial at the Washington Navy Yard.
+-  539.6  Congress later found that the Navy's top commanders in the Pacific, Nimitz and Spruance, had opposed a trial.
+-  546.9  It went ahead anyway.
+-  548.6  He faced two charges.
+-  550.6  Failing to order abandon ship in time.
+-  553.3  And hazarding his ship by failing to zigzag.
+-  556.7  He was cleared of the first.
+-  558.6  The second was harder to answer, even though his orders had left zigzagging up to him.
+-  564.0  For that charge, the Navy brought in a witness unlike any before.
+-  568.2  On the thirteenth of December, the man who had sunk the Indianapolis took the stand.
+-  573.3  Mochitsura Hashimoto, brought from Japan, told the court that zigzagging would not have saved her.
+-  579.6  An American submarine commander said the same.
+-  582.7  The court convicted McVay anyway.
+-  585.4  Congress later found that, out of hundreds of American warships lost in combat in the war, he was the only captain court martialed for losing his ship to the enemy.
+-  595.9  It looked like the end of the matter.
+-  598.0  It wasn't.
+-  599.2  The court itself recommended mercy, and the Navy Secretary remitted the sentence in full.
+-  604.8  McVay went back to duty.
+-  606.8  In February 1946, the Navy even said in a public release that he had been neither charged with, nor tried for, losing his ship.
+-  616.2  But the guilty verdict stayed on his record.
+-  618.8  He retired in 1949 as a rear admiral.
+-  623.1  Congress would later find that he never recovered from the stigma of the court martial.
+-  628.2  In 1968, Charles McVay took his own life.
+-  633.1  Seven years later came the film.
+-  635.4  In the 1975 movie Jaws, a shark hunter named Quint tells the story in one long scene.
+-  642.8  For millions of people, that speech was the first time they heard the name Indianapolis.
+-  648.0  But he dates the sinking to June.
+-  650.1  He puts eleven hundred men in the water, when the real number was close to nine hundred.
+-  655.5  And he leaves the impression that the sharks took almost everyone else.
+-  659.6  They did not.
+-  661.4  Still, the speech did something the records had not done.
+-  664.7  Years later, a sixth grader in Pensacola, Florida, named Hunter Scott saw the film and chose the Indianapolis for a school history project.
+-  674.2  He sent questions to the survivors.
+-  676.7  Their answers kept saying the same thing.
+-  679.1  Their captain had been made to carry the blame.
+-  682.2  The project went further than anyone expected.
+-  685.3  It reached Congress.
+-  686.9  In September 1999, the boy and the survivors went to Washington, and the Senate Armed Services Committee listened.
+-  695.0  Two months later came a letter from Japan.
+-  697.6  Hashimoto, by then an old man, wrote to the committee that he could have sunk the Indianapolis whether she zigzagged or not.
+-  705.8  In October 2000, Congress put a section into a defense law.
+-  710.2  It said McVay's record should now reflect that he is exonerated for the loss of his ship.
+-  715.9  In July 2001, the Secretary of the Navy placed those words in his official file.
+-  721.9  The guilty verdict was never formally overturned.
+-  725.4  But fifty six years after the sinking, the word exonerated was in his record.
+-  730.5  Congress asked the Navy to honour the crew, and later voted them the Congressional Gold Medal.
+-  736.8  There was still one thing missing.
+-  738.9  The ship herself.
+-  740.5  For seventy two years, nobody knew exactly where she lay.
+-  744.4  Then a Navy historian, Richard Hulver, went back to the logbook of that small landing ship, LST seven hundred seventy nine, which had passed her on her final day.
+-  754.8  Its position moved the search.
+-  756.9  In August 2017, a research team found the Indianapolis more than three miles down, on the floor of the Philippine Sea, dozens of miles from where the Navy had placed her.
+-  768.9  The wreck is a war grave, and it still belongs to the Navy.
+-  773.0  Harold Bray told the Navy that the discovery was a day he had been looking forward to for seventy two years.
+-  780.5  A year later, only fourteen survivors were left.
+-  783.8  In 2022, the Navy changed the status of thirteen of her lost sailors from unaccounted for to buried at sea.
+-  792.0  And in November 2026, researchers working with the ship's Legacy Organization said they had traced the last eight men buried at sea, whose families may never have been told, and were looking for those families, eighty one years late.
+-  807.4  The reunions grew smaller every summer.
+-  810.1  Since 2022, Harold Bray has been the last.
+-  814.2  A Navy caption credits him with helping to save eighteen of his shipmates in the water.
+-  819.4  In June he turned ninety nine, in the California town where he has lived for more than seventy years, and the town dedicated a monument to him.
+-  828.9  So how did nearly twelve hundred men come down to one?
+-  832.5  Because the ship sailed alone, and Congress found that a warning never reached her captain.
+-  837.7  Because when she did not arrive, nobody reported her missing.
+-  841.5  Because afterwards, as the survivors always said, the Navy needed someone to blame.
+-  847.1  And underneath even that, because for decades most people heard this story from a movie, not from the record.
+-  854.3  What do you think?
+-  855.8  Should a captain carry the blame for a warning that never reached him?
+-  859.8  Tell me in the comments.
+-  862.2  Nearly twelve hundred men sailed on her last voyage.
+-  865.7  One of them is still alive.
+
+## Shot list (start s, length s, type, label / what it is)
+
+-  525.9   3.9s  archive/Navy film (moving) + kinetic type: HER STORY / BURIED / UNDER THE BIGGEST NEWS OF THE WAR | ILLUSTRATIVE · U.S. NAVY FILM · THE CREW OF HER SISTER SHIP USS PORTLAND, 2 SEP 1945
+-  529.9   2.6s  archive/Navy film (moving) | ADM. NIMITZ CLIMBS ABOARD USS INDIANAPOLIS, IWO JIMA, 1945 · U.S. NAVY FILM (NARA)
+-  532.5   3.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  535.8   3.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  539.5   4.1s  archive/Navy film (moving) | OFFICERS AT USS INDIANAPOLIS' RAIL OFF IWO JIMA, FEB 1945 · U.S. NAVY FILM (NARA)
+-  543.6   3.1s  still photo, slow push + kinetic type: NIMITZ AND SPRUANCE / OPPOSED A TRIAL | ADMIRALS NIMITZ, KING AND SPRUANCE ABOARD USS INDIANAPOLIS, JULY 1944 (U.S. NAVY / NHHC)
+-  546.7   3.7s  archive/Navy film (moving) + big number 2 (THE COURT-MARTIAL WENT AHEAD) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · SAILORS AND MARINES IN RANKS ON USS PORTLAND, SEP 1945
+-  550.4   2.8s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": 0.05, "stamp_at": 99}], "head": "THE COURT-MARTIAL, ", "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT | 
+-  553.2   3.4s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": 99}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  556.6   1.8s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": 0.38}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small":  | 
+-  558.5   2.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S TURRETS AND BRIDGE, 1944
+-  560.7   3.2s  archive/Navy film (moving) + kinetic type: HIS ORDERS LEFT ZIGZAGGING / UP TO HIM | ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS ON A HEAVY CRUISER'S BRIDGE WING, 1944
+-  563.9   4.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · SURRENDERED JAPANESE SUBMARINES AT KURE, 1945 (NOT I-58)
+-  568.1   5.0s  ANIMATION/SCHEMATIC line-art scene 'indy-case' {"title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III", "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS", "cards": [{"date": "13 DEC 1945", "tag": "WITNESS · BROUGHT FROM JAPAN", "lines": ["CDR MOCHITSURA", "HASHIMOTO", "COMMANDER, I-58"], "small": "THE MAN WHO SANK HER TO | 
+-  573.1   3.4s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · CONNING TOWER OF I-402 AT KURE, 1945 (NOT HIS I-58)
+-  576.5   3.0s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": -1}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  579.5   3.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A U.S. FLEET SUBMARINE ON THE SURFACE, 1945
+-  582.6   2.7s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": -1}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  585.3   2.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A TASK GROUP UNDER AIR ATTACK OFF OKINAWA, APR 1945
+-  587.4   3.8s  archive/Navy film (moving) + kinetic type: HUNDREDS OF U.S. WARSHIPS / LOST IN COMBAT | ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, APR 1945
+-  591.2   4.6s  still photo, slow push + big number ONLY 1 (CAPTAIN COURT-MARTIALED FOR LOSING HIS SHIP TO THE ENEMY) landing on its word | USS INDIANAPOLIS, HIS SHIP, AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)
+-  595.8   3.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · THE ISLANDS OF TRUK AT THE WAR'S END, SEP 1945
+-  599.0   2.5s  ANIMATION/SCHEMATIC line-art scene 'indy-case' {"title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III", "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS", "cards": [{"date": "13 DEC 1945", "tag": "WITNESS · BROUGHT FROM JAPAN", "lines": ["CDR MOCHITSURA", "HASHIMOTO", "COMMANDER, I-58"], "small": "THE MAN WHO SANK HER TO | 
+-  601.6   5.1s  ANIMATION/SCHEMATIC line-art scene 'indy-case' {"title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III", "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS", "cards": [{"date": "13 DEC 1945", "tag": "WITNESS · BROUGHT FROM JAPAN", "lines": ["CDR MOCHITSURA", "HASHIMOTO", "COMMANDER, I-58"], "small": "THE MAN WHO SANK HER TO | 
+-  606.7   4.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS READ A DOCUMENT ABOARD USS PORTLAND, SEP 1945
+-  611.4   4.6s  archive/Navy film (moving) + kinetic type: “NEITHER CHARGED WITH, / NOR TRIED, FOR LOSING” | ADMIRALS WALK USS INDIANAPOLIS' DECK, JULY 1944 · U.S. NAVY FILM (NARA)
+-  616.1   2.6s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": -1}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  618.7   4.2s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1945, "text": "DEC 1945", "label": "COURT-MARTIAL", "at": 0.1}, {"year": 1946, "text": "1946", "label": "BACK TO DUTY", "at": 0.5}, {"year": 1949, "text": "1949", "label": ["RETIRED,", "REAR ADMIRAL"], "at": 1.08}], "title": "CHARLES B. McVAY III"} | 
+-  623.0   5.1s  archive/Navy film (moving) + kinetic type: HE NEVER RECOVERED / FROM THE STIGMA | AN ADMIRAL AT USS INDIANAPOLIS' RAIL, 1945 · U.S. NAVY FILM (NARA)
+-  628.1   4.6s  still photo, slow push + big number 1968 (CHARLES B. McVAY III) landing on its word | USS INDIANAPOLIS, HIS LAST COMMAND, AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)
+-  632.7   5.7s  archive/Navy film (moving) + big number 1975 (SEVEN YEARS LATER: A MOVIE, JAWS) landing on its word | ILLUSTRATIVE · U.S. NAVY VIDEO · SHIPS ON THE OPEN PHILIPPINE SEA, 2018 (DVIDS)
+-  638.3   4.3s  archive/Navy film (moving) + kinetic type: QUINT, / A FICTIONAL CHARACTER | ILLUSTRATIVE · U.S. NAVY VIDEO · SHIPS ON THE PHILIPPINE SEA FROM ABOVE, 2018 (DVIDS)
+-  642.6   3.4s  archive/Navy film (moving) | THE SHIP'S BELL, U.S.S. INDIANAPOLIS 1932 · U.S. NAVY VIDEO, 2015 (DVIDS)
+-  646.0   1.9s  archive/Navy film (moving) | A SURVIVOR'S NAMEPLATE: USS INDIANAPOLIS (CA-35) · U.S. NAVY VIDEO, 2015 (DVIDS)
+-  647.9   2.5s  still photo, slow push + kinetic type: QUINT: JUNE / THE RECORD: 30 JULY 1945 | THE OPEN SEA (CROPPED FROM A U.S. NAVY PHOTO, 10 JULY 1945, NARA)
+-  650.3   5.0s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "QUINT, IN JAWS (1975)", "kind": "text", "lines": ["1,100 MEN", "IN THE WATER"], "small": "A FICTIONAL CHARACTER", "at": 0.14}, {"tag": "THE RECORD · NHHC FINAL ACCOUNTING", "kind": "text", "lines": ["CLOSE TO 900", "IN THE WATER"], "small": "1,195 ABOARD", "at": 4.06, "red": true | 
+-  655.3   5.9s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "THE IMPRESSION THE SPEECH LEAVES", "kind": "text", "lines": ["THE SHARKS TOOK", "ALMOST EVERYONE ELSE"], "at": 0.78}, {"tag": "THE RECORD", "kind": "text", "lines": ["MOST DIED OF THIRST,", "EXPOSURE AND WOUNDS"], "small": "NO ONE KNOWS HOW MANY THE SHARKS TOOK", "at": 2.98}], "h | 
+-  661.3   3.3s  still photo, slow push | A SAILOR AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)
+-  664.6   4.0s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "PENSACOLA, FLORIDA", "kicker": "ANIMATION · MAP: NATURAL EARTH · NO PHOTO SHOWN"} | 
+-  668.6   5.5s  still photo, slow push + kinetic type: HUNTER SCOTT / A SCHOOL HISTORY PROJECT | A PAGE OF THE WAR DIARY OF USS CECIL J. DOYLE, AUGUST 1945 (U.S. NAVY / NARA)
+-  674.0   2.5s  archive/Navy film (moving) | A USS INDIANAPOLIS SURVIVOR, INTERVIEWED 2015 · U.S. NAVY (DVIDS)
+-  676.6   2.4s  archive/Navy film (moving) | SURVIVOR EDGAR HARRELL, INTERVIEWED 2015 · U.S. NAVY (DVIDS)
+-  679.0   3.1s  archive/Navy film (moving) + kinetic type: THEIR CAPTAIN / MADE TO CARRY THE BLAME | SURVIVOR CLEATUS LEBOW, INTERVIEWED 2015 · U.S. NAVY (DVIDS)
+-  682.1   3.0s  archive/Navy film (moving) | SAILORS GIVE ROSES TO USS INDIANAPOLIS SURVIVORS, 70TH REUNION, 2015 · U.S. NAVY (DVIDS)
+-  685.2   4.8s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  690.0   4.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  694.9   5.2s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "A LETTER FROM JAPAN, NOVEMBER 1999", "kicker": "ANIMATION · ROUTE SCHEMATIC · MAP: NATURAL EARTH · SOURCE: CONGRESS (2000)"} | 
+-  700.1   5.5s  archive/Navy film (moving) + kinetic type: HE COULD HAVE SUNK HER / ZIGZAG OR NOT | ILLUSTRATIVE · U.S. NAVY FILM · JAPANESE SUBMARINES MOORED AT KURE, 1945 (NOT I-58)
+-  705.6   4.5s  archive/Navy film (moving) + big number SEC. 545 (OCT 2000 · A SECTION IN A DEFENSE LAW) landing on its word | SAILORS IN DRESS WHITES ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)
+-  710.1   5.6s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1999, "text": "SEPT 1999", "label": "SENATE HEARING", "at": 0.1}, {"year": 2000, "text": "OCT 2000", "label": "A LAW SAYS HIS RECORD", "quote": ["“should now reflect that", "he is exonerated”"], "sub": "PUBLIC LAW 106-398, 2000", "at": 1.92}], "title": "THE WORD 'EXONERATED'"} | 
+-  715.7   4.1s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1999, "text": "SEPT 1999", "label": "SENATE HEARING", "at": -1}, {"year": 2000, "text": "OCT 2000", "label": "A LAW SAYS HIS RECORD", "quote": ["“should now reflect that", "he is exonerated”"], "sub": "PUBLIC LAW 106-398, 2000", "at": -1}, {"year": 2001, "text": "JULY 2001", "lab | 
+-  719.8   5.5s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1999, "text": "SEPT 1999", "label": "SENATE HEARING", "at": -1}, {"year": 2000, "text": "OCT 2000", "label": "A LAW SAYS HIS RECORD", "quote": ["“should now reflect that", "he is exonerated”"], "sub": "PUBLIC LAW 106-398, 2000", "at": -1}, {"year": 2001, "text": "JULY 2001", "lab | 
+-  725.3   5.0s  archive/Navy film (moving) + big number 56 (YEARS AFTER THE SINKING: 'EXONERATED' IN HIS RECORD) landing on its word | USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)
+-  730.3   3.1s  archive/Navy film (moving) | THE COLOUR GUARD ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)
+-  733.4   2.9s  archive/Navy film (moving) + kinetic type: THE CONGRESSIONAL / GOLD MEDAL | MARINE SURVIVOR EDGAR HARRELL IS HONOURED, KENTUCKY, 2018 · U.S. MARINE CORPS (DVIDS)
+-  736.4   4.0s  still photo, slow push | USS INDIANAPOLIS UNDER WAY, 27 SEPT 1939 (U.S. NAVY / NARA)
+-  740.4   3.9s  archive/Navy film (moving) + big number 72 (NOBODY KNEW EXACTLY WHERE SHE LAY) landing on its word | ILLUSTRATIVE · U.S. NAVY VIDEO · THE OPEN PHILIPPINE SEA FROM HIGH ABOVE, 2018 (DVIDS)
+-  744.2   3.1s  still photo, slow push + lower third A NAVY HISTORIAN · NHHC / RICHARD HULVER | A U.S. NAVY CHART OF HER LAST VOYAGE (U.S. NAVY / NHHC)
+-  747.3   5.0s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE SEARCH FOR THE WRECK", "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH"} | 
+-  752.3   4.5s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE SEARCH FOR THE WRECK", "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH"} | 
+-  756.8   4.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  761.1   4.8s  ANIMATION/SCHEMATIC line-art scene 'indy-depth' {"title": "MORE THAN THREE MILES DOWN"} | 
+-  765.9   2.9s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE SEARCH FOR THE WRECK", "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH"} | 
+-  768.8   4.1s  still photo, slow push + kinetic type: A WAR GRAVE / STILL NAVY PROPERTY | SAILORS READY A WREATH FOR THE SEA, 75TH ANNIVERSARY, JULY 2020 (U.S. NAVY / DVIDS)
+-  772.9   2.9s  still photo, slow push | SURVIVOR HAROLD BRAY (LEFT) AT THE USS INDIANAPOLIS REUNION, 20 JULY 2018 (U.S. NAVY / DVIDS)
+-  775.8   4.5s  archive/Navy film (moving) + kinetic type: “A DAY I HAD BEEN LOOKING / FORWARD TO FOR 72 YEARS” | THE COLOURS PRESENTED ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)
+-  780.3   3.3s  archive/Navy film (moving) + big number 14 (SURVIVORS STILL ALIVE, JULY 2018) landing on its word | A USS INDIANAPOLIS SURVIVOR SPEAKS AT THE 70TH REUNION, 2015 · U.S. NAVY (DVIDS)
+-  783.6   3.7s  still photo, slow push | A WREATH ON USS INDIANAPOLIS (LCS 17), REMEMBRANCE CEREMONY, 29 JULY 2022 (U.S. NAVY / DVIDS)
+-  787.3   4.6s  still photo, slow push + big number 13 (SAILORS: 'UNACCOUNTED FOR' TO 'BURIED AT SEA', 2022) landing on its word | SAILORS PREPARE A WREATH FOR USS INDIANAPOLIS, MAYPORT, 29 JULY 2022 (U.S. NAVY / DVIDS)
+-  791.9   2.7s  still photo, slow push | A SAILOR AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)
+-  794.6   5.9s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "NOVEMBER 2026", "kicker": "ANIMATION · PRESS REPORT (NAVY TIMES, 9 NOV 2026) · NOT A NAVY ANNOUNCEMENT", "cards": [{"tag": "RESEARCHERS WITH THE LEGACY ORGANIZATION", "kind": "number", "lines": ["8", "THE LAST MEN BURIED AT SEA,", "TRACED FROM RECORDS"], "at": 4.42, "red": true}]} | 
+-  800.5   2.9s  still photo, slow push + kinetic type: THEIR FAMILIES / MAY NEVER HAVE BEEN TOLD | SAILORS LAY A WREATH AT THE USS INDIANAPOLIS MEMORIAL, MAY 2021 (U.S. NAVY / DVIDS)
+-  803.4   3.8s  archive/Navy film (moving) + big number 81 (LOOKING FOR THE FAMILIES) landing on its word | OFFICERS SALUTE ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)
+-  807.2   2.8s  still photo, slow push | SURVIVOR DICK THELEN AT LCS 17'S COMMISSIONING, BURNS HARBOR, OCT 2019 · U.S. NAVY (DVIDS)
+-  810.0   4.0s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"title": "316 CAME HOME", "items": [{"year": 1945, "label": "316 CAME HOME", "at": 0.1}, {"year": 2018, "label": "14 SURVIVORS LEFT", "at": 0.5}, {"year": 2022, "label": "ONE: HAROLD BRAY", "at": 3.3, "red": true}]} | 
+-  814.0   5.3s  archive/Navy film (moving) + big number 18 (A NAVY CAPTION (2023): HE HELPED SAVE) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · MEN IN LIFE JACKETS SWIM TO A RAFT, RESCUE DRILL, FEB 1945
+-  819.3   2.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  821.5   4.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  825.7   3.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  828.8   4.1s  archive/Navy film (moving) + big number 1 (NEARLY 1,200 MEN, DOWN TO) landing on its word | OFFICERS POSED ON USS INDIANAPOLIS' DECK, 1945 · U.S. NAVY FILM (NARA)
+-  832.9   4.7s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "BECAUSE · CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["SHE SAILED ALONE;", "A WARNING NEVER", "REACHED HER CAPTAIN"], "at": 0.26}], "head": "NEARLY 1,200 MEN, DOWN TO ONE", "kicker": "ANIMATION · THE ANSWER"} | 
+-  837.6   3.8s  archive/Navy film (moving) + kinetic type: SHE DID NOT ARRIVE. / NOBODY REPORTED HER MISSING | ILLUSTRATIVE · U.S. NAVY FILM · A FLEET ANCHORAGE, 1944
+-  841.4   5.6s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "BECAUSE · CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["SHE SAILED ALONE;", "A WARNING NEVER", "REACHED HER CAPTAIN"], "at": -1}, {"tag": "BECAUSE · NAVY COURT OF INQUIRY (NHHC)", "kind": "text", "lines": ["NOBODY REPORTED", "HER MISSING"], "at": -1}, {"tag": "BECAUSE  | 
+-  847.0   1.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, AUG 1945
+-  848.8   5.4s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "BECAUSE · CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["SHE SAILED ALONE;", "A WARNING NEVER", "REACHED HER CAPTAIN"], "at": -1}, {"tag": "BECAUSE · NAVY COURT OF INQUIRY (NHHC)", "kind": "text", "lines": ["NOBODY REPORTED", "HER MISSING"], "at": -1}, {"tag": "BECAUSE  | 
+-  854.2   5.5s  archive/Navy film (moving) + kinetic type: SHOULD A CAPTAIN CARRY THE BLAME / FOR A WARNING THAT NEVER REACHED HIM? | ADMIRALS AT USS INDIANAPOLIS' RAIL, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)
+-  859.7   2.4s  archive/Navy film (moving) | USS INDIANAPOLIS (LCS 17), TODAY'S SHIP OF THE NAME, 2019 · U.S. NAVY (DVIDS)
+-  862.1   5.7s  ANIMATION/SCHEMATIC line-art scene 'indy-count' {"kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING"} | 
+-  867.7   4.2s  still photo, slow push | USS INDIANAPOLIS AT PEARL HARBOR, c.1937 (U.S. NAVY / NHHC NH 53230)
+-  872.0   4.2s  still photo, slow push | USS INDIANAPOLIS AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)
+-  876.2   4.2s  still photo, slow push | USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945, SIX DAYS BEFORE SHE SAILED (U.S. NAVY / NARA)
+
+Screen time by type: film 40%, animation 33%, still photo 19%, map 9%
+
+## Sound effects placed (time s, role, note)
+
+-  550.6  tick  shutter: charge 1 card
+-  557.0  hit  NOT GUILTY stamp
+-  583.1  hit  GUILTY stamp
+-  598.2  boom  sub thud: IT WASN'T
+-  708.4  tick  page turn: the law
+-  719.2  tick  pen: the words in his file
+-  762.0  tick  sonar ping: the depth
+-  828.8  riser  into the answer
+-  833.5  tick  answer card 1
+-  840.8  tick  answer card 2
+-  851.8  tick  shutter: answer card 4
+
+Frame sheets: sheet_NN_*.jpg, one frame per second, time stamped top-left (m:ss). The video file itself is uss_indianapolis_full_v1.mp4.
