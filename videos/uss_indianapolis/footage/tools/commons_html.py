@@ -88,7 +88,7 @@ if __name__ == "__main__":
             if not r or not r["ok"] or t in done: continue
             stem = stem_for(t); f = os.path.join(outdir, stem + ".jpg"); w = min(r["w"] or 3840, 3840)
             ok = False
-            for ww in (w, 3200, 2560, 1920, 1280):
+            for ww in (3840, 2560, 1920, 1280, 1024, 800, 640):  # Wikimedia now serves only standard thumbnail widths
                 if ww > w: continue
                 u = thumb_url(t, ww)
                 if not u: break
@@ -101,6 +101,19 @@ if __name__ == "__main__":
                         r["stem"] = stem; r["file"] = f; r["out_w"], r["out_h"] = im.size; r["thumb_w"] = ww; ok = True; break
                     except Exception as e: pass
                 if os.path.exists(tmp): os.remove(tmp)
+            if not ok:  # small files: the thumb at full width is refused -> try a slightly smaller thumb, then the original
+                name = t[5:].replace(" ", "_"); md5 = hashlib.md5(name.encode()).hexdigest(); q = urllib.parse.quote(name, safe="_,-.!~")
+                cands = [f"https://upload.wikimedia.org/wikipedia/commons/{md5[0]}/{md5[:2]}/{q}"]
+                for u in cands:
+                    tmp = f + ".part"
+                    rc = subprocess.run(["curl", "-sS", "-L", "--retry", "2", "--retry-delay", "20", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
+                    time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
+                    if rc.stdout.strip() == "200" and os.path.getsize(tmp) > 3000:
+                        try:
+                            im = Image.open(tmp); im.load(); im = im.convert("RGB"); im.save(f, "JPEG", quality=90); os.remove(tmp)
+                            r["stem"] = stem; r["file"] = f; r["out_w"], r["out_h"] = im.size; r["thumb_w"] = u.rsplit("/", 1)[-1][:12]; ok = True; break
+                        except Exception: pass
+                    if os.path.exists(tmp): os.remove(tmp)
             if ok:
                 open(mf, "a").write(json.dumps(r) + "\n"); print("ok", stem, r["out_w"], r["out_h"], flush=True)
             else: print("FAIL", t, flush=True)
