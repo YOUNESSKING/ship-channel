@@ -1,0 +1,40 @@
+{
+ "chapter": "c09",
+ "cues": [
+  {
+   "shot": "s07",
+   "at": 0.904,
+   "role": "tick",
+   "note": "sonar ping: the depth",
+   "file": "ov:sonar"
+  },
+  {
+   "shot": "s25",
+   "at": 0.0,
+   "role": "riser",
+   "note": "into the answer",
+   "lead": true
+  },
+  {
+   "shot": "s26",
+   "at": 0.643,
+   "role": "tick",
+   "note": "answer card 1",
+   "file": "pop_a__9da883ac.wav"
+  },
+  {
+   "shot": "s27",
+   "at": 3.203,
+   "role": "tick",
+   "note": "answer card 2",
+   "file": "pop_a__9da883ac.wav"
+  },
+  {
+   "shot": "s30",
+   "at": 2.956,
+   "role": "tick",
+   "note": "shutter: answer card 4",
+   "file": "ov:shutter"
+  }
+ ]
+}

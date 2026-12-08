@@ -1,0 +1,13 @@
+safe_area.js adjusted:
+  size 25->25.4: THE PILOT
+  size 25->25.4: MARKS’ CREW PULLED IN
+  size 25->25.4: HER CAPTAIN
+  size 25->25.4: USS CECIL J. DOYLE TOOK ABOARD
+  wrap: USS CECIL J. DOYLE TOOK ABOARD
+  fit x0.64: 90+ SURVIVORS
+  fit x0.92: UNDER THE BIGGEST NEWS OF THE 
+  lift 19px: THE PILOTLT (JG) WILBUR C. GWI
+  lift 19px: HER CAPTAINLT CDR W. GRAHAM CL
+  lift 20px: THE PILOTLT (JG) WILBUR C. GWI
+  lift 20px: HER CAPTAINLT CDR W. GRAHAM CL
+PASS: no text breaks the size / safe-area / font rules (121.5 s checked every 0.5 s)

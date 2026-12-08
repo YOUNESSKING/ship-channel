@@ -1,0 +1,34 @@
+{
+ "chapter": "c07",
+ "cues": [
+  {
+   "shot": "s07",
+   "at": 0.122,
+   "role": "tick",
+   "note": "shutter: charge 1 card",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s09",
+   "at": 0.38,
+   "role": "hit",
+   "note": "NOT GUILTY stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s17",
+   "at": 0.504,
+   "role": "hit",
+   "note": "GUILTY stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s21",
+   "at": 2.396,
+   "role": "boom",
+   "note": "sub thud: IT WASN'T",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  }
+ ]
+}

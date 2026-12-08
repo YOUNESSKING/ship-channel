@@ -1,0 +1,19 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s16",
+   "at": 3.178,
+   "role": "hit",
+   "note": "ONE lands",
+   "file": "boom_a__2f0a40ab.wav"
+  },
+  {
+   "shot": "s19",
+   "at": 3.097,
+   "role": "tick",
+   "note": "light table: card 2",
+   "file": "pop_a__9da883ac.wav"
+  }
+ ]
+}

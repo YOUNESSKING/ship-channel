@@ -1,0 +1,26 @@
+{
+ "chapter": "c03",
+ "cues": [
+  {
+   "shot": "s12",
+   "at": 0.22,
+   "role": "tick",
+   "note": "shutter: the Underhill card",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s13",
+   "at": 1.817,
+   "role": "tick",
+   "note": "typewriter: CONGRESS LATER FOUND",
+   "file": "ov:typewriter"
+  },
+  {
+   "shot": "s27",
+   "at": 1.381,
+   "role": "pop",
+   "note": "the shape on the horizon",
+   "file": "pop_b__844f57e0.wav"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+safe_area.js adjusted:
+  size 25->25.4: THE SEA WAS COVERED IN
+  size 25->25.4: THE FIRST MORNING
+  size 25->25.4: CONGRESS’ FINDINGS · PUBLIC LA
+  size 25->25.4: FOR TRACKING SHIPS
+  size 25->25.4: THE NAVY DISCIPLINED
+  fit x0.82: IT BURNED THEIR EYES AND THROA
+  fit x0.90: 4 OFFICERS
+PASS: no text breaks the size / safe-area / font rules (82.3 s checked every 0.5 s)

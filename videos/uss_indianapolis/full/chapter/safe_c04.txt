@@ -1,0 +1,13 @@
+safe_area.js adjusted:
+  size 25->25.4: HASHIMOTO FIRED
+  size 25->25.4: WENT DOWN WITH HER
+  size 25->25.4: A HEAVY CRUISER ≈600 FT LONG, 
+  size 25->25.4: CONGRESS’ WORDS · PUBLIC LAW 1
+  fit x0.75: 6 TORPEDOES
+  fit x0.97: ≈300 MEN
+  wrap: A HEAVY CRUISER ≈600 FT LONG, 
+  fit x0.87: 12 MINUTES
+  fit x0.90: THE WORST SEA DISASTER
+  fit x0.75: IN THE HISTORY OF THE UNITED S
+  lift 23px: A HEAVY CRUISER ≈600 FT LONG, 
+PASS: no text breaks the size / safe-area / font rules (60.7 s checked every 0.5 s)

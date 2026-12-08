@@ -1,0 +1,33 @@
+{
+ "chapter": "c02",
+ "cues": [
+  {
+   "shot": "s09",
+   "at": 1.66,
+   "role": "tick",
+   "note": "pen: the crate callout on the plan",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s12",
+   "at": 3.134,
+   "role": "hit",
+   "note": "MANHATTAN PROJECT stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s14",
+   "at": 3.543,
+   "role": "hit",
+   "note": "HALF lands",
+   "file": "boom_b__240e5b47.wav"
+  },
+  {
+   "shot": "s21",
+   "at": 1.522,
+   "role": "tick",
+   "note": "pen: the record run on the route chart",
+   "file": "ov:pen"
+  }
+ ]
+}

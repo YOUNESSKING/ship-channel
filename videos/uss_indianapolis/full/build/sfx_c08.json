@@ -1,0 +1,19 @@
+{
+ "chapter": "c08",
+ "cues": [
+  {
+   "shot": "s19",
+   "at": 2.723,
+   "role": "tick",
+   "note": "page turn: the law",
+   "file": "ov:page_turn"
+  },
+  {
+   "shot": "s21",
+   "at": 3.458,
+   "role": "tick",
+   "note": "pen: the words in his file",
+   "file": "ov:pen"
+  }
+ ]
+}

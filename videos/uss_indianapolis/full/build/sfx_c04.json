@@ -1,0 +1,19 @@
+{
+ "chapter": "c04",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 2.41,
+   "role": "whoosh",
+   "note": "compressed-air launch on the night chart",
+   "file": "ov:airblast"
+  },
+  {
+   "shot": "s09",
+   "at": 1.218,
+   "role": "tick",
+   "note": "typewriter: NO STATION RECEIVED IT",
+   "file": "ov:typewriter"
+  }
+ ]
+}
