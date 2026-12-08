@@ -1,22 +1,25 @@
 [
  {
-  "kind": "film",
-  "src": "ia_NPC__5211.mp4",
-  "ss": 89.0,
-  "label": "USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_CA_35_underway_in_1939.jpg",
+  "label": "USS INDIANAPOLIS UNDERWAY, 1939 · U.S. NAVY (NHHC VIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.72,
+   0.5
+  ],
   "grade": "ship",
-  "crop": "1120:630:80:0",
   "file": "c01_s02.mp4",
   "dur": 2.81
  },
  {
   "kind": "photo",
-  "src": "dvids_img_8052293.jpg",
-  "label": "HAROLD BRAY (SEATED, CENTRE) WITH CHIEF SELECTEES, BENICIA, 2023 · U.S. NAVY (DVIDS)",
+  "src": "dvids_img_4576813_c.jpg",
+  "label": "HAROLD BRAY, INDIANAPOLIS SURVIVOR, AT THE 2018 REUNION (AGE 91) · U.S. NAVY (DVIDS)",
   "move": "in",
   "focus": [
-   0.47,
-   0.33
+   0.6,
+   0.45
   ],
   "grade": "ship",
   "file": "c01_s03.mp4",
@@ -24,12 +27,12 @@
  },
  {
   "kind": "photo",
-  "src": "dvids_img_4576813.jpg",
-  "label": "HAROLD BRAY, INDIANAPOLIS SURVIVOR, AT THE 2018 REUNION · U.S. NAVY (DVIDS)",
+  "src": "dvids_img_8052293_c.jpg",
+  "label": "HAROLD BRAY (SEATED) WITH CHIEF SELECTEES, BENICIA, 2023 (AGE 96) · U.S. NAVY (DVIDS)",
   "move": "in",
   "focus": [
-   0.3,
-   0.27
+   0.5,
+   0.42
   ],
   "grade": "ship",
   "file": "c01_s04.mp4",
@@ -73,9 +76,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_420971.mp4",
-  "ss": 252.2,
-  "label": "AN INDIANAPOLIS SURVIVOR, 2015 INTERVIEW · U.S. NAVY VIDEO (DVIDS)",
+  "src": "dvids_vid_1010719.mp4",
+  "ss": 0.4,
+  "label": "THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS · NHHC VIDEO, 2026 (DVIDS)",
   "grade": "none",
   "file": "c01_s13.mp4",
   "dur": 2.46
@@ -126,25 +129,6 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_895105.mp4",
-  "ss": 53.5,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · HEADS IN THE OPEN OCEAN, A MODERN SWIM CALL (DVIDS)",
-  "grade": "none",
-  "file": "c02_s01.mp4",
-  "dur": 3.04
- },
- {
-  "kind": "film",
-  "src": "ia_NPC__5211.mp4",
-  "ss": 4.5,
-  "label": "ADMIRALS ON INDIANAPOLIS' DECK OFF SAIPAN, JULY 1944 · U.S. NAVY FILM (ARCHIVE.ORG)",
-  "grade": "ship",
-  "crop": "1120:630:80:0",
-  "file": "c02_s02.mp4",
-  "dur": 4.29
- },
- {
-  "kind": "film",
   "src": "ia_NPC_11755.mp4",
   "ss": 201.8,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, 16 APR 1945",
@@ -182,7 +166,7 @@
   "kind": "film",
   "src": "ia_NPC_8708.mp4",
   "ss": 161.0,
-  "label": "OFFICERS ON INDIANAPOLIS' DECK, FEB 1945, NOT THE TWO COURIERS · U.S. NAVY FILM (NARA)",
+  "label": "ILLUSTRATIVE · OFFICERS ON INDIANAPOLIS' DECK, FEB 1945, NOT THE COURIERS · NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c02_s11.mp4",
   "dur": 4.4
@@ -269,7 +253,7 @@
  },
  {
   "kind": "photo",
-  "src": "nara_204976297.jpg",
+  "src": "nara_204976297_c.jpg",
   "label": "NORTH FIELD, TINIAN, THE B-29 BASE, 1945 (USAAF / NARA)",
   "move": "in",
   "focus": [
@@ -305,7 +289,7 @@
  {
   "kind": "film",
   "src": "nara_78371.mp4",
-  "ss": 22.0,
+  "ss": 64.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A LONE SHIP'S WAKE ON THE OPEN SEA, FROM THE AIR",
   "grade": "ship",
   "file": "c03_s04.mp4",
@@ -343,29 +327,27 @@
   "dur": 2.41
  },
  {
-  "kind": "film",
-  "src": "ia_NPC__5211.mp4",
-  "ss": 20.0,
-  "label": "ADMIRALS AT INDIANAPOLIS' RAIL, JULY 1944, BEFORE McVAY'S COMMAND · U.S. NAVY FILM",
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_CA_35_19_N_29298.jpg",
+  "label": "USS INDIANAPOLIS AT MARE ISLAND, APRIL 1942 (U.S. NAVY / NHHC VIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.33
+  ],
   "grade": "ship",
-  "crop": "1120:630:80:0",
   "file": "c03_s08.mp4",
   "dur": 4.08
  },
  {
-  "kind": "film",
-  "src": "ia_NPC_15514.mp4",
-  "ss": 2.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE RUNS ON THE SURFACE (U.S. BOAT), 1945",
-  "grade": "ship",
-  "file": "c03_s09.mp4",
-  "dur": 2.25
- },
- {
-  "kind": "film",
-  "src": "nara_79867.mp4",
-  "ss": 105.8,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-53), AUG 1945",
+  "kind": "photo",
+  "src": "cm_Japanese_submarines_I_53_and_I_58_in_1945.jpg",
+  "label": "JAPANESE SUBMARINES I-53 (LEFT) AND I-58, KURE, 1945 (JAPANESE NAVY PHOTO / COMMONS)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.55
+  ],
   "grade": "ship",
   "file": "c03_s10.mp4",
   "dur": 2.57
@@ -415,19 +397,27 @@
   "dur": 4.84
  },
  {
-  "kind": "film",
-  "src": "ia_NPC_15514.mp4",
-  "ss": 49.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE SURFACES (U.S. BOAT, NOT I-58), 1945",
+  "kind": "photo",
+  "src": "cm_IJN_SS_I_58_II_on_trial_run_in_1944.jpg",
+  "label": "I-58 ON HER TRIAL RUN, TOKYO BAY, SEPT 1944 (JAPANESE NAVY PHOTO / COMMONS)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.47
+  ],
   "grade": "ship",
   "file": "c03_s23.mp4",
   "dur": 3.9
  },
  {
-  "kind": "film",
-  "src": "nara_79867.mp4",
-  "ss": 53.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S FLAG (I-400, NOT I-58), AUG 1945",
+  "kind": "photo",
+  "src": "cm_Mochitsura_Hashimoto_c.jpg",
+  "label": "CMDR. MOCHITSURA HASHIMOTO, WARTIME PORTRAIT (JAPANESE PHOTO, PD / COMMONS) · LOW-RES",
+  "move": "in_s",
+  "focus": [
+   0.5,
+   0.35
+  ],
   "grade": "ship",
   "file": "c03_s24.mp4",
   "dur": 3.01
@@ -474,15 +464,6 @@
   "dur": 2.47
  },
  {
-  "kind": "film",
-  "src": "nara_79804.mp4",
-  "ss": 41.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A LADDER ABOARD HER SISTER SHIP USS PORTLAND, SEP 1945",
-  "grade": "ship",
-  "file": "c04_s07.mp4",
-  "dur": 3.88
- },
- {
   "kind": "photo",
   "src": "cm_USS_Indianapolis_CA_35_inboard_and_outboard_prof.jpg",
   "label": "USS INDIANAPOLIS INBOARD PROFILE, c.1944 · U.S. NAVY (WIKIMEDIA COMMONS)",
@@ -515,11 +496,15 @@
   "dur": 4.91
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_761118.mp4",
-  "ss": 74.0,
-  "label": "USS INDIANAPOLIS (LCS 17) HONORS THE CA-35 CREW, 75TH ANNIVERSARY, 2020 · U.S. NAVY (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "cm_NH_124466.jpg",
+  "label": "USS INDIANAPOLIS UNDERWAY, 1943-44 (U.S. NAVY / NHHC VIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.68,
+   0.42
+  ],
+  "grade": "ship",
   "file": "c04_s15.mp4",
   "dur": 2.01
  },
@@ -554,7 +539,7 @@
   "kind": "film",
   "src": "ia_NPC_11032.mp4",
   "ss": 264.3,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AIRMEN IN KAPOK LIFE JACKETS, RESCUE EXERCISE, FEB 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN IN LIFE VESTS IN THE SEA, AIR-SEA RESCUE EXERCISE, FEB 1945",
   "grade": "ship",
   "file": "c05_s03.mp4",
   "dur": 2.09
@@ -571,9 +556,10 @@
  {
   "kind": "film",
   "src": "nara_79321.mp4",
-  "ss": 326.0,
+  "ss": 340.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE",
   "grade": "ship",
+  "crop": "704:396:8:60",
   "file": "c05_s05.mp4",
   "dur": 2.59
  },
@@ -653,7 +639,7 @@
   "kind": "film",
   "src": "nara_78623.mp4",
   "ss": 200.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · OFFICERS ON A WARSHIP'S DECK (NOT THE MEN NAMED)",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · OFFICERS ON A WARSHIP'S DECK (NOT THE OFFICERS DISCIPLINED)",
   "grade": "ship",
   "file": "c05_s21.mp4",
   "dur": 2.55
@@ -741,7 +727,7 @@
   "move": "in",
   "focus": [
    0.42,
-   0.3
+   0.15
   ],
   "grade": "ship",
   "file": "c06_s09.mp4",
@@ -788,7 +774,7 @@
   "kind": "film",
   "src": "nara_79321.mp4",
   "ss": 405.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN IN A RAFT HAULED TO A FLYING BOAT'S HULL",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN HAULED TO A FLYING BOAT",
   "grade": "ship",
   "file": "c06_s14.mp4",
   "dur": 2.9
@@ -1000,7 +986,7 @@
  {
   "kind": "film",
   "src": "ia_NPC_15446.mp4",
-  "ss": 181.0,
+  "ss": 228.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · SURRENDERED JAPANESE SUBMARINES AT KURE, 1945 (NOT I-58)",
   "grade": "ship",
   "crop": "1008:567:136:0",
@@ -1047,7 +1033,7 @@
  {
   "kind": "photo",
   "src": "nara_148727936.jpg",
-  "label": "USS INDIANAPOLIS, HIS SHIP, AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "label": "USS INDIANAPOLIS, HIS SHIP, MARE ISLAND, 12 JULY 1945 (NARA)",
   "move": "in",
   "focus": [
    0.5,
@@ -1086,22 +1072,26 @@
   "dur": 4.99
  },
  {
-  "kind": "film",
-  "src": "ia_NPC_8708.mp4",
-  "ss": 372.4,
-  "label": "AN ADMIRAL AT USS INDIANAPOLIS' RAIL, 1945 · U.S. NAVY FILM (NARA)",
+  "kind": "photo",
+  "src": "nara_148728704.jpg",
+  "label": "CAPT. CHARLES B. McVAY III, GUAM, AUG 1945 · U.S. NAVY (NARA)",
+  "move": "in",
+  "focus": [
+   0.31,
+   0.2
+  ],
   "grade": "ship",
   "file": "c07_s28.mp4",
   "dur": 5.47
  },
  {
   "kind": "photo",
-  "src": "nara_148727934.jpg",
-  "label": "USS INDIANAPOLIS, HIS LAST COMMAND, AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "src": "cm_USS_Indianapolis_CA_35_underway_in_1939.jpg",
+  "label": "USS INDIANAPOLIS UNDER WAY, 1939 (U.S. NAVY)",
   "move": "in",
   "focus": [
-   0.45,
-   0.4
+   0.6,
+   0.45
   ],
   "grade": "ship",
   "file": "c07_s29.mp4",
@@ -1232,10 +1222,36 @@
   "kind": "film",
   "src": "dvids_vid_761118.mp4",
   "ss": 20.0,
-  "label": "SAILORS IN DRESS WHITES ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
+  "label": "SAILORS ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 (DVIDS)",
   "grade": "none",
   "file": "c08_s19.mp4",
   "dur": 4.84
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_5864104.jpg",
+  "label": "THE COLOURS AT USS INDIANAPOLIS (LCS 17)'S COMMISSIONING, OCT 2019 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c08_s20.mp4",
+  "dur": 5.96
+ },
+ {
+  "kind": "photo",
+  "src": "dvids_img_6673182.jpg",
+  "label": "THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)",
+  "move": "in",
+  "focus": [
+   0.3,
+   0.4
+  ],
+  "grade": "ship",
+  "file": "c08_s23.mp4",
+  "dur": 3.86
  },
  {
   "kind": "film",
@@ -1244,7 +1260,7 @@
   "label": "USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)",
   "grade": "ship",
   "crop": "1008:567:136:0",
-  "file": "c08_s23.mp4",
+  "file": "c08_s24.mp4",
   "dur": 5.38
  },
  {
@@ -1253,16 +1269,16 @@
   "ss": 76.0,
   "label": "THE COLOUR GUARD ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)",
   "grade": "none",
-  "file": "c08_s24.mp4",
+  "file": "c08_s25.mp4",
   "dur": 3.47
  },
  {
   "kind": "film",
   "src": "dvids_vid_618346.mp4",
   "ss": 214.0,
-  "label": "MARINE SURVIVOR EDGAR HARRELL IS HONOURED, KENTUCKY, 2018 · U.S. MARINE CORPS (DVIDS)",
+  "label": "SURVIVOR EDGAR HARRELL HONOURED, KENTUCKY, 2018 (NOT THE MEDAL CEREMONY) · USMC (DVIDS)",
   "grade": "none",
-  "file": "c08_s25.mp4",
+  "file": "c08_s26.mp4",
   "dur": 3.3
  },
  {
@@ -1277,15 +1293,6 @@
   "grade": "ship",
   "file": "c09_s01.mp4",
   "dur": 4.33
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_640884.mp4",
-  "ss": 5.5,
-  "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · THE OPEN PHILIPPINE SEA FROM HIGH ABOVE, 2018 (DVIDS)",
-  "grade": "none",
-  "file": "c09_s02.mp4",
-  "dur": 4.21
  },
  {
   "kind": "photo",
@@ -1336,11 +1343,15 @@
   "dur": 4.85
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_420942.mp4",
-  "ss": 32.5,
-  "label": "A USS INDIANAPOLIS SURVIVOR SPEAKS AT THE 70TH REUNION, 2015 · U.S. NAVY (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "dvids_img_6291003.jpg",
+  "label": "A RIFLE SALUTE FOR USS INDIANAPOLIS, 75TH ANNIVERSARY, JULY 2020 (U.S. NAVY / DVIDS)",
+  "move": "in",
+  "focus": [
+   0.4,
+   0.45
+  ],
+  "grade": "ship",
   "file": "c09_s12.mp4",
   "dur": 3.65
  },
@@ -1446,21 +1457,15 @@
   "dur": 4.19
  },
  {
-  "kind": "film",
-  "src": "nara_79345.mp4",
-  "ss": 252.5,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, AUG 1945",
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_CA_35_underway_in_1939.jpg",
+  "label": "USS INDIANAPOLIS UNDER WAY, 1939 (U.S. NAVY)",
+  "move": "in",
+  "focus": [
+   0.68,
+   0.45
+  ],
   "grade": "ship",
-  "file": "c09_s29.mp4",
-  "dur": 2.17
- },
- {
-  "kind": "film",
-  "src": "ia_NPC__5211.mp4",
-  "ss": 20.0,
-  "label": "ADMIRALS AT USS INDIANAPOLIS' RAIL, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)",
-  "grade": "ship",
-  "crop": "1008:567:136:0",
   "file": "c09_s31.mp4",
   "dur": 5.84
  },
@@ -1475,12 +1480,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_NH_53230.jpg",
-  "label": "USS INDIANAPOLIS AT PEARL HARBOR, c.1937 (U.S. NAVY / NHHC NH 53230)",
+  "src": "cm_80_G_463063.jpg",
+  "label": "USS INDIANAPOLIS AT NEW YORK, 31 MAY 1934 (U.S. NAVY / NARA 80-G-463063)",
   "move": "out",
   "focus": [
-   0.5,
-   0.5
+   0.45,
+   0.6
   ],
   "grade": "ship",
   "file": "c09_s34.mp4",
@@ -1488,12 +1493,12 @@
  },
  {
   "kind": "photo",
-  "src": "nara_148727934.jpg",
-  "label": "USS INDIANAPOLIS AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)",
+  "src": "cm_NH_53230.jpg",
+  "label": "USS INDIANAPOLIS AT PEARL HARBOR, c.1937 (U.S. NAVY / NHHC NH 53230)",
   "move": "out",
   "focus": [
-   0.45,
-   0.4
+   0.5,
+   0.5
   ],
   "grade": "ship",
   "file": "c09_s35.mp4",

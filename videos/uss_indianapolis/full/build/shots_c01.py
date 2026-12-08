@@ -24,7 +24,7 @@ SHOTS = [
      dashed=[{"pts": [GUAM, SINK], "color": CYAN, "at": 0.4, "dur": 2.0}, {"pts": [SINK, LEYTE_G], "color": 0x7FA6BA, "at": 2.3, "dur": 0.8}],
      rings=[{"lon": SINK[0], "lat": SINK[1], "color": CYAN, "radius": 6, "at": 0.1}])),   # critic r1: frame 1 already shows LOST HERE
  ("of the USS Indianapolis", P(UNDERWAY39, "USS INDIANAPOLIS UNDERWAY, 1939 · U.S. NAVY (NHHC VIA COMMONS)", "in", [0.72, 0.5])),   # critic r1: sharp still, not the soft colour film
- ("Today, one of them", P(BRAY18 + "_c", "HAROLD BRAY, INDIANAPOLIS SURVIVOR, AT THE 2018 REUNION (AGE 91) · U.S. NAVY (DVIDS)", "in", [0.57, 0.4])),
+ ("Today, one of them", P(BRAY18 + "_c", "HAROLD BRAY, INDIANAPOLIS SURVIVOR, AT THE 2018 REUNION (AGE 91) · U.S. NAVY (DVIDS)", "in", [0.6, 0.45])),
  ("His name is Harold Bray", N(P(BRAY23 + "_c", "HAROLD BRAY (SEATED) WITH CHIEF SELECTEES, BENICIA, 2023 (AGE 96) · U.S. NAVY (DVIDS)", "in", [0.5, 0.42]),
      "HAROLD BRAY · THE LAST LIVING SURVIVOR", "99", "@ninety", "YEARS OLD")),
  ("Days earlier", L("indy-plan", draw=1.0, title="PARTS OF THE FIRST ATOMIC BOMB USED IN WAR", kicker="ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE",
@@ -44,7 +44,7 @@ SHOTS = [
  ("For days, nobody came", F(PBM, 326.0, f"{ILL}U.S. NAVY FILM · EMPTY OPEN SEA SEEN FROM A FLYING BOAT, 1945")),
  ("Three hundred and sixteen", N(F(GUAMV, 117.95, "INDIANAPOLIS SURVIVORS COME ASHORE AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)"), "CAME HOME", "316", "@Three", "SURVIVORS")),
  ("In 1975", N(F(REUNION15, 18.05, "SAILORS GIVE ROSES TO INDIANAPOLIS SURVIVORS, 2015 REUNION · U.S. NAVY (DVIDS)"), "A HOLLYWOOD FILM", "1975", "@1975", None, "THE FILM JAWS MADE THIS STORY FAMOUS", side="left")),   # critic r1: number off the survivor's face
- ("and got parts of it wrong|-0.25", K(F(NHHC_V, 0.0, "THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS · NHHC VIDEO, 2026 (DVIDS)"),   # critic r1: no survivor's face under WRONG
+ ("and got parts of it wrong|-0.25", K(F(NHHC_V, 0.4, "THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS · NHHC VIDEO, 2026 (DVIDS)"),   # critic r1: no survivor's face under WRONG
      [{"text": "AND GOT PARTS OF IT", "at": 0.1, "size": 92}, {"text": "WRONG", "at": "@wrong", "size": 120, "color": "#D9572B"}], dim=0.5)),
  ("Her captain was court", P(MCVAY, "CAPT. CHARLES B. McVAY III WITH WAR CORRESPONDENTS, AUG 1945 · U.S. NAVY (NARA)", "in", [0.43, 0.22])),
  ("It took more than half", L("indy-tele", title="COURT-MARTIAL TO EXONERATED", ph="ANIMATION · PHOTO: USS INDIANAPOLIS AT ANCHOR, 1944 (U.S. NAVY / COMMONS)", even=True, alt=False,

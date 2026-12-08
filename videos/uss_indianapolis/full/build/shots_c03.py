@@ -28,17 +28,17 @@ SHOTS = [
      dashed=[{"pts": [TINIAN, GUAM], "color": RED, "at": 0.3, "dur": 1.6}])),
  ("and from Guam", L("indy-route", tracks=[{"pts": [GUAM, LEYTE_G], "at": 0.5, "dur": 2.4}], pins=[dict(PIN_GUAM, at=0.1), dict(PIN_LEYTE, at="@Leyte")], **ROUTE)),
  ("to finish her crew's", F(CHESTER, 25.0, f"{ILL}U.S. NAVY FILM · A HEAVY CRUISER'S 5-INCH MOUNT AT SEA (USS CHESTER), FEB 1945")),
- ("She would go alone", N(F(ASR_AIR, 77.0, ILL + "U.S. NAVY FILM, 1945 · A LONE SHIP'S WAKE ON THE OPEN SEA, FROM THE AIR"), "DESTROYER ESCORT", "NONE", "@No", None, "SHE WOULD GO ALONE")),   # critic r1: in-point with the ship and her wake
+ ("She would go alone", N(F(ASR_AIR, 64.0, ILL + "U.S. NAVY FILM, 1945 · A LONE SHIP'S WAKE ON THE OPEN SEA, FROM THE AIR"), "DESTROYER ESCORT", "NONE", "@No", None, "SHE WOULD GO ALONE")),   # critic r1: in-point with the ship and her wake
  ("Officers at Guam judged", K(F(GUAMV, 9.6, "APRA HARBOR, GUAM, AUG 1945 · U.S. NAVY FILM (NARA)"),
      [{"text": "AN ESCORT?", "at": 0.1, "size": 96}, {"text": "NOT NECESSARY", "at": "@necessary", "size": 116, "color": "#D9572B"}], kicker="OFFICERS AT GUAM, JULY 1945 · NAVY INQUIRY (NHHC)", dim=0.55)),
  ("Congress would later find", K(P(UNDERWAY44, "USS INDIANAPOLIS UNDERWAY, 1944 (U.S. NAVY / NHHC VIA COMMONS)", "in", [0.62, 0.45]),
      [{"text": "HIS REQUEST FOR AN ESCORT", "at": "@request", "size": 84}, {"text": "WAS TURNED DOWN", "at": "@turned", "size": 112, "color": "#D9572B"}], kicker=CONG, dim=0.55)),
  ("At the Navy's court", F(IWO_DECK, 200.0, f"{ILL}U.S. NAVY FILM · SENIOR NAVY OFFICERS CONFER ON A WARSHIP'S DECK, FEB 1945")),
- ("McVay said only", K(P(MARE42, "USS INDIANAPOLIS AT MARE ISLAND, APRIL 1942 (U.S. NAVY / NHHC VIA COMMONS)", "in", [0.5, 0.5]),   # critic r1: no other officers under McVay's words
+ ("McVay said only", K(P(MARE42, "USS INDIANAPOLIS AT MARE ISLAND, APRIL 1942 (U.S. NAVY / NHHC VIA COMMONS)", "in", [0.5, 0.33]),   # critic r1: no other officers under McVay's words
      [{"text": "UNDER HIS ORDERS", "at": "@under", "size": 92}, {"text": "HE WAS GIVEN NONE", "at": "@none", "size": 112, "color": "#D9572B"}], kicker="McVAY TO THE NAVY COURT OF INQUIRY, 1945", dim=0.55)),
  ("The route was not safe", L("indy-route", tracks=[{"pts": [GUAM, LEYTE_G], "at": -1, "dur": 0.1}], pins=[dict(PIN_GUAM, at=-1), dict(PIN_LEYTE, at=-1)],   # critic r1: a map, not a U.S. sub
      notes=[dict(text="THE ROUTE WAS NOT SAFE", x=1150, y=300, at="@safe", align="center", red=True)], **ROUTE)),
- ("Four days before she left", P(I53_58, "JAPANESE SUBMARINES I-53 (LEFT) AND I-58, KURE, 1945 (JAPANESE NAVY PHOTO / COMMONS)", "in", [0.3, 0.5])),   # critic r1: the real boats
+ ("Four days before she left", P(I53_58, "JAPANESE SUBMARINES I-53 (LEFT) AND I-58, KURE, 1945 (JAPANESE NAVY PHOTO / COMMONS)", "in", [0.45, 0.55])),   # critic r1: the real boats
  ("a Japanese suicide torpedo", L("indy-board", cards=[dict(C1, at="@suicide")], **dict(BOARD, head="24 JULY 1945 · NORTH-EAST OF LUZON"))),
  ("the Underhill", mapshot("west_pacific",
      [{"t": 0, "lon": 127.6, "lat": 15.4, "alt": 720, "look": [125.5, 19.6], "fov": 40}, {"t": 3.0, "lon": 126.7, "lat": 16.4, "alt": 560, "look": [125.1, 19.5], "fov": 38}],
@@ -66,7 +66,7 @@ SHOTS = [
      [banner("29 JULY 1945", "THE LAST CONTACT"), pin("USS INDIANAPOLIS"), pin("LST-779", True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": NIGHT29[0] + 0.9, "lat": 12.2, "at": 0.2}, {"lon": LST[0], "lat": LST[1] + 0.35, "at": "@small"}])),
  ("LST seven hundred", N(F(DE_SIL, 257.3, f"{ILL}U.S. NAVY FILM · A SMALL WARSHIP AT SEA UNDER BIG CLOUDS, AUG 1945"), "A SMALL LANDING SHIP", "LST-779", "@seven", None, "ONE OF THE LAST SHIPS TO SEE HER")),
- ("Somewhere ahead of her", P(I58_44, "I-58 ON HER TRIAL RUN, TOKYO BAY, SEPT 1944 (JAPANESE NAVY PHOTO / COMMONS)", "in", [0.5, 0.55])),   # critic r1: I-58 herself
+ ("Somewhere ahead of her", P(I58_44, "I-58 ON HER TRIAL RUN, TOKYO BAY, SEPT 1944 (JAPANESE NAVY PHOTO / COMMONS)", "in", [0.45, 0.47])),   # critic r1: I-58 herself
  ("Her commander, Mochitsura", LT(P(HASHI, "CMDR. MOCHITSURA HASHIMOTO, WARTIME PORTRAIT (JAPANESE PHOTO, PD / COMMONS) · LOW-RES", "in_s", [0.5, 0.35]),   # critic r1: his own face
      "I-58'S COMMANDER", "CMDR. MOCHITSURA HASHIMOTO", at="@Mochitsura")),
  ("had been hunting in these", F(USSUB2, 6.0, ILL + "U.S. NAVY FILM · A SUBMARINE'S BOW CUTS THE SWELL (U.S. BOAT), 1942", crop="1008:567:136:0")),

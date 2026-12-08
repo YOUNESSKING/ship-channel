@@ -17,14 +17,90 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c06_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE PHILIPPINE SEA<small>2 AUGUST 1945 · DAY 4 · LATE MORNING</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>THE SURVIVORS",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 134.3,
+       "lat": 6.6,
+       "alt": 1000,
+       "look": [
+        134.5,
+        10.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.0,
+       "lon": 134.4,
+       "lat": 7.4,
+       "alt": 820,
+       "look": [
+        134.5,
+        10.3
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 134.65,
+       "lat": 11.75,
+       "at": "@fourth"
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.65,
+       "lat": 11.75,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@fourth"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",
@@ -51,7 +127,8 @@
    "params": {
     "kicker": "THE PILOT",
     "text": "LT (JG) WILBUR C. GWINN",
-    "at": 0.2
+    "at": 0.2,
+    "y": 465
    }
   },
   {
@@ -218,6 +295,7 @@
     "kicker": "MARKS' CREW PULLED IN",
     "number": "50+",
     "number_at": "@fifty",
+    "y": 370,
     "unit": "MEN"
    }
   },
@@ -282,7 +360,8 @@
    "params": {
     "kicker": "HER CAPTAIN",
     "text": "LT CDR W. GRAHAM CLAYTOR JR.",
-    "at": 0.2
+    "at": 0.2,
+    "y": 465
    }
   },
   {
@@ -374,6 +453,7 @@
     "kicker": "USS CECIL J. DOYLE TOOK ABOARD",
     "number": "90+",
     "number_at": "@ninety",
+    "y": 370,
     "unit": "SURVIVORS"
    }
   },
@@ -465,14 +545,99 @@
    "id": "s33",
    "start": "t96.19",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c06_s33.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "TINIAN, MARIANA ISLANDS<small>6 AUGUST 1945 · FOUR DAYS AFTER THE SURVIVORS WERE FOUND</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>TINIAN",
+      "cls": ""
+     },
+     {
+      "text": "SAIPAN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 145.4,
+       "lat": 13.6,
+       "alt": 420,
+       "look": [
+        145.63,
+        15.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.6,
+       "lon": 145.5,
+       "lat": 14.1,
+       "alt": 300,
+       "look": [
+        145.63,
+        15.02
+       ],
+       "fov": 37
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "at": 0.4
+      },
+      {
+       "lon": 145.75,
+       "lat": 15.18,
+       "at": 0.7
+      }
+     ],
+     "rings": [
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@sixth"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s34",
