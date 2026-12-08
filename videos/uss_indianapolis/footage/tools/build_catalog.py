@@ -78,6 +78,7 @@ for m in J('commons_meta.jsonl'):
              date=esc(m.get('date', ''))[:60], shows='Commons description: ' + esc(m.get('desc'))[:380], not_shows='',
              source='Wikimedia Commons' + (' (CC: credit author, share-alike)' if 'CC-BY' in lic else ''),
              orig_px=f"{m.get('w')}x{m.get('h')}", got=f"{m.get('out_w')}x{m.get('out_h')} (Commons thumbnail; originals answer HTTP 429)")
+P = list({p['stem']: p for p in P}.values())  # same stem twice (Commons title collisions) -> keep the last
 P.sort(key=lambda p: (p['group'], p['stem']))
 
 def probe(f):

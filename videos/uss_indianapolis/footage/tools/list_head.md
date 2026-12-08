@@ -67,3 +67,5 @@ Built 2026-12-08 for the Indianapolis video (launched 7 Nov 1931, Camden NJ; FDR
 - **Lt Wilbur Gwinn** portrait, **PV-1 of VPB-152**: none found PD (only generic PV-1 photos).
 - **I-58 at sea in 1945**: only the 1944 trial-run photo (600 px, PD-Japan) and the 1945 surrender photo with I-53.
 - NHHC's own NH-series web pages (history.navy.mil) could not be reached from this machine (connection refused); NH photos came through Commons copies.
+- **Commons files picked but NOT fetched (HTTP 429 rate limit, fetch by hand later):** NH 53231 (in a Pacific harbour 1944), NH 83607 (off San Francisco 1 May 1944), 'shelling Saipan June 1944', 'underway in 1944 (port)', NH 73857 (USS Ringness 1946), 'Little Boy target case and gun tube', 'B-29s Landing on Tinian 1944', 'Agnew 509thHQ', 'Deak Parsons supervises loading of Little Boy into Enola Gay'. Their licence checks are in `scratch/commons_info.jsonl` (all PD).
+- **Not reviewed shot by shot:** `ia_NPC_4955` (Spruance on Saipan; no overview made) and the tails (after ~4:15) of the long NARA reels - noted per film.
