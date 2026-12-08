@@ -9,7 +9,17 @@ W = json.load(open(os.path.join(HERE, "words.json"))); segs = {j["file"]: j for 
 lem = {j["file"]: j for j in json.load(open(os.path.join(HERE, "lemo_jobs.json")))}
 FT = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 15)
 def words(a, b): return " ".join(x["w"] for x in W if a - 0.05 <= x["start"] < b)
-def still(f, s):
+def still(f, s, ck=None):
+    """prefer the cut / rendered segment (frame at 70 %: after cards and labels have landed); maps: p_<ck>_<sid>.mp4"""
+    g = f or (f"p_{ck}_{s['id']}.mp4" if ck else "")
+    p = os.path.join(FULL, "segments", g)
+    if g and os.path.exists(p):
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True)
+        try: d = float(r.stdout.strip())
+        except ValueError: d = None
+    if g and os.path.exists(p) and d:
+        tmp = os.path.join(OUT, "_s.jpg"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(d * 0.7), "-i", p, "-frames:v", "1", tmp])
+        if os.path.exists(tmp): return Image.open(tmp)
     if f in lem:
         p = os.path.join(HERE, "framecheck", f.replace(".mp4", "") + "_1.jpg"); return Image.open(p) if os.path.exists(p) else None
     j = segs.get(f)
@@ -17,7 +27,7 @@ def still(f, s):
     if j["kind"] == "photo": return Image.open(os.path.join(V, "footage/src/photos", j["src"]))
     src = os.path.join(V, "footage/src/film", j["src"]); tmp = os.path.join(OUT, "_f.jpg")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(j["ss"] + 0.5), "-i", src, "-frames:v", "1", tmp]); return Image.open(tmp) if os.path.exists(tmp) else None
-md = ["# Pre-render shot list (USS Cole)", ""]
+md = ["# Pre-render shot list (USS Indianapolis)", ""]
 for p in sorted(glob.glob(os.path.join(FULL, "chapter", "c0*.json"))):
     ch = json.load(open(p)); sh = ch["shots"]; off = ch["audio_offset"]; st = [float(s["start"][1:]) for s in sh] + [ch["duration"]]
     tiles = []; md += [f"## {ch['key']} {ch['title']}", ""]
@@ -35,7 +45,7 @@ for p in sorted(glob.glob(os.path.join(FULL, "chapter", "c0*.json"))):
         if t == "three_scene": extra = " map: " + json.dumps([x.get("text") for x in s["params"]["pins"]], ensure_ascii=False) + " banner/pins times: " + json.dumps(s["params"]["opts"].get("pins"))[:300]
         wd = words(a, b)
         md.append(f"- **{s['id']}** {a:6.1f}-{b:6.1f} ({b - a:.1f}s) {kind} | label: {lab} | words: \"{wd}\"{extra}")
-        im = still(f, s)
+        im = still(f, s, ch['key'])
         tile = Image.new("RGB", (480, 330), "black")
         if im: im = im.convert("RGB"); im.thumbnail((480, 270)); tile.paste(im, ((480 - im.width) // 2, 0))
         else: ImageDraw.Draw(tile).text((10, 120), kind, fill="white", font=FT)
