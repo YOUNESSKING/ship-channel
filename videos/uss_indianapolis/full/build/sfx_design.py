@@ -1,4 +1,4 @@
-"""USS Cole sound design (copied from the Maine) (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
+"""USS Indianapolis sound design (copied from the Cole) (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
 its own recording; no recording more than 3 times; no drone, no waves (beds: projector under B&W archive film only, chosen in sfx.py).
 Maine: NO sound over the photos or film of the dead, the burials, or the 1912 sinking (owner: no sinking SFX); a gun only on the 1899
 film that shows a salute being fired, synced to the measured flash of the cut segment (flash()).
@@ -35,45 +35,43 @@ def G(seg, file, note, pan=0.0, at=None):
 SEGJ = json.load(open(os.path.join(HERE, "segs.json")))
 def seg_of(src, ss): return next(j["file"] for j in SEGJ if j["src"].startswith(src) and abs(j["ss"] - ss) < 0.01)
 CUES = [
- # Cole (owner rules): effects only on moments that earn one; NO explosion sound over the blast, the damage or the dead (the blast at 11:18
- # gets a planned music silence instead); no hull-groan / flood / sinking sounds; no gun (no film here shows a gun firing); each recording <= 3 times.
+ # Indianapolis (owner rules + V10 brief): effects only on moments that earn one; NO torpedo-hit, explosion, sinking, flood or shark
+ # sound; the hits, "she was gone" and McVay's death get planned music silences instead; nothing over photos of the crew or survivors;
+ # no recording more than 3 times. Torpedo LAUNCH (compressed air) only on the schematic chart where the words say he fired.
  # c01 hook
- ("So why did it take twenty-six years to put", "twenty", "hit", "26 YEARS? lands", E("boom_a__2f0a40ab.wav")),
- ("a secret prison, and a courtroom", "prison", "tick", "light table: card 2", E("pop_a__9da883ac.wav")),
+ ("So how did nearly twelve hundred men come down to one last man", "one", "hit", "ONE lands", E("boom_a__2f0a40ab.wav")),
+ ("a warning that never reached her captain", "warning", "tick", "light table: card 2", E("pop_a__9da883ac.wav")),
  # c02
- ("The ship was at Threat Condition", "Bravo", "tick", "typewriter: THREAT CONDITION BRAVO", E("ov:typewriter")),
- ("Twenty-seven times before", "Twenty", "hit", "27 lands", E("boom_a__2f0a40ab.wav")),
- ("That was wrong", "wrong", "hit", "CORRECTED stamp", E("ov:stamp")),
- ("The Navy's history office puts it", "sixty", "tick", "pen: 40 x 60 ft", E("ov:pen")),
+ ("sailors watched a large wooden crate", "crate", "tick", "pen: the crate callout on the plan", E("ov:pen")),
+ ("They were not artillery officers", "Manhattan", "hit", "MANHATTAN PROJECT stamp", E("ov:stamp")),
+ ("it was about half of all", "half", "hit", "HALF lands", E("boom_b__240e5b47.wav")),
+ ("She ran to Pearl Harbor in seventy-four", "seventy", "tick", "pen: the record run on the route chart", E("ov:pen")),
  # c03
- ("For more than ninety-six hours", "ninety", "hit", "96+ HOURS lands", E("boom_a__2f0a40ab.wav")),
- ("In his view", "sunk", "tick", "page turn: the NHHC director's words", E("ov:page_turn")),
- # c04
- ("She took the long way", "Cape", "tick", "pen: the Cape of Good Hope", E("ov:pen")),
- ("It took fourteen months", "fourteen", "hit", "14 MONTHS lands", E("boom_b__240e5b47.wav")),
- ("It looked like a happy ending. It wasn't", "wasn't", "boom", "sub thud: IT WASN'T", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("Four days before she left Guam", "Underhill", "tick", "shutter: the Underhill card", E("ov:shutter")),
+ ("Congress later found that Navy code-breakers", "code", "tick", "typewriter: CONGRESS LATER FOUND", E("ov:typewriter")),
+ ("the moon came out from behind the clouds", "dark", "pop", "the shape on the horizon", E("pop_b__844f57e0.wav")),
+ # c04 (the hits and the sinking: music silences, no effects)
+ ("Minutes later, Hashimoto fired six torpedoes", "six", "whoosh", "compressed-air launch on the night chart", E("ov:airblast")),
+ ("Navy investigators could find no station", "station", "tick", "typewriter: NO STATION RECEIVED IT", E("ov:typewriter")),
  # c05
- ("Its investigating officer found", "half", "tick", "shutter: about half not in place", E("ov:shutter")),
- ("But the admirals who reviewed", "reasonably", "tick", "shutter: acted reasonably", E("ov:shutter")),
- ("the system, all of us", "system", "tick", "typewriter: the CNO's words", E("ov:typewriter")),
- ("It made fifty-three", "fifty", "hit", "53 lands", E("boom_b__240e5b47.wav")),
- ("the Cole attack a full", "operation", "tick", "page turn: the 9/11 Commission", E("ov:page_turn")),
+ ("The Navy's own inquiry would later blame", "system", "tick", "page turn: the inquiry", E("ov:page_turn")),
  # c06
- ("when the Senate committee published", "published", "tick", "page turn: the Senate report", E("ov:page_turn")),
+ ("The Doyle sent the first message", "first", "tick", "typewriter: the first message", E("ov:typewriter")),
+ ("Three hundred and sixteen came home. Harold Bray", "Three", "hit", "316 lands", E("boom_a__2f0a40ab.wav")),
  # c07
- ("That was fifteen years ago", "fifteen", "hit", "15 YEARS AGO lands", E("boom_b__240e5b47.wav")),
- ("In 2019, a federal appeals court", "threw", "hit", "THROWN OUT stamp", E("ov:stamp")),
- ("Years of work, gone", "gone", "boom", "sub thud: GONE", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("Failing to order abandon ship in time", "Failing", "tick", "shutter: charge 1 card", E("ov:shutter")),
+ ("He was cleared of the first", "cleared", "hit", "NOT GUILTY stamp", E("ov:stamp")),
+ ("The court convicted McVay anyway", "convicted", "hit", "GUILTY stamp", E("ov:stamp")),
+ ("It looked like the end of the matter. It wasn't", "wasn't", "boom", "sub thud: IT WASN'T", E("ov:sub_thunder") | {"lowpass": 140}),
  # c08
- ("could not be used", "used", "hit", "SUPPRESSED stamp", E("ov:stamp")),
- ("on a technicality", "technicality", "tick", "shutter: a technicality", E("ov:shutter")),
- ("one that would have taken death", "rejected", "pop", "REJECTED lands", E("pop_b__844f57e0.wav")),
+ ("In October 2000, Congress put a section", "section", "tick", "page turn: the law", E("ov:page_turn")),
+ ("In July 2001, the Secretary of the Navy placed", "placed", "tick", "pen: the words in his file", E("ov:pen")),
  # c09
- ("Twenty are needed", "Twenty", "pop", "20 lands", E("pop_b__844f57e0.wav")),
- ("So why did it take twenty-six years? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
- ("Because the attack came", "harbour", "tick", "light table: tick 1", E("pop_a__9da883ac.wav")),
- ("Because the man accused", "secret", "tick", "light table: tick 2", E("pop_a__9da883ac.wav")),
- ("And underneath even that", "justice", "tick", "pen: tick 4", E("ov:pen")),
+ ("In August 2017, a research team found", "three", "tick", "sonar ping: the depth", E("ov:sonar")),
+ ("So how did nearly twelve hundred men come down to one? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
+ ("Because the ship sailed alone", "alone", "tick", "answer card 1", E("pop_a__9da883ac.wav")),
+ ("Because when she did not arrive", "missing", "tick", "answer card 2", E("pop_a__9da883ac.wav")),
+ ("And underneath even that", "movie", "tick", "shutter: answer card 4", E("ov:shutter")),
 ]
 
 if __name__ == "__main__":
