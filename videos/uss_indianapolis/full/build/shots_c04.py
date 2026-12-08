@@ -6,14 +6,14 @@ from shots_common import *
 TOP = dict(title="30 JULY 1945 · JUST AFTER MIDNIGHT", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE")
 CUT = dict(title="TWO HITS, FORWARD", kicker="ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE", zoom=1.6, zoom_at=-2, fx=470)
 SINKL = [{"min": 0, "text": "TWO TORPEDO HITS", "sub": "30 JULY 1945, JUST AFTER MIDNIGHT", "short": "HITS", "red": True},
-         {"min": 4, "text": "LISTING, THEN ROLLING", "short": "LISTING"}, {"min": 7.5, "text": "BOW DOWN, STERN RISING", "short": "BOW DOWN"},
+         {"min": 4, "text": "LISTING, THEN ROLLING", "short": "LISTING"}, {"min": 5.9, "text": "BOW DOWN, STERN RISING", "short": "BOW DOWN"},
          {"min": 12, "text": "GONE", "sub": "ABOUT 12 MINUTES AFTER THE FIRST HIT", "short": "GONE", "red": True}]
 # pose a little earlier than the library default so "bow down" sits on its spoken words (illustrative, kicker says TIMES APPROXIMATE)
-POSE = [[0, 0, 0, 0], [3, 1, 0.3, 1], [5, 3, 0.7, 3], [7, 8, 1, 6], [9.5, 22, 1, 14], [11, 36, 1, 30], [11.5, 46, 1, 70], [11.85, 54, 1, 260], [12, 56, 1, 420]]
+POSE = [[0, 0, 0, 0], [3, 1, 0.3, 1], [5, 3, 0.7, 3], [5.9, 8, 1, 6], [9.5, 22, 1, 14], [11, 36, 1, 30], [11.5, 46, 1, 70], [11.85, 54, 1, 260], [12, 56, 1, 420]]
 SINKP = dict(title="ABOUT TWELVE MINUTES", kicker="ANIMATION · SCHEMATIC · 30 JULY 1945 · TIMES APPROXIMATE", clock0="", labels=SINKL, pose=POSE)
 
 SHOTS = [
- ("Minutes later", N(F("nara_79867", 233.0, ILL + "U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-58) LOW ON THE WATER, AUG 1945"),
+ ("Minutes later", N(F("nara_79867", 26.9, ILL + "U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-58), AUG 1945"),
      "HASHIMOTO FIRED", "6", "@six", "TORPEDOES")),
  ("Just after midnight", mapshot("west_pacific",
      [{"t": 0, "lon": 134.6, "lat": 9.4, "alt": 760, "look": [134.8, 12.1], "fov": 40}, {"t": 3.8, "lon": 134.7, "lat": 10.2, "alt": 520, "look": [134.8, 12.05], "fov": 38}],
@@ -31,12 +31,12 @@ SHOTS = [
      lit=[{"id": "bow", "at": -2}, {"id": "fuel2", "at": "@fuel"}, {"id": "mag", "at": "@magazine"}],
      flood=[{"id": "bow", "at": -2, "dur": 0.5}, {"id": "fuel2", "at": "@fuel", "dur": 2}, {"id": "mag", "at": "@magazine", "dur": 2}],
      labels=[{"id": "bow", "at": 0.2, "text": "BOW TORN AWAY"}, {"id": "fuel2", "at": "@fuel", "text": "FUEL TANK"}, {"id": "mag", "at": "@magazine", "text": "MAGAZINE", "red": True}], **CUT)),
- ("Fires broke out", K(P("cm_USS_Indianapolis_CA_35_19_N_29301", "HER BRIDGE AND FORWARD FUNNEL, MARE ISLAND, APR 1942 · U.S. NAVY (NHHC VIA COMMONS)", "in", [0.42, 0.3]),
+ ("Fires broke out", K(P("cm_USS_Indianapolis_CA_35_19_N_29301_c", "HER BRIDGE AND FORWARD FUNNEL, MARE ISLAND, APR 1942 · U.S. NAVY (NHHC VIA COMMONS)", "in", [0.45, 0.35]),
      [{"text": "FIRES", "at": "@Fires", "size": 110}, {"text": "POWER FAILED", "at": "@Power", "size": 110, "color": "#D9572B"}], dim=0.55)),
- ("In the dark", [F("nara_78469", 252.2, ILL + "U.S. NAVY FILM · OVER THE BOW OF A HEAVY CRUISER OF HER TYPE (USS CHESTER), 1945"),
-     F("nara_79804", 41.0, ILL + "U.S. NAVY FILM · A LADDER ABOARD HER SISTER SHIP USS PORTLAND, SEP 1945")]),
- ("In the radio rooms", K(F("ia_NPC_8708", 254.5, "SAILORS HANDLE A MAIL BALLOON ON USS INDIANAPOLIS' DECK, FEB 1945 · U.S. NAVY FILM (NARA)"),
-     [{"text": "RADIO ROOMS", "at": "@radio", "size": 96}, {"text": "A CALL FOR HELP", "at": "@call", "size": 110, "color": "#D9572B"}], dim=0.55)),
+ ("In the dark", K(F("nara_78469", 254.2, ILL + "U.S. NAVY FILM · OVER A HEAVY CRUISER'S BOW (USS CHESTER), 1945"), [{"text": "IN THE DARK", "at": "@dark", "size": 110}], dim=0.7)),
+ ("and many could not find", F("nara_79804", 41.0, ILL + "U.S. NAVY FILM · A LADDER ABOARD HER SISTER SHIP USS PORTLAND, SEP 1945")),
+ ("In the radio rooms", K(P("cm_USS_Indianapolis_CA_35_inboard_and_outboard_prof", "USS INDIANAPOLIS INBOARD PROFILE, c.1944 · U.S. NAVY (WIKIMEDIA COMMONS)", "in", [0.5, 0.35]),
+     [{"text": "RADIO ROOMS", "at": "@radio", "size": 96}, {"text": "A CALL FOR HELP", "at": "@call", "size": 110, "color": "#D9572B"}], dim=0.6)),
  ("could find no station", L("indy-board", head="NAVY COURT OF INQUIRY, 1945 ", head_red="", kicker="ANIMATION · THE NAVY'S OWN FINDING",
      cards=[{"tag": "HER CALL FOR HELP", "kind": "text", "lines": ["NO STATION ON RECORD", "RECEIVED IT"], "small": "SOURCE: NAVY COURT OF INQUIRY (NHHC)", "at": "@station", "red": True}],
      verdict="", verdict_at=99, assets={"bg.jpg": PH("nara_148727926")})),
@@ -47,11 +47,11 @@ SHOTS = [
      "WENT DOWN WITH HER", "≈300", "@three", "MEN")),
  ("Close to nine hundred were", mapshot("west_pacific",
      [{"t": 0, "lon": 134.8, "lat": 9.6, "alt": 800, "look": [134.8, 12.0], "fov": 40}, {"t": 5.9, "lon": 134.6, "lat": 8.4, "alt": 1900, "look": [134.2, 12.4], "fov": 40}],
-     [banner("THE PHILIPPINE SEA", "30 JULY 1945 · CLOSE TO 900 MEN IN THE WATER"), pin("≈900 IN THE WATER", True), pin("GUAM"), pin("LEYTE"), pin("PELELIU")],
+     [banner("THE PHILIPPINE SEA", "30 JULY 1945 · CLOSE TO 900 MEN IN THE WATER"), pin("≈900 IN THE WATER", True), pin("GUAM"), pin("LEYTE GULF"), pin("PELELIU")],
      [{"fixed": [36, 78], "at": 0}, {"lon": SINK[0], "lat": SINK[1], "at": "@nine"}, {"lon": GUAM[0], "lat": GUAM[1], "at": "@middle"},
-      {"lon": LEYTE[0], "lat": LEYTE[1], "at": "@middle"}, {"lon": PELELIU[0], "lat": PELELIU[1], "at": "@Philippine"}],
+      {"lon": 125.55, "lat": 10.75, "at": "@middle"}, {"lon": PELELIU[0], "lat": PELELIU[1], "at": "@Philippine"}],
      rings=[{"lon": SINK[0], "lat": SINK[1], "color": CYAN, "radius": 6, "at": "@nine"}])),
- ("Twelve minutes, and a heavy cruiser", N(P("cm_USS_Indianapolis_CA_35_19_N_29298", "USS INDIANAPOLIS OFF MARE ISLAND, 20 APR 1942 · U.S. NAVY (NHHC VIA COMMONS)", "in", [0.52, 0.41]),
+ ("Twelve minutes, and a heavy cruiser", N(F("ia_NPC__5211", 97.0, "USS INDIANAPOLIS OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)", crop="1120:630:80:0"),
      "A HEAVY CRUISER ≈600 FT LONG, GONE IN", "12", "@Twelve", "MINUTES")),
  ("Congress would later call", F("dvids_vid_761118", 74.0, "USS INDIANAPOLIS (LCS 17) HONORS THE CA-35 CREW, 75TH ANNIVERSARY, 2020 · U.S. NAVY (DVIDS)")),
  ("worst sea disaster", K(F("dvids_vid_761118", 20.0, "THE CREW OF USS INDIANAPOLIS (LCS 17) AT A MEMORIAL AT SEA, 2020 · U.S. NAVY (DVIDS)"),

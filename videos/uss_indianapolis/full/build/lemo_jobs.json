@@ -92,7 +92,7 @@
   "scene": "indy-tele",
   "p": {
    "title": "COURT-MARTIAL TO EXONERATED",
-   "ph": "ANIMATION · PHOTO: USS INDIANAPOLIS, 10 JULY 1945 (U.S. NAVY / NARA)",
+   "ph": "ANIMATION · PHOTO: USS INDIANAPOLIS AT ANCHOR, 1944 (U.S. NAVY / COMMONS)",
    "even": true,
    "alt": false,
    "items": [
@@ -114,13 +114,13 @@
    "span": {
     "from": 0,
     "to": 1,
-    "at": 0.76,
+    "at": 0.38,
     "text": "MORE THAN HALF A CENTURY"
    },
    "dur": 4.96
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_505631723.jpg"
+   "bg.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_at_anchor_in_1944.jpg"
   }
  },
  {
@@ -155,7 +155,7 @@
    "dur": 5.51
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_148727930.jpg"
+   "bg.jpg": "footage/src/photos/cm_80_G_425615.jpg"
   }
  },
  {
@@ -200,7 +200,7 @@
    "dur": 2.99
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_148727930.jpg"
+   "bg.jpg": "footage/src/photos/cm_80_G_425615.jpg"
   }
  },
  {
@@ -213,12 +213,19 @@
    "kicker": "ANIMATION · SCHEMATIC · POSITION APPROXIMATE",
    "through": {
     "x": 80,
-    "at": 0.8,
+    "at": 0.28,
     "text": "ITS BOMB WENT STRAIGHT THROUGH HER",
-    "sub": "A SUICIDE PLANE · PORT QUARTER, AFT (THE HIDDEN SIDE) · 9 KILLED",
+    "sub": "A SUICIDE PLANE · PORT QUARTER, AFT (THE HIDDEN SIDE)",
     "dx": 40,
     "dy": 380
    },
+   "labels": [
+    {
+     "id": "magaft",
+     "at": 2.4,
+     "text": "9 KILLED"
+    }
+   ],
    "dur": 4.02
   }
  },
@@ -236,7 +243,7 @@
      "cargo": "crate",
      "text": "A LARGE WOODEN CRATE",
      "sub": "LASHED DOWN ON THE HANGAR DECK",
-     "up": 330,
+     "up": 210,
      "at": 1.66
     }
    ],
@@ -255,17 +262,10 @@
    "title": "THE CANISTER",
    "callouts": [
     {
-     "cargo": "crate",
-     "text": "A LARGE WOODEN CRATE",
-     "sub": "LASHED DOWN ON THE HANGAR DECK",
-     "up": 330,
-     "at": -1
-    },
-    {
      "cargo": "canister",
      "text": "A SMALLER, HEAVY CANISTER",
      "sub": "BOLTED TO THE FLOOR OF AN OFFICER'S CABIN",
-     "up": 270,
+     "up": 200,
      "dx": 460,
      "elbow": 0,
      "red": true,
@@ -310,7 +310,7 @@
    "dur": 6.09
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_148727932.jpg"
+   "bg.jpg": "footage/src/photos/nara_519394.jpg"
   }
  },
  {
@@ -337,7 +337,6 @@
      "lon": -106.48,
      "lat": 33.68,
      "text": "NEW MEXICO DESERT",
-     "sub": "≈3½ HOURS EARLIER",
      "at": 2.48,
      "align": "right",
      "red": true,
@@ -345,6 +344,14 @@
     }
    ],
    "notes": [
+    {
+     "text": "≈3½ HOURS EARLIER",
+     "x": 1460,
+     "y": 250,
+     "at": 0.38,
+     "align": "center",
+     "red": true
+    },
     {
      "text": "THE FIRST ATOMIC TEST",
      "sub": "TRINITY · 16 JULY 1945",
@@ -547,7 +554,7 @@
      "at": 0.64
     }
    ],
-   "head": "WHAT CONGRESS LATER FOUND (2000)",
+   "head": "24 JULY 1945 · NORTH-EAST OF LUZON",
    "head_red": "",
    "kicker": "PUBLIC LAW 106-398 · NOT OUR VERDICT: THE FINDINGS OF CONGRESS",
    "dur": 4.99
@@ -926,7 +933,7 @@
      "short": "LISTING"
     },
     {
-     "min": 7.5,
+     "min": 5.9,
      "text": "BOW DOWN, STERN RISING",
      "short": "BOW DOWN"
     },
@@ -958,7 +965,7 @@
      3
     ],
     [
-     7,
+     5.9,
      8,
      1,
      6
@@ -1020,7 +1027,7 @@
      "short": "LISTING"
     },
     {
-     "min": 7.5,
+     "min": 5.9,
      "text": "BOW DOWN, STERN RISING",
      "short": "BOW DOWN"
     },
@@ -1052,7 +1059,7 @@
      3
     ],
     [
-     7,
+     5.9,
      8,
      1,
      6
@@ -2146,7 +2153,7 @@
       "ZIGZAGGING WOULD",
       "NOT HAVE SAVED HER"
      ],
-     "small": "HIS TESTIMONY, PARAPHRASED · CONGRESS (2000)",
+     "small": "PARAPHRASED · CONGRESS (2000)",
      "at": 1.0,
      "stamp_at": 99,
      "red": true
@@ -2198,7 +2205,7 @@
       "ZIGZAGGING WOULD",
       "NOT HAVE SAVED HER"
      ],
-     "small": "HIS TESTIMONY, PARAPHRASED · CONGRESS (2000)",
+     "small": "PARAPHRASED · CONGRESS (2000)",
      "at": -1,
      "stamp_at": 99
     }
@@ -2315,7 +2322,7 @@
      "cap": "PHOTO: USS INDIANAPOLIS OFF MARE ISLAND, APRIL 1942 (NARA 19-N-29298)"
     }
    ],
-   "dur": 3.5
+   "dur": 5.43
   },
   "assets": {
    "img0.jpg": "footage/src/photos/cm_NH_53230.jpg",
@@ -2324,7 +2331,7 @@
   }
  },
  {
-  "file": "l_c07_s27.mp4",
+  "file": "l_c07_s26.mp4",
   "scene": "indy-board",
   "p": {
    "cards": [
@@ -2366,7 +2373,7 @@
   }
  },
  {
-  "file": "l_c07_s28.mp4",
+  "file": "l_c07_s27.mp4",
   "scene": "indy-tele",
   "p": {
    "items": [
@@ -2416,7 +2423,7 @@
       "IN THE WATER"
      ],
      "small": "A FICTIONAL CHARACTER",
-     "at": 0.44
+     "at": 0.14
     },
     {
      "tag": "THE RECORD · NHHC FINAL ACCOUNTING",
@@ -2426,14 +2433,14 @@
       "IN THE WATER"
      ],
      "small": "1,195 ABOARD",
-     "at": 4.36,
+     "at": 4.06,
      "red": true
     }
    ],
    "head": "THE SPEECH VS ",
    "head_red": "THE RECORD",
    "kicker": "ANIMATION · JAWS (1975), A FICTIONAL CHARACTER'S SPEECH · NAMED ONLY",
-   "dur": 5.67
+   "dur": 5.37
   },
   "assets": {
    "bg.jpg": "footage/src/photos/nara_496082668.jpg"
@@ -2947,7 +2954,7 @@
      "red": true
     }
    ],
-   "dur": 5.17
+   "dur": 6.27
   },
   "assets": {
    "bg.jpg": "footage/src/photos/dvids_img_9232828.jpg"
@@ -2999,13 +3006,13 @@
       "A WARNING NEVER",
       "REACHED HER CAPTAIN"
      ],
-     "at": 0.76
+     "at": 0.26
     }
    ],
    "head": "NEARLY 1,200 MEN, DOWN TO ONE",
    "head_red": "",
    "kicker": "ANIMATION · THE ANSWER",
-   "dur": 5.55
+   "dur": 5.05
   },
   "assets": {
    "bg.jpg": "footage/src/photos/cm_USS_Indianapolis_CA_35_underway_in_1944_stbd.jpg"
@@ -3027,7 +3034,7 @@
      "at": -1
     },
     {
-     "tag": "BECAUSE · NHHC",
+     "tag": "BECAUSE · NAVY COURT OF INQUIRY (NHHC)",
      "kind": "text",
      "lines": [
       "NOBODY REPORTED",
@@ -3070,7 +3077,7 @@
      "at": -1
     },
     {
-     "tag": "BECAUSE · NHHC",
+     "tag": "BECAUSE · NAVY COURT OF INQUIRY (NHHC)",
      "kind": "text",
      "lines": [
       "NOBODY REPORTED",

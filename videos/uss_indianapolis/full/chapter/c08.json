@@ -70,7 +70,7 @@
   },
   {
    "id": "s04",
-   "start": "t12.65",
+   "start": "t13.35",
    "sfx": false,
    "clip": {
     "file": "c08_s04.mp4",
@@ -94,12 +94,12 @@
     "lines": [
      {
       "text": "QUINT: JUNE",
-      "at": "@dates",
+      "at": "@June",
       "size": 96
      },
      {
       "text": "THE RECORD: 30 JULY 1945",
-      "at": "@June",
+      "at": 1.6,
       "size": 90,
       "color": "#D9572B"
      }
@@ -110,7 +110,7 @@
   },
   {
    "id": "s06",
-   "start": "t17.37",
+   "start": "t17.67",
    "sfx": false,
    "clip": {
     "file": "l_c08_s06.mp4",

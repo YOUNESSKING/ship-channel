@@ -178,13 +178,22 @@
     "file": "c04_s06.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "IN THE DARK",
+      "at": "@dark",
+      "size": 110
+     }
+    ],
+    "dim": 0.7
+   }
   },
   {
    "id": "s07",
-   "start": "t24.09",
+   "start": "t23.31",
    "sfx": false,
    "clip": {
     "file": "c04_s07.mp4",
@@ -218,7 +227,7 @@
       "color": "#D9572B"
      }
     ],
-    "dim": 0.55
+    "dim": 0.6
    }
   },
   {
@@ -297,7 +306,7 @@
       "cls": "place"
      },
      {
-      "text": "LEYTE",
+      "text": "LEYTE GULF",
       "cls": "place"
      },
      {
@@ -368,8 +377,8 @@
        "at": "@middle"
       },
       {
-       "lon": 125.2,
-       "lat": 10.9,
+       "lon": 125.55,
+       "lat": 10.75,
        "at": "@middle"
       },
       {

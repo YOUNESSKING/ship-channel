@@ -484,7 +484,7 @@
   },
   {
    "id": "s24",
-   "start": "t74.87",
+   "start": "t76.79",
    "sfx": false,
    "clip": {
     "file": "c07_s24.mp4",
@@ -496,22 +496,10 @@
   },
   {
    "id": "s25",
-   "start": "t76.79",
-   "sfx": false,
-   "clip": {
-    "file": "c07_s25.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s26",
    "start": "t81.57",
    "sfx": false,
    "clip": {
-    "file": "c07_s26.mp4",
+    "file": "c07_s25.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -535,8 +523,20 @@
    }
   },
   {
-   "id": "s27",
+   "id": "s26",
    "start": "t86.21",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t88.85",
    "sfx": false,
    "clip": {
     "file": "l_c07_s27.mp4",
@@ -548,22 +548,10 @@
   },
   {
    "id": "s28",
-   "start": "t88.85",
-   "sfx": false,
-   "clip": {
-    "file": "l_c07_s28.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
-  },
-  {
-   "id": "s29",
    "start": "t93.10",
    "sfx": false,
    "clip": {
-    "file": "c07_s29.mp4",
+    "file": "c07_s28.mp4",
     "push": null
    },
    "template": "kinetic",
@@ -587,11 +575,11 @@
    }
   },
   {
-   "id": "s30",
+   "id": "s29",
    "start": "t98.22",
    "sfx": false,
    "clip": {
-    "file": "c07_s30.mp4",
+    "file": "c07_s29.mp4",
     "push": null
    },
    "template": "number_clip",

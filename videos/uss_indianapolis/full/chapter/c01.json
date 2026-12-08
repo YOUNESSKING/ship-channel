@@ -32,6 +32,10 @@
       "cls": "place"
      },
      {
+      "text": "LEYTE GULF · THE PHILIPPINES",
+      "cls": "place"
+     },
+     {
       "text": "USS INDIANAPOLIS · LOST HERE",
       "cls": "place"
      }
@@ -59,25 +63,25 @@
      "keys": [
       {
        "t": 0,
-       "lon": 140.2,
-       "lat": 7.6,
-       "alt": 900,
+       "lon": 135.8,
+       "lat": 11.8,
+       "alt": 2050,
        "look": [
-        138.0,
-        12.4
+        135.8,
+        13.4
        ],
        "fov": 40
       },
       {
        "t": 3.3,
-       "lon": 137.0,
-       "lat": 8.9,
-       "alt": 620,
+       "lon": 135.8,
+       "lat": 11.95,
+       "alt": 2000,
        "look": [
-        135.4,
-        12.1
+        135.8,
+        13.4
        ],
-       "fov": 38
+       "fov": 40
       }
      ],
      "pins": [
@@ -94,9 +98,14 @@
        "at": 0.3
       },
       {
+       "lon": 125.55,
+       "lat": 10.75,
+       "at": "@sailed"
+      },
+      {
        "lon": 134.8,
        "lat": 12.03,
-       "at": 2.2
+       "at": "@last"
       }
      ],
      "dashed": [
@@ -112,8 +121,23 @@
         ]
        ],
        "color": 10476784,
-       "at": 0.2,
+       "at": 0.4,
        "dur": 2.0
+      },
+      {
+       "pts": [
+        [
+         134.8,
+         12.03
+        ],
+        [
+         125.55,
+         10.75
+        ]
+       ],
+       "color": 8365754,
+       "at": 2.3,
+       "dur": 0.8
       }
      ],
      "rings": [
@@ -122,7 +146,7 @@
        "lat": 12.03,
        "color": 10476784,
        "radius": 6,
-       "at": 2.2
+       "at": "@last"
       }
      ]
     }
@@ -336,7 +360,7 @@
    "params": {
     "kicker": "CAME HOME",
     "number": "316",
-    "number_at": "@sixteen",
+    "number_at": "@Three",
     "unit": "SURVIVORS"
    }
   },
@@ -461,7 +485,7 @@
     "lines": [
      {
       "text": "NO ONE EVEN REPORTED",
-      "at": "@why",
+      "at": "@no",
       "size": 92
      },
      {

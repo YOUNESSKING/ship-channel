@@ -2,7 +2,7 @@
  {
   "kind": "film",
   "src": "ia_NPC__5211.mp4",
-  "ss": 86.0,
+  "ss": 89.0,
   "label": "USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
   "grade": "ship",
   "crop": "1120:630:80:0",
@@ -12,7 +12,7 @@
  {
   "kind": "photo",
   "src": "dvids_img_8052293.jpg",
-  "label": "HAROLD BRAY (SEATED, CENTRE) WITH NAVY CHIEF SELECTEES, BENICIA, CALIF., 2023 · U.S. NAVY (DVIDS)",
+  "label": "HAROLD BRAY (SEATED, CENTRE) WITH CHIEF SELECTEES, BENICIA, 2023 · U.S. NAVY (DVIDS)",
   "move": "in",
   "focus": [
    0.47,
@@ -38,8 +38,8 @@
  {
   "kind": "film",
   "src": "nara_80214.mp4",
-  "ss": 190.5,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TARGET HULK GOES DOWN AFTER A TORPEDO TEST, 1945",
+  "ss": 124.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TARGET HULK BREAKS UP AFTER A TORPEDO TEST, 1945",
   "grade": "ship",
   "file": "c01_s08.mp4",
   "dur": 2.82
@@ -56,7 +56,7 @@
  {
   "kind": "film",
   "src": "nara_79722.mp4",
-  "ss": 118.4,
+  "ss": 117.95,
   "label": "INDIANAPOLIS SURVIVORS COME ASHORE AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c01_s11.mp4",
@@ -65,7 +65,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_420942.mp4",
-  "ss": 16.3,
+  "ss": 18.05,
   "label": "SAILORS GIVE ROSES TO INDIANAPOLIS SURVIVORS, 2015 REUNION · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c01_s12.mp4",
@@ -75,7 +75,7 @@
   "kind": "film",
   "src": "dvids_vid_420971.mp4",
   "ss": 252.2,
-  "label": "A KAPOK LIFE JACKET LIKE THE CREW'S, MUSEUM CLOSE-UP · U.S. NAVY (DVIDS)",
+  "label": "AN INDIANAPOLIS SURVIVOR, 2015 INTERVIEW · U.S. NAVY VIDEO (DVIDS)",
   "grade": "none",
   "file": "c01_s13.mp4",
   "dur": 2.46
@@ -83,7 +83,7 @@
  {
   "kind": "photo",
   "src": "nara_148728704.jpg",
-  "label": "CAPT. CHARLES B. McVAY III TALKS TO WAR CORRESPONDENTS AFTER THE SINKING, AUG 1945 (U.S. NAVY / NARA)",
+  "label": "CAPT. CHARLES B. McVAY III WITH WAR CORRESPONDENTS, AUG 1945 · U.S. NAVY (NARA)",
   "move": "in",
   "focus": [
    0.43,
@@ -95,9 +95,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_420971.mp4",
-  "ss": 304.4,
-  "label": "A SURVIVOR READS THE NAMES ON THE USS INDIANAPOLIS MEMORIAL WALL · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 1.1,
+  "label": "THE USS INDIANAPOLIS NATIONAL MEMORIAL, INDIANAPOLIS · U.S. NAVY ALL HANDS, 2019 (DVIDS)",
   "grade": "none",
   "file": "c01_s16.mp4",
   "dur": 4.71
@@ -106,7 +106,7 @@
   "kind": "film",
   "src": "ia_NPC_11032.mp4",
   "ss": 264.5,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN IN KAPOK LIFE JACKETS IN THE OPEN SEA (RESCUE EXERCISE), FEB 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN IN KAPOK LIFE JACKETS, RESCUE EXERCISE, FEB 1945",
   "grade": "ship",
   "file": "c01_s17.mp4",
   "dur": 2.55
@@ -127,7 +127,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_895105.mp4",
-  "ss": 52.4,
+  "ss": 53.5,
   "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · HEADS IN THE OPEN OCEAN, A MODERN SWIM CALL (DVIDS)",
   "grade": "none",
   "file": "c02_s01.mp4",
@@ -136,8 +136,8 @@
  {
   "kind": "film",
   "src": "ia_NPC__5211.mp4",
-  "ss": 1.0,
-  "label": "ADMIRALS WALK INDIANAPOLIS' DECK OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
+  "ss": 4.5,
+  "label": "ADMIRALS ON INDIANAPOLIS' DECK OFF SAIPAN, JULY 1944 · U.S. NAVY FILM (ARCHIVE.ORG)",
   "grade": "ship",
   "crop": "1120:630:80:0",
   "file": "c02_s02.mp4",
@@ -146,8 +146,8 @@
  {
   "kind": "film",
   "src": "ia_NPC_11755.mp4",
-  "ss": 201.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP UNDER AIR ATTACK OFF OKINAWA, 16 APR 1945",
+  "ss": 201.8,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, 16 APR 1945",
   "grade": "ship",
   "file": "c02_s03.mp4",
   "dur": 4.96
@@ -182,7 +182,7 @@
   "kind": "film",
   "src": "ia_NPC_8708.mp4",
   "ss": 161.0,
-  "label": "OFFICERS AT INDIANAPOLIS' RAIL, IWO JIMA, FEB 1945 · U.S. NAVY FILM (NARA / ARCHIVE.ORG)",
+  "label": "OFFICERS ON INDIANAPOLIS' DECK, FEB 1945, NOT THE TWO COURIERS · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c02_s11.mp4",
   "dur": 4.4
@@ -216,7 +216,7 @@
  {
   "kind": "film",
   "src": "ia_NPC_8708.mp4",
-  "ss": 217.0,
+  "ss": 217.6,
   "label": "SAILORS ON INDIANAPOLIS' DECK, IWO JIMA, 1945 · U.S. NAVY FILM (NARA / ARCHIVE.ORG)",
   "grade": "ship",
   "file": "c02_s15.mp4",
@@ -238,21 +238,21 @@
  {
   "kind": "film",
   "src": "ia_NPC_4796a.mp4",
-  "ss": 5.0,
+  "ss": 6.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S 8-INCH TURRETS AND BRIDGE, JULY 1944",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c02_s17.mp4",
   "dur": 3.09
  },
  {
   "kind": "photo",
-  "src": "nara_505631723.jpg",
-  "label": "USS INDIANAPOLIS, 10 JULY 1945, DAYS BEFORE SHE SAILED · U.S. NAVY (NARA)",
+  "src": "cm_NH_124466.jpg",
+  "label": "USS INDIANAPOLIS UNDERWAY, 1943-44 (U.S. NAVY / NHHC VIA COMMONS)",
   "move": "in",
   "focus": [
-   0.75,
-   0.5
+   0.55,
+   0.45
   ],
   "grade": "ship",
   "file": "c02_s20.mp4",
@@ -261,7 +261,7 @@
  {
   "kind": "film",
   "src": "nara_77256.mp4",
-  "ss": 357.0,
+  "ss": 360.9,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · TINIAN'S FLAT COAST SEEN FROM THE SEA, JULY 1944",
   "grade": "ship",
   "file": "c02_s24.mp4",
@@ -304,9 +304,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_79810.mp4",
-  "ss": 397.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · OPEN SEA IN THE WESTERN PACIFIC, SEP 1945",
+  "src": "nara_78371.mp4",
+  "ss": 22.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A LONE SHIP'S WAKE ON THE OPEN SEA, FROM THE AIR",
   "grade": "ship",
   "file": "c03_s04.mp4",
   "dur": 4.02
@@ -314,7 +314,7 @@
  {
   "kind": "film",
   "src": "nara_79722.mp4",
-  "ss": 9.0,
+  "ss": 9.6,
   "label": "APRA HARBOR, GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c03_s05.mp4",
@@ -346,7 +346,7 @@
   "kind": "film",
   "src": "ia_NPC__5211.mp4",
   "ss": 20.0,
-  "label": "OFFICERS AT INDIANAPOLIS' RAIL OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
+  "label": "ADMIRALS AT INDIANAPOLIS' RAIL, JULY 1944, BEFORE McVAY'S COMMAND · U.S. NAVY FILM",
   "grade": "ship",
   "crop": "1120:630:80:0",
   "file": "c03_s08.mp4",
@@ -355,8 +355,8 @@
  {
   "kind": "film",
   "src": "ia_NPC_15514.mp4",
-  "ss": 29.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE'S PERISCOPE CUTS THE SEA (U.S. BOAT), 1945",
+  "ss": 2.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE RUNS ON THE SURFACE (U.S. BOAT), 1945",
   "grade": "ship",
   "file": "c03_s09.mp4",
   "dur": 2.25
@@ -364,8 +364,8 @@
  {
   "kind": "film",
   "src": "nara_79867.mp4",
-  "ss": 105.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S CONNING TOWER (I-400, NOT I-53), AUG 1945",
+  "ss": 105.8,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-53), AUG 1945",
   "grade": "ship",
   "file": "c03_s10.mp4",
   "dur": 2.57
@@ -386,7 +386,7 @@
  {
   "kind": "film",
   "src": "nara_78371.mp4",
-  "ss": 105.0,
+  "ss": 105.8,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SHIP'S LONG WAKE ON THE OPEN SEA, FROM THE AIR, 1945",
   "grade": "ship",
   "file": "c03_s19.mp4",
@@ -408,7 +408,7 @@
  {
   "kind": "film",
   "src": "nara_79345.mp4",
-  "ss": 252.5,
+  "ss": 257.3,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SMALL WARSHIP AT SEA UNDER BIG CLOUDS, AUG 1945",
   "grade": "ship",
   "file": "c03_s22.mp4",
@@ -427,7 +427,7 @@
   "kind": "film",
   "src": "nara_79867.mp4",
   "ss": 53.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S CONNING TOWER AND FLAG (I-400, NOT I-58), AUG 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S FLAG (I-400, NOT I-58), AUG 1945",
   "grade": "ship",
   "file": "c03_s24.mp4",
   "dur": 3.01
@@ -436,29 +436,29 @@
   "kind": "film",
   "src": "ia_NPC_2649.mp4",
   "ss": 6.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FROM A SUBMARINE'S BRIDGE, HER BOW CUTS THE SWELL (U.S. BOAT), 1942",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE'S BOW CUTS THE SWELL (U.S. BOAT), 1942",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c03_s25.mp4",
   "dur": 2.96
  },
  {
   "kind": "film",
   "src": "nara_79867.mp4",
-  "ss": 233.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-58) LOW ON THE WATER, AUG 1945",
+  "ss": 26.9,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-58), AUG 1945",
   "grade": "ship",
   "file": "c04_s01.mp4",
   "dur": 4.17
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Indianapolis_CA_35_19_N_29301.jpg",
+  "src": "cm_USS_Indianapolis_CA_35_19_N_29301_c.jpg",
   "label": "HER BRIDGE AND FORWARD FUNNEL, MARE ISLAND, APR 1942 · U.S. NAVY (NHHC VIA COMMONS)",
   "move": "in",
   "focus": [
-   0.42,
-   0.3
+   0.45,
+   0.35
   ],
   "grade": "ship",
   "file": "c04_s05.mp4",
@@ -467,11 +467,11 @@
  {
   "kind": "film",
   "src": "nara_78469.mp4",
-  "ss": 252.2,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · OVER THE BOW OF A HEAVY CRUISER OF HER TYPE (USS CHESTER), 1945",
+  "ss": 254.2,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · OVER A HEAVY CRUISER'S BOW (USS CHESTER), 1945",
   "grade": "ship",
   "file": "c04_s06.mp4",
-  "dur": 3.25
+  "dur": 2.47
  },
  {
   "kind": "film",
@@ -480,13 +480,17 @@
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A LADDER ABOARD HER SISTER SHIP USS PORTLAND, SEP 1945",
   "grade": "ship",
   "file": "c04_s07.mp4",
-  "dur": 3.1
+  "dur": 3.88
  },
  {
-  "kind": "film",
-  "src": "ia_NPC_8708.mp4",
-  "ss": 254.5,
-  "label": "SAILORS HANDLE A MAIL BALLOON ON USS INDIANAPOLIS' DECK, FEB 1945 · U.S. NAVY FILM (NARA)",
+  "kind": "photo",
+  "src": "cm_USS_Indianapolis_CA_35_inboard_and_outboard_prof.jpg",
+  "label": "USS INDIANAPOLIS INBOARD PROFILE, c.1944 · U.S. NAVY (WIKIMEDIA COMMONS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.35
+  ],
   "grade": "ship",
   "file": "c04_s08.mp4",
   "dur": 5.14
@@ -501,15 +505,12 @@
   "dur": 3.16
  },
  {
-  "kind": "photo",
-  "src": "cm_USS_Indianapolis_CA_35_19_N_29298.jpg",
-  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 20 APR 1942 · U.S. NAVY (NHHC VIA COMMONS)",
-  "move": "in",
-  "focus": [
-   0.52,
-   0.41
-  ],
+  "kind": "film",
+  "src": "ia_NPC__5211.mp4",
+  "ss": 97.0,
+  "label": "USS INDIANAPOLIS OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)",
   "grade": "ship",
+  "crop": "1120:630:80:0",
   "file": "c04_s14.mp4",
   "dur": 4.91
  },
@@ -534,7 +535,7 @@
  {
   "kind": "film",
   "src": "nara_79345.mp4",
-  "ss": 187.0,
+  "ss": 186.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A SMALL RAFT ADRIFT ON THE OPEN SEA",
   "grade": "ship",
   "file": "c05_s01.mp4",
@@ -542,9 +543,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_420971.mp4",
-  "ss": 252.2,
-  "label": "A KAPOK LIFE JACKET OF THE KIND THEY WORE (MUSEUM) · U.S. NAVY VIDEO, 2015 (DVIDS)",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 99.0,
+  "label": "A KAPOK LIFE JACKET OF THE KIND THEY WORE (MUSEUM) · U.S. NAVY ALL HANDS VIDEO, 2019 (DVIDS)",
   "grade": "none",
   "file": "c05_s02.mp4",
   "dur": 2.85
@@ -553,7 +554,7 @@
   "kind": "film",
   "src": "ia_NPC_11032.mp4",
   "ss": 264.3,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AIRMEN IN KAPOK LIFE JACKETS, RESCUE EXERCISE, MARIANAS, FEB 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · AIRMEN IN KAPOK LIFE JACKETS, RESCUE EXERCISE, FEB 1945",
   "grade": "ship",
   "file": "c05_s03.mp4",
   "dur": 2.09
@@ -561,20 +562,11 @@
  {
   "kind": "film",
   "src": "nara_79345.mp4",
-  "ss": 229.0,
+  "ss": 232.8,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · SMALL RAFTS ON A DARK SEA AT DUSK",
   "grade": "ship",
   "file": "c05_s04.mp4",
-  "dur": 2.7
- },
- {
-  "kind": "film",
-  "src": "dvids_vid_895105.mp4",
-  "ss": 52.3,
-  "label": "ILLUSTRATIVE · MODERN · U.S. NAVY VIDEO, 2023 · EYE LEVEL ON THE OPEN PACIFIC",
-  "grade": "none",
-  "file": "c05_s05.mp4",
-  "dur": 3.19
+  "dur": 5.54
  },
  {
   "kind": "film",
@@ -582,13 +574,22 @@
   "ss": 326.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE",
   "grade": "ship",
+  "file": "c05_s05.mp4",
+  "dur": 2.59
+ },
+ {
+  "kind": "film",
+  "src": "nara_79321.mp4",
+  "ss": 328.5,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE",
+  "grade": "ship",
   "file": "c05_s06.mp4",
-  "dur": 6.04
+  "dur": 3.8
  },
  {
   "kind": "film",
   "src": "ia_NPC_11032.mp4",
-  "ss": 227.0,
+  "ss": 224.8,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · THE OPEN SEA OFF THE MARIANAS, FEB 1945",
   "grade": "ship",
   "file": "c05_s08.mp4",
@@ -597,8 +598,8 @@
  {
   "kind": "film",
   "src": "nara_79722.mp4",
-  "ss": 118.5,
-  "label": "INDIANAPOLIS SURVIVORS COME ASHORE AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
+  "ss": 107.4,
+  "label": "INDIANAPOLIS SURVIVORS COME DOWN THE GANGWAY AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c05_s09.mp4",
   "dur": 4.36
@@ -606,7 +607,7 @@
  {
   "kind": "film",
   "src": "nara_79321.mp4",
-  "ss": 441.0,
+  "ss": 463.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · AN EMPTY RAFT ADRIFT",
   "grade": "ship",
   "file": "c05_s11.mp4",
@@ -616,24 +617,24 @@
   "kind": "film",
   "src": "ia_NPC_11032.mp4",
   "ss": 238.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN SWIMMING IN THE OPEN SEA, AIR-SEA RESCUE EXERCISE, FEB 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN SWIMMING IN THE OPEN SEA, RESCUE EXERCISE, FEB 1945",
   "grade": "ship",
   "file": "c05_s12.mp4",
   "dur": 4.42
  },
  {
   "kind": "film",
-  "src": "dvids_vid_719008.mp4",
-  "ss": 100.2,
-  "label": "A KAPOK LIFE JACKET (MUSEUM) · U.S. NAVY ALL HANDS VIDEO, 2019 (DVIDS)",
-  "grade": "none",
+  "src": "nara_79321.mp4",
+  "ss": 84.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A RESCUED AIRMAN IN A WET KAPOK LIFE JACKET",
+  "grade": "ship",
   "file": "c05_s14.mp4",
   "dur": 2.21
  },
  {
   "kind": "film",
   "src": "ia_NPC_11036.mp4",
-  "ss": 6.0,
+  "ss": 8.3,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A NAVY SEAPLANE BASE ASHORE, SAIPAN, FEB 1945",
   "grade": "ship",
   "file": "c05_s15.mp4",
@@ -642,7 +643,7 @@
  {
   "kind": "film",
   "src": "nara_79722.mp4",
-  "ss": 9.0,
+  "ss": 9.6,
   "label": "APRA HARBOR, GUAM, AUG 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c05_s20.mp4",
@@ -659,12 +660,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Indianapolis_in_1945_off_Mare_Island_CA.jpg",
-  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JUL 1945 · U.S. NAVY (NARA VIA COMMONS)",
+  "src": "cm_USS_Indianapolis_CA_35_underway_in_1944_stbd.jpg",
+  "label": "USS INDIANAPOLIS UNDERWAY, 1944 (U.S. NAVY / NHHC VIA COMMONS)",
   "move": "in",
   "focus": [
-   0.5,
-   0.5
+   0.62,
+   0.45
   ],
   "grade": "ship",
   "file": "c05_s23.mp4",
@@ -673,7 +674,7 @@
  {
   "kind": "photo",
   "src": "cm_NH_94917.jpg",
-  "label": "ILLUSTRATIVE · A PV-1 VENTURA, THE TYPE OF PATROL BOMBER GWINN FLEW, c.1943 (U.S. NAVY / NHHC)",
+  "label": "ILLUSTRATIVE · A PV-1 VENTURA, THE PATROL BOMBER TYPE GWINN FLEW, c.1943 (U.S. NAVY / NHHC)",
   "move": "in",
   "focus": [
    0.55,
@@ -687,7 +688,7 @@
   "kind": "film",
   "src": "nara_78371.mp4",
   "ss": 21.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A PATROL PLANE",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A SHIP'S WAKE FAR BELOW A FLYING BOAT",
   "grade": "ship",
   "file": "c06_s03.mp4",
   "dur": 2.65
@@ -703,9 +704,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_78371.mp4",
-  "ss": 42.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · OVER THE SEA FROM A PATROL PLANE",
+  "src": "nara_79321.mp4",
+  "ss": 345.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A FLYING BOAT",
   "grade": "ship",
   "file": "c06_s06.mp4",
   "dur": 2.81
@@ -716,7 +717,7 @@
   "ss": 72.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA TAKES OFF, 1944",
   "grade": "ship",
-  "crop": "1138:640:71:0",
+  "crop": "1008:567:136:0",
   "file": "c06_s07.mp4",
   "dur": 2.41
  },
@@ -749,7 +750,7 @@
  {
   "kind": "film",
   "src": "ia_NPC_16244.mp4",
-  "ss": 305.0,
+  "ss": 310.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA TAXIS AND TAKES OFF, 1942",
   "grade": "ship",
   "file": "c06_s10.mp4",
@@ -767,10 +768,10 @@
  {
   "kind": "film",
   "src": "ia_NPC_1940.mp4",
-  "ss": 13.0,
+  "ss": 13.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY'S WING FLOAT ON THE WATER, 1943",
   "grade": "ship",
-  "crop": "1138:640:71:0",
+  "crop": "1008:567:136:0",
   "file": "c06_s12.mp4",
   "dur": 3.02
  },
@@ -778,7 +779,7 @@
   "kind": "film",
   "src": "nara_79321.mp4",
   "ss": 177.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A NAVY FLYING BOAT (A PBM, NOT A PBY) LANDS ON THE OPEN SEA, 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBM FLYING BOAT (NOT A PBY) LANDS ON THE OPEN SEA, 1945",
   "grade": "ship",
   "file": "c06_s13.mp4",
   "dur": 2.85
@@ -803,11 +804,10 @@
  },
  {
   "kind": "film",
-  "src": "ia_NPC_1940.mp4",
-  "ss": 72.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA'S WING OVER THE WATER, 1943",
+  "src": "nara_78371.mp4",
+  "ss": 46.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A FLYING BOAT'S WING OVER THE OPEN SEA",
   "grade": "ship",
-  "crop": "1138:640:71:0",
   "file": "c06_s16.mp4",
   "dur": 2.75
  },
@@ -817,15 +817,15 @@
   "ss": 225.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A FLYING BOAT ON THE WATER AT SUNSET, 1943",
   "grade": "ship",
-  "crop": "1138:640:71:0",
+  "crop": "1008:567:136:0",
   "file": "c06_s17.mp4",
   "dur": 3.12
  },
  {
   "kind": "film",
   "src": "nara_79345.mp4",
-  "ss": 267.0,
-  "label": "SAILORS AT A SHIP'S RAIL · AUG 1945 RESCUE REEL, U.S. NAVY (NARA) · SHIP NOT IDENTIFIED",
+  "ss": 254.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, AUG 1945",
   "grade": "ship",
   "file": "c06_s19.mp4",
   "dur": 3.98
@@ -833,7 +833,7 @@
  {
   "kind": "film",
   "src": "nara_79810.mp4",
-  "ss": 341.0,
+  "ss": 344.2,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SEA, SEP 1945",
   "grade": "ship",
   "file": "c06_s20.mp4",
@@ -851,7 +851,7 @@
  {
   "kind": "film",
   "src": "nara_79442.mp4",
-  "ss": 551.0,
+  "ss": 553.7,
   "label": "THE HOSPITAL SHIP CARRYING INDIANAPOLIS SURVIVORS, PELELIU, AUG 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c06_s23.mp4",
@@ -860,7 +860,7 @@
  {
   "kind": "film",
   "src": "nara_79442.mp4",
-  "ss": 131.0,
+  "ss": 134.7,
   "label": "INDIANAPOLIS SURVIVORS REACH PELELIU, AUG 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c06_s25.mp4",
@@ -923,7 +923,7 @@
   "kind": "film",
   "src": "nara_79804.mp4",
   "ss": 77.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE OFFICER SIGNS A SURRENDER, USS PORTLAND, 2 SEP 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · JAPAN SIGNS A SURRENDER ON USS PORTLAND, 2 SEP 1945",
   "grade": "ship",
   "file": "c06_s38.mp4",
   "dur": 4.08
@@ -940,7 +940,7 @@
  {
   "kind": "film",
   "src": "ia_NPC_8708.mp4",
-  "ss": 173.0,
+  "ss": 174.2,
   "label": "ADM. NIMITZ CLIMBS ABOARD USS INDIANAPOLIS, IWO JIMA, 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c07_s01.mp4",
@@ -972,7 +972,7 @@
   "kind": "film",
   "src": "nara_79804.mp4",
   "ss": 57.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · SAILORS AND MARINES IN RANKS ON HER SISTER SHIP USS PORTLAND, SEP 1945",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · SAILORS AND MARINES IN RANKS ON USS PORTLAND, SEP 1945",
   "grade": "ship",
   "file": "c07_s06.mp4",
   "dur": 4.05
@@ -980,39 +980,40 @@
  {
   "kind": "film",
   "src": "ia_NPC_4796a.mp4",
-  "ss": 5.0,
+  "ss": 5.8,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S TURRETS AND BRIDGE, 1944",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c07_s10.mp4",
   "dur": 2.59
  },
  {
   "kind": "film",
   "src": "ia_NPC_4796a.mp4",
-  "ss": 117.0,
+  "ss": 116.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS ON A HEAVY CRUISER'S BRIDGE WING, 1944",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c07_s11.mp4",
   "dur": 3.55
  },
  {
   "kind": "film",
   "src": "ia_NPC_15446.mp4",
-  "ss": 137.0,
+  "ss": 181.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · SURRENDERED JAPANESE SUBMARINES AT KURE, 1945 (NOT I-58)",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c07_s12.mp4",
   "dur": 4.56
  },
  {
   "kind": "film",
-  "src": "nara_79867.mp4",
-  "ss": 53.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE'S CONNING TOWER (I-400, NOT HIS I-58), AUG 1945",
+  "src": "ia_NPC_15446.mp4",
+  "ss": 97.6,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · CONNING TOWER OF I-402 AT KURE, 1945 (NOT HIS I-58)",
   "grade": "ship",
+  "crop": "1008:567:136:0",
   "file": "c07_s14.mp4",
   "dur": 3.73
  },
@@ -1028,7 +1029,7 @@
  {
   "kind": "film",
   "src": "ia_NPC_11755.mp4",
-  "ss": 201.0,
+  "ss": 201.6,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TASK GROUP UNDER AIR ATTACK OFF OKINAWA, APR 1945",
   "grade": "ship",
   "file": "c07_s18.mp4",
@@ -1037,7 +1038,7 @@
  {
   "kind": "film",
   "src": "ia_NPC_11755.mp4",
-  "ss": 181.0,
+  "ss": 211.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, APR 1945",
   "grade": "ship",
   "file": "c07_s19.mp4",
@@ -1067,20 +1068,11 @@
  },
  {
   "kind": "film",
-  "src": "ia_NPC_8708.mp4",
-  "ss": 317.0,
-  "label": "OFFICERS PIPED ABOARD USS INDIANAPOLIS, 1945 · U.S. NAVY FILM (NARA)",
-  "grade": "ship",
-  "file": "c07_s24.mp4",
-  "dur": 2.28
- },
- {
-  "kind": "film",
   "src": "nara_79804.mp4",
-  "ss": 129.0,
+  "ss": 130.6,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS READ A DOCUMENT ABOARD USS PORTLAND, SEP 1945",
   "grade": "ship",
-  "file": "c07_s25.mp4",
+  "file": "c07_s24.mp4",
   "dur": 5.13
  },
  {
@@ -1089,8 +1081,8 @@
   "ss": 3.0,
   "label": "ADMIRALS WALK USS INDIANAPOLIS' DECK, JULY 1944 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
-  "crop": "1120:630:80:0",
-  "file": "c07_s26.mp4",
+  "crop": "1008:567:136:0",
+  "file": "c07_s25.mp4",
   "dur": 4.99
  },
  {
@@ -1099,7 +1091,7 @@
   "ss": 372.4,
   "label": "AN ADMIRAL AT USS INDIANAPOLIS' RAIL, 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
-  "file": "c07_s29.mp4",
+  "file": "c07_s28.mp4",
   "dur": 5.47
  },
  {
@@ -1112,13 +1104,13 @@
    0.4
   ],
   "grade": "ship",
-  "file": "c07_s30.mp4",
+  "file": "c07_s29.mp4",
   "dur": 4.93
  },
  {
   "kind": "film",
   "src": "dvids_vid_640884.mp4",
-  "ss": 21.0,
+  "ss": 34.3,
   "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · SHIPS ON THE OPEN PHILIPPINE SEA, 2018 (DVIDS)",
   "grade": "none",
   "file": "c08_s01.mp4",
@@ -1135,21 +1127,21 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_760743.mp4",
-  "ss": 68.5,
-  "label": "THE NAME ON THE PLAQUE WALL OF USS INDIANAPOLIS (LCS 17), 2020 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_420971.mp4",
+  "ss": 52.2,
+  "label": "THE SHIP'S BELL, U.S.S. INDIANAPOLIS 1932 · U.S. NAVY VIDEO, 2015 (DVIDS)",
   "grade": "none",
   "file": "c08_s03.mp4",
-  "dur": 3.03
+  "dur": 3.73
  },
  {
   "kind": "film",
   "src": "dvids_vid_420971.mp4",
-  "ss": 52.0,
-  "label": "THE SHIP'S BELL, U.S.S. INDIANAPOLIS 1932 · U.S. NAVY VIDEO, 2015 (DVIDS)",
+  "ss": 37.3,
+  "label": "A SURVIVOR'S NAMEPLATE: USS INDIANAPOLIS (CA-35) · U.S. NAVY VIDEO, 2015 (DVIDS)",
   "grade": "none",
   "file": "c08_s04.mp4",
-  "dur": 2.9
+  "dur": 2.2
  },
  {
   "kind": "photo",
@@ -1162,31 +1154,39 @@
   ],
   "grade": "ship",
   "file": "c08_s05.mp4",
-  "dur": 2.51
+  "dur": 2.81
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_420971.mp4",
-  "ss": 304.5,
-  "label": "THE INDIANAPOLIS MEMORIAL WALL OF NAMES · U.S. NAVY VIDEO, 2015 (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "dvids_img_6673183.jpg",
+  "label": "A SAILOR AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "grade": "ship",
   "file": "c08_s08.mp4",
   "dur": 3.7
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_719008.mp4",
-  "ss": 60.2,
-  "label": "THE USS INDIANAPOLIS EXHIBIT, NAVAL HISTORY AND HERITAGE COMMAND · U.S. NAVY VIDEO (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "cm_USS_Cecil_J_Doyle_DE_368_war_diary_1_5_August_19.jpg",
+  "label": "A PAGE OF THE WAR DIARY OF USS CECIL J. DOYLE, AUGUST 1945 (U.S. NAVY / NARA)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "grade": "ship",
   "file": "c08_s10.mp4",
   "dur": 5.79
  },
  {
   "kind": "film",
-  "src": "dvids_vid_420971.mp4",
-  "ss": 41.0,
-  "label": "USS INDIANAPOLIS SURVIVOR CLEATUS LEBOW, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_719008.mp4",
+  "ss": 22.0,
+  "label": "A USS INDIANAPOLIS SURVIVOR, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s11.mp4",
   "dur": 2.87
@@ -1194,8 +1194,8 @@
  {
   "kind": "film",
   "src": "dvids_vid_719008.mp4",
-  "ss": 21.0,
-  "label": "A USS INDIANAPOLIS SURVIVOR, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
+  "ss": 92.0,
+  "label": "SURVIVOR CLEATUS LEBOW, INTERVIEWED 2015 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s12.mp4",
   "dur": 2.8
@@ -1212,7 +1212,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_420942.mp4",
-  "ss": 16.5,
+  "ss": 18.5,
   "label": "SAILORS GIVE ROSES TO USS INDIANAPOLIS SURVIVORS, 70TH REUNION, 2015 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c08_s14.mp4",
@@ -1224,7 +1224,7 @@
   "ss": 161.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · JAPANESE SUBMARINES MOORED AT KURE, 1945 (NOT I-58)",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c08_s18.mp4",
   "dur": 5.88
  },
@@ -1243,7 +1243,7 @@
   "ss": 85.0,
   "label": "USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c08_s23.mp4",
   "dur": 5.38
  },
@@ -1258,9 +1258,9 @@
  },
  {
   "kind": "film",
-  "src": "dvids_vid_420971.mp4",
-  "ss": 217.0,
-  "label": "SAILORS GIVE ROSES TO USS INDIANAPOLIS SURVIVORS, 2015 · U.S. NAVY (DVIDS)",
+  "src": "dvids_vid_618346.mp4",
+  "ss": 214.0,
+  "label": "MARINE SURVIVOR EDGAR HARRELL IS HONOURED, KENTUCKY, 2018 · U.S. MARINE CORPS (DVIDS)",
   "grade": "none",
   "file": "c08_s25.mp4",
   "dur": 3.3
@@ -1281,7 +1281,7 @@
  {
   "kind": "film",
   "src": "dvids_vid_640884.mp4",
-  "ss": 4.2,
+  "ss": 5.5,
   "label": "ILLUSTRATIVE · U.S. NAVY VIDEO · THE OPEN PHILIPPINE SEA FROM HIGH ABOVE, 2018 (DVIDS)",
   "grade": "none",
   "file": "c09_s02.mp4",
@@ -1316,7 +1316,7 @@
  {
   "kind": "photo",
   "src": "dvids_img_4576813.jpg",
-  "label": "SURVIVOR HAROLD BRAY (LEFT) AT THE 2018 USS INDIANAPOLIS REUNION, 20 JULY 2018 (U.S. NAVY / DVIDS)",
+  "label": "SURVIVOR HAROLD BRAY (LEFT) AT THE USS INDIANAPOLIS REUNION, 20 JULY 2018 (U.S. NAVY / DVIDS)",
   "move": "in",
   "focus": [
    0.3,
@@ -1360,7 +1360,7 @@
  {
   "kind": "photo",
   "src": "dvids_img_7342883.jpg",
-  "label": "SAILORS PREPARE TO LAY A WREATH FOR USS INDIANAPOLIS, MAYPORT, 29 JULY 2022 (U.S. NAVY / DVIDS)",
+  "label": "SAILORS PREPARE A WREATH FOR USS INDIANAPOLIS, MAYPORT, 29 JULY 2022 (U.S. NAVY / DVIDS)",
   "move": "in",
   "focus": [
    0.5,
@@ -1371,18 +1371,22 @@
   "dur": 4.92
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_1010719.mp4",
-  "ss": 0.0,
-  "label": "THE USS INDIANAPOLIS MEMORIAL WALL OF NAMES · NHHC VIDEO, 2026 (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "dvids_img_6673184.jpg",
+  "label": "A SAILOR AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)",
+  "move": "in",
+  "focus": [
+   0.22,
+   0.62
+  ],
+  "grade": "ship",
   "file": "c09_s15.mp4",
   "dur": 3.07
  },
  {
   "kind": "photo",
   "src": "dvids_img_6673185.jpg",
-  "label": "SAILORS LAY A WREATH AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 (U.S. NAVY / DVIDS)",
+  "label": "SAILORS LAY A WREATH AT THE USS INDIANAPOLIS MEMORIAL, MAY 2021 (U.S. NAVY / DVIDS)",
   "move": "in",
   "focus": [
    0.5,
@@ -1390,7 +1394,7 @@
   ],
   "grade": "ship",
   "file": "c09_s17.mp4",
-  "dur": 4.33
+  "dur": 3.23
  },
  {
   "kind": "film",
@@ -1402,19 +1406,23 @@
   "dur": 4.18
  },
  {
-  "kind": "film",
-  "src": "dvids_vid_719008.mp4",
-  "ss": 73.0,
-  "label": "SAILORS GIVE ROSES TO SURVIVORS AT THEIR REUNION, 2015 · U.S. NAVY (DVIDS)",
-  "grade": "none",
+  "kind": "photo",
+  "src": "dvids_img_5863327.jpg",
+  "label": "SURVIVOR DICK THELEN AT LCS 17'S COMMISSIONING, BURNS HARBOR, OCT 2019 · U.S. NAVY (DVIDS)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "grade": "ship",
   "file": "c09_s19.mp4",
   "dur": 3.12
  },
  {
   "kind": "film",
-  "src": "nara_79345.mp4",
-  "ss": 224.5,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A SHIP'S BOAT IN HEAVY SWELL, RESCUE AT SEA, AUG 1945",
+  "src": "ia_NPC_11032.mp4",
+  "ss": 246.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · MEN IN LIFE JACKETS SWIM TO A RAFT, RESCUE DRILL, FEB 1945",
   "grade": "ship",
   "file": "c09_s21.mp4",
   "dur": 5.64
@@ -1426,12 +1434,12 @@
   "label": "OFFICERS POSED ON USS INDIANAPOLIS' DECK, 1945 · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c09_s25.mp4",
-  "dur": 3.94
+  "dur": 4.44
  },
  {
   "kind": "film",
   "src": "nara_77256.mp4",
-  "ss": 277.0,
+  "ss": 277.6,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A FLEET ANCHORAGE, 1944",
   "grade": "ship",
   "file": "c09_s27.mp4",
@@ -1452,14 +1460,14 @@
   "ss": 20.0,
   "label": "ADMIRALS AT USS INDIANAPOLIS' RAIL, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)",
   "grade": "ship",
-  "crop": "1120:630:80:0",
+  "crop": "1008:567:136:0",
   "file": "c09_s31.mp4",
   "dur": 5.84
  },
  {
   "kind": "film",
   "src": "dvids_vid_717176.mp4",
-  "ss": 2.0,
+  "ss": 1.5,
   "label": "USS INDIANAPOLIS (LCS 17), TODAY'S SHIP OF THE NAME, 2019 · U.S. NAVY (DVIDS)",
   "grade": "none",
   "file": "c09_s32.mp4",
@@ -1467,8 +1475,8 @@
  },
  {
   "kind": "photo",
-  "src": "nara_505631723.jpg",
-  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945 (U.S. NAVY / NARA)",
+  "src": "cm_NH_53230.jpg",
+  "label": "USS INDIANAPOLIS AT PEARL HARBOR, c.1937 (U.S. NAVY / NHHC NH 53230)",
   "move": "out",
   "focus": [
    0.5,
@@ -1494,7 +1502,7 @@
  {
   "kind": "photo",
   "src": "nara_148727930.jpg",
-  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945, SIX DAYS BEFORE HER LAST VOYAGE (U.S. NAVY / NARA)",
+  "label": "USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945, SIX DAYS BEFORE SHE SAILED (U.S. NAVY / NARA)",
   "move": "out",
   "focus": [
    0.5,
