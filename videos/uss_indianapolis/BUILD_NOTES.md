@@ -60,3 +60,20 @@ Critic fixes (both critics): no red X marks on timelines/maps (respect), ANIMATI
 ## Render v1, QA and critic round 1 (2026-12-08)
 - v1 master: 880.4 s, -14.0 LUFS, TP -1.8 dBFS, LRA 2.0; `check_video.py --listen` 0 fail 0 warn; mix animation 33, film 27, text 20, map 10, photo 10 %.
 - Critics: 2 on the first 2 min + 3 chapter groups (scores and fixes in `CRITICS_r1.md`). One fix round by three forks (one per chapter group, each editing only its shots files); check_video re-run before the re-render; v2 chain started (`full/build/chain2.sh`).
+
+## Render v2 + verification critic (2026-12-09)
+- v2 (`full/uss_indianapolis_full_v2.mp4`): 880.4 s, -14.0 LUFS, TP -1.5 dBTP, LRA 2.0 LU; `check_video.py --listen` 0 fail / 0 warn;
+  screen mix animation 33 %, film 24 %, text 21 %, photo 11 %, map 11 %. One map pre-render timed out (c03 s12), re-run by hand.
+- Verification critic (`full/critics/verify/CRITIC_verify.md`): 53 round-1 MUST fixes checked: 45 done, 0 missing, 8 broken; 7/10.
+- Fixes for v3 (`build/chain3.sh`):
+  - big-number cards (`N`): block raised (y 370 -> 285) so the subline clears the burned-in source label (5 shots); 4 OFFICERS subline
+    shortened and landed with the number.
+  - Bray "99": text moved left, over the sailors, not the woman beside him.
+  - c04 / c05 maps: unspoken GUAM / PELELIU pins dropped, cameras kept inside the baked tiles; pin no longer cut at the frame edge.
+  - Marks and McVay photos: new photo move `infocus` (tools/maps/archive_shots.py) keeps the face in frame from the first frame.
+  - McVay "stigma" card: smaller lines, no overlap.
+  - Ringed NARA yard photos (12 July 1945, 19-LCM-CA35-86917 / 86915) replaced: ONLY 1 card on the 10 July 1945 Mare Island photo
+    (U.S. Navy, Commons, PD), McVay timeline on NARA 19-LCM-CA35-886911.
+  - One-frame WebGL glitches in pre-rendered maps (c04 s02 frame 42, c09 s02 frame 92): `build/fix_map_glitch.py` scans every
+    p_*.mp4 for a frame unlike both neighbours and replaces it; now part of the chain after the map pre-render.
+- Re-checked 2026-12-09: no death notice for Harold Bray; angle kept.
