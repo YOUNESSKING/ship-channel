@@ -85,6 +85,7 @@ def boxes(move, focus, iw, ih, W, H):
         return box(1.04, fx, fy), box(1.16, fx, fy)
     if move == "in":  return box(1.0, 0.5, 0.5), box(1.22, fx, fy)
     if move == "out": return box(1.22, fx, fy), box(1.0, 0.5, 0.5)
+    if move == "infocus": return box(1.0, fx, fy), box(1.22, fx, fy)   # zoom that keeps the focus point (a face) in frame from the first frame
     pan = {"left": (0.62, 0.38, 0.5, 0.5), "right": (0.38, 0.62, 0.5, 0.5), "up": (0.5, 0.5, 0.62, 0.38), "down": (0.5, 0.5, 0.38, 0.62)}[move]
     return box(1.14, pan[0], pan[2]), box(1.14, pan[1], pan[3])
 
