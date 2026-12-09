@@ -1,10 +1,11 @@
 # USS Indianapolis: delivery (2026-12-09)
 
-**Download (one folder): https://gofile.io/d/A3JbAaHD**
+**Download (one folder): https://gofile.io/d/Kw3fBr7W** (v4, final)
+Fallback: v3 at https://gofile.io/d/A3JbAaHD (md5 7e70fcf30286cad07e6cfe1c0e834208).
 
 | file | md5 (checked against Gofile) |
 |---|---|
-| uss_indianapolis_full_v3.mp4 (master, 1080p30, 696 MB) | 7e70fcf30286cad07e6cfe1c0e834208 ✔ |
+| uss_indianapolis_full_v4.mp4 (master, 1080p30, 698 MB) | 0cc1140e75df84a4f2feb121191eaad4 ✔ |
 | T1_one_left.jpg | 476aa862a677cf5b635f070e7aefbff4 ✔ |
 | T2_12_minutes.jpg | 27b929fe59ce778c13a1ab5271d4663e ✔ |
 | T3_1_of_1195.jpg | deb711c9286aa13f0bbb91725482b552 ✔ |
@@ -30,6 +31,7 @@
   - pre-render words-vs-picture critic: 53 MUST, all fixed before the first render;
   - round 1 on v1: 5 critics, first 2 min 6.5 / 7.5, chapters 6-7.5; about 45 MUST fixed (`CRITICS_r1.md`);
   - verification critic on v2 (`full/critics/verify/CRITIC_verify.md`): 45/53 done, 8 broken, 7/10. The 8 broken items, plus two one-frame map glitches and an off-frame map label, were fixed in v3 and checked frame by frame on the master.
+  - parent review of v3: the 10 July 1945 Mare Island photo was used 4 times. In v4 it is used twice (c02 at about 1:40 and the end screen, 12+ min apart); 9:53 "ONLY 1" is now on NARA 19-N-14574 and the 10:20 McVay timeline on NARA 19-N-14582 (both PD, prewar, mount cropped off). Only c07 re-rendered; `check_video.py --listen` 0 fail / 0 warn; -14.0 LUFS, TP -1.5, LRA 2.0.
 - **Respect rules:**
   - no photos of the dead, no shark imagery or shark counts;
   - Jaws named only (never shown or heard);
@@ -54,11 +56,6 @@
 
 ## Open issues
 - **history.navy.mil was unreachable from the build machine.** NHHC pages were checked through search extracts and the NHHC material on DVIDS; PL 106-398 was read in full on govinfo (`research/FACTCHECK_A_script.md`). A human spot-check of the NHHC citations is advised.
-- **The 10 July 1945 Mare Island photo appears 4 times** (c02; 9:53 "ONLY 1"; 10:20, dimmed, under the McVay timeline; the end screen).
-  - These are different scans of one moment: NARA 86911, its Commons copy and NARA 886911.
-  - Two uses are 27 s apart.
-  - They replaced ringed yard photos the critic flagged.
-- **The "ONLY 1" subline sits close to its long source label** (9:53). It touches the label but does not cover it.
 - **Low resolution:**
   - Hashimoto's portrait is LOW-RES (PD-Japan, labelled);
   - a few 1945 film backgrounds are soft;

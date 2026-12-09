@@ -17,140 +17,14 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "THE PHILIPPINE SEA<small>HER LAST VOYAGE · JULY 1945</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "GUAM",
-      "cls": "place"
-     },
-     {
-      "text": "LEYTE GULF · THE PHILIPPINES",
-      "cls": "place"
-     },
-     {
-      "text": "USS INDIANAPOLIS · LOST HERE",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 135.8,
-       "lat": 11.8,
-       "alt": 2050,
-       "look": [
-        135.8,
-        13.4
-       ],
-       "fov": 40
-      },
-      {
-       "t": 3.3,
-       "lon": 135.8,
-       "lat": 11.95,
-       "alt": 2000,
-       "look": [
-        135.8,
-        13.4
-       ],
-       "fov": 40
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 144.79,
-       "lat": 13.44,
-       "at": 0.1
-      },
-      {
-       "lon": 125.55,
-       "lat": 10.75,
-       "at": "@sailed"
-      },
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "at": 0.1
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         144.79,
-         13.44
-        ],
-        [
-         134.8,
-         12.03
-        ]
-       ],
-       "color": 10476784,
-       "at": 0.4,
-       "dur": 2.0
-      },
-      {
-       "pts": [
-        [
-         134.8,
-         12.03
-        ],
-        [
-         125.55,
-         10.75
-        ]
-       ],
-       "color": 8365754,
-       "at": 2.3,
-       "dur": 0.8
-      }
-     ],
-     "rings": [
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "color": 10476784,
-       "radius": 6,
-       "at": 0.1
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s01.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s02",
@@ -211,90 +85,14 @@
    "id": "s06",
    "start": "t16.00",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "PHILIPPINE SEA<small>30 JULY 1945 · JUST AFTER MIDNIGHT</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "USS INDIANAPOLIS",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 135.6,
-       "lat": 10.2,
-       "alt": 420,
-       "look": [
-        134.8,
-        12.03
-       ],
-       "fov": 38
-      },
-      {
-       "t": 3.3,
-       "lon": 135.2,
-       "lat": 10.9,
-       "alt": 280,
-       "look": [
-        134.8,
-        12.05
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "at": "@midnight"
-      }
-     ],
-     "rings": [
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "color": 10476784,
-       "radius": 5,
-       "at": "@midnight"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c01_s06.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s07",

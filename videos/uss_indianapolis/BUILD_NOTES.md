@@ -83,3 +83,9 @@ Critic fixes (both critics): no red X marks on timelines/maps (respect), ANIMATI
 - v3: 880.4 s, -14.0 LUFS, TP -1.5, LRA 2.0; `check_video.py --listen` 0 fail / 0 warn; isolated-frame scan of the master 0 hits;
   the 8 broken verify items checked frame by frame (all fixed).
 - Delivered: https://gofile.io/d/A3JbAaHD (master + 3 thumbnails, md5 OK). See DELIVERY.md.
+
+## v4 (2026-12-09, parent review)
+- The 10 July 1945 Mare Island photo (NARA 86911 / Commons copy / NARA 886911 = one picture) was used 4 times in v3. Now 2 uses:
+  c02 and the end screen. 9:53 "ONLY 1" -> NARA 19-N-14574 crop; 10:20 McVay timeline bg -> NARA 19-N-14582 crop
+  (crops of the NARA mount cards: x .30-.92 / y .085-.71 and x .32-.88 / y .105-.675, saved as `*_c.jpg` in footage/src/photos).
+- Only c07 re-rendered (chain4.sh); QA 0 fail / 0 warn; -14.0 LUFS. Delivered https://gofile.io/d/Kw3fBr7W (md5 OK). v3 kept as fallback.

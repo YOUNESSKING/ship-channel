@@ -8,9 +8,6 @@ safe_area.js adjusted:
   size 25->25.4: CONGRESS LATER FOUND (2000)
   size 25->25.4: CHARLES B. McVAY III
   wrap: THE COURT-MARTIAL WENT AHEAD
-  fit x0.91: 2 CHARGES
-  fit x0.86: HIS ORDERS LEFT ZIGZAGGING
-  fit x0.81: HUNDREDS OF U.S. WARSHIPS
   wrap: CAPTAIN COURT-MARTIALED FOR LO
-  fit x0.78: CONGRESS LATER FOUND (2000)
+  fit x0.96: CONGRESS LATER FOUND (2000)
 PASS: no text breaks the size / safe-area / font rules (99.5 s checked every 0.5 s)
