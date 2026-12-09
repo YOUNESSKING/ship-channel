@@ -1,0 +1,482 @@
+# Material for review: 0-881 s of a YouTube documentary (draft)
+
+Channel: Fleet's End, faceless naval-history documentaries (14-24 min), AI narration, public-domain imagery only. Video: USS Indianapolis (CA-35), working title “Only One Man Is Left From the USS Indianapolis” (14:40). Sensitive mass-casualty topic: she delivered parts of the Hiroshima bomb to Tinian, was sunk by I-58 just after midnight on 30 July 1945; 1,195 aboard, 879 lost, 316 came home; four to five days in the water. The last living survivor, Harold Bray (99), is a living person: only official Navy/NHHC/DVIDS material, respectful wording. Captain McVay court-martialed, exonerated by Congress in 2000/2001 (verdict never formally overturned). Rules: no shark attack imagery or sensational shark talk, no shark counts; Jaws may be named but never shown or heard; no Petrel 2017 wreck footage, no news interviews, no photos of the dead; no torpedo/explosion sound over crew photos; the sinking and the days in the water get music silences. Owner sound rules: no sound on every cut (long form); no drone/waves beds.
+House style (owner-locked, do not critique the style itself, only how well it is executed): Oswald type, navy/cyan line art with one red accent, documentary 3D maps pre-rendered, labels on every film/photo (ILLUSTRATIVE when not this ship/event), neutral B&W grade on archive film. Sound rules (owner): NO sound effect on every cut (that is short-form style), effects only on moments that earn one; no drone or waves bed; projector bed under archive film only; one quiet music bed under the whole film with 2-3 planned silences.
+
+## Narration (start s, sentence)
+
+-    0.3  Nearly twelve hundred men sailed on the last voyage of the USS Indianapolis.
+-    5.8  Today, one of them is still alive.
+-    7.9  His name is Harold Bray.
+-    9.8  He is ninety nine.
+-   11.3  Days earlier, that ship had carried parts of the first atomic bomb used in war.
+-   16.1  Then, just after midnight on the thirtieth of July, two Japanese torpedoes hit her, and she sank in about twelve minutes.
+-   23.8  Close to nine hundred men went into the sea.
+-   26.6  For days, nobody came.
+-   28.3  Three hundred and sixteen came home.
+-   31.1  In 1975, the film Jaws made this story famous, and got parts of it wrong.
+-   37.4  Her captain was court martialed.
+-   39.6  It took more than half a century to put the word exonerated in his record.
+-   44.2  So how did nearly twelve hundred men come down to one last man?
+-   48.6  Most people know about the sharks.
+-   50.8  Almost nobody knows why no one even reported her missing.
+-   55.0  The answer runs through a secret cargo, a warning that never reached her captain, and a schoolboy's history project.
+-   63.1  To understand those days in the water, start with a crate.
+-   66.8  In the spring of 1945, off Okinawa, a Japanese suicide plane hit the Indianapolis.
+-   74.0  Its bomb went straight through her and killed nine of her crew.
+-   77.7  She limped home to Mare Island, in California, for repairs.
+-   81.7  That is where a young sailor named Harold Bray joined her.
+-   85.8  In July, the repairs were barely finished when she got new orders.
+-   90.1  At Hunters Point in San Francisco, sailors watched a large wooden crate being lifted aboard and lashed down on her hangar deck.
+-   98.5  A smaller, heavy canister was bolted to the floor of an officer's cabin.
+-  103.5  Two men rode with it, dressed as Army artillery officers.
+-  107.5  They were not artillery officers.
+-  109.8  They worked for the Manhattan Project.
+-  112.2  Inside the canister was uranium for the bomb called Little Boy.
+-  116.6  By the estimate of the Navy's own historians, it was about half of all the bomb grade uranium America had.
+-  124.2  Almost no one on board knew what they were carrying.
+-  127.5  Her captain, Charles McVay, was told only that every day he saved would shorten the war.
+-  133.4  She sailed at eight in the morning on the sixteenth of July.
+-  137.1  About three and a half hours earlier, in the New Mexico desert, the first atomic bomb had been tested.
+-  143.6  Nobody aboard knew that either.
+-  146.2  She ran to Pearl Harbor in seventy four and a half hours, a record.
+-  150.5  She stopped there only to refuel, and went on to the island of Tinian, in the Marianas.
+-  156.1  She arrived on the twenty sixth of July.
+-  158.8  The cargo was off the ship in about twenty minutes, on its way to an airfield built for the B 29 bombers.
+-  165.9  Remember that crate.
+-  167.4  Its story was not finished.
+-  170.2  From Tinian she sailed to Guam, and from Guam she was ordered west, to Leyte in the Philippines, to finish her crew's training.
+-  178.2  She would go alone.
+-  179.7  No destroyer would escort her.
+-  181.9  Officers at Guam judged an escort not necessary.
+-  185.6  Congress would later find that her captain's request for an escort was turned down.
+-  190.6  At the Navy's court of inquiry, McVay said only that under his orders he was given none.
+-  196.4  The route was not safe.
+-  198.3  Four days before she left Guam, a Japanese suicide torpedo had sunk an American destroyer escort, the Underhill, north east of the Philippines.
+-  208.2  Congress later found that Navy code breakers knew a Japanese submarine, I 58, was operating in the area of her course, and that McVay was not told.
+-  218.6  His orders left zigzagging up to him, the steering pattern that makes a ship harder to hit.
+-  224.2  On the night of the twenty ninth, the sky was dark and overcast, and the Indianapolis was sailing a straight course.
+-  231.3  Remember that word.
+-  232.8  Zigzag.
+-  233.9  It would follow her captain for the rest of his life.
+-  237.3  That day, she passed a small landing ship, LST seven hundred seventy nine.
+-  242.5  It was one of the last ships to see her.
+-  244.8  Somewhere ahead of her was that submarine, I 58.
+-  248.3  Her commander, Mochitsura Hashimoto, had been hunting in these waters for days.
+-  253.6  Just before midnight, the moon came out from behind the clouds, and his lookouts saw a dark shape on the horizon.
+-  261.2  Minutes later, Hashimoto fired six torpedoes.
+-  264.7  Just after midnight on the thirtieth of July, two of them hit the Indianapolis on her starboard side, forward.
+-  271.8  The first tore away her bow.
+-  273.8  The second struck further aft, near a fuel tank and a magazine.
+-  277.9  Fires broke out.
+-  279.6  Power failed across much of the ship.
+-  282.1  In the dark, men could not hear orders, and many could not find their way up from below.
+-  287.7  In the radio rooms, men tried to send a call for help.
+-  291.3  Navy investigators could find no station that had received it.
+-  295.7  She began to list, then roll.
+-  297.9  Her bow went down and her stern rose out of the water.
+-  301.2  About twelve minutes after the first hit, she was gone.
+-  304.6  About three hundred men went down with her.
+-  307.4  Close to nine hundred were in the water, in the middle of the Philippine Sea.
+-  311.8  Think about that.
+-  313.3  Twelve minutes, and a heavy cruiser six hundred feet long had disappeared.
+-  317.8  Congress would later call it the worst sea disaster in the history of the United States Navy.
+-  324.5  Very few of them had a raft.
+-  326.7  Most had only a kapok life jacket, and some had nothing at all.
+-  330.9  The sea was covered in fuel oil.
+-  333.3  It burned their eyes and filled their throats.
+-  336.1  When the sun came up on the first morning, they could not see their ship, and they could not see each other.
+-  341.8  The current had spread them into groups, some of them miles apart.
+-  346.3  And the next part is the one everyone thinks they know.
+-  349.8  Survivors described shark attacks, and some men were taken.
+-  353.8  But no one knows how many, and most of the men who died in the water died of other things.
+-  359.4  Thirst.
+-  360.5  Exposure.
+-  361.8  Wounds and burns.
+-  363.6  Some swallowed salt water, and it drove them out of their minds.
+-  367.6  Their life jackets, rated to keep a man afloat for only a few days, slowly soaked through.
+-  374.0  Meanwhile, on land, the Indianapolis was due at Leyte on the thirty first of July.
+-  379.7  She did not arrive.
+-  381.3  And nobody reported it.
+-  383.3  Her orders to the training group had arrived garbled, and the group's staff never decoded them.
+-  389.1  The officers at Leyte who tracked ships did not raise an alarm.
+-  393.2  The Navy's own inquiry would later blame the system for tracking ships.
+-  397.6  Four officers were disciplined.
+-  399.8  Think about that.
+-  401.3  Close to nine hundred men were in the water, and nobody on land knew the ship was gone.
+-  407.3  On the fourth day, the second of August, late in the morning, a Navy patrol bomber flew over that stretch of sea on a routine flight.
+-  415.4  The pilot, Lieutenant Wilbur Gwinn, happened to look down at the water.
+-  419.7  He saw an oil slick.
+-  421.4  Then he saw men.
+-  423.0  He had found them by accident.
+-  425.5  Help came in the order it could.
+-  427.5  A seaplane, a PBY Catalina flown by Lieutenant Adrian Marks, reached them that afternoon.
+-  433.8  Marks saw men alone in the water, and he made a choice against standing orders.
+-  438.8  He landed his plane on the open sea.
+-  441.3  His crew pulled in more than fifty men.
+-  443.8  When the cabin was full, they tied survivors onto the wings and kept them there into the night, until a ship could take them off.
+-  451.8  That night, the destroyer escort Cecil J Doyle arrived first.
+-  456.1  Her captain, Graham Claytor, made a decision of his own.
+-  459.7  He pointed her big searchlight straight up into the sky, so that every man in the water could see that help had come.
+-  466.4  Four nights earlier, the moon had shown her to a submarine.
+-  469.9  Now a light in the sky was bringing them home.
+-  473.0  The Doyle sent the first message saying who these men were.
+-  476.6  She took aboard more than ninety survivors, including the men from Marks's seaplane.
+-  481.8  The plane itself was too damaged to fly again, so the Doyle sank it with gunfire.
+-  487.7  Through the next day, the ships pulled the last living men from the sea.
+-  491.7  Of the one thousand one hundred and ninety five men who sailed, eight hundred and seventy nine were lost.
+-  498.0  Three hundred and sixteen came home.
+-  500.7  Harold Bray was one of them.
+-  503.2  Four days after they were found, on the sixth of August, a B 29 took off from Tinian and dropped the bomb on Hiroshima.
+-  511.3  Inside it was uranium the Indianapolis had carried.
+-  515.1  Her survivors were in hospital when it fell.
+-  517.9  And when the Navy finally announced her loss, on the fourteenth of August, it was the same day the world learned that Japan had surrendered.
+-  526.1  Her story was buried under the biggest news of the war.
+-  530.3  Then came the question of blame.
+-  532.6  In December 1945, Charles McVay stood before a court martial at the Washington Navy Yard.
+-  539.6  Congress later found that the Navy's top commanders in the Pacific, Nimitz and Spruance, had opposed a trial.
+-  546.9  It went ahead anyway.
+-  548.6  He faced two charges.
+-  550.6  Failing to order abandon ship in time.
+-  553.3  And hazarding his ship by failing to zigzag.
+-  556.7  He was cleared of the first.
+-  558.6  The second was harder to answer, even though his orders had left zigzagging up to him.
+-  564.0  For that charge, the Navy brought in a witness unlike any before.
+-  568.2  On the thirteenth of December, the man who had sunk the Indianapolis took the stand.
+-  573.3  Mochitsura Hashimoto, brought from Japan, told the court that zigzagging would not have saved her.
+-  579.6  An American submarine commander said the same.
+-  582.7  The court convicted McVay anyway.
+-  585.4  Congress later found that, out of hundreds of American warships lost in combat in the war, he was the only captain court martialed for losing his ship to the enemy.
+-  595.9  It looked like the end of the matter.
+-  598.0  It wasn't.
+-  599.2  The court itself recommended mercy, and the Navy Secretary remitted the sentence in full.
+-  604.8  McVay went back to duty.
+-  606.8  In February 1946, the Navy even said in a public release that he had been neither charged with, nor tried for, losing his ship.
+-  616.2  But the guilty verdict stayed on his record.
+-  618.8  He retired in 1949 as a rear admiral.
+-  623.1  Congress would later find that he never recovered from the stigma of the court martial.
+-  628.2  In 1968, Charles McVay took his own life.
+-  633.1  Seven years later came the film.
+-  635.4  In the 1975 movie Jaws, a shark hunter named Quint tells the story in one long scene.
+-  642.8  For millions of people, that speech was the first time they heard the name Indianapolis.
+-  648.0  But he dates the sinking to June.
+-  650.1  He puts eleven hundred men in the water, when the real number was close to nine hundred.
+-  655.5  And he leaves the impression that the sharks took almost everyone else.
+-  659.6  They did not.
+-  661.4  Still, the speech did something the records had not done.
+-  664.7  Years later, a sixth grader in Pensacola, Florida, named Hunter Scott saw the film and chose the Indianapolis for a school history project.
+-  674.2  He sent questions to the survivors.
+-  676.7  Their answers kept saying the same thing.
+-  679.1  Their captain had been made to carry the blame.
+-  682.2  The project went further than anyone expected.
+-  685.3  It reached Congress.
+-  686.9  In September 1999, the boy and the survivors went to Washington, and the Senate Armed Services Committee listened.
+-  695.0  Two months later came a letter from Japan.
+-  697.6  Hashimoto, by then an old man, wrote to the committee that he could have sunk the Indianapolis whether she zigzagged or not.
+-  705.8  In October 2000, Congress put a section into a defense law.
+-  710.2  It said McVay's record should now reflect that he is exonerated for the loss of his ship.
+-  715.9  In July 2001, the Secretary of the Navy placed those words in his official file.
+-  721.9  The guilty verdict was never formally overturned.
+-  725.4  But fifty six years after the sinking, the word exonerated was in his record.
+-  730.5  Congress asked the Navy to honour the crew, and later voted them the Congressional Gold Medal.
+-  736.8  There was still one thing missing.
+-  738.9  The ship herself.
+-  740.5  For seventy two years, nobody knew exactly where she lay.
+-  744.4  Then a Navy historian, Richard Hulver, went back to the logbook of that small landing ship, LST seven hundred seventy nine, which had passed her on her final day.
+-  754.8  Its position moved the search.
+-  756.9  In August 2017, a research team found the Indianapolis more than three miles down, on the floor of the Philippine Sea, dozens of miles from where the Navy had placed her.
+-  768.9  The wreck is a war grave, and it still belongs to the Navy.
+-  773.0  Harold Bray told the Navy that the discovery was a day he had been looking forward to for seventy two years.
+-  780.5  A year later, only fourteen survivors were left.
+-  783.8  In 2022, the Navy changed the status of thirteen of her lost sailors from unaccounted for to buried at sea.
+-  792.0  And in November 2026, researchers working with the ship's Legacy Organization said they had traced the last eight men buried at sea, whose families may never have been told, and were looking for those families, eighty one years late.
+-  807.4  The reunions grew smaller every summer.
+-  810.1  Since 2022, Harold Bray has been the last.
+-  814.2  A Navy caption credits him with helping to save eighteen of his shipmates in the water.
+-  819.4  In June he turned ninety nine, in the California town where he has lived for more than seventy years, and the town dedicated a monument to him.
+-  828.9  So how did nearly twelve hundred men come down to one?
+-  832.5  Because the ship sailed alone, and Congress found that a warning never reached her captain.
+-  837.7  Because when she did not arrive, nobody reported her missing.
+-  841.5  Because afterwards, as the survivors always said, the Navy needed someone to blame.
+-  847.1  And underneath even that, because for decades most people heard this story from a movie, not from the record.
+-  854.3  What do you think?
+-  855.8  Should a captain carry the blame for a warning that never reached him?
+-  859.8  Tell me in the comments.
+-  862.2  Nearly twelve hundred men sailed on her last voyage.
+-  865.7  One of them is still alive.
+
+## Shot list (start s, length s, type, label / what it is)
+
+-    0.0   3.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-    3.2   2.5s  still photo, slow push | USS INDIANAPOLIS UNDERWAY, 1939 · U.S. NAVY (NHHC VIA COMMONS)
+-    5.7   2.1s  still photo, slow push | HAROLD BRAY, INDIANAPOLIS SURVIVOR, AT THE 2018 REUNION (AGE 91) · U.S. NAVY (DVIDS)
+-    7.8   3.4s  still photo, slow push + big number 99 (HAROLD BRAY · THE LAST LIVING SURVIVOR) landing on its word | HAROLD BRAY (SEATED) WITH CHIEF SELECTEES, BENICIA, 2023 (AGE 96) · U.S. NAVY (DVIDS)
+-   11.2   4.8s  ANIMATION/SCHEMATIC line-art scene 'indy-plan' {"title": "PARTS OF THE FIRST ATOMIC BOMB USED IN WAR", "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE"} | 
+-   16.0   3.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   19.3   1.9s  ANIMATION/SCHEMATIC line-art scene 'indy-plan' {"title": "TWO TORPEDOES · 30 JULY 1945", "kicker": "ANIMATION · SCHEMATIC · JUST AFTER MIDNIGHT · HIT POSITIONS APPROXIMATE"} | 
+-   21.2   2.5s  archive/Navy film (moving) + big number 12 (SHE SANK IN ABOUT) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · A TARGET HULK BREAKS UP AFTER A TORPEDO TEST, 1945
+-   23.6   2.8s  ANIMATION/SCHEMATIC line-art scene 'indy-bars' {"title": "CLOSE TO 900 INTO THE SEA", "kicker": "ANIMATION · MEN · NHHC FINAL ACCOUNTING (2018)", "items": [{"label": "1,195 SAILED", "from": 0, "to": 1195, "at": 0.1}, {"label": "CLOSE TO 900 WENT INTO THE SEA", "from": 0, "to": 900, "soft": 800, "at": 0.58}]} | 
+-   26.4   1.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · EMPTY OPEN SEA SEEN FROM A FLYING BOAT, 1945
+-   28.2   2.8s  archive/Navy film (moving) + big number 316 (CAME HOME) landing on its word | INDIANAPOLIS SURVIVORS COME ASHORE AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)
+-   31.0   4.2s  archive/Navy film (moving) + big number 1975 (A HOLLYWOOD FILM) landing on its word | SAILORS GIVE ROSES TO INDIANAPOLIS SURVIVORS, 2015 REUNION · U.S. NAVY (DVIDS)
+-   35.2   2.1s  archive/Navy film (moving) + kinetic type: AND GOT PARTS OF IT / WRONG | THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS · NHHC VIDEO, 2026 (DVIDS)
+-   37.3   2.2s  still photo, slow push | CAPT. CHARLES B. McVAY III WITH WAR CORRESPONDENTS, AUG 1945 · U.S. NAVY (NARA)
+-   39.5   4.6s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"title": "COURT-MARTIAL TO EXONERATED", "items": [{"year": 1945, "label": "COURT-MARTIALED", "at": 0.1}, {"year": 2001, "label": ["EXONERATED", "IN HIS RECORD"], "at": 2.72, "red": true}]} | 
+-   44.1   4.4s  archive/Navy film (moving) + kinetic type: HOW DID NEARLY 1,200 MEN / COME DOWN TO ONE? | THE USS INDIANAPOLIS NATIONAL MEMORIAL, INDIANAPOLIS · U.S. NAVY ALL HANDS, 2019 (DVIDS)
+-   48.5   2.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · MEN IN KAPOK LIFE JACKETS, RESCUE EXERCISE, FEB 1945
+-   50.6   4.2s  still photo, slow push + kinetic type: NO ONE EVEN REPORTED / HER MISSING | U.S. NAVY CHART OF HER LAST VOYAGE: GUAM TOWARD LEYTE (U.S. NAVY / COMMONS)
+-   54.9   5.2s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "THE ANSWER RUNS THROUGH", "kicker": "THREE THREADS", "cards": [{"tag": "THREAD 1", "kind": "text", "lines": ["A SECRET", "CARGO"], "at": 1.5}, {"tag": "THREAD 2", "kind": "text", "lines": ["A WARNING THAT", "NEVER REACHED", "HER CAPTAIN"], "small": "CONGRESS LATER FOUND (2000)", "red": tru | 
+-   60.0   2.6s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "THE ANSWER RUNS THROUGH", "kicker": "THREE THREADS", "cards": [{"tag": "THREAD 1", "kind": "text", "lines": ["A SECRET", "CARGO"], "at": -2}, {"tag": "THREAD 2", "kind": "text", "lines": ["A WARNING THAT", "NEVER REACHED", "HER CAPTAIN"], "small": "CONGRESS LATER FOUND (2000)", "red": true | 
+-   62.7   2.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   65.4   3.9s  ANIMATION/SCHEMATIC line-art scene 'indy-plan' {"title": "START WITH A CRATE", "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE"} | 
+-   69.3   4.6s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, 16 APR 1945
+-   73.9   3.7s  ANIMATION/SCHEMATIC line-art scene 'indy-cut' {"title": "OFF OKINAWA, 31 MARCH 1945", "kicker": "ANIMATION · SCHEMATIC · POSITION APPROXIMATE"} | 
+-   77.6   4.0s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   81.6   4.1s  still photo, slow push + lower third HE JOINED HER HERE / SEAMAN 2ND CLASS HAROLD BRAY · HIS FIRST SHIP | USS INDIANAPOLIS AT THE PIER, MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)
+-   85.7   4.4s  still photo, slow push | USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945, REPAIRS DONE · U.S. NAVY (NARA)
+-   90.0   2.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   92.7   5.6s  ANIMATION/SCHEMATIC line-art scene 'indy-plan' {"title": "HUNTERS POINT, SAN FRANCISCO, JULY 1945", "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE"} | 
+-   98.3   5.0s  ANIMATION/SCHEMATIC line-art scene 'indy-plan' {"title": "THE CANISTER", "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE"} | 
+-  103.4   4.1s  archive/Navy film (moving) | ILLUSTRATIVE · OFFICERS ON INDIANAPOLIS' DECK, FEB 1945, NOT THE COURIERS · NAVY FILM (NARA)
+-  107.4   4.6s  still photo, slow push + lower third THEY WORKED FOR / THE MANHATTAN PROJECT | PROJECT ALBERTA, THE MANHATTAN PROJECT TEAM ON TINIAN, 1945 (U.S. GOVERNMENT / COMMONS)
+-  112.0   4.5s  still photo, slow push + big number U-235 (INSIDE THE CANISTER) landing on its word | A LITTLE BOY-TYPE BOMB, THE TYPE DROPPED ON HIROSHIMA (U.S. GOVERNMENT / COMMONS)
+-  116.5   5.7s  ANIMATION/SCHEMATIC line-art scene 'indy-bars' {"title": "ABOUT HALF", "kicker": "ANIMATION · BY THE ESTIMATE OF THE NAVY'S OWN HISTORIANS (NHHC) · JULY 1945", "items": [{"label": "ALL THE BOMB-GRADE URANIUM AMERICA HAD", "from": 0, "to": 100, "at": 0.3}, {"label": "IN THE CANISTER: ABOUT HALF", "from": 0, "to": 50, "at": 3.54, "hero": true}]} | 
+-  122.2   5.2s  archive/Navy film (moving) | SAILORS ON INDIANAPOLIS' DECK, IWO JIMA, 1945 · U.S. NAVY FILM (NARA / ARCHIVE.ORG)
+-  127.4   3.1s  still photo, slow push + lower third HER BRIDGE · HER CAPTAIN WAS / CAPT. CHARLES B. McVAY III | INDIANAPOLIS' BRIDGE AND FUNNELS, MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)
+-  130.5   2.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S 8-INCH TURRETS AND BRIDGE, JULY 1944
+-  133.3   3.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  137.0   3.9s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "16 JULY 1945 · THE SAME MORNING", "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  140.9   5.2s  still photo, slow push + kinetic type: THE FIRST ATOMIC BOMB WAS TESTED / NOBODY ABOARD KNEW | USS INDIANAPOLIS UNDERWAY, 1943-44 (U.S. NAVY / NHHC VIA COMMONS)
+-  146.1   4.4s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE RUN TO TINIAN, JULY 1945", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  150.4   5.6s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE RUN TO TINIAN, JULY 1945", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  156.0   2.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  158.7   3.1s  archive/Navy film (moving) + big number ≈20 (THE CARGO WAS OFF THE SHIP IN) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · TINIAN'S FLAT COAST SEEN FROM THE SEA, JULY 1944
+-  161.8   3.9s  still photo, slow push | NORTH FIELD, TINIAN, THE B-29 BASE, 1945 (USAAF / NARA)
+-  165.7   4.0s  still photo, slow push + kinetic type: REMEMBER THAT CRATE / ITS STORY WAS NOT FINISHED | NORTH FIELD, TINIAN, SUMMER 1945 (U.S. GOVERNMENT / COMMONS)
+-  169.8   2.8s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  172.5   3.7s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "GUAM TO LEYTE, ALONE", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  176.2   1.9s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S 5-INCH MOUNT AT SEA (USS CHESTER), FEB 1945
+-  178.1   3.7s  archive/Navy film (moving) + big number NONE (DESTROYER ESCORT) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A LONE SHIP'S WAKE ON THE OPEN SEA, FROM THE AIR
+-  181.8   3.7s  archive/Navy film (moving) + kinetic type: AN ESCORT? / NOT NECESSARY | APRA HARBOR, GUAM, AUG 1945 · U.S. NAVY FILM (NARA)
+-  185.5   5.0s  still photo, slow push + kinetic type: HIS REQUEST FOR AN ESCORT / WAS TURNED DOWN | USS INDIANAPOLIS UNDERWAY, 1944 (U.S. NAVY / NHHC VIA COMMONS)
+-  190.5   2.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · SENIOR NAVY OFFICERS CONFER ON A WARSHIP'S DECK, FEB 1945
+-  192.6   3.7s  still photo, slow push + kinetic type: UNDER HIS ORDERS / HE WAS GIVEN NONE | USS INDIANAPOLIS AT MARE ISLAND, APRIL 1942 (U.S. NAVY / NHHC VIA COMMONS)
+-  196.3   1.9s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "GUAM TO LEYTE, ALONE", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  198.2   2.2s  still photo, slow push | JAPANESE SUBMARINES I-53 (LEFT) AND I-58, KURE, 1945 (JAPANESE NAVY PHOTO / COMMONS)
+-  200.4   4.6s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "24 JULY 1945 · USS UNDERHILL", "kind": "text", "lines": ["SUNK BY A KAITEN", "SUICIDE TORPEDO", "FROM SUBMARINE I-53"], "small": "FOUR DAYS BEFORE SHE LEFT GUAM", "at": 0.64}], "head": "24 JULY 1945 · NORTH-EAST OF LUZON", "kicker": "PUBLIC LAW 106-398 · NOT OUR VERDICT: THE FIND | 
+-  205.1   3.0s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  208.1   4.4s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "24 JULY 1945 · USS UNDERHILL", "kind": "text", "lines": ["SUNK BY A KAITEN", "SUICIDE TORPEDO", "FROM SUBMARINE I-53"], "small": "FOUR DAYS BEFORE SHE LEFT GUAM", "at": -2}, {"tag": "CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["CODE-BREAKERS KNEW", "I-58 WAS IN THE",  | 
+-  212.5   3.8s  still photo, slow push | JAPANESE SUBMARINES I-58 AND I-53 AFTER THE SURRENDER, 1945 (U.S. NAVY 80-G-351895 / COMMONS)
+-  216.3   2.2s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "24 JULY 1945 · USS UNDERHILL", "kind": "text", "lines": ["SUNK BY A KAITEN", "SUICIDE TORPEDO", "FROM SUBMARINE I-53"], "small": "FOUR DAYS BEFORE SHE LEFT GUAM", "at": -2}, {"tag": "CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["CODE-BREAKERS KNEW", "I-58 WAS IN THE",  | 
+-  218.5   5.6s  ANIMATION/SCHEMATIC line-art scene 'indy-top' {"title": "ZIGZAG: A STEERING PATTERN", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  224.1   4.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  228.2   3.0s  ANIMATION/SCHEMATIC line-art scene 'indy-top' {"title": "NIGHT OF 29 JULY 1945", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE"} | 
+-  231.2   2.6s  archive/Navy film (moving) + kinetic type: REMEMBER THAT WORD / ZIGZAG | ILLUSTRATIVE · U.S. NAVY FILM · A SHIP'S LONG WAKE ON THE OPEN SEA, FROM THE AIR, 1945
+-  233.8   3.4s  still photo, slow push | CAPT. CHARLES B. McVAY III, AUG 1945 (U.S. NAVY / NARA)
+-  237.2   2.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  240.1   4.5s  archive/Navy film (moving) + big number LST-779 (A SMALL LANDING SHIP) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · A SMALL WARSHIP AT SEA UNDER BIG CLOUDS, AUG 1945
+-  244.6   3.6s  still photo, slow push | I-58 ON HER TRIAL RUN, TOKYO BAY, SEPT 1944 (JAPANESE NAVY PHOTO / COMMONS)
+-  248.2   2.7s  still photo, slow push + lower third I-58'S COMMANDER / CMDR. MOCHITSURA HASHIMOTO | CMDR. MOCHITSURA HASHIMOTO, WARTIME PORTRAIT (JAPANESE PHOTO, PD / COMMONS) · LOW-RES
+-  250.8   2.6s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A SUBMARINE'S BOW CUTS THE SWELL (U.S. BOAT), 1942
+-  253.5   3.8s  ANIMATION/SCHEMATIC line-art scene 'indy-eras' {"title": "NIGHT OF 29–30 JULY 1945", "kicker": "ANIMATION · SCHEMATIC · THE VIEW FROM I-58"} | 
+-  257.3   3.5s  ANIMATION/SCHEMATIC line-art scene 'indy-eras' {"title": "NIGHT OF 29–30 JULY 1945", "kicker": "ANIMATION · SCHEMATIC · THE VIEW FROM I-58"} | 
+-  260.8   3.8s  archive/Navy film (moving) + big number 6 (HASHIMOTO FIRED) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · A JAPANESE SUBMARINE (I-400, NOT I-58), AUG 1945
+-  264.6   3.6s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  268.2   5.4s  ANIMATION/SCHEMATIC line-art scene 'indy-top' {"title": "30 JULY 1945 · JUST AFTER MIDNIGHT", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE"} | 
+-  273.6   4.1s  ANIMATION/SCHEMATIC line-art scene 'indy-cut' {"title": "TWO HITS, FORWARD", "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE"} | 
+-  277.8   4.2s  still photo, slow push + kinetic type: FIRES / POWER FAILED | HER BRIDGE AND FORWARD FUNNEL, MARE ISLAND, APR 1942 · U.S. NAVY (NHHC VIA COMMONS)
+-  282.0   2.1s  archive/Navy film (moving) + kinetic type: IN THE DARK | ILLUSTRATIVE · U.S. NAVY FILM · OVER A HEAVY CRUISER'S BOW (USS CHESTER), 1945
+-  284.1   3.5s  ANIMATION/SCHEMATIC line-art scene 'indy-cut' {"title": "BELOW DECKS, IN THE DARK", "kicker": "ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE"} | 
+-  287.6   4.8s  still photo, slow push + kinetic type: RADIO ROOMS / A CALL FOR HELP | USS INDIANAPOLIS INBOARD PROFILE, c.1944 · U.S. NAVY (WIKIMEDIA COMMONS)
+-  292.4   3.2s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "NAVY COURT OF INQUIRY, 1945 ", "kicker": "ANIMATION · THE NAVY'S OWN FINDING", "cards": [{"tag": "HER CALL FOR HELP", "kind": "text", "lines": ["NO STATION ON RECORD", "RECEIVED IT"], "small": "SOURCE: NAVY COURT OF INQUIRY (NHHC)", "at": 1.22, "red": true}]} | 
+-  295.6   5.5s  ANIMATION/SCHEMATIC line-art scene 'indy-sink' {"title": "ABOUT TWELVE MINUTES", "kicker": "ANIMATION · SCHEMATIC · 30 JULY 1945 · TIMES APPROXIMATE"} | 
+-  301.1   3.4s  ANIMATION/SCHEMATIC line-art scene 'indy-sink' {"title": "ABOUT TWELVE MINUTES", "kicker": "ANIMATION · SCHEMATIC · 30 JULY 1945 · TIMES APPROXIMATE"} | 
+-  304.5   2.8s  archive/Navy film (moving) + big number ≈300 (WENT DOWN WITH HER) landing on its word | SAILORS OF USS INDIANAPOLIS (LCS 17) HONOR THE CA-35 CREW AT SEA, 2020 · U.S. NAVY (DVIDS)
+-  307.3   5.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  313.1   4.6s  archive/Navy film (moving) + big number 12 (A HEAVY CRUISER ≈600 FT LONG, GONE IN) landing on its word | USS INDIANAPOLIS OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)
+-  317.7   1.7s  still photo, slow push | USS INDIANAPOLIS UNDERWAY, 1943-44 (U.S. NAVY / NHHC VIA COMMONS)
+-  319.4   4.7s  archive/Navy film (moving) + kinetic type: THE WORST SEA DISASTER / IN THE HISTORY OF THE UNITED STATES NAVY | THE CREW OF USS INDIANAPOLIS (LCS 17) AT A MEMORIAL AT SEA, 2020 · U.S. NAVY (DVIDS)
+-  324.0   2.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A SMALL RAFT ADRIFT ON THE OPEN SEA
+-  326.6   2.5s  archive/Navy film (moving) | A KAPOK LIFE JACKET OF THE KIND THEY WORE (MUSEUM) · U.S. NAVY ALL HANDS VIDEO, 2019 (DVIDS)
+-  329.1   1.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · MEN IN LIFE VESTS IN THE SEA, AIR-SEA RESCUE EXERCISE, FEB 1945
+-  330.8   5.2s  archive/Navy film (moving) + kinetic type: FUEL OIL / IT BURNED THEIR EYES AND THROATS | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · SMALL RAFTS ON A DARK SEA AT DUSK
+-  336.0   2.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE
+-  338.2   3.5s  archive/Navy film (moving) + kinetic type: NO SHIP / NO ONE IN SIGHT | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE
+-  341.7   4.5s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "SPREAD BY THE CURRENT", "kicker": "ANIMATION · SCHEMATIC · GROUPS AND DRIFT ILLUSTRATIVE, NOT PLOTTED"} | 
+-  346.2   3.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · THE OPEN SEA OFF THE MARIANAS, FEB 1945
+-  349.7   4.0s  archive/Navy film (moving) | INDIANAPOLIS SURVIVORS COME DOWN THE GANGWAY AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)
+-  353.7   5.7s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "WHAT THE RECORD SHOWS ", "kicker": "ANIMATION · SURVIVOR ACCOUNTS AND HISTORIANS", "cards": [{"tag": "SURVIVORS' ACCOUNTS", "kind": "text", "lines": ["HOW MANY WERE TAKEN:", "NO ONE KNOWS"], "small": "NO RELIABLE COUNT EXISTS", "at": 0.62}, {"tag": "THE MEN WHO DIED IN THE WATER", "kind":  | 
+-  359.3   4.1s  archive/Navy film (moving) + kinetic type: THIRST / EXPOSURE / WOUNDS AND BURNS | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · AN EMPTY RAFT ADRIFT
+-  363.5   4.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · MEN SWIMMING IN THE OPEN SEA, RESCUE EXERCISE, FEB 1945
+-  367.5   4.5s  ANIMATION/SCHEMATIC line-art scene 'indy-bars' {"title": "DAYS IN THE WATER", "kicker": "ANIMATION · TIMES APPROXIMATE · KAPOK RATING: UP TO 3 DAYS (ALL HANDS, U.S. NAVY)", "items": [{"label": "IN THE WATER", "sub": "NEARLY FIVE DAYS", "from": 0, "to": 4.5, "at": 0.3}, {"label": "KAPOK LIFE JACKET", "sub": "RATED FOR UP TO 3 DAYS", "from": 0, "t | 
+-  372.0   1.9s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A RESCUED AIRMAN IN A WET KAPOK LIFE JACKET
+-  373.9   1.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A NAVY SEAPLANE BASE ASHORE, SAIPAN, FEB 1945
+-  375.6   4.0s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "DUE AT LEYTE, 31 JULY", "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  379.6   3.6s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "DUE AT LEYTE, 31 JULY", "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  383.1   5.8s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "THE MESSAGE ABOUT HER ", "kicker": "ANIMATION · SOURCE: THE NAVY'S INQUIRY (NHHC)", "cards": [{"tag": "HER ORDERS TO THE TRAINING GROUP", "kind": "text", "lines": ["ARRIVED", "GARBLED"], "small": "SOURCE: NAVY INQUIRY (NHHC)", "at": 2.32}, {"tag": "THE GROUP'S STAFF", "kind": "text", "line | 
+-  388.9   4.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  393.1   4.4s  archive/Navy film (moving) + kinetic type: THE NAVY'S OWN INQUIRY / BLAMED THE SYSTEM | APRA HARBOR, GUAM, AUG 1945 · U.S. NAVY FILM (NARA)
+-  397.5   2.2s  archive/Navy film (moving) + big number 4 (THE NAVY DISCIPLINED) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · OFFICERS ON A WARSHIP'S DECK (NOT THE OFFICERS DISCIPLINED)
+-  399.7   4.0s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  403.7   3.2s  still photo, slow push + kinetic type: NOBODY ON LAND / KNEW SHE WAS GONE | USS INDIANAPOLIS UNDERWAY, 1944 (U.S. NAVY / NHHC VIA COMMONS)
+-  406.9   4.0s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  410.9   4.4s  still photo, slow push | ILLUSTRATIVE · A PV-1 VENTURA, THE PATROL BOMBER TYPE GWINN FLEW, c.1943 (U.S. NAVY / NHHC)
+-  415.3   2.3s  archive/Navy film (moving) + lower third THE PILOT / LT (JG) WILBUR C. GWINN | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A SHIP'S WAKE FAR BELOW A FLYING BOAT
+-  417.6   3.7s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "2 AUGUST: A ROUTINE PATROL", "kicker": "ANIMATION · TRACK AND POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  421.3   1.6s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN IN A RAFT, SEEN FROM A PATROL PLANE
+-  422.9   2.5s  archive/Navy film (moving) + kinetic type: FOUND / BY ACCIDENT | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A FLYING BOAT
+-  425.3   2.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA TAKES OFF, 1944
+-  427.4   2.3s  still photo, slow push | ILLUSTRATIVE · A PBY-5A CATALINA, THE TYPE MARKS FLEW, ALEUTIANS, MAR 1943 (U.S. NAVY / NARA)
+-  429.7   2.3s  still photo, slow push | LT R. ADRIAN MARKS IN FRONT OF HIS PLANE, 6 AUG 1945 · U.S. NAVY (NARA 80-G-346866)
+-  432.0   1.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA TAXIS AND TAKES OFF, 1942
+-  433.7   2.3s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN ALONE IN A RAFT ON THE OPEN SEA
+-  436.0   2.7s  archive/Navy film (moving) + kinetic type: AGAINST / STANDING ORDERS | ILLUSTRATIVE · U.S. NAVY FILM · A PBY'S WING FLOAT ON THE WATER, 1943
+-  438.6   2.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A PBM FLYING BOAT (NOT A PBY) LANDS ON THE OPEN SEA, 1945
+-  441.2   2.6s  archive/Navy film (moving) + big number 50+ (MARKS' CREW PULLED IN) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN HAULED TO A FLYING BOAT
+-  443.7   2.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · THE HULL OF A PBY CATALINA, 1942
+-  446.5   2.4s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A FLYING BOAT'S WING OVER THE OPEN SEA
+-  448.9   2.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A FLYING BOAT ON THE WATER AT SUNSET, 1943
+-  451.7   4.3s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "NIGHT OF 2–3 AUGUST", "kicker": "ANIMATION · POSITIONS AND TRACK APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  456.0   3.6s  archive/Navy film (moving) + lower third HER CAPTAIN / LT CDR W. GRAHAM CLAYTOR JR. | ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER ESCORT AT SEA, AUG 1945
+-  459.6   3.3s  archive/Navy film (moving) + kinetic type: HER SEARCHLIGHT / STRAIGHT UP | ILLUSTRATIVE · U.S. NAVY FILM · A DESTROYER AT SEA, SEP 1945
+-  462.9   3.3s  archive/Navy film (moving) | SURVIVORS ON A RAFT ALONGSIDE A RESCUE SHIP · AUG 1945 RESCUE REEL, U.S. NAVY (NARA)
+-  466.3   3.6s  ANIMATION/SCHEMATIC line-art scene 'indy-eras' {"title": "NIGHT OF 29–30 JULY 1945", "kicker": "ANIMATION · SCHEMATIC · THE VIEW FROM I-58"} | 
+-  469.8   3.1s  archive/Navy film (moving) | THE HOSPITAL SHIP CARRYING INDIANAPOLIS SURVIVORS, PELELIU, AUG 1945 · U.S. NAVY FILM (NARA)
+-  472.9   3.6s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "USS CECIL J. DOYLE, 2–3 AUG 1945 ", "kicker": "ANIMATION · SOURCE: NHHC (H-GRAM 051)", "cards": [{"tag": "HER FIRST MESSAGE", "kind": "text", "lines": ["THEY ARE", "INDIANAPOLIS SURVIVORS"], "small": "SOURCE: NHHC", "at": 1.26, "red": true}]} | 
+-  476.5   5.1s  archive/Navy film (moving) + big number 90+ (USS CECIL J. DOYLE TOOK ABOARD) landing on its word | INDIANAPOLIS SURVIVORS REACH PELELIU, AUG 1945 · U.S. NAVY FILM (NARA)
+-  481.7   3.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A PBY CATALINA'S ENGINE AND HULL, 1942
+-  484.7   2.9s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A SHIP'S GUN FIRES (NOT THE DOYLE)
+-  487.6   4.0s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THROUGH 3 AUGUST", "kicker": "ANIMATION · SCHEMATIC · SHIPS' TRACKS ILLUSTRATIVE · MAP: NATURAL EARTH"} | 
+-  491.6   3.8s  ANIMATION/SCHEMATIC line-art scene 'indy-count' {"kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING (2018)"} | 
+-  495.3   2.6s  ANIMATION/SCHEMATIC line-art scene 'indy-count' {"kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING (2018)"} | 
+-  497.9   2.7s  ANIMATION/SCHEMATIC line-art scene 'indy-count' {"kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING (2018)"} | 
+-  500.6   2.5s  still photo, slow push | SURVIVOR HAROLD BRAY WITH NAVY CHIEF SELECTEES, BENICIA, SEP 2023 · U.S. NAVY (DVIDS)
+-  503.1   3.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  506.7   2.3s  archive/Navy film (moving) | A B-29 OF THE 509TH GROUP IN FLIGHT, 1945 · U.S. GOVERNMENT FILM (DOE / NARA)
+-  509.0   5.9s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "6 AUGUST 1945", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  514.9   2.8s  still photo, slow push | INDIANAPOLIS SURVIVORS IN THE HOSPITAL ON PELELIU, AUG 1945 · U.S. NAVY (NARA)
+-  517.8   4.4s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1945.5767123287671, "text": "30 JUL", "label": "SUNK", "at": 0.1}, {"year": 1945.5849315068492, "text": "2 AUG", "label": "FOUND", "at": 0.3}, {"year": 1945.5958904109589, "text": "6 AUG", "label": "HIROSHIMA", "at": 0.5}, {"year": 1945.6178082191782, "text": "14 AUG", "label": " | 
+-  522.2   3.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · JAPAN SIGNS A SURRENDER ON USS PORTLAND, 2 SEP 1945
+-  525.9   3.9s  archive/Navy film (moving) + kinetic type: HER STORY / BURIED / UNDER THE BIGGEST NEWS OF THE WAR | ILLUSTRATIVE · U.S. NAVY FILM · THE CREW OF HER SISTER SHIP USS PORTLAND, 2 SEP 1945
+-  529.9   2.6s  archive/Navy film (moving) | ADM. NIMITZ CLIMBS ABOARD USS INDIANAPOLIS, IWO JIMA, 1945 · U.S. NAVY FILM (NARA)
+-  532.5   3.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  535.8   3.7s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  539.5   4.1s  archive/Navy film (moving) | OFFICERS AT USS INDIANAPOLIS' RAIL OFF IWO JIMA, FEB 1945 · U.S. NAVY FILM (NARA)
+-  543.6   3.1s  still photo, slow push + kinetic type: NIMITZ AND SPRUANCE / OPPOSED A TRIAL | ADMIRALS NIMITZ, KING AND SPRUANCE ABOARD USS INDIANAPOLIS, JULY 1944 (U.S. NAVY / NHHC)
+-  546.7   3.7s  archive/Navy film (moving) + big number 2 (THE COURT-MARTIAL WENT AHEAD) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · SAILORS AND MARINES IN RANKS ON USS PORTLAND, SEP 1945
+-  550.4   2.8s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": 0.05, "stamp_at": 99}], "head": "THE COURT-MARTIAL, ", "kicker": "ANIMATION · WASHINGTON NAVY YARD, 3–19 DEC 1945 · THE COURT | 
+-  553.2   3.4s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": 99}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  556.6   1.8s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": 0.38}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small":  | 
+-  558.5   2.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A HEAVY CRUISER'S TURRETS AND BRIDGE, 1944
+-  560.7   3.2s  archive/Navy film (moving) + kinetic type: HIS ORDERS LEFT ZIGZAGGING / UP TO HIM | ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS ON A HEAVY CRUISER'S BRIDGE WING, 1944
+-  563.9   4.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · SURRENDERED JAPANESE SUBMARINES AT KURE, 1945 (NOT I-58)
+-  568.1   5.0s  ANIMATION/SCHEMATIC line-art scene 'indy-case' {"title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III", "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS", "cards": [{"date": "13 DEC 1945", "tag": "WITNESS · BROUGHT FROM JAPAN", "lines": ["CDR MOCHITSURA", "HASHIMOTO", "COMMANDER, I-58"], "small": "THE MAN WHO SANK HER TO | 
+-  573.1   3.4s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · CONNING TOWER OF I-402 AT KURE, 1945 (NOT HIS I-58)
+-  576.5   3.0s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": -1}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  579.5   3.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A U.S. FLEET SUBMARINE ON THE SURFACE, 1945
+-  582.6   2.7s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": -1}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  585.3   2.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · A TASK GROUP UNDER AIR ATTACK OFF OKINAWA, APR 1945
+-  587.4   3.8s  archive/Navy film (moving) + kinetic type: HUNDREDS OF U.S. WARSHIPS / LOST IN COMBAT | ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, APR 1945
+-  591.2   4.6s  still photo, slow push + big number ONLY 1 (CAPTAIN COURT-MARTIALED FOR LOSING HIS SHIP TO THE ENEMY) landing on its word | USS INDIANAPOLIS, HIS SHIP, MARE ISLAND, 12 JULY 1945 (NARA)
+-  595.8   3.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · THE ISLANDS OF TRUK AT THE WAR'S END, SEP 1945
+-  599.0   2.5s  ANIMATION/SCHEMATIC line-art scene 'indy-case' {"title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III", "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS", "cards": [{"date": "13 DEC 1945", "tag": "WITNESS · BROUGHT FROM JAPAN", "lines": ["CDR MOCHITSURA", "HASHIMOTO", "COMMANDER, I-58"], "small": "THE MAN WHO SANK HER TO | 
+-  601.6   5.1s  ANIMATION/SCHEMATIC line-art scene 'indy-case' {"title": "THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III", "kicker": "ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS", "cards": [{"date": "13 DEC 1945", "tag": "WITNESS · BROUGHT FROM JAPAN", "lines": ["CDR MOCHITSURA", "HASHIMOTO", "COMMANDER, I-58"], "small": "THE MAN WHO SANK HER TO | 
+-  606.7   4.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM · OFFICERS READ A DOCUMENT ABOARD USS PORTLAND, SEP 1945
+-  611.4   4.6s  archive/Navy film (moving) + kinetic type: “NEITHER CHARGED WITH, / NOR TRIED, FOR LOSING” | ADMIRALS WALK USS INDIANAPOLIS' DECK, JULY 1944 · U.S. NAVY FILM (NARA)
+-  616.1   2.6s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "CHARGE 1", "kind": "text", "lines": ["FAILING TO ORDER", "ABANDON SHIP IN TIME"], "small": "SOURCE: NHHC", "stamp": "ACQUITTED", "stamp_red": false, "at": -1, "stamp_at": -1}, {"tag": "CHARGE 2", "kind": "text", "lines": ["HAZARDING HIS SHIP", "BY FAILING TO ZIGZAG"], "small": "S | 
+-  618.7   4.2s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1945, "text": "DEC 1945", "label": "COURT-MARTIAL", "at": 0.1}, {"year": 1946, "text": "1946", "label": "BACK TO DUTY", "at": 0.5}, {"year": 1949, "text": "1949", "label": ["RETIRED,", "REAR ADMIRAL"], "at": 1.08}], "title": "CHARLES B. McVAY III"} | 
+-  623.0   5.1s  still photo, slow push + kinetic type: HE NEVER RECOVERED / FROM THE STIGMA | CAPT. CHARLES B. McVAY III, GUAM, AUG 1945 · U.S. NAVY (NARA)
+-  628.1   4.6s  still photo, slow push + big number 1968 (CHARLES B. McVAY III) landing on its word | USS INDIANAPOLIS UNDER WAY, 1939 (U.S. NAVY)
+-  632.7   5.7s  archive/Navy film (moving) + big number 1975 (SEVEN YEARS LATER: A MOVIE, JAWS) landing on its word | ILLUSTRATIVE · U.S. NAVY VIDEO · SHIPS ON THE OPEN PHILIPPINE SEA, 2018 (DVIDS)
+-  638.3   4.3s  archive/Navy film (moving) + kinetic type: QUINT, / A FICTIONAL CHARACTER | ILLUSTRATIVE · U.S. NAVY VIDEO · SHIPS ON THE PHILIPPINE SEA FROM ABOVE, 2018 (DVIDS)
+-  642.6   3.4s  archive/Navy film (moving) | THE SHIP'S BELL, U.S.S. INDIANAPOLIS 1932 · U.S. NAVY VIDEO, 2015 (DVIDS)
+-  646.0   1.9s  archive/Navy film (moving) | A SURVIVOR'S NAMEPLATE: USS INDIANAPOLIS (CA-35) · U.S. NAVY VIDEO, 2015 (DVIDS)
+-  647.9   2.5s  still photo, slow push + kinetic type: QUINT: JUNE / THE RECORD: 30 JULY 1945 | THE OPEN SEA (CROPPED FROM A U.S. NAVY PHOTO, 10 JULY 1945, NARA)
+-  650.3   5.0s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "QUINT, IN JAWS (1975)", "kind": "text", "lines": ["1,100 MEN", "IN THE WATER"], "small": "A FICTIONAL CHARACTER", "at": 0.14}, {"tag": "THE RECORD · NHHC FINAL ACCOUNTING", "kind": "text", "lines": ["CLOSE TO 900", "IN THE WATER"], "small": "1,195 ABOARD", "at": 2.64, "red": true | 
+-  655.3   5.9s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "THE IMPRESSION THE SPEECH LEAVES", "kind": "text", "lines": ["THE SHARKS TOOK", "ALMOST EVERYONE ELSE"], "at": 0.78}, {"tag": "THE RECORD", "kind": "text", "lines": ["MOST DIED OF THIRST,", "EXPOSURE AND WOUNDS"], "small": "NO ONE KNOWS HOW MANY THE SHARKS TOOK", "at": 2.98}], "h | 
+-  661.3   3.3s  still photo, slow push | A SAILOR AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)
+-  664.6   4.0s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "PENSACOLA, FLORIDA", "kicker": "ANIMATION · MAP: NATURAL EARTH · NO PHOTO SHOWN"} | 
+-  668.6   5.5s  still photo, slow push + kinetic type: HUNTER SCOTT / A SCHOOL HISTORY PROJECT | A PAGE OF THE WAR DIARY OF USS CECIL J. DOYLE, AUGUST 1945 (U.S. NAVY / NARA)
+-  674.0   2.5s  archive/Navy film (moving) | A USS INDIANAPOLIS SURVIVOR, INTERVIEWED 2015 · U.S. NAVY (DVIDS)
+-  676.6   2.4s  archive/Navy film (moving) | SURVIVOR EDGAR HARRELL, INTERVIEWED 2015 · U.S. NAVY (DVIDS)
+-  679.0   3.1s  archive/Navy film (moving) + kinetic type: THEIR CAPTAIN / MADE TO CARRY THE BLAME | SURVIVOR CLEATUS LEBOW, INTERVIEWED 2015 · U.S. NAVY (DVIDS)
+-  682.1   3.0s  archive/Navy film (moving) | SAILORS GIVE ROSES TO USS INDIANAPOLIS SURVIVORS, 70TH REUNION, 2015 · U.S. NAVY (DVIDS)
+-  685.2   4.8s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  690.0   4.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  694.9   5.2s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "A LETTER FROM JAPAN, NOVEMBER 1999", "kicker": "ANIMATION · ROUTE SCHEMATIC · MAP: NATURAL EARTH · SOURCE: CONGRESS (2000)"} | 
+-  700.1   5.5s  archive/Navy film (moving) + kinetic type: HE COULD HAVE SUNK HER / ZIGZAG OR NOT | ILLUSTRATIVE · U.S. NAVY FILM · JAPANESE SUBMARINES MOORED AT KURE, 1945 (NOT I-58)
+-  705.6   4.5s  archive/Navy film (moving) + big number SEC. 545 (OCT 2000 · A SECTION IN A DEFENSE LAW) landing on its word | SAILORS ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 (DVIDS)
+-  710.1   5.6s  still photo, slow push + kinetic type: “SHOULD NOW REFLECT THAT / HE IS EXONERATED” | THE COLOURS AT USS INDIANAPOLIS (LCS 17)'S COMMISSIONING, OCT 2019 (U.S. NAVY / DVIDS)
+-  715.7   4.1s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1999, "text": "SEPT 1999", "label": "SENATE HEARING", "at": 0.05}, {"year": 2000, "text": "OCT 2000", "label": "A LAW SAYS HIS RECORD", "quote": ["“should now reflect that", "he is exonerated”"], "sub": "PUBLIC LAW 106-398, 2000", "at": 0.15}, {"year": 2001, "text": "JULY 2001",  | 
+-  719.8   2.0s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"items": [{"year": 1999, "text": "SEPT 1999", "label": "SENATE HEARING", "at": -1}, {"year": 2000, "text": "OCT 2000", "label": "A LAW SAYS HIS RECORD", "quote": ["“should now reflect that", "he is exonerated”"], "sub": "PUBLIC LAW 106-398, 2000", "at": -1}, {"year": 2001, "text": "JULY 2001", "lab | 
+-  721.8   3.5s  still photo, slow push + kinetic type: THE GUILTY VERDICT / WAS NEVER FORMALLY OVERTURNED | THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)
+-  725.3   5.0s  archive/Navy film (moving) + big number 56 (YEARS AFTER THE SINKING: 'EXONERATED' IN HIS RECORD) landing on its word | USS INDIANAPOLIS AT ANCHOR OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA)
+-  730.3   3.1s  archive/Navy film (moving) | THE COLOUR GUARD ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)
+-  733.4   2.9s  archive/Navy film (moving) + kinetic type: THE CONGRESSIONAL / GOLD MEDAL | SURVIVOR EDGAR HARRELL HONOURED, KENTUCKY, 2018 (NOT THE MEDAL CEREMONY) · USMC (DVIDS)
+-  736.4   4.0s  still photo, slow push | USS INDIANAPOLIS UNDER WAY, 27 SEPT 1939 (U.S. NAVY / NARA)
+-  740.4   3.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  744.2   3.1s  still photo, slow push + lower third A NAVY HISTORIAN · NHHC / RICHARD HULVER | A U.S. NAVY CHART OF HER LAST VOYAGE (U.S. NAVY / NHHC)
+-  747.3   5.0s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE SEARCH FOR THE WRECK", "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH"} | 
+-  752.3   4.5s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE SEARCH FOR THE WRECK", "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH"} | 
+-  756.8   4.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  761.1   4.8s  ANIMATION/SCHEMATIC line-art scene 'indy-depth' {"title": "MORE THAN THREE MILES DOWN"} | 
+-  765.9   2.9s  ANIMATION/SCHEMATIC line-art scene 'indy-route' {"title": "THE SEARCH FOR THE WRECK", "kicker": "ANIMATION · POSITIONS APPROXIMATE · THE WRECK'S POSITION IS NOT PUBLISHED · MAP: NATURAL EARTH"} | 
+-  768.8   4.1s  still photo, slow push + kinetic type: A WAR GRAVE / STILL NAVY PROPERTY | SAILORS READY A WREATH FOR THE SEA, 75TH ANNIVERSARY, JULY 2020 (U.S. NAVY / DVIDS)
+-  772.9   2.9s  still photo, slow push | SURVIVOR HAROLD BRAY (LEFT) AT THE USS INDIANAPOLIS REUNION, 20 JULY 2018 (U.S. NAVY / DVIDS)
+-  775.8   4.5s  archive/Navy film (moving) + kinetic type: “A DAY I HAD BEEN LOOKING / FORWARD TO FOR 72 YEARS” | THE COLOURS PRESENTED ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)
+-  780.3   3.3s  still photo, slow push + big number 14 (SURVIVORS STILL ALIVE, JULY 2018) landing on its word | A RIFLE SALUTE FOR USS INDIANAPOLIS, 75TH ANNIVERSARY, JULY 2020 (U.S. NAVY / DVIDS)
+-  783.6   3.7s  still photo, slow push | A WREATH ON USS INDIANAPOLIS (LCS 17), REMEMBRANCE CEREMONY, 29 JULY 2022 (U.S. NAVY / DVIDS)
+-  787.3   4.6s  still photo, slow push + big number 13 (SAILORS: 'UNACCOUNTED FOR' TO 'BURIED AT SEA', 2022) landing on its word | SAILORS PREPARE A WREATH FOR USS INDIANAPOLIS, MAYPORT, 29 JULY 2022 (U.S. NAVY / DVIDS)
+-  791.9   2.7s  still photo, slow push | A SAILOR AT THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS, MAY 2021 · U.S. NAVY (DVIDS)
+-  794.6   5.9s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"head": "NOVEMBER 2026", "kicker": "ANIMATION · PRESS REPORT (NAVY TIMES, 9 NOV 2026) · NOT A NAVY ANNOUNCEMENT", "cards": [{"tag": "RESEARCHERS WITH THE LEGACY ORGANIZATION", "kind": "number", "lines": ["8", "THE LAST MEN BURIED AT SEA,", "TRACED FROM RECORDS"], "at": 4.42, "red": true}]} | 
+-  800.5   2.9s  still photo, slow push + kinetic type: THEIR FAMILIES / MAY NEVER HAVE BEEN TOLD | SAILORS LAY A WREATH AT THE USS INDIANAPOLIS MEMORIAL, MAY 2021 (U.S. NAVY / DVIDS)
+-  803.4   3.8s  archive/Navy film (moving) + big number 81 (LOOKING FOR THE FAMILIES) landing on its word | OFFICERS SALUTE ABOARD USS INDIANAPOLIS (LCS 17), JULY 2020 · U.S. NAVY (DVIDS)
+-  807.2   2.8s  still photo, slow push | SURVIVOR DICK THELEN AT LCS 17'S COMMISSIONING, BURNS HARBOR, OCT 2019 · U.S. NAVY (DVIDS)
+-  810.0   4.0s  ANIMATION/SCHEMATIC line-art scene 'indy-tele' {"title": "316 CAME HOME", "items": [{"year": 1945, "label": "316 CAME HOME", "at": 0.05}, {"year": 2018, "label": "14 SURVIVORS LEFT", "at": 0.2}, {"year": 2022, "label": "ONE: HAROLD BRAY", "at": 0.34, "red": true}]} | 
+-  814.0   5.3s  archive/Navy film (moving) + big number 18 (A NAVY CAPTION (2023): HE HELPED SAVE) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM · MEN IN LIFE JACKETS SWIM TO A RAFT, RESCUE DRILL, FEB 1945
+-  819.3   2.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  821.5   4.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  825.7   3.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  828.8   4.1s  archive/Navy film (moving) + big number 1 (NEARLY 1,200 MEN, DOWN TO) landing on its word | OFFICERS POSED ON USS INDIANAPOLIS' DECK, 1945 · U.S. NAVY FILM (NARA)
+-  832.9   4.7s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "BECAUSE · CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["SHE SAILED ALONE;", "A WARNING NEVER", "REACHED HER CAPTAIN"], "at": 0.26}], "head": "NEARLY 1,200 MEN, DOWN TO ONE", "kicker": "ANIMATION · THE ANSWER"} | 
+-  837.6   3.8s  archive/Navy film (moving) + kinetic type: SHE DID NOT ARRIVE. / NOBODY REPORTED HER MISSING | ILLUSTRATIVE · U.S. NAVY FILM · A FLEET ANCHORAGE, 1944
+-  841.4   5.6s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "BECAUSE · CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["SHE SAILED ALONE;", "A WARNING NEVER", "REACHED HER CAPTAIN"], "at": -1}, {"tag": "BECAUSE · NAVY COURT OF INQUIRY (NHHC)", "kind": "text", "lines": ["NOBODY REPORTED", "HER MISSING"], "at": -1}, {"tag": "BECAUSE  | 
+-  847.0   1.8s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "BECAUSE · CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["SHE SAILED ALONE;", "A WARNING NEVER", "REACHED HER CAPTAIN"], "at": -1}, {"tag": "BECAUSE · NAVY COURT OF INQUIRY (NHHC)", "kind": "text", "lines": ["NOBODY REPORTED", "HER MISSING"], "at": -1}, {"tag": "BECAUSE  | 
+-  848.8   5.4s  ANIMATION/SCHEMATIC line-art scene 'indy-board' {"cards": [{"tag": "BECAUSE · CONGRESS LATER FOUND (2000)", "kind": "text", "lines": ["SHE SAILED ALONE;", "A WARNING NEVER", "REACHED HER CAPTAIN"], "at": -1}, {"tag": "BECAUSE · NAVY COURT OF INQUIRY (NHHC)", "kind": "text", "lines": ["NOBODY REPORTED", "HER MISSING"], "at": -1}, {"tag": "BECAUSE  | 
+-  854.2   5.5s  still photo, slow push + kinetic type: SHOULD A CAPTAIN CARRY THE BLAME / FOR A WARNING THAT NEVER REACHED HIM? | USS INDIANAPOLIS UNDER WAY, 1939 (U.S. NAVY)
+-  859.7   2.4s  archive/Navy film (moving) | USS INDIANAPOLIS (LCS 17), TODAY'S SHIP OF THE NAME, 2019 · U.S. NAVY (DVIDS)
+-  862.1   5.7s  ANIMATION/SCHEMATIC line-art scene 'indy-count' {"kicker": "ANIMATION · ONE MARK PER MAN · NHHC FINAL ACCOUNTING"} | 
+-  867.7   4.2s  still photo, slow push | USS INDIANAPOLIS AT NEW YORK, 31 MAY 1934 (U.S. NAVY / NARA 80-G-463063)
+-  872.0   4.2s  still photo, slow push | USS INDIANAPOLIS AT PEARL HARBOR, c.1937 (U.S. NAVY / NHHC NH 53230)
+-  876.2   4.2s  still photo, slow push | USS INDIANAPOLIS OFF MARE ISLAND, 10 JULY 1945, SIX DAYS BEFORE SHE SAILED (U.S. NAVY / NARA)
+
+Screen time by type: film 34%, animation 33%, still photo 22%, map 11%
+
+## Sound effects placed (time s, role, note)
+
+-   47.3  hit  ONE lands
+-   58.0  tick  light table: card 2
+-   94.4  tick  pen: the crate callout on the plan
+-  110.5  hit  MANHATTAN PROJECT stamp
+-  120.0  hit  HALF lands
+-  147.6  tick  pen: the record run on the route chart
+-  205.3  tick  shutter: the Underhill card
+-  209.9  tick  typewriter: CONGRESS LATER FOUND
+-  258.6  pop  the shape on the horizon
+-  263.2  whoosh  compressed-air launch on the night chart
+-  293.6  tick  typewriter: NO STATION RECEIVED IT
+-  395.7  tick  page turn: the inquiry
+-  473.9  tick  typewriter: the first message
+-  550.6  tick  shutter: charge 1 card
+-  557.0  hit  NOT GUILTY stamp
+-  583.1  hit  GUILTY stamp
+-  598.2  boom  sub thud: IT WASN'T
+-  708.4  tick  page turn: the law
+-  719.2  tick  pen: the words in his file
+-  762.0  tick  sonar ping: the depth
+-  828.8  riser  into the answer
+-  833.5  tick  answer card 1
+-  840.8  tick  answer card 2
+-  851.8  tick  shutter: answer card 4
+
+Frame sheets: sheet_NN_*.jpg, one frame per second, time stamped top-left (m:ss). The video file itself is uss_indianapolis_full_v2.mp4.
