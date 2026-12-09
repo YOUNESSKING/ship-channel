@@ -6,7 +6,5 @@ safe_area.js adjusted:
   size 25->25.4: THE NAVY DISCIPLINED
   fit x0.82: IT BURNED THEIR EYES AND THROA
   fit x0.90: 4 OFFICERS
-  wrap: LETTERS OF REPRIMAND OR ADMONI
-  lift 17px: THE NAVY DISCIPLINED4 OFFICERS
-  lift 20px: THE NAVY DISCIPLINED4 OFFICERS
+  wrap: REPRIMAND OR ADMONITION (NHHC)
 PASS: no text breaks the size / safe-area / font rules (82.3 s checked every 0.5 s)

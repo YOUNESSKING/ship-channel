@@ -12,6 +12,4 @@ safe_area.js adjusted:
   fit x0.77: ≈20 MINUTES
   fit x0.95: REMEMBER THAT CRATE
   fit x0.81: ITS STORY WAS NOT FINISHED
-  lift 28px: INSIDE THE CANISTERU-235URANIU
-  lift 20px: INSIDE THE CANISTERU-235URANIU
 PASS: no text breaks the size / safe-area / font rules (105.3 s checked every 0.5 s)

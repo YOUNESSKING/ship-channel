@@ -5,7 +5,6 @@ safe_area.js adjusted:
   size 25->25.4: A HOLLYWOOD FILM
   size 25->25.4: WHY?
   wrap: HAROLD BRAY · THE LAST LIVING 
-  fit x0.88: 99 YEARS OLD
   fit x0.78: 316 SURVIVORS
   fit x0.88: THE FILM JAWS MADE THIS STORY 
 PASS: no text breaks the size / safe-area / font rules (54.7 s checked every 0.5 s)

@@ -21,6 +21,4 @@ safe_area.js adjusted:
   fit x0.95: HE IS EXONERATED”
   fit x0.68: WAS NEVER FORMALLY OVERTURNED
   wrap: YEARS AFTER THE SINKING: ’EXON
-  lift 8px: OCT 2000 · A SECTION IN A DEFE
-  lift 28px: OCT 2000 · A SECTION IN A DEFE
 PASS: no text breaks the size / safe-area / font rules (102.7 s checked every 0.5 s)

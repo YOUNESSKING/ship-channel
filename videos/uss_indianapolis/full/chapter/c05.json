@@ -286,99 +286,14 @@
    "id": "s19",
    "start": "t64.92",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "LEYTE GULF, PHILIPPINES<small>31 JULY 1945 · NO ALARM RAISED</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>LEYTE GULF",
-      "cls": ""
-     },
-     {
-      "text": "TACLOBAN",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 125.9,
-       "lat": 8.7,
-       "alt": 520,
-       "look": [
-        125.4,
-        10.9
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.1,
-       "lon": 125.7,
-       "lat": 9.3,
-       "alt": 380,
-       "look": [
-        125.4,
-        10.95
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 125.55,
-       "lat": 10.75,
-       "at": "@Leyte"
-      },
-      {
-       "lon": 125.0,
-       "lat": 11.24,
-       "at": 0.4
-      }
-     ],
-     "rings": [
-      {
-       "lon": 125.55,
-       "lat": 10.75,
-       "color": 14243627,
-       "radius": 5,
-       "at": "@Leyte"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c05_s19.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s20",
@@ -432,116 +347,14 @@
    "id": "s22",
    "start": "t75.68",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "THE PHILIPPINE SEA<small>31 JULY – 2 AUGUST 1945</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "LEYTE: NO ALARM",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>≈900 IN THE WATER",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 128.2,
-       "lat": 9.2,
-       "alt": 1150,
-       "look": [
-        129.0,
-        11.6
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.0,
-       "lon": 132.0,
-       "lat": 9.6,
-       "alt": 1250,
-       "look": [
-        132.4,
-        11.9
-       ],
-       "fov": 40
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 125.55,
-       "lat": 10.75,
-       "at": 0.3
-      },
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "at": "@nine"
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         125.55,
-         10.75
-        ],
-        [
-         134.8,
-         12.03
-        ]
-       ],
-       "color": 10476784,
-       "at": 0.2,
-       "dur": 2.2
-      }
-     ],
-     "rings": [
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "color": 10476784,
-       "radius": 6,
-       "at": "@nine"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c05_s22.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s23",

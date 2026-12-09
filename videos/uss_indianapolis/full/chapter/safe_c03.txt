@@ -8,7 +8,4 @@ safe_area.js adjusted:
   fit x0.88: HIS REQUEST FOR AN ESCORT
   fit x0.96: HE WAS GIVEN NONE
   wrap: ONE OF THE LAST SHIPS TO SEE H
-  lift 28px: A SMALL LANDING SHIPLST-779ONE
-  lift 10px: DESTROYER ESCORTNONESHE WOULD 
-  lift 20px: A SMALL LANDING SHIPLST-779ONE
 PASS: no text breaks the size / safe-area / font rules (80.6 s checked every 0.5 s)
