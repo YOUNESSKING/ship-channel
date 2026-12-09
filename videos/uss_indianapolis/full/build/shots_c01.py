@@ -26,7 +26,7 @@ SHOTS = [
  ("of the USS Indianapolis", P(UNDERWAY39, "USS INDIANAPOLIS UNDERWAY, 1939 · U.S. NAVY (NHHC VIA COMMONS)", "in", [0.72, 0.5])),   # critic r1: sharp still, not the soft colour film
  ("Today, one of them", P(BRAY18 + "_c", "HAROLD BRAY, INDIANAPOLIS SURVIVOR, AT THE 2018 REUNION (AGE 91) · U.S. NAVY (DVIDS)", "in", [0.6, 0.45])),
  ("His name is Harold Bray", N(P(BRAY23 + "_c", "HAROLD BRAY (SEATED) WITH CHIEF SELECTEES, BENICIA, 2023 (AGE 96) · U.S. NAVY (DVIDS)", "in", [0.5, 0.42]),
-     "HAROLD BRAY · THE LAST LIVING SURVIVOR", "99", "@ninety", "YEARS OLD")),
+     "HAROLD BRAY · THE LAST LIVING SURVIVOR", "99", "@ninety", "YEARS OLD", side="left")),   # verify: text over the sailors, not the woman beside him
  ("Days earlier", L("indy-plan", draw=1.0, title="PARTS OF THE FIRST ATOMIC BOMB USED IN WAR", kicker="ANIMATION · SCHEMATIC · VIEW FROM STARBOARD · POSITIONS APPROXIMATE",
      callouts=[dict(cargo="crate", text="A WOODEN CRATE · HANGAR DECK", at="@carried", up=260),
                dict(cargo="canister", text="A CANISTER · OFFICER'S CABIN", at="@atomic", up=270, dx=460, elbow=0, red=True)])),

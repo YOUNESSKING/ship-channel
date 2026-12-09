@@ -66,9 +66,9 @@ SHOTS = [
      [{"text": "THE NAVY'S OWN INQUIRY", "at": "@inquiry", "size": 86}, {"text": "BLAMED THE SYSTEM", "at": "@blame", "size": 104, "color": "#D9572B"}],
      kicker="FOR TRACKING SHIPS", dim=0.5)),
  ("Four officers were disciplined", N(F("nara_78623", 200.0, ILL + "U.S. NAVY FILM, 1945 · OFFICERS ON A WARSHIP'S DECK (NOT THE OFFICERS DISCIPLINED)"),
-     "THE NAVY DISCIPLINED", "4", "@Four", "OFFICERS", "LETTERS OF REPRIMAND OR ADMONITION (NHHC)")),
+     "THE NAVY DISCIPLINED", "4", "@Four", "OFFICERS", "REPRIMAND OR ADMONITION (NHHC)", subline_at="@disciplined")),   # verify: subline lands with the number
  ("Think about that", mapshot("west_pacific",
-     [{"t": 0, "lon": 127.8, "lat": 8.6, "alt": 1150, "look": [128.8, 11.4], "fov": 40}, {"t": 4.0, "lon": 131.0, "lat": 9.0, "alt": 1250, "look": [130.9, 11.7], "fov": 40}],
+     [{"t": 0, "lon": 128.2, "lat": 9.2, "alt": 1150, "look": [129.0, 11.6], "fov": 40}, {"t": 4.0, "lon": 132.0, "lat": 9.6, "alt": 1250, "look": [132.4, 11.9], "fov": 40}],
      [banner("THE PHILIPPINE SEA", "31 JULY – 2 AUGUST 1945"), pin("LEYTE: NO ALARM"), pin("≈900 IN THE WATER", True)],   # critic r1: camera inside the bake, pin label inside the frame
      [{"fixed": [36, 78], "at": 0}, {"lon": LEYTEG[0], "lat": LEYTEG[1], "at": 0.3}, {"lon": SINK[0], "lat": SINK[1], "at": "@nine"}],
      dashed=[{"pts": [LEYTEG, SINK], "color": CYAN, "at": 0.2, "dur": 2.2}],

@@ -33,7 +33,7 @@ SHOTS = [
      [{"text": "FOUND", "at": "@found", "size": 110}, {"text": "BY ACCIDENT", "at": "@accident", "size": 120, "color": "#D9572B"}], dim=0.5)),
  ("Help came in the order", F("ia_NPC_2649", 72.5, ILL + "U.S. NAVY FILM · A PBY CATALINA TAKES OFF, 1944", crop=CROP_TC)),
  ("A seaplane", [P("nara_520976", ILL + "A PBY-5A CATALINA, THE TYPE MARKS FLEW, ALEUTIANS, MAR 1943 (U.S. NAVY / NARA)", "in", [0.58, 0.5]),
-     P("nara_404794473_c", "LT R. ADRIAN MARKS IN FRONT OF HIS PLANE, 6 AUG 1945 · U.S. NAVY (NARA 80-G-346866)", "in", [0.42, 0.15])]),
+     P("nara_404794473_c", "LT R. ADRIAN MARKS IN FRONT OF HIS PLANE, 6 AUG 1945 · U.S. NAVY (NARA 80-G-346866)", "infocus", [0.42, 0.2])]),
  ("reached them that afternoon", F("ia_NPC_16244", 310.0, ILL + "U.S. NAVY FILM · A PBY CATALINA TAXIS AND TAKES OFF, 1942")),
  ("Marks saw men", F("nara_79321", 373.0, ILL + "U.S. NAVY FILM, 1945 · A MAN ALONE IN A RAFT ON THE OPEN SEA")),
  ("and he made a choice", K(F("ia_NPC_1940", 13.5, ILL + "U.S. NAVY FILM · A PBY'S WING FLOAT ON THE WATER, 1943", crop=CROP_TC),

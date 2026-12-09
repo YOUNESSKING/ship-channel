@@ -29,27 +29,161 @@
    "id": "s02",
    "start": "t2.63",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c07_s02.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "DECEMBER 1945<small>THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III</small>",
+      "cls": "banner"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.5,
+       "lat": 37.6,
+       "alt": 190,
+       "look": [
+        -76.9,
+        38.5
+       ],
+       "fov": 36
+      },
+      {
+       "t": 4.0,
+       "lon": -76.6,
+       "lat": 37.8,
+       "alt": 160,
+       "look": [
+        -76.95,
+        38.6
+       ],
+       "fov": 35
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s03",
    "start": "t5.97",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c07_s03.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "WASHINGTON NAVY YARD<small>3–19 DECEMBER 1945 · THE COURT-MARTIAL</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>WASHINGTON NAVY YARD",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "chesapeake",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -76.85,
+       "lat": 38.2,
+       "alt": 140,
+       "look": [
+        -76.995,
+        38.873
+       ],
+       "fov": 36
+      },
+      {
+       "t": 4.0,
+       "lon": -76.9,
+       "lat": 38.4,
+       "alt": 100,
+       "look": [
+        -76.995,
+        38.873
+       ],
+       "fov": 34
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -76.995,
+       "lat": 38.873,
+       "at": "@Washington"
+      }
+     ],
+     "rings": [
+      {
+       "lon": -76.995,
+       "lat": 38.873,
+       "color": 14243627,
+       "radius": 4,
+       "at": "@Washington"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s04",
@@ -105,7 +239,7 @@
     "kicker": "THE COURT-MARTIAL WENT AHEAD",
     "number": "2",
     "number_at": "@two",
-    "y": 370,
+    "y": 285,
     "unit": "CHARGES"
    }
   },
@@ -310,7 +444,7 @@
     "kicker": "CAPTAIN COURT-MARTIALED FOR LOSING HIS SHIP TO THE ENEMY",
     "number": "ONLY 1",
     "number_at": "@only",
-    "y": 370,
+    "y": 285,
     "subline": "CONGRESS LATER FOUND (2000)"
    }
   },
@@ -429,18 +563,18 @@
      {
       "text": "HE NEVER RECOVERED",
       "at": "@never",
-      "size": 92
+      "size": 80
      },
      {
       "text": "FROM THE STIGMA",
       "at": "@stigma",
-      "size": 96,
+      "size": 84,
       "color": "#D9572B"
      }
     ],
     "dim": 0.45,
     "kicker": "CONGRESS LATER FOUND (2000)",
-    "top": 470
+    "top": 440
    }
   },
   {
@@ -457,7 +591,7 @@
     "kicker": "CHARLES B. McVAY III",
     "number": "1968",
     "number_at": "@1968",
-    "y": 370
+    "y": 285
    }
   }
  ]

@@ -58,8 +58,8 @@ def M(tag="MAP: NASA BLUE MARBLE / AWS TERRAIN TILES", hpins=None, **opts): retu
 def K(clip, lines, kicker=None, dim=.55, top=None):
     d = dict(clip, _tpl=("kinetic", "lines", dict(lines=lines, dim=dim, **({"kicker": kicker} if kicker else {}), **({"top": top} if top else {}))))
     return d
-def N(clip, kicker, number, at, unit=None, sub=None, y=370, **extra):
-    p = {"kicker": kicker, "number": number, "number_at": at, "y": y, **extra}   # critic r1: y 440 -> 370 so the subline clears the burned-in source label
+def N(clip, kicker, number, at, unit=None, sub=None, y=285, **extra):
+    p = {"kicker": kicker, "number": number, "number_at": at, "y": y, **extra}   # critic r1/verify: y 440 -> 285 so the subline clears the burned-in source label
     if unit: p["unit"] = unit
     if sub: p["subline"] = sub
     return dict(clip, _tpl=("number_clip", "right", p))

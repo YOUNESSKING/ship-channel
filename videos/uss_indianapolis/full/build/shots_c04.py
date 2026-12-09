@@ -50,10 +50,9 @@ SHOTS = [
  ("About three hundred men", N(F("dvids_vid_761118", 54.0, "SAILORS OF USS INDIANAPOLIS (LCS 17) HONOR THE CA-35 CREW AT SEA, 2020 · U.S. NAVY (DVIDS)"),
      "WENT DOWN WITH HER", "≈300", "@three", "MEN")),
  ("Close to nine hundred were", mapshot("west_pacific",
-     [{"t": 0, "lon": 134.8, "lat": 9.6, "alt": 800, "look": [134.8, 12.0], "fov": 40}, {"t": 5.9, "lon": 134.6, "lat": 8.4, "alt": 1900, "look": [134.2, 12.4], "fov": 40}],
-     [banner("THE PHILIPPINE SEA", "30 JULY 1945 · CLOSE TO 900 MEN IN THE WATER"), pin("≈900 IN THE WATER", True), pin("GUAM"), pin("LEYTE GULF"), pin("PELELIU")],
-     [{"fixed": [36, 78], "at": 0}, {"lon": SINK[0], "lat": SINK[1], "at": "@nine"}, {"lon": GUAM[0], "lat": GUAM[1], "at": "@middle"},
-      {"lon": 125.55, "lat": 10.75, "at": "@middle"}, {"lon": PELELIU[0], "lat": PELELIU[1], "at": "@Philippine"}],
+     [{"t": 0, "lon": 134.8, "lat": 9.6, "alt": 800, "look": [134.8, 12.0], "fov": 40}, {"t": 5.9, "lon": 131.0, "lat": 9.3, "alt": 1800, "look": [130.6, 12.3], "fov": 40}],
+     [banner("THE PHILIPPINE SEA", "30 JULY 1945 · CLOSE TO 900 MEN IN THE WATER"), pin("≈900 IN THE WATER", True), pin("LEYTE GULF")],   # verify: GUAM / PELELIU (not spoken) were cut by the frame edge
+     [{"fixed": [36, 78], "at": 0}, {"lon": SINK[0], "lat": SINK[1], "at": "@nine"}, {"lon": 125.55, "lat": 10.75, "at": "@middle"}],
      rings=[{"lon": SINK[0], "lat": SINK[1], "color": CYAN, "radius": 6, "at": "@nine"}])),
  ("Twelve minutes, and a heavy cruiser", N(F("ia_NPC__5211", 97.0, "USS INDIANAPOLIS OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)", crop="1120:630:80:0"),
      "A HEAVY CRUISER ≈600 FT LONG, GONE IN", "12", "@Twelve", "MINUTES")),

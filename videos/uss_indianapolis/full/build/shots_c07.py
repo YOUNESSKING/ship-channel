@@ -21,8 +21,8 @@ CASE7 = [dict(date="13 DEC 1945", tag="WITNESS · BROUGHT FROM JAPAN", lines=["C
               cap="PHOTO: USS INDIANAPOLIS OFF MARE ISLAND, APRIL 1942 (NARA 19-N-29298)")]
 CK7 = dict(title="THE COURT-MARTIAL OF CAPT. CHARLES B. McVAY III", kicker="ANIMATION · WASHINGTON NAVY YARD · SOURCES: NHHC, CONGRESS", strip=False, cards=CASE7,
            assets={"img0.jpg": PH("cm_NH_53230"), "img1.jpg": PH("nara_6919451"), "img2.jpg": PH("cm_USS_Indianapolis_CA_35_19_N_29298")})
-TELE7 = dict(title="CHARLES B. McVAY III", ph="ANIMATION · PHOTO: HIS SHIP AT MARE ISLAND, 12 JULY 1945 (U.S. NAVY / NARA)", even=True, alt=False, dim=0.55,
-             assets={"bg.jpg": PH("nara_148727932")})
+TELE7 = dict(title="CHARLES B. McVAY III", ph="ANIMATION · PHOTO: HIS SHIP OFF MARE ISLAND, 10 JULY 1945 (U.S. NAVY / NARA)", even=True, alt=False, dim=0.55,
+             assets={"bg.jpg": PH("nara_505631723")})   # verify: no ringed yard photo
 
 SHOTS = [
  ("Then came the question of blame", F("ia_NPC_8708", 174.2, "ADM. NIMITZ CLIMBS ABOARD USS INDIANAPOLIS, IWO JIMA, 1945 · U.S. NAVY FILM (NARA)")),
@@ -55,7 +55,7 @@ SHOTS = [
  ("Congress later found that, out of hundreds", F("ia_NPC_11755", 201.6, ILL + "U.S. NAVY FILM · A TASK GROUP UNDER AIR ATTACK OFF OKINAWA, APR 1945")),
  ("hundreds of American warships", K(F("ia_NPC_11755", 211.0, ILL + "U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, APR 1945"),
      [{"text": "HUNDREDS OF U.S. WARSHIPS", "at": 0.1, "size": 92}, {"text": "LOST IN COMBAT", "at": "@lost", "size": 100}], kicker="CONGRESS LATER FOUND (2000)", dim=0.5)),
- ("he was the only captain", N(P("nara_148727936", "USS INDIANAPOLIS, HIS SHIP, MARE ISLAND, 12 JULY 1945 (NARA)", "in", [0.5, 0.35]),
+ ("he was the only captain", N(P("cm_USS_Indianapolis_in_1945_off_Mare_Island_CA", "USS INDIANAPOLIS, HIS SHIP, OFF MARE ISLAND, 10 JULY 1945 · U.S. NAVY (WIKIMEDIA COMMONS)", "in", [0.3, 0.5]),   # verify: no ringed yard photo
      "CAPTAIN COURT-MARTIALED FOR LOSING HIS SHIP TO THE ENEMY", "ONLY 1", "@only", None, "CONGRESS LATER FOUND (2000)")),
  ("It looked like the end of the matter", F("nara_79810", 397.0, ILL + "U.S. NAVY FILM · THE ISLANDS OF TRUK AT THE WAR'S END, SEP 1945")),
  ("The court itself recommended mercy", L("indy-case", focus=1, **{"from": 0}, slide=0.5, at="@recommended", **CK7)),
@@ -67,8 +67,8 @@ SHOTS = [
  ("But the guilty verdict stayed", L("indy-board", cards=[card(C1, -1, -1), card(C2, -1, -1)], verdict="STAYED ON HIS RECORD", verdict_at="@stayed", **BRD)),
  ("He retired in 1949", L("indy-tele", items=[dict(year=1945, text="DEC 1945", label="COURT-MARTIAL", at=0.1), dict(year=1946, text="1946", label="BACK TO DUTY", at=0.5),
      dict(year=1949, text="1949", label=["RETIRED,", "REAR ADMIRAL"], at="@1949")], **TELE7)),
- ("Congress would later find that he never", K(P("nara_148728704", "CAPT. CHARLES B. McVAY III, GUAM, AUG 1945 · U.S. NAVY (NARA)", "in", [0.31, 0.2]),
-     [{"text": "HE NEVER RECOVERED", "at": "@never", "size": 92}, {"text": "FROM THE STIGMA", "at": "@stigma", "size": 96, "color": RED_}], kicker="CONGRESS LATER FOUND (2000)", dim=0.45, top=470)),
+ ("Congress would later find that he never", K(P("nara_148728704", "CAPT. CHARLES B. McVAY III, GUAM, AUG 1945 · U.S. NAVY (NARA)", "infocus", [0.31, 0.22]),
+     [{"text": "HE NEVER RECOVERED", "at": "@never", "size": 80}, {"text": "FROM THE STIGMA", "at": "@stigma", "size": 84, "color": RED_}], kicker="CONGRESS LATER FOUND (2000)", dim=0.45, top=440)),
  ("In 1968, Charles McVay took", N(P("cm_USS_Indianapolis_CA_35_underway_in_1939", "USS INDIANAPOLIS UNDER WAY, 1939 (U.S. NAVY)", "in", [0.6, 0.45]),
      "CHARLES B. McVAY III", "1968", "@1968")),
 ]

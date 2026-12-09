@@ -724,10 +724,10 @@
   "kind": "photo",
   "src": "nara_404794473_c.jpg",
   "label": "LT R. ADRIAN MARKS IN FRONT OF HIS PLANE, 6 AUG 1945 · U.S. NAVY (NARA 80-G-346866)",
-  "move": "in",
+  "move": "infocus",
   "focus": [
    0.42,
-   0.15
+   0.2
   ],
   "grade": "ship",
   "file": "c06_s09.mp4",
@@ -1032,12 +1032,12 @@
  },
  {
   "kind": "photo",
-  "src": "nara_148727936.jpg",
-  "label": "USS INDIANAPOLIS, HIS SHIP, MARE ISLAND, 12 JULY 1945 (NARA)",
+  "src": "cm_USS_Indianapolis_in_1945_off_Mare_Island_CA.jpg",
+  "label": "USS INDIANAPOLIS, HIS SHIP, OFF MARE ISLAND, 10 JULY 1945 · U.S. NAVY (WIKIMEDIA COMMONS)",
   "move": "in",
   "focus": [
-   0.5,
-   0.35
+   0.3,
+   0.5
   ],
   "grade": "ship",
   "file": "c07_s20.mp4",
@@ -1075,10 +1075,10 @@
   "kind": "photo",
   "src": "nara_148728704.jpg",
   "label": "CAPT. CHARLES B. McVAY III, GUAM, AUG 1945 · U.S. NAVY (NARA)",
-  "move": "in",
+  "move": "infocus",
   "focus": [
    0.31,
-   0.2
+   0.22
   ],
   "grade": "ship",
   "file": "c07_s28.mp4",
