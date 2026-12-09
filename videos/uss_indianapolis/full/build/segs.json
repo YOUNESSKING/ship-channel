@@ -1032,12 +1032,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Indianapolis_in_1945_off_Mare_Island_CA.jpg",
-  "label": "USS INDIANAPOLIS, HIS SHIP, OFF MARE ISLAND, 10 JULY 1945 · U.S. NAVY (WIKIMEDIA COMMONS)",
+  "src": "nara_496082655_c.jpg",
+  "label": "USS INDIANAPOLIS, HIS SHIP, AT SEA, 1930s · U.S. NAVY (NARA 19-N-14574)",
   "move": "in",
   "focus": [
-   0.3,
-   0.5
+   0.35,
+   0.55
   ],
   "grade": "ship",
   "file": "c07_s20.mp4",
