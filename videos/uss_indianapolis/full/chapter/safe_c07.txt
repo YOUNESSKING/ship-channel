@@ -13,8 +13,7 @@ safe_area.js adjusted:
   fit x0.81: HUNDREDS OF U.S. WARSHIPS
   wrap: CAPTAIN COURT-MARTIALED FOR LO
   fit x0.78: CONGRESS LATER FOUND (2000)
-  lift 110px: CAPTAIN COURT-MARTIALED FOR LO
-  lift 28px: THE COURT-MARTIAL WENT AHEAD2 
+  lift 40px: CAPTAIN COURT-MARTIALED FOR LO
+  lift 57px: FROM THE STIGMA
   lift 36px: CAPTAIN COURT-MARTIALED FOR LO
-FAIL: 1 text problems
-  bottom 90% | "1968"  @ 98.5
+PASS: no text breaks the size / safe-area / font rules (99.5 s checked every 0.5 s)

@@ -7,13 +7,6 @@
    "role": "tick",
    "note": "typewriter: the first message",
    "file": "ov:typewriter"
-  },
-  {
-   "shot": "s31",
-   "at": 0.122,
-   "role": "hit",
-   "note": "316 lands",
-   "file": "boom_a__2f0a40ab.wav"
   }
  ]
 }

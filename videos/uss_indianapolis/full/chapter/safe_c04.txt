@@ -9,5 +9,4 @@ safe_area.js adjusted:
   fit x0.87: 12 MINUTES
   fit x0.90: THE WORST SEA DISASTER
   fit x0.75: IN THE HISTORY OF THE UNITED S
-  lift 23px: A HEAVY CRUISER ≈600 FT LONG, 
 PASS: no text breaks the size / safe-area / font rules (60.7 s checked every 0.5 s)

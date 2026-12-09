@@ -6,6 +6,7 @@ safe_area.js adjusted:
   size 25->25.4: WHAT THE SURVIVORS SAID
   size 25->25.4: HASHIMOTO’S LETTER, 24 NOV 199
   size 25->25.4: OCT 2000 · A SECTION IN A DEFE
+  size 25->25.4: SEC. 545 · PUBLIC LAW 106–398 
   size 25->25.4: YEARS AFTER THE SINKING: ’EXON
   size 25->25.4: VOTED 2018 · PRESENTED 2020
   wrap: SEVEN YEARS LATER: A MOVIE, JA
@@ -16,11 +17,10 @@ safe_area.js adjusted:
   fit x0.90: HE COULD HAVE SUNK HER
   wrap: OCT 2000 · A SECTION IN A DEFE
   fit x0.90: SEC. 545
+  fit x0.84: “SHOULD NOW REFLECT THAT
+  fit x0.95: HE IS EXONERATED”
+  fit x0.68: WAS NEVER FORMALLY OVERTURNED
   wrap: YEARS AFTER THE SINKING: ’EXON
-  lift 10px: SEVEN YEARS LATER: A MOVIE, JA
-  lift 78px: OCT 2000 · A SECTION IN A DEFE
-  lift 39px: YEARS AFTER THE SINKING: ’EXON
-  lift 28px: SEVEN YEARS LATER: A MOVIE, JA
+  lift 8px: OCT 2000 · A SECTION IN A DEFE
   lift 28px: OCT 2000 · A SECTION IN A DEFE
-  lift 36px: YEARS AFTER THE SINKING: ’EXON
 PASS: no text breaks the size / safe-area / font rules (102.7 s checked every 0.5 s)

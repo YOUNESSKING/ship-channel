@@ -61,7 +61,7 @@
 | c03 | s09 | 196.32 | 1.9 | clip_plain | l_c03_s09.mp4 |
 | c03 | s10 | 198.22 | 2.22 | clip_plain | c03_s10.mp4 |
 | c03 | s11 | 200.44 | 4.64 | clip_plain | l_c03_s11.mp4 |
-| c03 | s12 | 205.08 | 3.0 | three_scene |  |
+| c03 | s12 | 205.08 | 3.0 | clip_plain | p_c03_s12.mp4 |
 | c03 | s13 | 208.08 | 4.42 | clip_plain | l_c03_s13.mp4 |
 | c03 | s14 | 212.5 | 3.78 | clip_plain | c03_s14.mp4 |
 | c03 | s15 | 216.28 | 2.21 | clip_plain | l_c03_s15.mp4 |
