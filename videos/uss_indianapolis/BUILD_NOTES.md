@@ -77,3 +77,9 @@ Critic fixes (both critics): no red X marks on timelines/maps (respect), ANIMATI
   - One-frame WebGL glitches in pre-rendered maps (c04 s02 frame 42, c09 s02 frame 92): `build/fix_map_glitch.py` scans every
     p_*.mp4 for a frame unlike both neighbours and replaces it; now part of the chain after the map pre-render.
 - Re-checked 2026-12-09: no death notice for Harold Bray; angle kept.
+
+## v3 + delivery (2026-12-09)
+- Container restart during the v3 mix: chapters were done; mix + paperwork re-run alone.
+- v3: 880.4 s, -14.0 LUFS, TP -1.5, LRA 2.0; `check_video.py --listen` 0 fail / 0 warn; isolated-frame scan of the master 0 hits;
+  the 8 broken verify items checked frame by frame (all fixed).
+- Delivered: https://gofile.io/d/A3JbAaHD (master + 3 thumbnails, md5 OK). See DELIVERY.md.
