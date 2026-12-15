@@ -89,3 +89,11 @@ Critic fixes (both critics): no red X marks on timelines/maps (respect), ANIMATI
   c02 and the end screen. 9:53 "ONLY 1" -> NARA 19-N-14574 crop; 10:20 McVay timeline bg -> NARA 19-N-14582 crop
   (crops of the NARA mount cards: x .30-.92 / y .085-.71 and x .32-.88 / y .105-.675, saved as `*_c.jpg` in footage/src/photos).
 - Only c07 re-rendered (chain4.sh); QA 0 fail / 0 warn; -14.0 LUFS. Delivered https://gofile.io/d/Kw3fBr7W (md5 OK). v3 kept as fallback.
+
+## v5 (2026-12-15, same-picture check)
+- New check (parent session): 1939 photo x3 and NH 124466 175 s apart were real; fixed with NARA 19-N-14575 / 14578 crops.
+- The first version of the check also grouped 8 flat-sea film shots (a 9x8 dHash false positive). With the owner's approval, swaps:
+  c01 "nobody came" -> NARA 79345 @221; c02 "off Okinawa" -> NPC 11755 @142; c06 landing -> NARA 79321 @250; c01 torpedo test @107.5.
+  Two more swaps (sunrise NPC 11755 @259, raft NARA 79321 @386) failed the blank gate (too dark) and were reverted.
+- The parent's updated check (film by reel + in-point, photos by hash, complete linkage) and the old one both: 0 fail.
+- Delivered https://gofile.io/d/osb0QPEx (md5 OK). v4 kept as fallback.

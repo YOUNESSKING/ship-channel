@@ -1,11 +1,11 @@
-# USS Indianapolis: delivery (2026-12-09)
+# USS Indianapolis: delivery (2026-12-09, updated 2026-12-15)
 
-**Download (one folder): https://gofile.io/d/Kw3fBr7W** (v4, final)
-Fallback: v3 at https://gofile.io/d/A3JbAaHD (md5 7e70fcf30286cad07e6cfe1c0e834208).
+**Download (one folder): https://gofile.io/d/osb0QPEx** (v5, final)
+Fallbacks: v4 https://gofile.io/d/Kw3fBr7W (md5 0cc1140e75df84a4f2feb121191eaad4), v3 https://gofile.io/d/A3JbAaHD.
 
 | file | md5 (checked against Gofile) |
 |---|---|
-| uss_indianapolis_full_v4.mp4 (master, 1080p30, 698 MB) | 0cc1140e75df84a4f2feb121191eaad4 ✔ |
+| uss_indianapolis_full_v5.mp4 (master, 1080p30, 698 MB) | 50f7331bc23cd19fddb5db0b24a5d45d ✔ |
 | T1_one_left.jpg | 476aa862a677cf5b635f070e7aefbff4 ✔ |
 | T2_12_minutes.jpg | 27b929fe59ce778c13a1ab5271d4663e ✔ |
 | T3_1_of_1195.jpg | deb711c9286aa13f0bbb91725482b552 ✔ |
@@ -32,6 +32,7 @@ Fallback: v3 at https://gofile.io/d/A3JbAaHD (md5 7e70fcf30286cad07e6cfe1c0e8342
   - round 1 on v1: 5 critics, first 2 min 6.5 / 7.5, chapters 6-7.5; about 45 MUST fixed (`CRITICS_r1.md`);
   - verification critic on v2 (`full/critics/verify/CRITIC_verify.md`): 45/53 done, 8 broken, 7/10. The 8 broken items, plus two one-frame map glitches and an off-frame map label, were fixed in v3 and checked frame by frame on the master.
   - parent review of v3: the 10 July 1945 Mare Island photo was used 4 times. In v4 it is used twice (c02 at about 1:40 and the end screen, 12+ min apart); 9:53 "ONLY 1" is now on NARA 19-N-14574 and the 10:20 McVay timeline on NARA 19-N-14582 (both PD, prewar, mount cropped off). Only c07 re-rendered; `check_video.py --listen` 0 fail / 0 warn; -14.0 LUFS, TP -1.5, LRA 2.0.
+  - v5 (2026-12-15), new same-picture check in `check_video.py`: the 1939 underway photo was used 3 times (now 0:04 + 14:17 only; 10:30 on NARA 19-N-14575) and NH 124466 twice 175 s apart (5:19 now NARA 19-N-14578). With the owner's approval, three flat open-sea shots were also swapped for clearer 1945 film (0:27 empty sea under cloud, NARA 79345; 1:12 another moment of the Okinawa task-group film; the c06 flying-boat landing) and the 0:22 torpedo test starts on the splash. c01, c02, c04, c05, c06, c07 re-rendered; blank gate 0/144; `check_video.py --listen` 0 fail / 0 warn (same-picture check 144 shots); one-frame glitch scan 0; -14.0 LUFS, TP -1.5, LRA 2.0; length 880.4 s.
 - **Respect rules:**
   - no photos of the dead, no shark imagery or shark counts;
   - Jaws named only (never shown or heard);
