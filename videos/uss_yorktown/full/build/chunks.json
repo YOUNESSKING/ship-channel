@@ -1,0 +1,1773 @@
+{
+ "voice": "archive (bm_fable 0.40 + am_michael 0.40 + bm_lewis 0.20)",
+ "style_md5": "c9ce4988",
+ "speed": 0.92,
+ "question_speed": 0.8522,
+ "duration": 794.804,
+ "chunks": [
+  {
+   "text": "Three miles under the Pacific, north of Midway, lies an American aircraft carrier that no one is allowed to touch.",
+   "start": 0.35,
+   "end": 7.578,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "f50328c07fc5.wav"
+  },
+  {
+   "text": "Not salvage crews.",
+   "start": 7.698,
+   "end": 9.129,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "fb0584de41e9.wav"
+  },
+  {
+   "text": "Not souvenir hunters.",
+   "start": 9.249,
+   "end": 10.787,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "2a1d7ed6b088.wav"
+  },
+  {
+   "text": "Not even the scientists who found her, without a permit from the Navy.",
+   "start": 10.907,
+   "end": 14.796,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "3e07e8442fdd.wav"
+  },
+  {
+   "text": "She is the USS Yorktown.",
+   "start": 14.916,
+   "end": 16.776,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "c4a0f924795e.wav"
+  },
+  {
+   "text": "In May 1942 a single bomb tore through her, and experts said she needed at least three months in a shipyard.",
+   "start": 16.896,
+   "end": 24.366,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "7364a113a77c.wav"
+  },
+  {
+   "text": "Pearl Harbor sent her back to sea in about three days.",
+   "start": 24.486,
+   "end": 27.613,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "1df67acadf0c.wav"
+  },
+  {
+   "text": "A week later, three bombs and two torpedoes hit her at Midway.",
+   "start": 27.733,
+   "end": 31.536,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "83f501e91f8e.wav"
+  },
+  {
+   "text": "Her crew abandoned her.",
+   "start": 31.656,
+   "end": 33.183,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "7b5f85743690.wav"
+  },
+  {
+   "text": "Then some of them went back to save her.",
+   "start": 33.303,
+   "end": 35.545,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "5ee8d9917103.wav"
+  },
+  {
+   "text": "And that is when a Japanese submarine found her.",
+   "start": 35.665,
+   "end": 38.489,
+   "chapter": "c01",
+   "para": 0,
+   "speed": 0.92,
+   "file": "3c709c83cc19.wav"
+  },
+  {
+   "text": "So why is no one allowed to touch the USS Yorktown?",
+   "start": 38.889,
+   "end": 42.402,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.8522,
+   "file": "bce30821775e.wav"
+  },
+  {
+   "text": "Most people know Midway as the battle that turned the Pacific war.",
+   "start": 42.702,
+   "end": 46.484,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "00190e837563.wav"
+  },
+  {
+   "text": "Almost nobody knows that one of the carriers that won it should have been in a dry dock.",
+   "start": 46.784,
+   "end": 51.835,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "ec006125a07f.wav"
+  },
+  {
+   "text": "The answer runs through three days in Pearl Harbor, a destroyer tied alongside, and a law that says finders are not keepers.",
+   "start": 52.135,
+   "end": 60.229,
+   "chapter": "c01",
+   "para": 1,
+   "speed": 0.92,
+   "file": "6e3e446278ac.wav"
+  },
+  {
+   "text": "To understand why she was there at all, start a month earlier, on the other side of the Pacific.",
+   "start": 61.229,
+   "end": 66.85,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "366b903bb29d.wav"
+  },
+  {
+   "text": "On the eighth of May 1942, in the Coral Sea, American and Japanese carriers fought the first battle in history in which the two fleets never saw each other.",
+   "start": 67.15,
+   "end": 77.608,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "74978fc1acd0.wav"
+  },
+  {
+   "text": "Planes did all the fighting.",
+   "start": 77.908,
+   "end": 79.545,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "255dcce3de72.wav"
+  },
+  {
+   "text": "Late that morning, Japanese dive bombers came down on the Yorktown.",
+   "start": 79.845,
+   "end": 83.981,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "60570ef0ef0d.wav"
+  },
+  {
+   "text": "Her captain, Elliott Buckmaster, threw her into hard turns, and most of the bombs missed.",
+   "start": 84.281,
+   "end": 89.792,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "ca15c449d6cc.wav"
+  },
+  {
+   "text": "One did not.",
+   "start": 90.092,
+   "end": 91.306,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "f59e29d45037.wav"
+  },
+  {
+   "text": "It was a quarter-ton armour-piercing bomb.",
+   "start": 91.606,
+   "end": 93.988,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "21d3af08c82e.wav"
+  },
+  {
+   "text": "It hit her flight deck near the island and punched down through four decks before it went off.",
+   "start": 94.288,
+   "end": 99.262,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "fb856e1ad13d.wav"
+  },
+  {
+   "text": "About forty men were killed.",
+   "start": 99.562,
+   "end": 101.333,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "10cfc58d696b.wav"
+  },
+  {
+   "text": "Twenty-six more were badly wounded.",
+   "start": 101.633,
+   "end": 103.788,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "9c15bdfe1a4f.wav"
+  },
+  {
+   "text": "Near misses burst alongside her and opened her hull below the waterline.",
+   "start": 104.088,
+   "end": 108.501,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "a81940a55f6f.wav"
+  },
+  {
+   "text": "She kept steaming, at close to her normal speed.",
+   "start": 108.801,
+   "end": 111.66,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "067cc01f8ad1.wav"
+  },
+  {
+   "text": "She kept flying her planes.",
+   "start": 111.96,
+   "end": 113.674,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "a02407c3635b.wav"
+  },
+  {
+   "text": "But below decks she was leaking, and some of her boilers were out.",
+   "start": 113.974,
+   "end": 117.648,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "870c96165bc9.wav"
+  },
+  {
+   "text": "And the other American carrier in that fight, the Lexington, was lost that day.",
+   "start": 117.948,
+   "end": 122.61,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "3e06e5418c6c.wav"
+  },
+  {
+   "text": "Her crew was taken off before she went down.",
+   "start": 122.91,
+   "end": 125.404,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "5c1812d38213.wav"
+  },
+  {
+   "text": "The Yorktown came out of the Coral Sea alone.",
+   "start": 125.704,
+   "end": 128.142,
+   "chapter": "c02",
+   "para": 2,
+   "speed": 0.92,
+   "file": "61859b56a034.wav"
+  },
+  {
+   "text": "Think about what that left.",
+   "start": 128.842,
+   "end": 130.521,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "d8a1d1811b37.wav"
+  },
+  {
+   "text": "The Lexington was gone.",
+   "start": 130.821,
+   "end": 132.4,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "83a4f5abe4e4.wav"
+  },
+  {
+   "text": "The Saratoga was on the West Coast, still under repair.",
+   "start": 132.7,
+   "end": 136.187,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "ed20a3583481.wav"
+  },
+  {
+   "text": "And American code breakers at Pearl Harbor had read enough Japanese messages to know what was coming next.",
+   "start": 136.487,
+   "end": 142.98,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "8db875bd629d.wav"
+  },
+  {
+   "text": "Japan was going for Midway, with four big carriers, in early June.",
+   "start": 143.28,
+   "end": 147.452,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "9bba76f46638.wav"
+  },
+  {
+   "text": "Against that, the Pacific Fleet had two undamaged carriers, the Enterprise and the Hornet.",
+   "start": 147.752,
+   "end": 153.028,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "9110ab0827c0.wav"
+  },
+  {
+   "text": "And one damaged one, leaking oil, on her way to Hawaii.",
+   "start": 153.328,
+   "end": 156.985,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "0642ead4a146.wav"
+  },
+  {
+   "text": "Nimitz needed every flight deck he could find.",
+   "start": 157.285,
+   "end": 160.408,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "e49712a8d31d.wav"
+  },
+  {
+   "text": "Even a broken one.",
+   "start": 160.708,
+   "end": 162.084,
+   "chapter": "c02",
+   "para": 3,
+   "speed": 0.92,
+   "file": "7b1a8bdecb7b.wav"
+  },
+  {
+   "text": "The Yorktown limped into Pearl Harbor on the twenty-seventh of May.",
+   "start": 163.084,
+   "end": 166.828,
+   "chapter": "c03",
+   "para": 4,
+   "speed": 0.92,
+   "file": "666792788e2d.wav"
+  },
+  {
+   "text": "Experts had said she needed at least three months in a shipyard.",
+   "start": 167.128,
+   "end": 170.495,
+   "chapter": "c03",
+   "para": 4,
+   "speed": 0.92,
+   "file": "cad81ac7cb7a.wav"
+  },
+  {
+   "text": "Admiral Chester Nimitz, who commanded the Pacific Fleet, is said to have told the yard they had three days.",
+   "start": 170.795,
+   "end": 176.989,
+   "chapter": "c03",
+   "para": 4,
+   "speed": 0.92,
+   "file": "6b7cd61ed951.wav"
+  },
+  {
+   "text": "She went straight into dry dock.",
+   "start": 177.689,
+   "end": 179.722,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "f853e0743bf6.wav"
+  },
+  {
+   "text": "Once the water was pumped out, more than fourteen hundred workers went at her, around the clock.",
+   "start": 180.022,
+   "end": 185.399,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "adebb168eee1.wav"
+  },
+  {
+   "text": "The shipyard says the island's electricity was rationed to feed the welders.",
+   "start": 185.699,
+   "end": 190.244,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "26ff6bc93c85.wav"
+  },
+  {
+   "text": "They cut away torn steel.",
+   "start": 190.544,
+   "end": 192.192,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "63620dac8959.wav"
+  },
+  {
+   "text": "They welded plates over the holes in her hull.",
+   "start": 192.492,
+   "end": 194.945,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "efd97f22dc31.wav"
+  },
+  {
+   "text": "They shored up the decks the bomb had smashed, four levels deep.",
+   "start": 195.245,
+   "end": 198.974,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "77df0c560c65.wav"
+  },
+  {
+   "text": "A Navy photographer caught her there on the twenty-ninth of May, sitting high and dry in Dry Dock Number One, with men swarming over her hull.",
+   "start": 199.274,
+   "end": 207.755,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "7828d8714cdc.wav"
+  },
+  {
+   "text": "Think about the scale of it.",
+   "start": 208.055,
+   "end": 209.604,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "f124ac731072.wav"
+  },
+  {
+   "text": "More than eight hundred feet of ship, and a deadline counted in hours.",
+   "start": 209.904,
+   "end": 214.036,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "7befacd685b2.wav"
+  },
+  {
+   "text": "Some of the yard workers were still aboard when she sailed, finishing the job at sea.",
+   "start": 214.336,
+   "end": 219.052,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "4dd99eeef582.wav"
+  },
+  {
+   "text": "Here's the catch.",
+   "start": 219.352,
+   "end": 220.513,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "2ad7250d4d81.wav"
+  },
+  {
+   "text": "They did not repair her.",
+   "start": 220.813,
+   "end": 222.219,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "4ca9ec09b2bf.wav"
+  },
+  {
+   "text": "They patched her.",
+   "start": 222.519,
+   "end": 223.598,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "590f08fbddc1.wav"
+  },
+  {
+   "text": "Enough to fight.",
+   "start": 223.898,
+   "end": 225.053,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "4dfeb995fc77.wav"
+  },
+  {
+   "text": "Not enough to call fixed.",
+   "start": 225.353,
+   "end": 226.961,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "ecb10fc50513.wav"
+  },
+  {
+   "text": "And her air group was patched too, filled out with pilots and planes from the Saratoga.",
+   "start": 227.261,
+   "end": 232.403,
+   "chapter": "c03",
+   "para": 5,
+   "speed": 0.92,
+   "file": "d41dcbd9d412.wav"
+  },
+  {
+   "text": "On the morning of the thirtieth of May, the Yorktown sailed for Midway.",
+   "start": 233.103,
+   "end": 237.02,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "b9ada0f282a3.wav"
+  },
+  {
+   "text": "The yard's own count for the whole job: about seventy-two hours.",
+   "start": 237.32,
+   "end": 241.531,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "e3884031fff0.wav"
+  },
+  {
+   "text": "Japan's commanders did not expect to see her again.",
+   "start": 241.831,
+   "end": 244.986,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "796383c102b9.wav"
+  },
+  {
+   "text": "As far as they knew, the Coral Sea had put her out of the war.",
+   "start": 245.286,
+   "end": 248.692,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "b263400e3fbf.wav"
+  },
+  {
+   "text": "They were about to find out otherwise.",
+   "start": 248.992,
+   "end": 250.945,
+   "chapter": "c03",
+   "para": 6,
+   "speed": 0.92,
+   "file": "34c028891fd6.wav"
+  },
+  {
+   "text": "Five days later, on the fourth of June, the Battle of Midway began.",
+   "start": 251.945,
+   "end": 256.053,
+   "chapter": "c04",
+   "para": 7,
+   "speed": 0.92,
+   "file": "f6000d78b61e.wav"
+  },
+  {
+   "text": "That morning her own dive bombers set the Japanese carrier Soryu ablaze.",
+   "start": 256.353,
+   "end": 261.275,
+   "chapter": "c04",
+   "para": 7,
+   "speed": 0.92,
+   "file": "c4e9252b6639.wav"
+  },
+  {
+   "text": "By late morning, three of Japan's four carriers were burning.",
+   "start": 261.575,
+   "end": 264.927,
+   "chapter": "c04",
+   "para": 7,
+   "speed": 0.92,
+   "file": "20b775f25321.wav"
+  },
+  {
+   "text": "But the fourth, the Hiryu, was untouched.",
+   "start": 265.227,
+   "end": 267.648,
+   "chapter": "c04",
+   "para": 7,
+   "speed": 0.92,
+   "file": "24217b40f8e5.wav"
+  },
+  {
+   "text": "And her planes were already on their way.",
+   "start": 267.948,
+   "end": 270.194,
+   "chapter": "c04",
+   "para": 7,
+   "speed": 0.92,
+   "file": "423168122178.wav"
+  },
+  {
+   "text": "Just before noon, the Yorktown's radar picked them up.",
+   "start": 270.894,
+   "end": 274.013,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "9eb97a5b6f78.wav"
+  },
+  {
+   "text": "Eighteen dive bombers.",
+   "start": 274.313,
+   "end": 275.87,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "6049278db0f4.wav"
+  },
+  {
+   "text": "Her fighters and her guns brought down most of them.",
+   "start": 276.17,
+   "end": 279.232,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "538daffb44df.wav"
+  },
+  {
+   "text": "Seven got through.",
+   "start": 279.532,
+   "end": 280.853,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "ecae2818703c.wav"
+  },
+  {
+   "text": "Three bombs hit.",
+   "start": 281.153,
+   "end": 282.383,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "058dd9a7c4a7.wav"
+  },
+  {
+   "text": "The first tore a twelve-foot hole in her flight deck and sprayed the gun crews nearby.",
+   "start": 282.683,
+   "end": 287.43,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "be0bc65fab7c.wav"
+  },
+  {
+   "text": "The second went down her funnel and put out the fires in her boilers.",
+   "start": 287.73,
+   "end": 291.612,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "087f9031f496.wav"
+  },
+  {
+   "text": "Within about half an hour, the ship had coasted to a dead stop.",
+   "start": 291.912,
+   "end": 295.436,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "e464385ec2e9.wav"
+  },
+  {
+   "text": "The third went down through the forward elevator and started a fire right beside her magazines, so they flooded the magazines.",
+   "start": 295.736,
+   "end": 303.221,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "fee63575433d.wav"
+  },
+  {
+   "text": "The admiral aboard, Rear Admiral Frank Jack Fletcher, moved his flag to a cruiser.",
+   "start": 303.521,
+   "end": 308.693,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "8dff016e664c.wav"
+  },
+  {
+   "text": "Smoke poured out of her.",
+   "start": 308.993,
+   "end": 310.417,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "921c89fa9e47.wav"
+  },
+  {
+   "text": "Photographs taken from the cruisers around her show her dead in the water, a black column climbing from her funnel.",
+   "start": 310.717,
+   "end": 317.087,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "a74fe8008656.wav"
+  },
+  {
+   "text": "Most people would have called it over.",
+   "start": 317.387,
+   "end": 319.195,
+   "chapter": "c04",
+   "para": 8,
+   "speed": 0.92,
+   "file": "480b13c790cc.wav"
+  },
+  {
+   "text": "Her crew did not.",
+   "start": 319.895,
+   "end": 321.331,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "b48ff7c462dc.wav"
+  },
+  {
+   "text": "They covered the twelve-foot hole in about twenty-five minutes.",
+   "start": 321.631,
+   "end": 325.066,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "04c9ddaf9ef9.wav"
+  },
+  {
+   "text": "Her engineers relit boilers.",
+   "start": 325.366,
+   "end": 327.329,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "348257a75620.wav"
+  },
+  {
+   "text": "In a little over an hour, the Yorktown was moving again, ready to make twenty knots.",
+   "start": 327.629,
+   "end": 332.632,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "cd32733457ad.wav"
+  },
+  {
+   "text": "Remember those three days in dry dock?",
+   "start": 332.932,
+   "end": 335.618,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.8522,
+   "file": "3ba150893596.wav"
+  },
+  {
+   "text": "This is what they bought.",
+   "start": 335.918,
+   "end": 337.415,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "30b89c4e7d6c.wav"
+  },
+  {
+   "text": "And it set a trap that nobody planned.",
+   "start": 337.715,
+   "end": 339.894,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "d4f53180ec2a.wav"
+  },
+  {
+   "text": "When the Hiryu's second strike found her, the Japanese crews thought they had found a fresh, undamaged carrier.",
+   "start": 340.194,
+   "end": 346.51,
+   "chapter": "c04",
+   "para": 9,
+   "speed": 0.92,
+   "file": "70a64cbce944.wav"
+  },
+  {
+   "text": "This time it was torpedo planes.",
+   "start": 347.51,
+   "end": 349.716,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "14bd98a306d3.wav"
+  },
+  {
+   "text": "Ten of them, low over the water, mid-afternoon.",
+   "start": 350.016,
+   "end": 352.748,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "fbdaed6e5b7c.wav"
+  },
+  {
+   "text": "Two torpedoes hit her on the port side, about thirty seconds apart.",
+   "start": 353.048,
+   "end": 357.281,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "bc830de9c09e.wav"
+  },
+  {
+   "text": "A photographer on the cruiser Pensacola caught one of them, a column of water and smoke climbing her side.",
+   "start": 357.581,
+   "end": 364.321,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "634f935be495.wav"
+  },
+  {
+   "text": "Every light went out.",
+   "start": 364.621,
+   "end": 366.012,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "68f0d94997f8.wav"
+  },
+  {
+   "text": "Her rudder jammed.",
+   "start": 366.312,
+   "end": 367.644,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "b27b7e53ad1a.wav"
+  },
+  {
+   "text": "Water poured into her side, and she began to lean to port.",
+   "start": 367.944,
+   "end": 371.508,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "240db05b9099.wav"
+  },
+  {
+   "text": "Six degrees.",
+   "start": 371.808,
+   "end": 372.979,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "0fddc4c3e3c0.wav"
+  },
+  {
+   "text": "Then seventeen.",
+   "start": 373.279,
+   "end": 374.593,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "7333dc8f9583.wav"
+  },
+  {
+   "text": "Then more than twenty, with no power to pump.",
+   "start": 374.893,
+   "end": 377.733,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "d0c71e6ec168.wav"
+  },
+  {
+   "text": "By her captain's own account, twenty-six.",
+   "start": 378.033,
+   "end": 380.529,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "0a1dce0defab.wav"
+  },
+  {
+   "text": "Buckmaster believed she was about to capsize, with more than two thousand men aboard.",
+   "start": 380.829,
+   "end": 385.786,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "30a8c0782c7f.wav"
+  },
+  {
+   "text": "Seventeen minutes after the torpedoes hit, he gave the order to abandon ship.",
+   "start": 386.086,
+   "end": 390.783,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "f0486c735670.wav"
+  },
+  {
+   "text": "On her slanting flight deck, men lined up at the edge and went down ropes into an oily sea.",
+   "start": 391.083,
+   "end": 396.566,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "9f6a7b046ec7.wav"
+  },
+  {
+   "text": "Destroyers picked them up.",
+   "start": 396.866,
+   "end": 398.556,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "fb1d018765a6.wav"
+  },
+  {
+   "text": "One of them, the Hammann, pulled Buckmaster himself out of the water.",
+   "start": 398.856,
+   "end": 402.508,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "b352a66e6f49.wav"
+  },
+  {
+   "text": "Remember that destroyer.",
+   "start": 402.808,
+   "end": 404.449,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "4247fc207446.wav"
+  },
+  {
+   "text": "He was the last man off.",
+   "start": 404.749,
+   "end": 406.305,
+   "chapter": "c05",
+   "para": 10,
+   "speed": 0.92,
+   "file": "5ef06c9c4beb.wav"
+  },
+  {
+   "text": "It looked like the end of the Yorktown.",
+   "start": 407.305,
+   "end": 409.38,
+   "chapter": "c06",
+   "para": 11,
+   "speed": 0.92,
+   "file": "4cf0c0751eb4.wav"
+  },
+  {
+   "text": "It wasn't.",
+   "start": 409.68,
+   "end": 410.565,
+   "chapter": "c06",
+   "para": 11,
+   "speed": 0.92,
+   "file": "62b46da24ac0.wav"
+  },
+  {
+   "text": "That evening, Yorktown dive bombers, flying from the Enterprise because they had no deck of their own to land on, helped find the Hiryu and wreck her.",
+   "start": 410.865,
+   "end": 419.815,
+   "chapter": "c06",
+   "para": 11,
+   "speed": 0.92,
+   "file": "c01e2282ad52.wav"
+  },
+  {
+   "text": "All four Japanese carriers at Midway were lost.",
+   "start": 420.115,
+   "end": 423.284,
+   "chapter": "c06",
+   "para": 11,
+   "speed": 0.92,
+   "file": "9cd49e7f319e.wav"
+  },
+  {
+   "text": "Four of the six carriers that had struck Pearl Harbor six months before, gone in a single day.",
+   "start": 423.584,
+   "end": 429.1,
+   "chapter": "c06",
+   "para": 11,
+   "speed": 0.92,
+   "file": "b96399e3484d.wav"
+  },
+  {
+   "text": "And the Yorktown did not sink.",
+   "start": 429.4,
+   "end": 431.192,
+   "chapter": "c06",
+   "para": 11,
+   "speed": 0.92,
+   "file": "c2df814f14e5.wav"
+  },
+  {
+   "text": "She sat there all night, listing, but afloat.",
+   "start": 431.492,
+   "end": 434.146,
+   "chapter": "c06",
+   "para": 11,
+   "speed": 0.92,
+   "file": "d1e1276f1694.wav"
+  },
+  {
+   "text": "In the morning, a destroyer passing close heard machine-gun fire from her.",
+   "start": 434.846,
+   "end": 439.106,
+   "chapter": "c06",
+   "para": 12,
+   "speed": 0.92,
+   "file": "023afe671d36.wav"
+  },
+  {
+   "text": "Two men, left behind in the confusion, were still alive aboard.",
+   "start": 439.406,
+   "end": 443.462,
+   "chapter": "c06",
+   "para": 12,
+   "speed": 0.92,
+   "file": "8fa777edec41.wav"
+  },
+  {
+   "text": "They were taken off.",
+   "start": 443.762,
+   "end": 444.894,
+   "chapter": "c06",
+   "para": 12,
+   "speed": 0.92,
+   "file": "223f93cb0f46.wav"
+  },
+  {
+   "text": "Now it was clear.",
+   "start": 445.194,
+   "end": 446.342,
+   "chapter": "c06",
+   "para": 12,
+   "speed": 0.92,
+   "file": "31abe8d552ae.wav"
+  },
+  {
+   "text": "The Yorktown might be saved.",
+   "start": 446.642,
+   "end": 448.364,
+   "chapter": "c06",
+   "para": 12,
+   "speed": 0.92,
+   "file": "5ebfd48f4c8d.wav"
+  },
+  {
+   "text": "A small minesweeper, the Vireo, took her in tow, at about two knots.",
+   "start": 449.064,
+   "end": 453.323,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "a383368d3ede.wav"
+  },
+  {
+   "text": "On the morning of the sixth of June, a salvage party went back aboard: twenty-nine officers and a hundred and forty-one men, picked by Buckmaster from his own crew.",
+   "start": 453.623,
+   "end": 463.46,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "f4d7508088b2.wav"
+  },
+  {
+   "text": "They cut loose a five-inch gun.",
+   "start": 463.76,
+   "end": 465.65,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "ebd4655cb5c6.wav"
+  },
+  {
+   "text": "They pushed planes over the side.",
+   "start": 465.95,
+   "end": 467.782,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "f0561a45cc80.wav"
+  },
+  {
+   "text": "They pumped and fought the last fires.",
+   "start": 468.082,
+   "end": 470.24,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "f7ea1f8be824.wav"
+  },
+  {
+   "text": "And to help them, a destroyer came and tied up alongside her starboard side, passing across power, pumps and water.",
+   "start": 470.54,
+   "end": 477.625,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "48ded4be6202.wav"
+  },
+  {
+   "text": "It was the Hammann, the ship that had pulled Buckmaster out of the sea two days before.",
+   "start": 477.925,
+   "end": 482.597,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "966798be0925.wav"
+  },
+  {
+   "text": "By early afternoon, the list was coming back.",
+   "start": 482.897,
+   "end": 485.585,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "7dd83500fce6.wav"
+  },
+  {
+   "text": "Two degrees.",
+   "start": 485.885,
+   "end": 486.962,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "296b41384c22.wav"
+  },
+  {
+   "text": "They were winning.",
+   "start": 487.262,
+   "end": 488.206,
+   "chapter": "c06",
+   "para": 13,
+   "speed": 0.92,
+   "file": "7d868e2f74d4.wav"
+  },
+  {
+   "text": "They did not know that a Japanese submarine, the I-168, under Lieutenant Commander Yahachi Tanabe, had found the Yorktown at dawn.",
+   "start": 489.206,
+   "end": 498.198,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "9b2190a5b394.wav"
+  },
+  {
+   "text": "For hours he crept closer, and slipped inside the ring of destroyers guarding her.",
+   "start": 498.498,
+   "end": 503.474,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "03fc5dba5001.wav"
+  },
+  {
+   "text": "In the middle of the afternoon, lookouts saw four torpedoes coming in from the starboard side.",
+   "start": 503.774,
+   "end": 508.916,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "206beed144ab.wav"
+  },
+  {
+   "text": "One hit the Hammann and broke her in two.",
+   "start": 509.216,
+   "end": 511.535,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "6d2628282771.wav"
+  },
+  {
+   "text": "Two more hit the Yorktown, one of them passing under the Hammann.",
+   "start": 511.835,
+   "end": 515.352,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "2c73ba24638f.wav"
+  },
+  {
+   "text": "The fourth missed.",
+   "start": 515.652,
+   "end": 516.879,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "43f9d57ab3ec.wav"
+  },
+  {
+   "text": "The Hammann was gone in about four minutes.",
+   "start": 517.179,
+   "end": 519.558,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "fae1791fa151.wav"
+  },
+  {
+   "text": "About a minute after she went under, a heavy explosion went off beneath the men in the water, most likely her own depth charges.",
+   "start": 519.858,
+   "end": 527.232,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "32032659e647.wav"
+  },
+  {
+   "text": "Of the Hammann's two hundred and forty-one men, eighty-one died.",
+   "start": 527.532,
+   "end": 531.321,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "88ad6333d5ec.wav"
+  },
+  {
+   "text": "Think about that.",
+   "start": 531.621,
+   "end": 532.782,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "68b81e82de84.wav"
+  },
+  {
+   "text": "The ship that came to save the Yorktown died before her.",
+   "start": 533.082,
+   "end": 536.31,
+   "chapter": "c07",
+   "para": 14,
+   "speed": 0.92,
+   "file": "92a05f3c4e7e.wav"
+  },
+  {
+   "text": "The submarine got away.",
+   "start": 537.01,
+   "end": 538.495,
+   "chapter": "c07",
+   "para": 15,
+   "speed": 0.92,
+   "file": "758d46efb11b.wav"
+  },
+  {
+   "text": "And the Yorktown, with two more holes in her side, was still afloat.",
+   "start": 538.795,
+   "end": 542.627,
+   "chapter": "c07",
+   "para": 15,
+   "speed": 0.92,
+   "file": "55538240731c.wav"
+  },
+  {
+   "text": "She lasted one more night.",
+   "start": 542.927,
+   "end": 544.548,
+   "chapter": "c07",
+   "para": 15,
+   "speed": 0.92,
+   "file": "4aba2c07140c.wav"
+  },
+  {
+   "text": "Just after dawn on the seventh of June, three days after the battle, she rolled over onto her port side and went down, with her flags still flying.",
+   "start": 544.848,
+   "end": 553.92,
+   "chapter": "c07",
+   "para": 15,
+   "speed": 0.92,
+   "file": "3d11848df6ff.wav"
+  },
+  {
+   "text": "Dozens of her men had died aboard her across those days.",
+   "start": 554.22,
+   "end": 557.949,
+   "chapter": "c07",
+   "para": 15,
+   "speed": 0.92,
+   "file": "9d26fdd59902.wav"
+  },
+  {
+   "text": "Most of her crew survived, because her captain gave the order when he did.",
+   "start": 558.249,
+   "end": 562.255,
+   "chapter": "c07",
+   "para": 15,
+   "speed": 0.92,
+   "file": "1aba91d5cdb5.wav"
+  },
+  {
+   "text": "For more than half a century, no one knew exactly where she lay.",
+   "start": 563.255,
+   "end": 566.922,
+   "chapter": "c08",
+   "para": 16,
+   "speed": 0.92,
+   "file": "af5dfc32a0d1.wav"
+  },
+  {
+   "text": "The ocean north of Midway is more than three miles deep, and the positions written down in 1942 were rough.",
+   "start": 567.222,
+   "end": 575.02,
+   "chapter": "c08",
+   "para": 16,
+   "speed": 0.92,
+   "file": "6e1334213997.wav"
+  },
+  {
+   "text": "Then, in May 1998, Robert Ballard, working with the Navy, found her more than three miles down.",
+   "start": 575.32,
+   "end": 582.174,
+   "chapter": "c08",
+   "para": 16,
+   "speed": 0.92,
+   "file": "7ebf746f7d52.wav"
+  },
+  {
+   "text": "She was sitting upright on the sea floor, many of her guns still pointing at the sky.",
+   "start": 582.474,
+   "end": 587.245,
+   "chapter": "c08",
+   "para": 16,
+   "speed": 0.92,
+   "file": "61cdcf1453e7.wav"
+  },
+  {
+   "text": "In September 2023, the research ship Nautilus went back, with NOAA's backing, and streamed the dives live.",
+   "start": 587.545,
+   "end": 594.992,
+   "chapter": "c08",
+   "para": 16,
+   "speed": 0.92,
+   "file": "11eb573d4b99.wav"
+  },
+  {
+   "text": "Her flight deck and bow were slowly collapsing.",
+   "start": 595.292,
+   "end": 597.997,
+   "chapter": "c08",
+   "para": 16,
+   "speed": 0.92,
+   "file": "59a7f8ea7a08.wav"
+  },
+  {
+   "text": "And in April 2025, NOAA's own ship, the Okeanos Explorer, sent a robot inside her hangar.",
+   "start": 598.297,
+   "end": 605.633,
+   "chapter": "c08",
+   "para": 16,
+   "speed": 0.92,
+   "file": "d06530a734c7.wav"
+  },
+  {
+   "text": "What it found was still there.",
+   "start": 606.333,
+   "end": 607.89,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "2fd7e7647d5b.wav"
+  },
+  {
+   "text": "A hand-painted mural, a chart of the Yorktown's cruises.",
+   "start": 608.19,
+   "end": 611.889,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "2babcb68b39f.wav"
+  },
+  {
+   "text": "What looks like a 1941 Ford station wagon.",
+   "start": 612.189,
+   "end": 615.878,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "915508e3206d.wav"
+  },
+  {
+   "text": "And at least three Dauntless dive bombers, one still carrying a five-hundred-pound bomb.",
+   "start": 616.178,
+   "end": 621.37,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "4fd7a2bb3a2d.wav"
+  },
+  {
+   "text": "NOAA called them the first aircraft that fought at Midway ever found on the battlefield.",
+   "start": 621.67,
+   "end": 626.838,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "7251abec4447.wav"
+  },
+  {
+   "text": "One of the bombers had come from the Enterprise, a plane that had landed on the Yorktown and never left.",
+   "start": 627.138,
+   "end": 633.257,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "4052a6418922.wav"
+  },
+  {
+   "text": "Eighty-three years on, nothing has been taken out of her.",
+   "start": 633.557,
+   "end": 636.851,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "49c96d7107a8.wav"
+  },
+  {
+   "text": "The robot looked.",
+   "start": 637.151,
+   "end": 638.343,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "0047230c352d.wav"
+  },
+  {
+   "text": "It did not touch.",
+   "start": 638.643,
+   "end": 639.862,
+   "chapter": "c08",
+   "para": 17,
+   "speed": 0.92,
+   "file": "de934f7099f9.wav"
+  },
+  {
+   "text": "Because nobody is allowed to.",
+   "start": 640.862,
+   "end": 642.805,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "05133ef50f56.wav"
+  },
+  {
+   "text": "In 2004, Congress passed the Sunken Military Craft Act.",
+   "start": 643.105,
+   "end": 647.413,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "32c8c09c2aff.wav"
+  },
+  {
+   "text": "It says American military wrecks remain the property of the United States, wherever they lie, no matter when they sank, unless the government expressly gives them up.",
+   "start": 647.713,
+   "end": 657.602,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "47e20295bbd4.wav"
+  },
+  {
+   "text": "Finders are not keepers.",
+   "start": 657.902,
+   "end": 659.569,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "8f934a7bea2c.wav"
+  },
+  {
+   "text": "There are no salvage rights.",
+   "start": 659.869,
+   "end": 661.566,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "355906ac5eed.wav"
+  },
+  {
+   "text": "Disturbing one, or taking anything from it, without a Navy permit is illegal, and the Navy grants those permits only for archaeology, history or education.",
+   "start": 661.866,
+   "end": 671.953,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "42be4cdc8cda.wav"
+  },
+  {
+   "text": "The fines run to six figures, for every day of a violation.",
+   "start": 672.253,
+   "end": 676.196,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "3a0f1ddb8034.wav"
+  },
+  {
+   "text": "Why does that matter, three miles down?",
+   "start": 676.496,
+   "end": 678.848,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.8522,
+   "file": "c7508782424d.wav"
+  },
+  {
+   "text": "Because elsewhere it has already happened.",
+   "start": 679.148,
+   "end": 681.23,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "6c7951c22b52.wav"
+  },
+  {
+   "text": "In the Java Sea, the wrecks of Allied warships sunk in 1942 have been torn apart by illegal salvagers for their scrap metal, some of them almost completely gone from the sea floor.",
+   "start": 681.53,
+   "end": 693.867,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "c959652fcb99.wav"
+  },
+  {
+   "text": "Graves, sold for steel.",
+   "start": 694.167,
+   "end": 695.808,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "4e3caeb2a745.wav"
+  },
+  {
+   "text": "That is what the law is built to stop.",
+   "start": 696.108,
+   "end": 698.365,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "cda400200226.wav"
+  },
+  {
+   "text": "Legally, the Yorktown is not a wreck someone lost.",
+   "start": 698.665,
+   "end": 701.665,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "5708ce1a3a6e.wav"
+  },
+  {
+   "text": "She is still a Navy ship.",
+   "start": 701.965,
+   "end": 703.523,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "242dede37d03.wav"
+  },
+  {
+   "text": "In 2023 the Navy went further, and classed her grave as a site of extraordinary character.",
+   "start": 703.823,
+   "end": 710.62,
+   "chapter": "c09",
+   "para": 18,
+   "speed": 0.92,
+   "file": "528d439fc124.wav"
+  },
+  {
+   "text": "Her grave also lies inside Papah\u0101naumoku\u0101kea, a vast ocean monument around the northwestern Hawaiian Islands, first declared in 2006, expanded over her in 2016, and made a national marine sanctuary in 2025.",
+   "start": 711.32,
+   "end": 728.679,
+   "chapter": "c09",
+   "para": 19,
+   "speed": 0.92,
+   "file": "215d5ef9e56a.wav"
+  },
+  {
+   "text": "The rules for those waters keep changing.",
+   "start": 728.979,
+   "end": 731.421,
+   "chapter": "c09",
+   "para": 19,
+   "speed": 0.92,
+   "file": "10a9a12b705e.wav"
+  },
+  {
+   "text": "Her protection does not depend on them.",
+   "start": 731.721,
+   "end": 733.989,
+   "chapter": "c09",
+   "para": 19,
+   "speed": 0.92,
+   "file": "2a99578bb9d2.wav"
+  },
+  {
+   "text": "And underneath every law is something simpler.",
+   "start": 734.289,
+   "end": 736.945,
+   "chapter": "c09",
+   "para": 19,
+   "speed": 0.92,
+   "file": "6bfad51d1a40.wav"
+  },
+  {
+   "text": "Men died with her.",
+   "start": 737.245,
+   "end": 738.525,
+   "chapter": "c09",
+   "para": 19,
+   "speed": 0.92,
+   "file": "ae04a1ee7b46.wav"
+  },
+  {
+   "text": "Some of them are still inside.",
+   "start": 738.825,
+   "end": 740.725,
+   "chapter": "c09",
+   "para": 19,
+   "speed": 0.92,
+   "file": "10e4fa4ab93a.wav"
+  },
+  {
+   "text": "It is a war grave, and the Navy treats it as one.",
+   "start": 741.025,
+   "end": 744.078,
+   "chapter": "c09",
+   "para": 19,
+   "speed": 0.92,
+   "file": "1f40436f6443.wav"
+  },
+  {
+   "text": "So why is no one allowed to touch the USS Yorktown?",
+   "start": 744.778,
+   "end": 748.291,
+   "chapter": "c09",
+   "para": 20,
+   "speed": 0.8522,
+   "file": "bce30821775e.wav"
+  },
+  {
+   "text": "Because the law never lets the sea keep a warship, and she still belongs to the Navy.",
+   "start": 748.591,
+   "end": 753.301,
+   "chapter": "c09",
+   "para": 20,
+   "speed": 0.92,
+   "file": "3f12a8e498ed.wav"
+  },
+  {
+   "text": "Because she lies inside one of the largest protected areas on Earth.",
+   "start": 753.601,
+   "end": 757.831,
+   "chapter": "c09",
+   "para": 20,
+   "speed": 0.92,
+   "file": "4f0e8387d1a0.wav"
+  },
+  {
+   "text": "And underneath even that, because of what is down there: a ship patched in three days, sent into the battle that turned the war, the men who stayed with her, the men who went back for her, and the destroyer crew who died trying to save her.",
+   "start": 758.131,
+   "end": 771.363,
+   "chapter": "c09",
+   "para": 20,
+   "speed": 0.92,
+   "file": "75692236a709.wav"
+  },
+  {
+   "text": "Some people say a wreck this important should be opened up, at least to cameras inside every deck.",
+   "start": 772.063,
+   "end": 777.883,
+   "chapter": "c09",
+   "para": 21,
+   "speed": 0.92,
+   "file": "a507ce0e2dd1.wav"
+  },
+  {
+   "text": "Others say her dead should be left in peace.",
+   "start": 778.183,
+   "end": 780.542,
+   "chapter": "c09",
+   "para": 21,
+   "speed": 0.92,
+   "file": "17707c35a815.wav"
+  },
+  {
+   "text": "What do you think?",
+   "start": 780.842,
+   "end": 782.022,
+   "chapter": "c09",
+   "para": 21,
+   "speed": 0.8522,
+   "file": "51fc1731f950.wav"
+  },
+  {
+   "text": "Should anyone ever be allowed to touch her?",
+   "start": 782.322,
+   "end": 784.769,
+   "chapter": "c09",
+   "para": 21,
+   "speed": 0.8522,
+   "file": "ec70e64802e6.wav"
+  },
+  {
+   "text": "Three miles down, north of Midway, she is still sitting upright, her guns still pointing at the sky.",
+   "start": 785.469,
+   "end": 791.498,
+   "chapter": "c09",
+   "para": 22,
+   "speed": 0.92,
+   "file": "931466bbf9bc.wav"
+  },
+  {
+   "text": "And no one is allowed to touch her.",
+   "start": 791.798,
+   "end": 793.804,
+   "chapter": "c09",
+   "para": 22,
+   "speed": 0.92,
+   "file": "780687bd153d.wav"
+  }
+ ]
+}
