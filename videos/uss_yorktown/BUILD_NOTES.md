@@ -22,3 +22,7 @@ case tag/bar/dot, tele bracket now steel/ice); top view: island drawn and labell
 count marks fill in reading order (no random scatter); the Coral Sea bomb path shows numbered decks 1-4 and bursts four decks down;
 light-table cards no longer overlap (captions fit); plans photo never captioned as the law (the law card uses the real page of PL 108-375).
 Per-moment defects are handled in the shot list (shots_cNN.py comments).
+
+## Build, critics, delivery (2026-12-15)
+- v1 (845.9 s): `check_video --listen` 0 fail. Critic round 1 (3 critics, 22 MUST) → v2. Verification critic on v2 (FIX FIRST: 6 small items + a label off the frame edge) → v3.
+- v3 is the delivered master: 0 fail / 0 warn, sound lock OK (-14.0 LUFS, TP -1.7, LRA 2.1), glitch scans clean. Gofile https://gofile.io/d/PJp7PFZv, md5 checked. Details: `DELIVERY.md`.
