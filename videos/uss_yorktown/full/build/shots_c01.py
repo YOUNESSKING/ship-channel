@@ -5,7 +5,7 @@ from shots_common import *
 
 SHOTS = [
  ("Three miles under the Pacific", mapshot("central_pacific",
-     [{"t": 0, "lon": -176.4, "lat": 25.6, "alt": 1250, "look": [-176.7, 29.6], "fov": 40}, {"t": 3.4, "lon": -176.5, "lat": 26.4, "alt": 1050, "look": [-176.7, 29.8], "fov": 40}],
+     [{"t": 0, "lon": -176.8, "lat": 26.9, "alt": 520, "look": [-176.9, 29.7], "fov": 40}, {"t": 3.4, "lon": -176.8, "lat": 27.2, "alt": 450, "look": [-176.9, 29.8], "fov": 40}],
      [banner("NORTH OF MIDWAY", "THE CENTRAL PACIFIC"), pin("MIDWAY ATOLL"), pin("USS YORKTOWN · MORE THAN 3 MILES DOWN", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "at": 0.1}, {"lon": WRECK[0], "lat": WRECK[1], "at": 0.3}],
      rings=[{"lon": WRECK[0], "lat": WRECK[1], "color": CYAN, "radius": 6, "at": 0.3}])),

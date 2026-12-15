@@ -8,7 +8,7 @@ SHOTS = [
      items=[{"year": 1942, "label": "SHE SANK", "at": 0.2}, {"year": 1998, "label": "", "at": 0.6}], span={"from": 1942, "to": 1998, "at": "@half", "text": "MORE THAN HALF A CENTURY"},
      assets={"bg.jpg": PH(TRACK)})),
  ("The ocean north of Midway", [mapshot("central_pacific",
-       [{"t": 0, "lon": -177.0, "lat": 27.0, "alt": 900, "look": [-176.8, 30.2], "fov": 40}, {"t": 4.2, "lon": -176.9, "lat": 27.6, "alt": 760, "look": [-176.7, 30.4], "fov": 40}],
+       [{"t": 0, "lon": -176.8, "lat": 27.4, "alt": 560, "look": [-176.8, 30.2], "fov": 40}, {"t": 4.2, "lon": -176.8, "lat": 27.8, "alt": 480, "look": [-176.7, 30.4], "fov": 40}],
        [banner("NORTH OF MIDWAY", "MORE THAN THREE MILES DEEP"), pin("MIDWAY ATOLL"), pin("SOMEWHERE HERE · 1942 POSITIONS ROUGH", red=True)],
        [{"fixed": [36, 78], "at": 0}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "at": 0.1}, {"lon": WRECK[0], "lat": WRECK[1], "at": 0.6}],
        rings=[{"lon": WRECK[0], "lat": WRECK[1], "color": STEEL, "radius": 22, "at": 0.6}]),
