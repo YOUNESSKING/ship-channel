@@ -46,7 +46,7 @@ SHOTS = [
  ("And American code breakers", [LT(P(TRACK, "U.S. NAVY TRACK CHART OF THE BATTLE OF MIDWAY, JUNE 1942 (NARA)", "in", [0.45, 0.4]), "CODEBREAKERS", "PEARL HARBOR", at=0.2),
      F(TRAIN50, 178.0, "THE JAPANESE PLAN, ANIMATED MAP · U.S. NAVY TRAINING FILM 'THE BATTLE OF MIDWAY', 1950 (NARA)")]),
  ("Japan was going for Midway", mapshot("central_pacific",
-     [{"t": 0, "lon": -176.6, "lat": 25.4, "alt": 640, "look": [-177.3, 28.3], "fov": 40}, {"t": 4.0, "lon": -176.8, "lat": 25.9, "alt": 540, "look": [-177.4, 28.3], "fov": 40}],
+     [{"t": 0, "lon": -176.6, "lat": 27.34, "alt": 640, "look": [-177.3, 28.3], "fov": 33}, {"t": 4.0, "lon": -176.8, "lat": 27.49, "alt": 540, "look": [-177.4, 28.3], "fov": 33}],
      [banner("MIDWAY", "JAPAN'S NEXT TARGET · EARLY JUNE 1942"), pin("MIDWAY ATOLL", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "at": 0.2}],
      dashed=[{"pts": [[-179.4, 30.0], [-178.5, 29.2], [-177.6, 28.5]], "color": RED, "at": "@four", "dur": 1.2}],

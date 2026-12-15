@@ -21,7 +21,7 @@ SHOTS = [
  ("Think about that", P(ABANDONED, "YORKTOWN LISTING AND ABANDONED, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-21666)", "in", [0.5, 0.5])),
  ("They were taken off", K(F(COL14, 116.0, FR("A WARSHIP FOLLOWING ASTERN")), [{"text": "AND SHE WAS STILL AFLOAT", "at": "@still", "size": 88}, {"text": "MAYBE SHE COULD BE SAVED", "at": "@Maybe", "size": 100, "color": "#D9572B"}], dim=0.55)),
  ("A small tug, the Vireo", mapshot("central_pacific",
-     [{"t": 0, "lon": -175.9, "lat": 29.2, "alt": 420, "look": [-176.0, 31.2], "fov": 38}, {"t": 5.0, "lon": -175.8, "lat": 29.6, "alt": 360, "look": [-175.9, 31.2], "fov": 38}],
+     [{"t": 0, "lon": -175.9, "lat": 30.57, "alt": 420, "look": [-176.0, 31.2], "fov": 33}, {"t": 5.0, "lon": -175.8, "lat": 30.66, "alt": 360, "look": [-175.9, 31.2], "fov": 33}],
      [banner("UNDER TOW", "5-6 JUNE 1942 · ABOUT 2 KNOTS"), pin("USS YORKTOWN · TUG VIREO", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": TOW0[0], "lat": TOW0[1], "at": 0.3}],
      dashed=[{"pts": [TOW0, TOW1], "color": CYAN, "at": 0.6, "dur": 4.0}])),

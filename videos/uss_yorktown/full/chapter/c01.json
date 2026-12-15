@@ -32,7 +32,7 @@
       "cls": "place"
      },
      {
-      "text": "<i></i>USS YORKTOWN · MORE THAN 3 MILES DOWN",
+      "text": "<i></i>USS YORKTOWN · 3 MILES DOWN",
       "cls": ""
      }
     ],
@@ -59,25 +59,25 @@
      "keys": [
       {
        "t": 0,
-       "lon": -176.8,
-       "lat": 26.9,
-       "alt": 520,
+       "lon": -176.2,
+       "lat": 28.15,
+       "alt": 600,
        "look": [
-        -176.9,
-        29.7
+        -176.55,
+        29.3
        ],
-       "fov": 40
+       "fov": 32
       },
       {
        "t": 3.4,
-       "lon": -176.8,
-       "lat": 27.2,
-       "alt": 450,
+       "lon": -176.2,
+       "lat": 28.35,
+       "alt": 540,
        "look": [
-        -176.9,
-        29.8
+        -176.55,
+        29.35
        ],
-       "fov": 40
+       "fov": 32
       }
      ],
      "pins": [

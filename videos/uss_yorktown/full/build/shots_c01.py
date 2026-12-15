@@ -5,8 +5,8 @@ from shots_common import *
 
 SHOTS = [
  ("Three miles under the Pacific", mapshot("central_pacific",
-     [{"t": 0, "lon": -176.8, "lat": 26.9, "alt": 520, "look": [-176.9, 29.7], "fov": 40}, {"t": 3.4, "lon": -176.8, "lat": 27.2, "alt": 450, "look": [-176.9, 29.8], "fov": 40}],
-     [banner("NORTH OF MIDWAY", "THE CENTRAL PACIFIC"), pin("MIDWAY ATOLL"), pin("USS YORKTOWN · MORE THAN 3 MILES DOWN", red=True)],
+     [{"t": 0, "lon": -176.2, "lat": 28.15, "alt": 600, "look": [-176.55, 29.3], "fov": 32}, {"t": 3.4, "lon": -176.2, "lat": 28.35, "alt": 540, "look": [-176.55, 29.35], "fov": 32}],
+     [banner("NORTH OF MIDWAY", "THE CENTRAL PACIFIC"), pin("MIDWAY ATOLL"), pin("USS YORKTOWN · 3 MILES DOWN", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "at": 0.1}, {"lon": WRECK[0], "lat": WRECK[1], "at": 0.3}],
      rings=[{"lon": WRECK[0], "lat": WRECK[1], "color": CYAN, "radius": 6, "at": 0.3}])),
  ("lies an American aircraft carrier", L("yk-depth", title="THREE MILES DOWN", kicker="ANIMATION · DEPTHS TO SCALE · SHIP ENLARGED · SCHEMATIC, NOT THE WRECK",

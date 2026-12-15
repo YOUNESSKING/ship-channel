@@ -8,7 +8,7 @@ I168 = [-175.6, 30.0]
 TOP = dict(title="6 JUNE 1942 · I-168", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE", status="UNDER TOW · LISTING")
 SHOTS = [
  ("They did not know that", [mapshot("central_pacific",
-       [{"t": 0, "lon": -175.4, "lat": 28.4, "alt": 520, "look": [-175.9, 30.8], "fov": 38}, {"t": 5.0, "lon": -175.6, "lat": 28.9, "alt": 420, "look": [-175.9, 30.9], "fov": 38}],
+       [{"t": 0, "lon": -175.4, "lat": 30.02, "alt": 520, "look": [-175.9, 30.8], "fov": 33}, {"t": 5.0, "lon": -175.6, "lat": 30.27, "alt": 420, "look": [-175.9, 30.9], "fov": 33}],
        [banner("I-168", "DAWN, 6 JUNE 1942"), pin("USS YORKTOWN"), pin("I-168 · JAPANESE SUBMARINE", red=True)],
        [{"fixed": [36, 78], "at": 0}, {"lon": -175.9, "lat": 31.1, "at": 0.2}, {"lon": I168[0], "lat": I168[1], "at": 0.8}]),
      L("yk-top", title="I-168 · UNDER LT. CDR. YAHACHI TANABE", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE", status="UNDER TOW · LISTING", spread=None,
