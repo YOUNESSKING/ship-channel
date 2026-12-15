@@ -17,14 +17,90 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "THE PHILIPPINE SEA<small>30 JULY 1945</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>WHERE SHE WENT DOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 135.6,
+       "lat": 9.6,
+       "alt": 760,
+       "look": [
+        134.8,
+        12.03
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.1,
+       "lon": 135.3,
+       "lat": 10.4,
+       "alt": 520,
+       "look": [
+        134.8,
+        12.03
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": 134.8,
+       "lat": 12.03,
+       "color": 14243627,
+       "radius": 5,
+       "at": 0.2
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",
@@ -66,14 +142,99 @@
    "id": "s05",
    "start": "t14.91",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s05.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MARE ISLAND NAVY YARD, CALIFORNIA<small>1945 · REPAIRS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>MARE ISLAND",
+      "cls": ""
+     },
+     {
+      "text": "SAN FRANCISCO BAY",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.7,
+       "lat": 37.0,
+       "alt": 340,
+       "look": [
+        -122.27,
+        38.09
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -122.45,
+       "lat": 37.45,
+       "alt": 200,
+       "look": [
+        -122.27,
+        38.09
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.27,
+       "lat": 38.09,
+       "at": "@Mare"
+      },
+      {
+       "lon": -122.35,
+       "lat": 37.7,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": -122.27,
+       "lat": 38.09,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@Mare"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s06",
@@ -108,14 +269,90 @@
    "id": "s08",
    "start": "t27.32",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s08.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "HUNTERS POINT, SAN FRANCISCO<small>JULY 1945</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>HUNTERS POINT",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.55,
+       "lat": 37.3,
+       "alt": 260,
+       "look": [
+        -122.37,
+        37.73
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.0,
+       "lon": -122.45,
+       "lat": 37.48,
+       "alt": 170,
+       "look": [
+        -122.37,
+        37.73
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.37,
+       "lat": 37.73,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -122.37,
+       "lat": 37.73,
+       "color": 14243627,
+       "radius": 5,
+       "at": 0.3
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s09",
@@ -245,14 +482,119 @@
    "id": "s18",
    "start": "t70.59",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s18.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "SAN FRANCISCO<small>16 JULY 1945 · 08:00</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "HUNTERS POINT",
+      "cls": "place"
+     },
+     {
+      "text": "GOLDEN GATE",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "california",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -122.6,
+       "lat": 37.35,
+       "alt": 230,
+       "look": [
+        -122.4,
+        37.75
+       ],
+       "fov": 38
+      },
+      {
+       "t": 3.8,
+       "lon": -123.1,
+       "lat": 37.05,
+       "alt": 420,
+       "look": [
+        -123.6,
+        37.65
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -122.37,
+       "lat": 37.73,
+       "at": 0.2
+      },
+      {
+       "lon": -122.48,
+       "lat": 37.81,
+       "at": "@morning"
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -122.37,
+         37.73
+        ],
+        [
+         -122.4,
+         37.8
+        ],
+        [
+         -122.48,
+         37.81
+        ],
+        [
+         -123.3,
+         37.7
+        ],
+        [
+         -124.6,
+         37.4
+        ]
+       ],
+       "color": 14243627,
+       "at": "@eight",
+       "dur": 2.4
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s19",
@@ -321,14 +663,99 @@
    "id": "s23",
    "start": "t93.30",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c02_s23.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "TINIAN, MARIANA ISLANDS<small>26 JULY 1945</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>TINIAN",
+      "cls": ""
+     },
+     {
+      "text": "SAIPAN",
+      "cls": "place"
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "west_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": 146.1,
+       "lat": 13.6,
+       "alt": 420,
+       "look": [
+        145.63,
+        15.0
+       ],
+       "fov": 38
+      },
+      {
+       "t": 2.9,
+       "lon": 145.85,
+       "lat": 14.2,
+       "alt": 260,
+       "look": [
+        145.63,
+        15.0
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "at": "@twenty"
+      },
+      {
+       "lon": 145.75,
+       "lat": 15.18,
+       "at": 0.4
+      }
+     ],
+     "rings": [
+      {
+       "lon": 145.63,
+       "lat": 15.0,
+       "color": 14243627,
+       "radius": 5,
+       "at": "@twenty"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s24",

@@ -56,7 +56,7 @@ SHOTS = [
      rings=[{"lon": SINK[0], "lat": SINK[1], "color": CYAN, "radius": 6, "at": "@nine"}])),
  ("Twelve minutes, and a heavy cruiser", N(F("ia_NPC__5211", 97.0, "USS INDIANAPOLIS OFF SAIPAN, JULY 1944 · U.S. NAVY COLOUR FILM (NARA / ARCHIVE.ORG)", crop="1120:630:80:0"),
      "A HEAVY CRUISER ≈600 FT LONG, GONE IN", "12", "@Twelve", "MINUTES")),
- ("Congress would later call", P("cm_NH_124466", "USS INDIANAPOLIS UNDERWAY, 1943-44 (U.S. NAVY / NHHC VIA COMMONS)", "in", [0.68, 0.42])),   # critic r1: one LCS 17 clip less
+ ("Congress would later call", P("nara_496082661_c", "USS INDIANAPOLIS AT SEA, 1930s · U.S. NAVY (NARA 19-N-14578)", "in", [0.6, 0.55])),   # same-picture check: NH 124466 was also at 2:23   # critic r1: one LCS 17 clip less
  ("worst sea disaster", K(F("dvids_vid_761118", 20.0, "THE CREW OF USS INDIANAPOLIS (LCS 17) AT A MEMORIAL AT SEA, 2020 · U.S. NAVY (DVIDS)"),
      [{"text": "THE WORST SEA DISASTER", "at": "@worst", "size": 92}, {"text": "IN THE HISTORY OF THE UNITED STATES NAVY", "at": "@history", "size": 66, "color": "#D9572B"}],
      kicker="CONGRESS' WORDS · PUBLIC LAW 106-398 (2000)", dim=0.55)),

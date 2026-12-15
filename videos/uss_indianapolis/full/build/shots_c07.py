@@ -69,6 +69,6 @@ SHOTS = [
      dict(year=1949, text="1949", label=["RETIRED,", "REAR ADMIRAL"], at="@1949")], **TELE7)),
  ("Congress would later find that he never", K(P("nara_148728704", "CAPT. CHARLES B. McVAY III, GUAM, AUG 1945 · U.S. NAVY (NARA)", "infocus", [0.31, 0.22]),
      [{"text": "HE NEVER RECOVERED", "at": "@never", "size": 80}, {"text": "FROM THE STIGMA", "at": "@stigma", "size": 84, "color": RED_}], kicker="CONGRESS LATER FOUND (2000)", dim=0.45, top=440)),
- ("In 1968, Charles McVay took", N(P("cm_USS_Indianapolis_CA_35_underway_in_1939", "USS INDIANAPOLIS UNDER WAY, 1939 (U.S. NAVY)", "in", [0.6, 0.45]),
+ ("In 1968, Charles McVay took", N(P("nara_496082657_c", "USS INDIANAPOLIS AT SPEED, 1930s · U.S. NAVY (NARA 19-N-14575)", "in", [0.45, 0.6]),   # same-picture check: the 1939 photo stays at 0:04 + 14:17 only
      "CHARLES B. McVAY III", "1968", "@1968")),
 ]

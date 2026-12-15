@@ -497,12 +497,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_NH_124466.jpg",
-  "label": "USS INDIANAPOLIS UNDERWAY, 1943-44 (U.S. NAVY / NHHC VIA COMMONS)",
+  "src": "nara_496082661_c.jpg",
+  "label": "USS INDIANAPOLIS AT SEA, 1930s · U.S. NAVY (NARA 19-N-14578)",
   "move": "in",
   "focus": [
-   0.68,
-   0.42
+   0.6,
+   0.55
   ],
   "grade": "ship",
   "file": "c04_s15.mp4",
@@ -1086,12 +1086,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Indianapolis_CA_35_underway_in_1939.jpg",
-  "label": "USS INDIANAPOLIS UNDER WAY, 1939 (U.S. NAVY)",
+  "src": "nara_496082657_c.jpg",
+  "label": "USS INDIANAPOLIS AT SPEED, 1930s · U.S. NAVY (NARA 19-N-14575)",
   "move": "in",
   "focus": [
-   0.6,
-   0.45
+   0.45,
+   0.6
   ],
   "grade": "ship",
   "file": "c07_s29.mp4",
