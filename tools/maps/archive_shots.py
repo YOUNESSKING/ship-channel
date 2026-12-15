@@ -38,7 +38,7 @@ def vignette(W, H, amt=0.32):
     return _vig[(W, H, amt)]
 
 
-def label_layer(text, W, H):
+def label_layer(text, W, H, top=False):
     """lower-third source label; a label wider than the safe width shrinks (down to 32 px) and then wraps onto two lines
     (Yorktown critic r1, 2026-12-15: long ILLUSTRATIVE labels ran off the right edge)"""
     s = H / 1080
@@ -58,6 +58,7 @@ def label_layer(text, W, H):
     f = ImageFont.truetype(FONT, int(size * s)); lh = int(size * 1.45 * s)
     tw = max(d.textlength(l, font=f) for l in lines)
     y = int(H * 0.9 - 70 * s - 12 * s) - lh * (len(lines) - 1)   # box ends above the bottom 10 % (YouTube player bar)
+    if top: y = int(H * 0.07 + 12 * s)   # opt-in: subject sits on the bottom edge of the photo (Yorktown v3, Pensacola torpedo photo)
     d.rectangle([x - 18 * s, y - 12 * s, x + tw + 22 * s, y + lh * (len(lines) - 1) + 58 * s], fill=(18, 16, 12, 205))
     d.rectangle([x - 18 * s, y - 12 * s, x - 10 * s, y + lh * (len(lines) - 1) + 58 * s], fill=(201, 180, 138, 255))
     for i, l in enumerate(lines): d.text((x, y - 2 * s + i * lh), l, font=f, fill=(247, 243, 234, 255))
@@ -148,7 +149,7 @@ def photo_shot(sh, dur, out, W, H, enc):
         hole = src.filter(ImageFilter.GaussianBlur(src.width // 25))
         bg = Image.composite(hole, src, m).filter(ImageFilter.GaussianBlur(max(2, src.width // 500)))
         src = Image.blend(bg, Image.new("RGB", src.size, (20, 18, 14)), 0.2)
-    lab = label_layer(sh["label"], W, H) if sh.get("label") else None
+    lab = label_layer(sh["label"], W, H, top=bool(sh.get("label_top"))) if sh.get("label") else None
     dep = depth_map(src) if sh.get("depth") else None
     GY, GX = np.mgrid[0:H, 0:W].astype(np.float32)
     n = max(2, int(round(dur * FPS)))

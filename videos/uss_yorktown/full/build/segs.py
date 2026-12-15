@@ -31,6 +31,7 @@ def one(j):
         sh = {"photo": src, "move": j.get("move", "in"), "focus": j.get("focus") or FOC.get(os.path.basename(j["src"]).rsplit(".", 1)[0], [0.5, 0.5]),
               "grade": j.get("grade", "ship"), "depth": bool(j.get("depth", False))}
         if j.get("label"): sh["label"] = j["label"]
+        if j.get("label_top"): sh["label_top"] = True
         A.photo_shot(sh, j["dur"], tmp, 1920, 1080, ENC)
     os.replace(tmp, out); open(st, "w").write(key); return j["file"]
 

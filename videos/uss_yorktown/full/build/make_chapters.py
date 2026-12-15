@@ -50,9 +50,9 @@ def _f(stem):
 def F(src, ss, label, grade=None, crop=None, fit=None):
     src = _f(src)
     return {"_seg": dict(kind="film", src=src, ss=ss, label=label, grade=grade or ("none" if src.startswith("dvids") else "ship"), crop=crop, fit=fit)}
-def P(photo, label, move="in", focus=None, grade=None):
+def P(photo, label, move="in", focus=None, grade=None, label_top=False):
     photo = _f(photo)
-    return {"_seg": dict(kind="photo", src=photo, label=label, move=move, focus=focus, grade=grade or "ship")}
+    return {"_seg": dict(kind="photo", src=photo, label=label, move=move, focus=focus, grade=grade or "ship", **({"label_top": True} if label_top else {}))}
 def L(scene, assets=None, **p): return {"_lemo": dict(scene=scene, p=p, assets=assets)}
 def M(tag="MAP: NASA BLUE MARBLE / AWS TERRAIN TILES", hpins=None, **opts): return {"_map": dict(tag=tag, pins=hpins or [], opts=opts)}
 def K(clip, lines, kicker=None, dim=.55, top=None):
