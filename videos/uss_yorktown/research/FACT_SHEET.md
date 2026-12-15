@@ -226,3 +226,8 @@ Status key: **OK** = matches an official or primary source · **FIX** = the brie
 | 16 Jan / 3 Mar 2025 | sanctuary final rule / effective |
 | 19–20 Apr 2025 | NOAA Okeanos Explorer dives: mural, car, Dauntlesses |
 | 11 Jun 2026 | proclamation restores commercial fishing in monument zones |
+
+## Added 2026-12-15 (pre-render critic): the Java Sea
+| # | Claim | Script wording | Source | Status |
+|---|---|---|---|---|
+| 91 | The wrecks of the Dutch cruisers De Ruyter and Java and the destroyer Kortenaer (sunk in the Battle of the Java Sea, 27 Feb 1942) were found in 2016 to be wholly or largely missing; a Dutch-Indonesian investigation (Feb 2017) found evidence of salvage at all three sites. The wrecks of HMS Exeter and HMS Encounter (sunk 1 Mar 1942) were reported almost totally removed (preliminary expedition report, 2016). Illegal salvage for scrap metal is the cause given. | "In the Java Sea, the wrecks of Allied warships sunk in 1942 have been torn apart by illegal salvagers for their scrap metal, some of them almost completely gone from the sea floor." | Netherlands Ministry of Defence, Nov 2016 and Feb 2017 (https://zoek.officielebekendmakingen.nl/blg-913017.pdf; https://zoek.officielebekendmakingen.nl/blg-837459.pdf); NPR 16 Nov 2016 (https://www.npr.org/sections/thetwo-way/2016/11/16/502323557/dutch-wwii-era-shipwrecks-have-mysteriously-disappeared); DutchNews 2017 (https://www.dutchnews.nl/2017/02/three-missing-dutch-warships-in-java-sea-were-salvaged-for-scrap/) | OK (official Dutch statements; British wrecks = preliminary report, so no ship is named on screen) |

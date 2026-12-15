@@ -1,0 +1,26 @@
+{
+ "chapter": "c03",
+ "cues": [
+  {
+   "shot": "s04",
+   "at": 1.781,
+   "role": "hit",
+   "note": "THREE DAYS lands",
+   "file": "boom_b__240e5b47.wav"
+  },
+  {
+   "shot": "s17",
+   "at": 3.484,
+   "role": "hit",
+   "note": "PATCHED stamp",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s22",
+   "at": 2.965,
+   "role": "tick",
+   "note": "pen: 72 hours on the route chart",
+   "file": "ov:pen"
+  }
+ ]
+}

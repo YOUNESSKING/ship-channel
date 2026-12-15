@@ -25,7 +25,7 @@
   "kind": "film",
   "src": "nara_81737.mp4",
   "ss": 213.0,
-  "label": "A U.S. CARRIER BURNING ON THE HORIZON, MIDWAY, JUNE 1942 · U.S. NAVY FILM (NARA)",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER BURNING ON THE HORIZON (SHIP NOT IDENTIFIED) (NARA)",
   "grade": "ship",
   "file": "c01_s09.mp4",
   "dur": 4.22
@@ -42,6 +42,15 @@
   "grade": "ship",
   "file": "c01_s10.mp4",
   "dur": 2.0
+ },
+ {
+  "kind": "film",
+  "src": "ia_NPC_11588.mp4",
+  "ss": 61.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DECK CREW RUNS WITH FIRE BOTTLES (NOT YORKTOWN) (NARA)",
+  "grade": "ship",
+  "file": "c01_s11.mp4",
+  "dur": 2.49
  },
  {
   "kind": "film",
@@ -63,9 +72,9 @@
  },
  {
   "kind": "film",
-  "src": "ia_NPC_11587.mp4",
-  "ss": 478.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A NAVY YARD DRY DOCK, PEARL HARBOR (A SUBMARINE, NOT YORKTOWN) (NARA)",
+  "src": "nara_81715.mp4",
+  "ss": 274.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DAMAGED BATTLESHIP UNDER REPAIR, PEARL HARBOR NAVY YARD (NOT YORKTOWN) (NARA)",
   "grade": "ship",
   "file": "c01_s15.mp4",
   "dur": 5.89
@@ -82,7 +91,7 @@
  {
   "kind": "photo",
   "src": "cm_USS_Neosho_refuel_USS_Yorktown.jpg",
-  "label": "THE OILER NEOSHO REFUELS YORKTOWN IN HEAVY SEAS, 1 MAY 1942 · U.S. NAVY (NHHC)",
+  "label": "THE OILER NEOSHO REFUELS YORKTOWN A WEEK BEFORE THE BATTLE, 1 MAY 1942 · U.S. NAVY (NHHC)",
   "move": "in",
   "focus": [
    0.55,
@@ -103,9 +112,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_81715.mp4",
-  "ss": 82.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · SBDs LAND ON A YORKTOWN-CLASS CARRIER, EARLY 1942 (SHIP NOT IDENTIFIED) (NARA)",
+  "src": "nara_81714.mp4",
+  "ss": 228.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS IN FLIGHT (NARA)",
   "grade": "ship",
   "file": "c02_s06.mp4",
   "dur": 2.57
@@ -152,18 +161,18 @@
  },
  {
   "kind": "film",
-  "src": "nara_81737.mp4",
-  "ss": 112.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · FLAK BURSTS OVER THE SEA (NARA)",
+  "src": "ia_NPC_11588.mp4",
+  "ss": 592.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · FLAK FILLS THE SKY (NARA)",
   "grade": "ship",
   "file": "c02_s11.mp4",
   "dur": 3.9
  },
  {
   "kind": "film",
-  "src": "ia_NPC_11589.mp4",
-  "ss": 699.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · USS ENTERPRISE, YORKTOWN'S SISTER SHIP, AT SEA, EARLY 1942 (NARA)",
+  "src": "nara_79156.mp4",
+  "ss": 153.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CARRIER AT SPEED (NOT YORKTOWN) (NARA)",
   "grade": "ship",
   "file": "c02_s15.mp4",
   "dur": 3.62
@@ -231,10 +240,14 @@
   "dur": 2.63
  },
  {
-  "kind": "film",
-  "src": "ia_NPC_11588.mp4",
-  "ss": 185.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A SIGNALMAN AT A SEARCHLIGHT (NARA)",
+  "kind": "photo",
+  "src": "nara_152914619.jpg",
+  "label": "U.S. NAVY TRACK CHART OF THE BATTLE OF MIDWAY, JUNE 1942 (NARA)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.4
+  ],
   "grade": "ship",
   "file": "c02_s24.mp4",
   "dur": 3.73
@@ -272,9 +285,9 @@
  },
  {
   "kind": "film",
-  "src": "ia_NPC_11589.mp4",
-  "ss": 707.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · USS ENTERPRISE, YORKTOWN'S SISTER SHIP, EARLY 1942 (NARA)",
+  "src": "ia_NPC_11587.mp4",
+  "ss": 600.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · PEARL HARBOR AND FORD ISLAND (NARA)",
   "grade": "ship",
   "file": "c02_s30.mp4",
   "dur": 2.4
@@ -415,9 +428,9 @@
  },
  {
   "kind": "film",
-  "src": "ia_NPC_11589.mp4",
-  "ss": 177.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · SBDs AND DECK CREWS ON USS ENTERPRISE, EARLY 1942 (NARA)",
+  "src": "nara_81715.mp4",
+  "ss": 26.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · SBDs ON A CARRIER DECK (NARA)",
   "grade": "ship",
   "file": "c03_s20.mp4",
   "dur": 3.31
@@ -502,7 +515,7 @@
   "kind": "film",
   "src": "nara_77484.mp4",
   "ss": 405.0,
-  "label": "JAPANESE PLANES OVER MIDWAY ISLAND, 4 JUNE 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)",
+  "label": "JAPANESE PLANES OVER MIDWAY ISLAND, THE MORNING RAID, 4 JUNE 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c04_s06.mp4",
   "dur": 3.3
@@ -554,7 +567,7 @@
  {
   "kind": "photo",
   "src": "nara_213259666_c.jpg",
-  "label": "FRANK JACK FLETCHER, PHOTOGRAPHED 17 SEPT 1942 · U.S. NAVY (NARA, 80-G-14193)",
+  "label": "FRANK JACK FLETCHER, THREE MONTHS AFTER MIDWAY, AS A VICE ADMIRAL, 17 SEPT 1942 · U.S. NAVY (NARA, 80-G-14193)",
   "move": "in",
   "focus": [
    0.5,
@@ -591,10 +604,14 @@
   "dur": 3.65
  },
  {
-  "kind": "film",
-  "src": "nara_81737.mp4",
-  "ss": 214.0,
-  "label": "A U.S. CARRIER BURNING ON THE HORIZON, MIDWAY, JUNE 1942 · U.S. NAVY FILM (NARA)",
+  "kind": "photo",
+  "src": "cm_USS_Yorktown_CV_5_burning_after_the_first_attack.jpg",
+  "label": "YORKTOWN BURNING AFTER THE FIRST ATTACK, 4 JUNE 1942, SEEN FROM AN ESCORT · U.S. NAVY (NHHC, 80-G-32301)",
+  "move": "in",
+  "focus": [
+   0.55,
+   0.4
+  ],
   "grade": "ship",
   "file": "c04_s19.mp4",
   "dur": 3.72
@@ -611,7 +628,7 @@
  {
   "kind": "photo",
   "src": "cm_Flight_deck_of_USS_Yorktown_CV_5_after_damage_at.jpg",
-  "label": "DAMAGE-CONTROL PARTIES FIGHT FIRES ON HER FLIGHT DECK, 4 JUNE 1942 · U.S. NAVY (NMNA)",
+  "label": "DAMAGE-CONTROL PARTIES FIGHT FIRES ON A CARRIER'S FLIGHT DECK, IDENTIFIED AS YORKTOWN, 4 JUNE 1942 · NATIONAL NAVAL AVIATION MUSEUM",
   "move": "in",
   "focus": [
    0.55,
@@ -636,9 +653,18 @@
  },
  {
   "kind": "film",
+  "src": "nara_78767.mp4",
+  "ss": 22.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · A SAILOR CLIMBS THROUGH A HATCH (NARA)",
+  "grade": "ship",
+  "file": "c04_s23.mp4",
+  "dur": 2.61
+ },
+ {
+  "kind": "film",
   "src": "nara_81714.mp4",
-  "ss": 160.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A 5-INCH GUN CREW AT SEA, SPRAY (NARA)",
+  "ss": 94.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A WARSHIP UNDER WAY, WAKE (NARA)",
   "grade": "ship",
   "file": "c04_s24.mp4",
   "dur": 5.13
@@ -653,10 +679,14 @@
   "dur": 2.83
  },
  {
-  "kind": "film",
-  "src": "ia_NPC_11589.mp4",
-  "ss": 4.2,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CARRIER ON THE HORIZON (NARA)",
+  "kind": "photo",
+  "src": "cm_Japanese_torpedo_bombers_fly_past_USS_Yorktown_C.jpg",
+  "label": "HIRYU'S TORPEDO PLANES PASS YORKTOWN, MID-AFTERNOON, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-32241)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
   "grade": "ship",
   "file": "c04_s27.mp4",
   "dur": 4.23
@@ -664,7 +694,7 @@
  {
   "kind": "film",
   "src": "ia_NPC_11588.mp4",
-  "ss": 177.0,
+  "ss": 176.4,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER AT SPEED, SEEN FROM A CRUISER (NOT IDENTIFIED) (NARA)",
   "grade": "ship",
   "file": "c04_s28.mp4",
@@ -674,7 +704,7 @@
   "kind": "film",
   "src": "nara_81737.mp4",
   "ss": 233.0,
-  "label": "LOW-FLYING ATTACK PLANES PASS THE SMOKE, MIDWAY, JUNE 1942 · U.S. NAVY FILM (NARA)",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · LOW-FLYING PLANES PASS THE SMOKE (NOT IDENTIFIED) (NARA)",
   "grade": "ship",
   "file": "c05_s01.mp4",
   "dur": 3.19
@@ -722,7 +752,7 @@
   "kind": "film",
   "src": "nara_78767.mp4",
   "ss": 437.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 (NARA)",
+  "label": "ILLUSTRATIVE · U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · A MAN IN BREATHING GEAR (NARA)",
   "grade": "ship",
   "file": "c05_s06.mp4",
   "dur": 2.04
@@ -751,12 +781,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_Sinking_of_the_USS_Yorktown_CV_5_01.jpg",
-  "label": "YORKTOWN BEING ABANDONED, 4 JUNE 1942, OIL ON THE WATER · U.S. NAVY (NHHC, 80-G-17061)",
+  "src": "cm_USS_Yorktown_CV_5_being_abandonded_4_June_1942.jpg",
+  "label": "YORKTOWN'S CREW ABANDON SHIP, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-21694)",
   "move": "in",
   "focus": [
-   0.75,
-   0.55
+   0.45,
+   0.5
   ],
   "grade": "ship",
   "file": "c05_s13.mp4",
@@ -764,26 +794,22 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Yorktown_CV_5_listing_and_abandoned_on_4_Jun.jpg",
-  "label": "YORKTOWN LISTING AND ABANDONED, AFTERNOON OF 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-21666)",
+  "src": "cm_Sinking_of_the_USS_Yorktown_CV_5_01.jpg",
+  "label": "YORKTOWN BEING ABANDONED, 4 JUNE 1942, OIL AND LIFERAFTS ON THE WATER · U.S. NAVY (NHHC, 80-G-17061)",
   "move": "in",
   "focus": [
-   0.5,
-   0.5
+   0.3,
+   0.6
   ],
   "grade": "ship",
   "file": "c05_s14.mp4",
   "dur": 3.27
  },
  {
-  "kind": "photo",
-  "src": "nara_404794435.jpg",
-  "label": "YORKTOWN SURVIVORS PACK THE DECKS OF USS FULTON, PEARL HARBOR, JUNE 1942 · U.S. NAVY (NARA, 80-G-312058)",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.45
-  ],
+  "kind": "film",
+  "src": "nara_79158.mp4",
+  "ss": 645.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DESTROYER AT SEA (NARA)",
   "grade": "ship",
   "file": "c05_s15.mp4",
   "dur": 4.35
@@ -802,10 +828,14 @@
   "dur": 4.3
  },
  {
-  "kind": "film",
-  "src": "nara_79158.mp4",
-  "ss": 641.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DESTROYER'S TORPEDO TUBES (NARA)",
+  "kind": "photo",
+  "src": "nara_496084529_c.jpg",
+  "label": "USS HAMMANN AT SEA, 10 AUGUST 1939 · U.S. NAVY (NARA, 19-N-20768)",
+  "move": "in",
+  "focus": [
+   0.6,
+   0.55
+  ],
   "grade": "ship",
   "file": "c05_s17.mp4",
   "dur": 2.29
@@ -886,10 +916,14 @@
   "dur": 4.71
  },
  {
-  "kind": "film",
-  "src": "nara_79079.mp4",
-  "ss": 406.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A SHIP AT DUSK (NARA)",
+  "kind": "photo",
+  "src": "cm_USS_Yorktown_CV_5_listing_and_abandoned_on_4_Jun.jpg",
+  "label": "YORKTOWN LISTING AND ABANDONED, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-21666)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.5
+  ],
   "grade": "ship",
   "file": "c06_s10.mp4",
   "dur": 5.63
@@ -931,6 +965,15 @@
   "dur": 2.81
  },
  {
+  "kind": "film",
+  "src": "nara_79080.mp4",
+  "ss": 481.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A WARSHIP'S ANTI-AIRCRAFT MOUNT (NOT HAMMANN) (NARA)",
+  "grade": "ship",
+  "file": "c06_s19.mp4",
+  "dur": 4.04
+ },
+ {
   "kind": "photo",
   "src": "nara_496084531_c.jpg",
   "label": "USS HAMMANN AT SEA, 10 AUGUST 1939 · U.S. NAVY (NARA, 19-N-20769)",
@@ -945,21 +988,8 @@
  },
  {
   "kind": "photo",
-  "src": "cm_I_68_2.jpg",
-  "label": "THE JAPANESE SUBMARINE I-68, RENUMBERED I-168 IN 1942 · U.S. NAVY (WIKIMEDIA COMMONS)",
-  "move": "in",
-  "focus": [
-   0.45,
-   0.55
-  ],
-  "grade": "ship",
-  "file": "c07_s02.mp4",
-  "dur": 5.04
- },
- {
-  "kind": "photo",
   "src": "cm_USS_Hammann_sinking_1942_06_06_seen_from_USS_Yor.jpg",
-  "label": "USS HAMMANN GOING DOWN, 6 JUNE 1942, SEEN FROM YORKTOWN'S DECK · U.S. NAVY (NHHC)",
+  "label": "USS HAMMANN GOING DOWN, 6 JUNE 1942, SEEN FROM YORKTOWN'S DECK · U.S. NAVY",
   "move": "in",
   "focus": [
    0.5,
@@ -972,7 +1002,7 @@
  {
   "kind": "photo",
   "src": "cm_USS_Hammann_sunk_1942_06_06_seen_from_USS_Yorkto.jpg",
-  "label": "WHERE HAMMANN WENT DOWN, 6 JUNE 1942, SEEN FROM YORKTOWN · U.S. NAVY (NHHC)",
+  "label": "WHERE HAMMANN WENT DOWN, 6 JUNE 1942, SEEN FROM YORKTOWN · U.S. NAVY",
   "move": "in",
   "focus": [
    0.45,
@@ -992,19 +1022,23 @@
   "dur": 4.1
  },
  {
-  "kind": "film",
-  "src": "nara_79158.mp4",
-  "ss": 652.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DESTROYER AT SEA (NARA)",
+  "kind": "photo",
+  "src": "nara_496084533_c.jpg",
+  "label": "USS HAMMANN FITTING OUT, KEARNY, NEW JERSEY, 1939 · U.S. NAVY (NARA, 19-N-26592)",
+  "move": "in",
+  "focus": [
+   0.6,
+   0.45
+  ],
   "grade": "ship",
   "file": "c07_s11.mp4",
   "dur": 5.74
  },
  {
   "kind": "film",
-  "src": "nara_79156.mp4",
-  "ss": 241.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DESTROYER ON THE HORIZON (NOT FROM THE HUNT) (NARA)",
+  "src": "nara_79080.mp4",
+  "ss": 529.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN OFFICER WITH BINOCULARS ON A BRIDGE (NOT FROM THE HUNT) (NARA)",
   "grade": "ship",
   "file": "c07_s12.mp4",
   "dur": 4.91
@@ -1041,10 +1075,14 @@
   "dur": 4.13
  },
  {
-  "kind": "film",
-  "src": "ia_NPC_11588.mp4",
-  "ss": 633.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER'S CREW ON THE FLIGHT DECK (NOT YORKTOWN) (NARA)",
+  "kind": "photo",
+  "src": "nara_404794435.jpg",
+  "label": "YORKTOWN SURVIVORS PACK THE DECKS OF USS FULTON, PEARL HARBOR, 8 JUNE 1942 · U.S. NAVY (NARA, 80-G-312058)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
   "grade": "ship",
   "file": "c07_s18.mp4",
   "dur": 5.99
@@ -1061,24 +1099,6 @@
   "grade": "ship",
   "file": "c08_s03.mp4",
   "dur": 4.31
- },
- {
-  "kind": "film",
-  "src": "nara_81715.mp4",
-  "ss": 494.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · OAHU FROM THE AIR (NARA)",
-  "grade": "ship",
-  "file": "c08_s08.mp4",
-  "dur": 4.32
- },
- {
-  "kind": "film",
-  "src": "ia_NPC_11589.mp4",
-  "ss": 141.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS ON A CARRIER DECK (NARA)",
-  "grade": "ship",
-  "file": "c08_s15.mp4",
-  "dur": 5.84
  },
  {
   "kind": "film",
@@ -1131,9 +1151,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_81714.mp4",
-  "ss": 253.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER AT SEA (NOT IDENTIFIED) (NARA)",
+  "src": "nara_81737.mp4",
+  "ss": 299.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER SEEN FROM A PLANE (NOT IDENTIFIED) (NARA)",
   "grade": "ship",
   "file": "c09_s01.mp4",
   "dur": 2.92
@@ -1162,27 +1182,31 @@
  },
  {
   "kind": "film",
-  "src": "nara_79158.mp4",
-  "ss": 21.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CRUISER'S TURRETS IN HEAVY SEAS (NARA)",
+  "src": "ia_NPC_11589.mp4",
+  "ss": 658.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CRUISER'S TURRETS IN SPRAY (NARA)",
   "grade": "ship",
   "file": "c09_s09.mp4",
   "dur": 3.0
  },
  {
   "kind": "film",
-  "src": "nara_79080.mp4",
-  "ss": 529.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN OFFICER WITH BINOCULARS ON A BRIDGE (NARA)",
+  "src": "nara_79157.mp4",
+  "ss": 421.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A HARBOUR WITH HAMMERHEAD CRANES (NARA)",
   "grade": "ship",
   "file": "c09_s10.mp4",
   "dur": 2.73
  },
  {
-  "kind": "film",
-  "src": "nara_79158.mp4",
-  "ss": 26.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CRUISER IN HEAVY SEAS (NARA)",
+  "kind": "photo",
+  "src": "derived_java_map.jpg",
+  "label": "ANIMATION · THE JAVA SEA · MAP: NATURAL EARTH · POSITIONS APPROXIMATE",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.55
+  ],
   "grade": "ship",
   "file": "c09_s13.mp4",
   "dur": 4.49
@@ -1190,8 +1214,8 @@
  {
   "kind": "film",
   "src": "nara_79158.mp4",
-  "ss": 33.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CRUISER IN HEAVY SEAS (NARA)",
+  "ss": 23.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CRUISER IN HEAVY SEAS (NOT A JAVA SEA WRECK) (NARA)",
   "grade": "ship",
   "file": "c09_s14.mp4",
   "dur": 4.85
@@ -1208,15 +1232,6 @@
   "grade": "ship",
   "file": "c09_s15.mp4",
   "dur": 5.7
- },
- {
-  "kind": "film",
-  "src": "ia_NPC_16148.mp4",
-  "ss": 137.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · OFFICERS SHAKE HANDS AT A CEREMONY, PEARL HARBOR (NARA)",
-  "grade": "ship",
-  "file": "c09_s17.mp4",
-  "dur": 3.91
  },
  {
   "kind": "film",
@@ -1286,12 +1301,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_Battle_of_Midway_June_1942_23902373581.jpg",
-  "label": "MEN ON YORKTOWN'S FLIGHT DECK, 4 JUNE 1942 · PHOTO: WILLIAM G. ROY, U.S. NAVY (NHHC)",
+  "src": "cm_USS_Yorktown_CV_5_sinking_7_June_1942.jpg",
+  "label": "YORKTOWN CAPSIZED TO PORT, JUST AFTER DAWN, 7 JUNE 1942 · U.S. NAVY (NHHC, NH 95575)",
   "move": "in",
   "focus": [
-   0.55,
-   0.45
+   0.5,
+   0.5
   ],
   "grade": "ship",
   "file": "c09_s26.mp4",
@@ -1349,7 +1364,7 @@
  {
   "kind": "photo",
   "src": "cm_Flight_deck_of_USS_Yorktown_CV_5_after_damage_at.jpg",
-  "label": "DAMAGE-CONTROL PARTIES ON HER FLIGHT DECK, 4 JUNE 1942 · U.S. NAVY (NMNA)",
+  "label": "DAMAGE-CONTROL PARTIES ON A CARRIER'S FLIGHT DECK, IDENTIFIED AS YORKTOWN, 4 JUNE 1942 · NATIONAL NAVAL AVIATION MUSEUM",
   "move": "out",
   "focus": [
    0.55,
@@ -1373,19 +1388,23 @@
   "dur": 3.1
  },
  {
-  "kind": "film",
-  "src": "nara_79079.mp4",
-  "ss": 419.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A SHIP AT DUSK (NARA)",
+  "kind": "photo",
+  "src": "nara_496079773_c.jpg",
+  "label": "USS YORKTOWN IN THE STREAM, ROCKLAND, MAINE, 14 JULY 1937 · U.S. NAVY (NARA, 19-N-17192)",
+  "move": "in",
+  "focus": [
+   0.5,
+   0.45
+  ],
   "grade": "ship",
   "file": "c09_s38.mp4",
   "dur": 3.21
  },
  {
   "kind": "film",
-  "src": "nara_81714.mp4",
-  "ss": 20.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · OFFICERS AT THE RAIL (NARA)",
+  "src": "ia_NPC_11589.mp4",
+  "ss": 645.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A SAILOR SCANS THE SEA (NARA)",
   "grade": "ship",
   "file": "c09_s39.mp4",
   "dur": 4.98

@@ -87,24 +87,9 @@
     "file": "c05_s06.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "EVERY LIGHT",
-      "at": 0.05,
-      "size": 100
-     },
-     {
-      "text": "WENT OUT",
-      "at": "@out",
-      "size": 120,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.6
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s07",
@@ -216,9 +201,15 @@
     "file": "c05_s15.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "DESTROYERS PICKED UP",
+    "number": "2,000+",
+    "number_at": "@thousand",
+    "y": 285,
+    "unit": "MEN"
+   }
   },
   {
    "id": "s16",

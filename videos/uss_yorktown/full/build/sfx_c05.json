@@ -1,0 +1,20 @@
+{
+ "chapter": "c05",
+ "cues": [
+  {
+   "shot": "s12",
+   "at": 3.816,
+   "role": "tick",
+   "note": "shutter: 17 MIN / ABANDON SHIP",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s17",
+   "at": 0.903,
+   "role": "boom",
+   "note": "sub thud: REMEMBER THAT DESTROYER",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  }
+ ]
+}

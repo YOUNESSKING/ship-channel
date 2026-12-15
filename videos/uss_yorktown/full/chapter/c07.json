@@ -107,17 +107,12 @@
    "start": "t4.93",
    "sfx": false,
    "clip": {
-    "file": "c07_s02.mp4",
+    "file": "l_c07_s02.mp4",
     "push": null
    },
-   "template": "lower_third",
-   "variant": "kicker_line",
-   "params": {
-    "kicker": "UNDER LT. CDR. YAHACHI TANABE",
-    "text": "I-168",
-    "at": 0.2,
-    "y": 465
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s03",

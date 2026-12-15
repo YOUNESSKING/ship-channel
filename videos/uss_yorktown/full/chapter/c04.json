@@ -362,24 +362,9 @@
     "file": "c04_s20.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "MOST PEOPLE WOULD HAVE",
-      "at": 0.05,
-      "size": 92
-     },
-     {
-      "text": "CALLED IT OVER",
-      "at": "@called",
-      "size": 116,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.55
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s21",
@@ -416,7 +401,7 @@
    "start": "t74.88",
    "sfx": false,
    "clip": {
-    "file": "l_c04_s23.mp4",
+    "file": "c04_s23.mp4",
     "push": null
    },
    "template": "clip_plain",

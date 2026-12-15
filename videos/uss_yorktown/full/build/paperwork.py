@@ -17,12 +17,12 @@ mmss = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
 used = {}
 for j in segs: used.setdefault(j["src"], []).append(j)
 
-C = ["# USS Indianapolis (CA-35): credits", "",
+C = ["# USS Yorktown (CV-5): credits", "",
      "Every file on screen and every recording heard. Rights read per item (footage/FOOTAGE_LIST.md quotes each rights field).",
-     "Only public domain (U.S. government works: U.S. Navy, NARA, NHHC, DoD/DVIDS), CC BY and CC BY-SA (Wikimedia Commons; see the rights column; credit in the description). No news footage, no Jaws material, no 2017 R/V Petrel wreck footage, no photo of the dead. Harold Bray appears only in official U.S. Navy (NHHC/DVIDS) photographs.",
+     "Only public domain (U.S. government works: U.S. Navy, NARA, NHHC, U.S. Army Air Forces, NOAA, USFWS, U.S. Congress / Federal Register documents), CC BY and CC BY-SA (Wikimedia Commons; see the rights column). No wreck imagery of any kind (no Ballard / National Geographic / Nautilus / NOAA wreck footage or stills), no news footage, no photos of the dead.",
      "",
      "## Film and video", "", "| file | title | source | rights | used at |", "|---|---|---|---|---|"]
-M = ["# USS Indianapolis (CA-35): film manifest", "", "Every film/video clip on screen: source window, burned-in label, what it shows, what it does NOT show.", "",
+M = ["# USS Yorktown (CV-5): film manifest", "", "Every film/video clip on screen: source window, burned-in label, what it shows, what it does NOT show.", "",
      "| at | segment | source | window (s) | label | shows | does NOT show |", "|---|---|---|---|---|---|---|"]
 for src, js in sorted(used.items()):
     m = BYFILE.get(src, {}); kind = js[0]["kind"]
@@ -46,9 +46,10 @@ C += ["", "## Photographs used inside animations (dimmed backgrounds, evidence c
 for b, shots in sorted(AN.items()):
     m = BYFILE[b]; C.append(f"| {b} | {(m.get('title') or '')[:90]} | {m.get('url', '')} | {(m.get('rights') or '')[:140]} | {', '.join(sorted(set(shots)))} |")
 C += ["", "## Maps and drawings", "",
-      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (west_pacific, california, chesapeake). Positions approximate.",
-      "- Paper-chart Pacific maps (route, Guam to Leyte, drift, rescue, search area): Natural Earth 1:50m land + 1:10m minor islands (public domain).",
-      "- Line art of USS Indianapolis (Portland-class heavy cruiser, 1945: starboard profile, cutaway, sinking timeline, night chart): original SCHEMATIC drawings for this video (`videos/uss_yorktown/lemo/common/acr1.js`), after published dimensions and Navy photos; hit, cargo and compartment positions approximate; labelled SCHEMATIC / ANIMATION. No people, no sharks, no wreck imagery are drawn.",
+      "- 3D documentary maps: NASA Blue Marble Next Generation with topography and bathymetry (public domain, via NASA GIBS); AWS Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1), open data. Bakes: `assets/maps3d/` (central_pacific, coral_sea, hawaii).",
+      "- Paper-chart maps (Coral Sea, the Pacific in May 1942, Pearl Harbor to Midway, Hiryu's strike, the Java Sea): Natural Earth 1:50m land + 1:10m minor islands (public domain).",
+      "- Official documents on screen: Public Law 108-375 (Sunken Military Craft Act, 2004), 118 Stat. 2094 and 2097, GPO govinfo (public domain); Presidential Proclamation 9478 (26 Aug 2016), Federal Register 2016-21138, GPO govinfo (public domain).",
+      "- Line art of USS Yorktown (Yorktown-class carrier, 1942: starboard and port profiles, cutaway, cross-section from astern, top view with USS Hammann): original SCHEMATIC drawings for this video (`videos/uss_yorktown/lemo/common/cv5.js`), after published dimensions (809 ft, 83 ft beam); positions of hits approximate.",
       "", "## Music", "", "- Chris Zabriskie, *Music from Neptune Flux* (tracks 01, 02, 03), CC BY 4.0, https://chriszabriskie.com/ — credit in the description: \"Music: Chris Zabriskie, Neptune Flux, CC BY 4.0\".",
       "", "## Sound effects", "",
       "- Epidemic Sound (owner's subscription licence): files `assets/sfx/epidemic/*` (IDs in `assets/sfx/EPIDEMIC_SFX.md`).",

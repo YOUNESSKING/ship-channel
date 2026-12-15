@@ -1,0 +1,26 @@
+{
+ "chapter": "c01",
+ "cues": [
+  {
+   "shot": "s04",
+   "at": 3.037,
+   "role": "tick",
+   "note": "pen: the law's own words (SEC. 1402)",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s13",
+   "at": 2.001,
+   "role": "hit",
+   "note": "the title question lands",
+   "file": "boom_a__2f0a40ab.wav"
+  },
+  {
+   "shot": "s17",
+   "at": 0.604,
+   "role": "tick",
+   "note": "page turn: the law page",
+   "file": "ov:page_turn"
+  }
+ ]
+}

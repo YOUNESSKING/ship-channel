@@ -205,28 +205,80 @@
    "id": "s08",
    "start": "t28.31",
    "sfx": false,
-   "clip": {
-    "file": "c08_s08.mp4",
-    "push": null
-   },
-   "template": "kinetic",
-   "variant": "lines",
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
    "params": {
-    "lines": [
+    "scene": "map_flight",
+    "pins": [
      {
-      "text": "WITH NOAA'S BACKING",
-      "at": 0.05,
-      "size": 84
+      "text": "SEPTEMBER 2023<small>NAUTILUS · DIVES STREAMED LIVE · WITH NOAA'S BACKING</small>",
+      "cls": "banner"
      },
      {
-      "text": "STREAMED LIVE",
-      "at": "@live",
-      "size": 116,
-      "color": "#D9572B"
+      "text": "<i></i>USS YORKTOWN",
+      "cls": ""
      }
     ],
-    "dim": 0.6,
-    "kicker": "SEPTEMBER 2023"
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -176.4,
+       "lat": 28.8,
+       "alt": 560,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -176.45,
+       "lat": 29.2,
+       "alt": 480,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.2
+      }
+     ]
+    }
    }
   },
   {
@@ -383,19 +435,12 @@
    "start": "t56.38",
    "sfx": false,
    "clip": {
-    "file": "c08_s15.mp4",
+    "file": "l_c08_s15.mp4",
     "push": null
    },
-   "template": "number_clip",
-   "variant": "right",
-   "params": {
-    "kicker": "AT LEAST",
-    "number": "3",
-    "number_at": "@three",
-    "y": 285,
-    "unit": "DAUNTLESS DIVE BOMBERS",
-    "subline": "ONE STILL CARRYING A 500-LB BOMB"
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s16",
@@ -462,9 +507,9 @@
    "params": {
     "lines": [
      {
-      "text": "83 YEARS ON",
+      "text": "83 YEARS ON · APRIL 2025",
       "at": 0.05,
-      "size": 110
+      "size": 100
      },
      {
       "text": "NO ONE HAS SALVAGED HER",

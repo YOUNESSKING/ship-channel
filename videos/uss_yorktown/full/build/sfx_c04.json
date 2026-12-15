@@ -1,0 +1,26 @@
+{
+ "chapter": "c04",
+ "cues": [
+  {
+   "shot": "s07",
+   "at": 2.015,
+   "role": "tick",
+   "note": "radar contact on the chart",
+   "file": "ov:sonar"
+  },
+  {
+   "shot": "s09",
+   "at": 0.123,
+   "role": "pop",
+   "note": "7 lands",
+   "file": "pop_b__844f57e0.wav"
+  },
+  {
+   "shot": "s25",
+   "at": 4.067,
+   "role": "tick",
+   "note": "typewriter: FIGHTING AGAIN on the timeline",
+   "file": "ov:typewriter"
+  }
+ ]
+}

@@ -8,7 +8,7 @@
    "depth_ft": 16650,
    "axis_ft": 20000,
    "depth_text": "MORE THAN 3 MILES",
-   "depth_sub": "≈16,600 FT · NORTH OF MIDWAY",
+   "depth_sub": "≈16,600 FT",
    "drop": {
     "at": 0.2,
     "dur": 1.4
@@ -27,9 +27,9 @@
   "file": "l_c01_s03.mp4",
   "scene": "yk-board",
   "p": {
-   "head": "NO ONE ALLOWED TO TOUCH HER",
+   "head": "WHO MAY NOT TOUCH HER",
    "head_red": "",
-   "kicker": "WHO MAY NOT",
+   "kicker": "NO ONE ALLOWED",
    "cards": [
     {
      "tag": "NOT",
@@ -65,7 +65,7 @@
    "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE",
    "zoom": 1.5,
    "zoom_at": 0.1,
-   "fx": 505,
+   "fx": 560,
    "bombs": [
     {
      "id": "c1",
@@ -91,7 +91,7 @@
   "scene": "yk-bars",
   "p": {
    "title": "THREE MONTHS, OR THREE DAYS",
-   "kicker": "ANIMATION · DAYS · DANFS AND PEARL HARBOR NAVAL SHIPYARD",
+   "kicker": "ANIMATION · MONTHS · DANFS AND PEARL HARBOR NAVAL SHIPYARD",
    "max": 3.5,
    "ticks": [
     0,
@@ -121,26 +121,6 @@
   },
   "assets": {
    "bg.jpg": "footage/src/photos/cm_80_G_13065.jpg"
-  }
- },
- {
-  "file": "l_c01_s11.mp4",
-  "scene": "yk-top",
-  "p": {
-   "title": "6 JUNE 1942 · BACK ABOARD",
-   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
-   "sub": null,
-   "spread": null,
-   "status": "LISTING · 6 JUNE 1942",
-   "labels": [
-    {
-     "text": "A SALVAGE PARTY GOES BACK ABOARD",
-     "x": 960,
-     "y": 760,
-     "at": 0.2
-    }
-   ],
-   "dur": 2.49
   }
  },
  {
@@ -198,7 +178,7 @@
   "assets": {
    "img0.jpg": "footage/src/photos/cm_USS_Yorktown_CV_5_entering_Pearl_Harbor_May_1942.jpg",
    "img1.jpg": "footage/src/photos/nara_496084531_c.jpg",
-   "img2.jpg": "../../footage/docs/pl108_375_p287.jpg"
+   "img2.jpg": "footage/docs/pl108_375_p287.jpg"
   }
  },
  {
@@ -278,7 +258,7 @@
   "p": {
    "zoom": 1.5,
    "zoom_at": -2,
-   "fx": 505,
+   "fx": 560,
    "title": "DOWN THROUGH FOUR DECKS",
    "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · CORAL SEA, 8 MAY 1942",
    "through": {
@@ -292,19 +272,12 @@
      6
     ]
    },
-   "lit": [
-    {
-     "id": "berth",
-     "at": 4.08,
-     "v": 0.8
-    }
-   ],
    "labels": [
     {
      "id": "berth",
      "at": 4.68,
      "text": "IT WENT OFF FOUR DECKS DOWN",
-     "red": true
+     "dy": 120
     }
    ],
    "dur": 5.62
@@ -323,7 +296,7 @@
    "phases": [
     {
      "at": 0.4,
-     "show": "all",
+     "show": "down",
      "big": "≈40",
      "sub": "KILLED"
     },
@@ -604,14 +577,14 @@
    ],
    "notes": [
     {
-     "text": "ABOUT 72 HOURS",
+     "text": "72 HOURS OF REPAIRS",
      "sub": "THE YARD'S COUNT",
-     "x": 960,
-     "y": 820,
+     "x": 120,
+     "y": 330,
      "at": 2.96,
      "red": true,
-     "size": 90,
-     "align": "center"
+     "size": 80,
+     "align": "left"
     }
    ],
    "dur": 4.86
@@ -795,31 +768,6 @@
   }
  },
  {
-  "file": "l_c04_s23.mp4",
-  "scene": "yk-cut",
-  "p": {
-   "zoom": 1.6,
-   "zoom_at": -2,
-   "fx": 470,
-   "title": "BOILERS RELIT",
-   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · 4 JUNE 1942",
-   "lit": [
-    {
-     "id": "boiler",
-     "at": 0.8
-    }
-   ],
-   "labels": [
-    {
-     "id": "boiler",
-     "at": 0.8,
-     "text": "BOILERS RELIT"
-    }
-   ],
-   "dur": 2.61
-  }
- },
- {
   "file": "l_c04_s25.mp4",
   "scene": "yk-tele",
   "p": {
@@ -833,7 +781,7 @@
     {
      "year": 27,
      "text": "27 MAY",
-     "label": "INTO DRY DOCK",
+     "label": "ARRIVES PEARL HARBOR",
      "at": 0.2
     },
     {
@@ -1034,14 +982,13 @@
    "kicker": "THE JAPANESE STRIKE FORCE",
    "cards": [
     {
-     "tag": "LOST",
+     "tag": "WRECKED",
      "kind": "number",
      "lines": [
       "4",
       "OF 4 CARRIERS"
      ],
-     "at": 0.32,
-     "red": true
+     "at": 0.32
     }
    ],
    "dur": 4.16
@@ -1059,14 +1006,13 @@
    "kicker": "THE JAPANESE STRIKE FORCE",
    "cards": [
     {
-     "tag": "LOST",
+     "tag": "WRECKED",
      "kind": "number",
      "lines": [
       "4",
       "OF 4 CARRIERS"
      ],
-     "at": -1,
-     "red": true
+     "at": -1
     },
     {
      "tag": "OF THE PEARL HARBOR RAIDERS",
@@ -1162,35 +1108,16 @@
    "sub": null,
    "spread": null,
    "screen": true,
-   "dur": 4.05
-  }
- },
- {
-  "file": "l_c06_s19.mp4",
-  "scene": "yk-top",
-  "p": {
-   "title": "6 JUNE 1942 · ALONGSIDE",
-   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
-   "sub": null,
-   "spread": null,
-   "screen": true,
-   "zoom": {
-    "at": 0.0,
-    "dur": 1.2,
-    "k": 1.35,
-    "x": 760,
-    "y": 520
-   },
    "labels": [
     {
      "text": "POWER · PUMPS · WATER",
      "x": 960,
      "y": 820,
-     "at": 1.66,
+     "at": 0.94,
      "red": true
     }
    ],
-   "dur": 4.04
+   "dur": 4.05
   }
  },
  {
@@ -1220,6 +1147,24 @@
     }
    ],
    "dur": 6.04
+  }
+ },
+ {
+  "file": "l_c07_s02.mp4",
+  "scene": "yk-top",
+  "p": {
+   "title": "I-168 · UNDER LT. CDR. YAHACHI TANABE",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
+   "status": "UNDER TOW · LISTING",
+   "spread": null,
+   "sub": {
+    "x": 1520,
+    "y": 930,
+    "at": 0.3,
+    "text": "I-168",
+    "sub": "FOUND HER AT DAWN"
+   },
+   "dur": 5.04
   }
  },
  {
@@ -1339,8 +1284,8 @@
      "i": 1,
      "text": "2 HIT YORKTOWN",
      "at": 0.92,
-     "dx": 420,
-     "dy": 230
+     "dx": 300,
+     "dy": -170
     }
    ],
    "labels": [
@@ -1364,7 +1309,7 @@
    "rate": 600,
    "at": 0.05,
    "title": "USS HAMMANN · 6 JUNE 1942",
-   "kicker": "ANIMATION · ONE MARK PER MAN · NHHC",
+   "kicker": "ANIMATION · ONE MARK PER MAN · HAMMANN LOSS REPORT, 1942",
    "phases": [
     {
      "at": 0.1,
@@ -1376,7 +1321,7 @@
      "at": 2.9,
      "show": "down",
      "big": "81",
-     "sub": "81 OF 241 · DIED"
+     "sub": "OF 241 · DIED"
     }
    ],
    "dur": 4.44
@@ -1693,6 +1638,42 @@
   }
  },
  {
+  "file": "l_c08_s15.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "INSIDE HER HANGAR, APRIL 2025",
+   "head_red": "",
+   "kicker": "ANIMATION · NOAA OKEANOS EXPLORER · FOUND",
+   "cards": [
+    {
+     "tag": "FOUND",
+     "kind": "text",
+     "lines": [
+      "WHAT LOOKS LIKE",
+      "A 1941 FORD"
+     ],
+     "small": "STATION WAGON (TENTATIVE)",
+     "at": -1
+    },
+    {
+     "tag": "FOUND · AT LEAST",
+     "kind": "number",
+     "lines": [
+      "3",
+      "DAUNTLESS DIVE BOMBERS",
+      "ONE WITH A 500-LB BOMB"
+     ],
+     "at": 0.46,
+     "red": true
+    }
+   ],
+   "dur": 5.84
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_158704916.jpg"
+  }
+ },
+ {
   "file": "l_c09_s02.mp4",
   "scene": "yk-case",
   "p": {
@@ -1714,7 +1695,7 @@
    "dur": 4.96
   },
   "assets": {
-   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg"
+   "img0.jpg": "footage/docs/pl108_375_p284.jpg"
   }
  },
  {
@@ -1831,7 +1812,7 @@
    "dur": 3.75
   },
   "assets": {
-   "bg.jpg": "footage/src/photos/nara_280957396.jpg"
+   "bg.jpg": "footage/src/photos/derived_java_map.jpg"
   }
  },
  {
@@ -1928,7 +1909,7 @@
    "dur": 3.59
   },
   "assets": {
-   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg",
+   "img0.jpg": "footage/docs/pl108_375_p284.jpg",
    "img1.jpg": "footage/src/photos/cm_Map_PMNM_2016.jpg",
    "img2.jpg": "footage/src/photos/nara_496079775_c.jpg"
   }
@@ -1962,7 +1943,7 @@
    "dur": 4.88
   },
   "assets": {
-   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg",
+   "img0.jpg": "footage/docs/pl108_375_p284.jpg",
    "img1.jpg": "footage/src/photos/cm_Map_PMNM_2016.jpg",
    "img2.jpg": "footage/src/photos/nara_496079775_c.jpg"
   }
@@ -1996,7 +1977,7 @@
    "dur": 2.71
   },
   "assets": {
-   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg",
+   "img0.jpg": "footage/docs/pl108_375_p284.jpg",
    "img1.jpg": "footage/src/photos/cm_Map_PMNM_2016.jpg",
    "img2.jpg": "footage/src/photos/nara_496079775_c.jpg"
   }

@@ -1,0 +1,54 @@
+{
+ "chapter": "c09",
+ "cues": [
+  {
+   "shot": "s02",
+   "at": 3.923,
+   "role": "tick",
+   "note": "page turn: the Act",
+   "file": "ov:page_turn"
+  },
+  {
+   "shot": "s05",
+   "at": 2.547,
+   "role": "tick",
+   "note": "pen: the law of salvage line",
+   "file": "ov:pen"
+  },
+  {
+   "shot": "s19",
+   "at": 2.147,
+   "role": "hit",
+   "note": "LEAVE lands",
+   "file": "ov:stamp"
+  },
+  {
+   "shot": "s28",
+   "at": 0.0,
+   "role": "riser",
+   "note": "into the answer",
+   "lead": true
+  },
+  {
+   "shot": "s29",
+   "at": 0.783,
+   "role": "tick",
+   "note": "answer card 1",
+   "file": "pop_a__9da883ac.wav"
+  },
+  {
+   "shot": "s31",
+   "at": 2.184,
+   "role": "tick",
+   "note": "answer card 2",
+   "file": "pop_a__9da883ac.wav"
+  },
+  {
+   "shot": "s32",
+   "at": 2.185,
+   "role": "tick",
+   "note": "answer card 3",
+   "file": "ov:typewriter"
+  }
+ ]
+}

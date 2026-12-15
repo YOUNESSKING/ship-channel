@@ -1,4 +1,4 @@
-"""USS Indianapolis sound design (copied from the Cole) (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
+"""USS Yorktown (CV-5) sound design (copied from the Indianapolis build) (STYLE_LOCK_V6 "Sound"): effects only on moments that earn one, never on every cut; each big reveal
 its own recording; no recording more than 3 times; no drone, no waves (beds: projector under B&W archive film only, chosen in sfx.py).
 Maine: NO sound over the photos or film of the dead, the burials, or the 1912 sinking (owner: no sinking SFX); a gun only on the 1899
 film that shows a salute being fired, synced to the measured flash of the cut segment (flash()).
@@ -35,42 +35,44 @@ def G(seg, file, note, pan=0.0, at=None):
 SEGJ = json.load(open(os.path.join(HERE, "segs.json")))
 def seg_of(src, ss): return next(j["file"] for j in SEGJ if j["src"].startswith(src) and abs(j["ss"] - ss) < 0.01)
 CUES = [
- # Indianapolis (owner rules + V10 brief): effects only on moments that earn one; NO torpedo-hit, explosion, sinking, flood or shark
- # sound; the hits, "she was gone" and McVay's death get planned music silences instead; nothing over photos of the crew or survivors;
- # no recording more than 3 times. Torpedo LAUNCH (compressed air) only on the schematic chart where the words say he fired.
+ # Yorktown (owner rules + V11 brief): effects only on moments that earn one; NO bomb-hit, torpedo-hit, explosion, sinking, flood or
+ # hull sound; nothing over photos of the crew; the Hammann loss and the sinking get planned music silences instead; guns only on film
+ # showing them (none used); no recording more than 3 times. Paper/pen/stamp sounds only on documents, cards and charts.
  # c01 hook
- ("So how did nearly twelve hundred men come down to one last man", "one", "hit", "ONE lands", E("boom_a__2f0a40ab.wav")),
- ("a warning that never reached her captain", "warning", "tick", "light table: card 2", E("pop_a__9da883ac.wav")),
+ ("Not even scientists, unless the Navy signs a permit", "permit", "tick", "pen: the law's own words (SEC. 1402)", E("ov:pen")),
+ ("So why is no one allowed to touch the USS Yorktown", "touch", "hit", "the title question lands", E("boom_a__2f0a40ab.wav")),
+ ("and a law that says finders are not keepers", "law", "tick", "page turn: the law page", E("ov:page_turn")),
  # c02
- ("sailors watched a large wooden crate", "crate", "tick", "pen: the crate callout on the plan", E("ov:pen")),
- ("They were not artillery officers", "Manhattan", "hit", "MANHATTAN PROJECT stamp", E("ov:stamp")),
- ("it was about half of all", "half", "hit", "HALF lands", E("boom_b__240e5b47.wav")),
- ("She ran to Pearl Harbor in seventy-four", "seventy", "tick", "pen: the record run on the route chart", E("ov:pen")),
+ ("It hit her flight deck near the island and punched down", "punched", "whoosh", "falling bomb on the schematic cutaway (no impact sound)", E("ov:whistle")),
+ ("And American code breakers at Pearl Harbor", "messages", "tick", "typewriter: the Japanese messages", E("ov:typewriter")),
  # c03
- ("Four days before she left Guam", "Underhill", "tick", "shutter: the Underhill card", E("ov:shutter")),
- ("Congress later found that Navy code-breakers", "code", "tick", "typewriter: CONGRESS LATER FOUND", E("ov:typewriter")),
- ("the moon came out from behind the clouds", "dark", "pop", "the shape on the horizon", E("pop_b__844f57e0.wav")),
- # c04 (the hits and the sinking: music silences, no effects)
- ("Minutes later, Hashimoto fired six torpedoes", "six", "whoosh", "compressed-air launch on the night chart", E("ov:airblast")),
- ("Navy investigators could find no station", "station", "tick", "typewriter: NO STATION RECEIVED IT", E("ov:typewriter")),
- # c05
- ("The Navy's own inquiry would later blame", "system", "tick", "page turn: the inquiry", E("ov:page_turn")),
+ ("is said to have told the yard they had three days", "three", "hit", "THREE DAYS lands", E("boom_b__240e5b47.wav")),
+ ("They did not repair her. They patched her", "patched", "hit", "PATCHED stamp", E("ov:stamp")),
+ ("The yard's own count for the whole job", "seventy", "tick", "pen: 72 hours on the route chart", E("ov:pen")),
+ # c04
+ ("Just before noon, the Yorktown's radar picked them up", "radar", "tick", "radar contact on the chart", E("ov:sonar")),
+ ("Seven got through", "Seven", "pop", "7 lands", E("pop_b__844f57e0.wav")),
+ ("Remember those three days in dry dock", "bought", "tick", "typewriter: FIGHTING AGAIN on the timeline", E("ov:typewriter")),
+ # c05 (the torpedo hits: no effect)
+ ("Seventeen minutes after the torpedoes hit", "abandon", "tick", "shutter: 17 MIN / ABANDON SHIP", E("ov:shutter")),
+ ("Remember that destroyer", "destroyer", "boom", "sub thud: REMEMBER THAT DESTROYER", E("ov:sub_thunder") | {"lowpass": 140}),
  # c06
- ("The Doyle sent the first message", "first", "tick", "typewriter: the first message", E("ov:typewriter")),
- # c07
- ("Failing to order abandon ship in time", "Failing", "tick", "shutter: charge 1 card", E("ov:shutter")),
- ("He was cleared of the first", "cleared", "hit", "NOT GUILTY stamp", E("ov:stamp")),
- ("The court convicted McVay anyway", "convicted", "hit", "GUILTY stamp", E("ov:stamp")),
- ("It looked like the end of the matter. It wasn't", "wasn't", "boom", "sub thud: IT WASN'T", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("It looked like the end of the Yorktown. It wasn't", "wasn't", "boom", "sub thud: IT WASN'T", E("ov:sub_thunder") | {"lowpass": 140}),
+ ("Four of the six carriers that had struck Pearl Harbor", "six", "pop", "4 OF 6 card", E("pop_a__9da883ac.wav")),
+ # c07 (I-168's four torpedoes: compressed-air launch on the schematic only; the hits, the Hammann and the sinking: silence)
+ ("lookouts saw four torpedoes coming in", "four", "whoosh", "compressed-air launch on the top-view schematic", E("ov:airblast")),
  # c08
- ("In October 2000, Congress put a section", "section", "tick", "page turn: the law", E("ov:page_turn")),
- ("In July 2001, the Secretary of the Navy placed", "placed", "tick", "pen: the words in his file", E("ov:pen")),
+ ("found her more than three miles down", "found", "tick", "sonar ping: the depth", E("ov:sonar")),
+ ("A hand painted mural", "mural", "tick", "shutter: the mural card", E("ov:shutter")),
+ ("What looks like a 1941 Ford station wagon", "Ford", "tick", "shutter: the Ford card", E("ov:shutter")),
  # c09
- ("In August 2017, a research team found", "three", "tick", "sonar ping: the depth", E("ov:sonar")),
- ("So how did nearly twelve hundred men come down to one? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
- ("Because the ship sailed alone", "alone", "tick", "answer card 1", E("pop_a__9da883ac.wav")),
- ("Because when she did not arrive", "missing", "tick", "answer card 2", E("pop_a__9da883ac.wav")),
- ("And underneath even that", "movie", "tick", "shutter: answer card 4", E("ov:shutter")),
+ ("In 2004, Congress passed the Sunken Military Craft Act", "Act", "tick", "page turn: the Act", E("ov:page_turn")),
+ ("Finders are not keepers. There are no salvage rights", "salvage", "tick", "pen: the law of salvage line", E("ov:pen")),
+ ("Look. Record. Leave", "Leave", "hit", "LEAVE lands", E("ov:stamp")),
+ ("So why is no one allowed to touch the USS Yorktown? Because", "So", "riser", "into the answer", {"at_shot": 0.0, "lead": True}),
+ ("Because American law never lets the sea keep", "law", "tick", "answer card 1", E("pop_a__9da883ac.wav")),
+ ("Because she lies inside one of the largest", "largest", "tick", "answer card 2", E("pop_a__9da883ac.wav")),
+ ("And underneath even that, because of what is down there", "down", "tick", "answer card 3", E("ov:typewriter")),
 ]
 
 if __name__ == "__main__":

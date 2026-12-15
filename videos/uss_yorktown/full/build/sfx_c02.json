@@ -1,0 +1,19 @@
+{
+ "chapter": "c02",
+ "cues": [
+  {
+   "shot": "s12",
+   "at": 2.481,
+   "role": "whoosh",
+   "note": "falling bomb on the schematic cutaway (no impact sound)",
+   "file": "ov:whistle"
+  },
+  {
+   "shot": "s25",
+   "at": 0.64,
+   "role": "tick",
+   "note": "typewriter: the Japanese messages",
+   "file": "ov:typewriter"
+  }
+ ]
+}

@@ -514,9 +514,14 @@
     "file": "c02_s24.mp4",
     "push": null
    },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "CODEBREAKERS",
+    "text": "PEARL HARBOR",
+    "at": 0.2,
+    "y": 465
+   }
   },
   {
    "id": "s25",

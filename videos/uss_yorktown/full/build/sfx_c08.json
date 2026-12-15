@@ -1,0 +1,26 @@
+{
+ "chapter": "c08",
+ "cues": [
+  {
+   "shot": "s05",
+   "at": 1.415,
+   "role": "tick",
+   "note": "sonar ping: the depth",
+   "file": "ov:sonar"
+  },
+  {
+   "shot": "s13",
+   "at": 2.76,
+   "role": "tick",
+   "note": "shutter: the mural card",
+   "file": "ov:shutter"
+  },
+  {
+   "shot": "s14",
+   "at": 1.859,
+   "role": "tick",
+   "note": "shutter: the Ford card",
+   "file": "ov:shutter"
+  }
+ ]
+}

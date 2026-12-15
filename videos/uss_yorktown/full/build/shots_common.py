@@ -59,3 +59,5 @@ F81737 = "nara_81737"; FORD1 = "nara_77484"; YARD = "ia_NPC_11587"; YARD2 = "nar
 ENT = "ia_NPC_11589"; COL14 = "nara_81714"; COL15 = "nara_81715"; OPS = "nara_79158"; RAW79 = "nara_79079"; RAW56 = "nara_79156"
 TRAIN50 = "ia_gov_archives_arc_13196"; DCT = "nara_78767"; AWARDS = "ia_NPC_16148"
 FR = lambda what: f"{ILL}U.S. NAVY FILM, 1942 · {what} (NARA)"
+DOCSV = "footage/docs/"                # the same pages, as Lemo assets (paths relative to the video folder)
+BOWVIEW = "nara_496079773_c"; HAMMANN_AT = "nara_496084529_c"; HAMMANN_FIT_C = "nara_496084533_c"; JAVAMAP = "derived_java_map"

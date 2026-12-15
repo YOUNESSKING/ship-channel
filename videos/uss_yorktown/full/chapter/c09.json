@@ -211,24 +211,9 @@
     "file": "c09_s09.mp4",
     "push": null
    },
-   "template": "kinetic",
-   "variant": "lines",
-   "params": {
-    "lines": [
-     {
-      "text": "WHY DOES THAT MATTER,",
-      "at": 0.05,
-      "size": 92
-     },
-     {
-      "text": "THREE MILES DOWN?",
-      "at": "@three",
-      "size": 116,
-      "color": "#D9572B"
-     }
-    ],
-    "dim": 0.55
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
   },
   {
    "id": "s10",
@@ -367,13 +352,81 @@
    "id": "s17",
    "start": "t67.02",
    "sfx": false,
-   "clip": {
-    "file": "c09_s17.mp4",
-    "push": null
-   },
-   "template": "clip_plain",
-   "variant": "push",
-   "params": {}
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "HER GRAVE<small>A SITE OF EXTRAORDINARY CHARACTER · U.S. NAVY, 2023</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -176.5,
+       "lat": 29.4,
+       "alt": 380,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -176.55,
+       "lat": 29.7,
+       "alt": 330,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.2
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s18",
@@ -431,7 +484,8 @@
       "color": "#D9572B"
      }
     ],
-    "dim": 0.6
+    "dim": 0.6,
+    "kicker": "IN SHORT"
    }
   },
   {

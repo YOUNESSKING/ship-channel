@@ -1,0 +1,20 @@
+{
+ "chapter": "c06",
+ "cues": [
+  {
+   "shot": "s01",
+   "at": 3.045,
+   "role": "boom",
+   "note": "sub thud: IT WASN'T",
+   "file": "ov:sub_thunder",
+   "lowpass": 140
+  },
+  {
+   "shot": "s06",
+   "at": 0.64,
+   "role": "pop",
+   "note": "4 OF 6 card",
+   "file": "pop_a__9da883ac.wav"
+  }
+ ]
+}

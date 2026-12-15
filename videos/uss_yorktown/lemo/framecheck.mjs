@@ -6,7 +6,7 @@ import fs from 'fs'; import path from 'path';
 const LIB = process.env.LIB || '/home/user/lemomo-ai/lemo-opuscar';
 const { openDemo, closeServer } = await import(path.join(LIB, 'core/render/page.mjs'));
 const HERE = path.dirname(new URL(import.meta.url).pathname), OUT = path.join(HERE, 'framecheck');
-const jobs = JSON.parse(fs.readFileSync(path.join(OUT, 'jobs.json'))).filter((j) => process.argv.length < 3 || process.argv.slice(2).includes(j.name));
+const jobs = JSON.parse(fs.readFileSync(path.join(OUT, process.env.JOBS || 'jobs.json'))).filter((j) => process.argv.length < 3 || process.argv.slice(2).includes(j.name));
 const ov = (a, b) => Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0) > 4 && Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0) > 4;
 let nbad = 0; const report = [];
 for (const j of jobs) {

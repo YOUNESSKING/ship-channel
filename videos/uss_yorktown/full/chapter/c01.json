@@ -264,7 +264,7 @@
    "start": "t32.89",
    "sfx": false,
    "clip": {
-    "file": "l_c01_s11.mp4",
+    "file": "c01_s11.mp4",
     "push": null
    },
    "template": "clip_plain",

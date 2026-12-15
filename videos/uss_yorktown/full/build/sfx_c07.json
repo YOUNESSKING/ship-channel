@@ -1,0 +1,12 @@
+{
+ "chapter": "c07",
+ "cues": [
+  {
+   "shot": "s04",
+   "at": 2.397,
+   "role": "whoosh",
+   "note": "compressed-air launch on the top-view schematic",
+   "file": "ov:airblast"
+  }
+ ]
+}

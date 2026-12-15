@@ -85,7 +85,7 @@ export const GUNS5 = [104, 132, 660, 690];   // single 5-inch mounts on the near
 export const CARGO = {};
 // hits (APPROXIMATE). Bombs: entry point on the flight deck, burst point inside (y). Torpedoes: below the waterline.
 export const HITS = [
-  { id: 'c1', x: 505, y: 6, w: 0, y0: -8, y1: 8, deck: true, label: 'BOMB · 8 MAY 1942', side: 'any' },
+  { id: 'c1', x: 560, y: 6, w: 0, y0: -8, y1: 8, deck: true, label: 'BOMB · 8 MAY 1942', side: 'any' },
   { id: 'b1', x: 395, y: 52, w: 0, y0: 46, y1: 58, deck: true, label: 'BOMB 1 · FLIGHT DECK AFT', side: 'any' },
   { id: 'b2', x: 476, y: 40, w: 0, y0: 34, y1: 46, deck: true, label: 'BOMB 2 · FUNNEL UPTAKES', side: 'any' },
   { id: 'b3', x: 640, y: -4, w: 0, y0: -10, y1: 2, deck: true, label: 'BOMB 3 · FORWARD ELEVATOR', side: 'any' },

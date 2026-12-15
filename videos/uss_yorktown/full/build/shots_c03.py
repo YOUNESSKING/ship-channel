@@ -5,7 +5,7 @@ from shots_common import *
 
 SHOTS = [
  ("The Yorktown limped into Pearl", mapshot("hawaii",
-     [{"t": 0, "lon": -157.6, "lat": 20.2, "alt": 420, "look": [-157.95, 21.35], "fov": 40}, {"t": 4.3, "lon": -157.85, "lat": 20.75, "alt": 230, "look": [-157.95, 21.36], "fov": 38}],
+     [{"t": 0, "lon": -157.4, "lat": 19.3, "alt": 760, "look": [-157.95, 21.35], "fov": 40}, {"t": 4.3, "lon": -157.6, "lat": 19.8, "alt": 600, "look": [-157.95, 21.36], "fov": 40}],
      [banner("PEARL HARBOR", "27 MAY 1942"), pin("OAHU"), pin("PEARL HARBOR", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": -158.05, "lat": 21.55, "at": 0.2}, {"lon": PEARL[0], "lat": PEARL[1], "at": 0.5}],
      rings=[{"lon": PEARL[0], "lat": PEARL[1], "color": RED, "radius": 3, "at": 0.5}])),
@@ -32,12 +32,12 @@ SHOTS = [
      cards=[{"date": "27-30 MAY 1942", "tag": "PEARL HARBOR NAVY YARD", "lines": ["NOT REPAIRED.", "PATCHED."], "cap": "PHOTO: DRY DOCK NO. 1, 29 MAY 1942 (U.S. NAVY)"}],
      assets={"img0.jpg": PH(DOCK)})),
  ("Enough to fight", K(F(COL15, 206.0, FR("A CROWDED WARSHIP AT PEARL HARBOR")), [{"text": "ENOUGH TO FIGHT.", "at": 0.05, "size": 100}, {"text": "NOT ENOUGH TO CALL FIXED.", "at": "@Not", "size": 90, "color": "#D9572B"}], dim=0.55)),
- ("And her air group was patched", [F(OPS, 442.0, FR("SBDs WITH FOLDED WINGS ON A CARRIER DECK")), F(ENT, 177.0, FR("SBDs AND DECK CREWS ON USS ENTERPRISE, EARLY 1942"))]),
+ ("And her air group was patched", [F(OPS, 442.0, FR("SBDs WITH FOLDED WINGS ON A CARRIER DECK")), F(COL15, 26.0, FR("SBDs ON A CARRIER DECK"))]),
  ("On the morning of the thirtieth", F(TRAIN50, 1489.0, "TASK FORCE 17 SAILS FROM PEARL HARBOR, 30 MAY 1942 · ANIMATED CHART, U.S. NAVY TRAINING FILM, 1950 (NARA)")),
  ("The yard's own count", L("yk-route", title="PEARL HARBOR TO MIDWAY", kicker="ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH", view0={"lon": -167, "lat": 26, "ppd": 46},
      tracks=[{"pts": [PEARL, [-165, 27.5], [-173, 31.5]], "at": 0.2, "dur": 2.2}],
      pins=[{"lon": PEARL[0], "lat": PEARL[1], "text": "PEARL HARBOR", "sub": "SAILED 30 MAY", "at": 0.1, "dy": -60, "align": "right"}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "text": "MIDWAY", "at": 0.2, "dy": 60}],
-     notes=[{"text": "ABOUT 72 HOURS", "sub": "THE YARD'S COUNT", "x": 960, "y": 820, "at": "@seventy", "red": True, "size": 90, "align": "center"}])),
+     notes=[{"text": "72 HOURS OF REPAIRS", "sub": "THE YARD'S COUNT", "x": 120, "y": 330, "at": "@seventy", "red": True, "size": 80, "align": "left"}])),
  ("Japan's commanders did not", F(TRAIN50, 278.0, "THE JAPANESE ESTIMATE, ANIMATED · U.S. NAVY TRAINING FILM 'THE BATTLE OF MIDWAY', 1950 (NARA)")),
  ("As far as they knew", K(F(COL14, 245.0, FR("A YORKTOWN-CLASS CARRIER ON THE HORIZON (NOT IDENTIFIED)")), [{"text": "THE CORAL SEA HAD PUT HER", "at": 0.05, "size": 84}, {"text": "OUT OF THE WAR", "at": "@out", "size": 110, "color": "#D9572B"}],
      kicker="AS FAR AS JAPAN KNEW", dim=0.55)),
