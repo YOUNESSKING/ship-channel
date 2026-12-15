@@ -17,90 +17,14 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "MIDWAY<small>4 JUNE 1942</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "MIDWAY ATOLL",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>USS YORKTOWN",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "central_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -176.4,
-       "lat": 27.95,
-       "alt": 600,
-       "look": [
-        -176.85,
-        28.95
-       ],
-       "fov": 32
-      },
-      {
-       "t": 5.0,
-       "lon": -176.4,
-       "lat": 28.1,
-       "alt": 540,
-       "look": [
-        -176.85,
-        29.0
-       ],
-       "fov": 32
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -177.37,
-       "lat": 28.21,
-       "at": 0.1
-      },
-      {
-       "lon": -176.45,
-       "lat": 29.6,
-       "at": 0.9
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c04_s01.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s02",
