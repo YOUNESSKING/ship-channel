@@ -1,0 +1,254 @@
+[
+ {
+  "id": "m01",
+  "pick": "A",
+  "look": "depth",
+  "scene": "yk-depth",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m02",
+  "pick": "A",
+  "look": "board",
+  "scene": "yk-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m03",
+  "pick": "A",
+  "look": "line",
+  "scene": "yk-plan",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m04",
+  "pick": "A",
+  "look": "bars",
+  "scene": "yk-bars",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m05",
+  "pick": "B",
+  "look": "board",
+  "scene": "yk-board",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m06",
+  "pick": "A",
+  "look": "light",
+  "scene": "yk-light",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m07",
+  "pick": "A",
+  "look": "chart",
+  "scene": "yk-route",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m08",
+  "pick": "A",
+  "look": "count",
+  "scene": "yk-count",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m09",
+  "pick": "B",
+  "look": "board",
+  "scene": "yk-board",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m10",
+  "pick": "A",
+  "look": "count",
+  "scene": "yk-count",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m11",
+  "pick": "A",
+  "look": "case",
+  "scene": "yk-case",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m12",
+  "pick": "A",
+  "look": "chart",
+  "scene": "yk-route",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m13",
+  "pick": "A",
+  "look": "cut",
+  "scene": "yk-cut",
+  "how": "critics split: tie rule (higher 'proves the words' score)",
+  "c1": "A",
+  "c2": "B"
+ },
+ {
+  "id": "m14",
+  "pick": "A",
+  "look": "cut",
+  "scene": "yk-cut",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m15",
+  "pick": "A",
+  "look": "line",
+  "scene": "yk-plan",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m16",
+  "pick": "A",
+  "look": "list",
+  "scene": "yk-list",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m17",
+  "pick": "B",
+  "look": "tele",
+  "scene": "yk-tele",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m18",
+  "pick": "A",
+  "look": "board",
+  "scene": "yk-board",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m19",
+  "pick": "A",
+  "look": "count",
+  "scene": "yk-count",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m20",
+  "pick": "A",
+  "look": "top",
+  "scene": "yk-top",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m21",
+  "pick": "A",
+  "look": "top",
+  "scene": "yk-top",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m22",
+  "pick": "A",
+  "look": "count",
+  "scene": "yk-count",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m23",
+  "pick": "B",
+  "look": "list",
+  "scene": "yk-list",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m24",
+  "pick": "B",
+  "look": "board",
+  "scene": "yk-board",
+  "how": "both critics",
+  "c1": "B",
+  "c2": "B"
+ },
+ {
+  "id": "m25",
+  "pick": "A",
+  "look": "case",
+  "scene": "yk-case",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m26",
+  "pick": "A",
+  "look": "chart",
+  "scene": "yk-route",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m27",
+  "pick": "A",
+  "look": "tele",
+  "scene": "yk-tele",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ },
+ {
+  "id": "m28",
+  "pick": "A",
+  "look": "light",
+  "scene": "yk-light",
+  "how": "both critics",
+  "c1": "A",
+  "c2": "A"
+ }
+]

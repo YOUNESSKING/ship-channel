@@ -6,7 +6,7 @@
 // title, kicker
 import { C, params, seg, eo, T, clamp } from './cv5.js';
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
-const P = params({ dur: 8, bg: 'bg.jpg', n: 1195, down: 300, saved: 316, at: 0.2, rate: 900, title: '', kicker: 'ANIMATION · ONE MARK PER MAN · NUMBERS APPROXIMATE',
+const P = params({ dur: 8, bg: 'bg.jpg', n: 1195, down: 300, saved: 316, at: 0.2, rate: 900, title: '', kicker: 'ANIMATION · ONE MARK PER MAN · NUMBERS APPROXIMATE', ordered: true,
   phases: [{ at: 0.3, show: 'all', big: '1,195', sub: 'ABOARD' }, { at: 2.4, show: 'down', big: '≈300', sub: 'WENT DOWN WITH HER' }, { at: 4.2, show: 'water', big: '≈900', sub: 'IN THE WATER' }, { at: 6.0, show: 'saved', big: '316', sub: 'SURVIVED' }] });
 window.DUR = P.dur;
 const bgi = await new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = P.bg; });
@@ -17,7 +17,7 @@ const GX0 = 860, GX1 = 1800, GY0 = 290, GY1 = 900;
 const COLS = Math.ceil(Math.sqrt(1.9 * P.n * (GX1 - GX0) / (GY1 - GY0))), ROWS = Math.ceil(P.n / COLS);
 const PX = (GX1 - GX0) / COLS, PY = Math.min((GY1 - GY0) / ROWS, PX * 2.2), MW = Math.max(3, PX * 0.62), MH = Math.max(6, PY * 0.68);
 // group of each mark: 0 = went down, 1 = died in the water, 2 = survived (scattered with a fixed shuffle)
-const ORD = Array.from({ length: P.n }, (_, i) => i); let sd = 12345; for (let i = P.n - 1; i > 0; i--) { sd = (sd * 16807) % 2147483647; const j = sd % (i + 1); [ORD[i], ORD[j]] = [ORD[j], ORD[i]]; }
+const ORD = Array.from({ length: P.n }, (_, i) => i); let sd = 12345; if (!P.ordered) for (let i = P.n - 1; i > 0; i--) { sd = (sd * 16807) % 2147483647; const j = sd % (i + 1); [ORD[i], ORD[j]] = [ORD[j], ORD[i]]; }
 const GRP = new Array(P.n).fill(1); const SR = new Array(P.n).fill(-1); ORD.forEach((m, r) => { GRP[m] = r < P.down ? 0 : r < P.down + P.saved ? 2 : 1; if (GRP[m] === 2) SR[m] = r - P.down; });
 // target look per phase and group: [alpha, colour]
 const LOOK = { all: [[0.85, C.ice], [0.85, C.ice], [0.85, C.ice]], down: [[0.18, C.steel], [0.85, C.ice], [0.85, C.ice]], water: [[0.12, C.steel], [0.95, C.cyan], [0.95, C.cyan]], saved: [[0.12, C.steel], [0.2, C.steel], [1, C.ice]] };

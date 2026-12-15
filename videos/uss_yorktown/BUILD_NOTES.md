@@ -12,3 +12,13 @@
 
 ## Present-day picture rule
 No Ballard 1998 / National Geographic / Ocean Exploration Trust / Nautilus imagery. NOAA's own 2025 Okeanos Explorer imagery would be public domain, but the owner's rule for this video is that the present day is told with animation and official documents, so the wreck is never shown: depth, hangar finds, the law and the monument are animations and document cards.
+
+## Animation decision sheet (2026-12-15)
+28 moments, 2 looks each (decision/stills, moments.json); critic1 + critic2 scored independently (decision/critic1.json, critic2.json);
+picks in decision/picks.json, page decision/sheet.html. 12 different looks. Owner approval relayed in advance (all gates).
+Picks: m01 A yk-depth, m02 A yk-board, m03 A yk-plan, m04 A yk-bars, m05 B yk-board, m06 A yk-light, m07 A yk-route, m08 A yk-count, m09 B yk-board, m10 A yk-count, m11 A yk-case, m12 A yk-route, m13 A yk-cut, m14 A yk-cut, m15 A yk-plan, m16 A yk-list, m17 B yk-tele, m18 A yk-board, m19 A yk-count, m20 A yk-top, m21 A yk-top, m22 A yk-count, m23 B yk-list, m24 B yk-board, m25 A yk-case, m26 A yk-route, m27 A yk-tele, m28 A yk-light
+Scene fixes from the critics (applied before the shot list): red only for the one point (board kicker bars, light ticks, bars rule,
+case tag/bar/dot, tele bracket now steel/ice); top view: island drawn and labelled on the starboard edge, status 'UNDER TOW · LISTING';
+count marks fill in reading order (no random scatter); the Coral Sea bomb path shows numbered decks 1-4 and bursts four decks down;
+light-table cards no longer overlap (captions fit); plans photo never captioned as the law (the law card uses the real page of PL 108-375).
+Per-moment defects are handled in the shot list (shots_cNN.py comments).

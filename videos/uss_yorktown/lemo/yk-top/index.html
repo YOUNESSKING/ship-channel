@@ -18,7 +18,7 @@ import { C, params, theme, sheet, T, seg, eo, eio, lerp, clamp } from './cv5.js'
 const W = 1920, H = 1080, g = document.getElementById('c').getContext('2d');
 const P = params({ dur: 6, theme: 'line', title: '6 JUNE 1942 · I-168', kicker: 'ANIMATION · SCHEMATIC · NOT TO SCALE',
   sub: { x: 1520, y: 930, at: 0.3, text: 'I-168', sub: 'JAPANESE SUBMARINE' }, spread: { at: 1.4, dur: 2.2, hits: { hm: [0], yk: [1, 2] }, text: '' },
-  screen: true, tow: null, labels: [], hit_text: [], hammann_sink: null, zoom: null, names: true });
+  screen: true, tow: null, labels: [], hit_text: [], hammann_sink: null, zoom: null, names: true, status: 'UNDER TOW · LISTING', island_label: true });
 window.DUR = P.dur; const th = theme(P.theme);
 await document.fonts.load('700 60px IB'); await document.fonts.load('26px JM');
 let TX = [];
@@ -39,7 +39,8 @@ function yorktown() {
   // flight deck (wider than the hull) + island on the starboard edge + elevators
   g.save(); g.strokeStyle = th.line; g.lineWidth = 2; if (th.glow) { g.shadowColor = th.line; g.shadowBlur = 8; }
   const [a0, b0] = yk(14, -48), [a1, b1] = yk(805, 48); g.strokeRect(Math.min(a0, a1), b0, Math.abs(a1 - a0), b1 - b0);
-  const [i0, j0] = yk(452, 36), [i1, j1] = yk(546, 50); g.fillStyle = th.name === 'paper' ? 'rgba(11,26,44,0.35)' : 'rgba(159,220,240,0.30)'; g.fillRect(Math.min(i0, i1), j0, Math.abs(i1 - i0), j1 - j0); g.strokeRect(Math.min(i0, i1), j0, Math.abs(i1 - i0), j1 - j0);
+  const [i0, j0] = yk(452, 30), [i1, j1] = yk(546, 52); g.fillStyle = th.name === 'paper' ? 'rgba(11,26,44,0.6)' : 'rgba(159,220,240,0.62)'; g.fillRect(Math.min(i0, i1), j0, Math.abs(i1 - i0), j1 - j0); g.strokeRect(Math.min(i0, i1), j0, Math.abs(i1 - i0), j1 - j0);
+  if (P.island_label) { g.save(); g.shadowBlur = 0; g.globalAlpha = 0.9; const [lx, ly] = yk(499, 41); T(g, 'ISLAND', lx, ly + 8, '500 22px JM', th.name === 'paper' ? '#F4F1EA' : '#0B1A2C', 'center', []); g.restore(); }
   g.globalAlpha = 0.6; for (const e of [640, 430, 250]) { const [e0, f0] = yk(e - 22, -20), [e1, f1] = yk(e + 22, 20); g.strokeRect(Math.min(e0, e1), f0, Math.abs(e1 - e0), f1 - f0); }
   g.restore();
 }
@@ -71,7 +72,7 @@ window.render = (t) => {
       if (hitI && t >= te) { const r = eo(seg(t, te, te + 0.5)); g.save(); g.strokeStyle = C.red; g.lineWidth = 4; g.globalAlpha = 1 - 0.5 * r; g.beginPath(); g.arc(e[0], e[1], 12 + 34 * r, 0, 7); g.stroke(); g.fillStyle = C.red; g.globalAlpha = 1; g.beginPath(); g.arc(e[0], e[1], 10, 0, 7); g.fill(); g.restore(); } });
     if (sp.text) { const a = eo(seg(t, sp.at + 0.2, sp.at + 0.6)); g.globalAlpha = a; T(g, sp.text, sb.x + 90, sb.y - 70, '700 40px IB', th.text, 'left', TX); g.globalAlpha = 1; } }
   g.restore();
-  if (P.names) { const a = eo(seg(t, 0, 0.5)); g.globalAlpha = a; const [nx, ny] = yk(700, -60); T(g, 'USS YORKTOWN', nx, ny - 64, '700 40px IB', th.text, 'center', TX); T(g, 'STOPPED · LISTING', nx, ny - 26, '500 28px JM', th.sub, 'center', TX);
+  if (P.names) { const a = eo(seg(t, 0, 0.5)); g.globalAlpha = a; const [nx, ny] = yk(700, -60); T(g, 'USS YORKTOWN', nx, ny - 64, '700 40px IB', th.text, 'center', TX); T(g, P.status, nx, ny - 26, '500 28px JM', th.sub, 'center', TX);
     const hk = P.hammann_sink ? 1 - seg(t, P.hammann_sink.at, P.hammann_sink.at + 0.5) : 1; if (hk > 0) { const [mx, my] = hm(500 - 330 + 330, 0); g.globalAlpha = a * hk; T(g, 'USS HAMMANN', 500, YC[1] + (HM_Y + 4) * SC, '700 34px IB', th.text, 'right', TX); T(g, 'ALONGSIDE, STARBOARD', 500, YC[1] + (HM_Y + 4) * SC + 36, '500 28px JM', th.sub, 'right', TX); } g.globalAlpha = 1; }
   for (const ht of P.hit_text || []) { const a = eo(seg(t, ht.at, ht.at + 0.35)); if (a <= 0) continue; const p = ht.who === 'hm' ? tg.hm[0] : tg.yk[ht.i || 0]; g.globalAlpha = a; T(g, ht.text, p[0] + (ht.dx || 0), p[1] + (ht.dy ?? 80), '700 36px IB', C.red, ht.align || 'center', TX); if (ht.sub) T(g, ht.sub, p[0] + (ht.dx || 0), p[1] + (ht.dy ?? 80) + 36, '500 28px JM', th.sub, ht.align || 'center', TX); g.globalAlpha = 1; }
   for (const l of P.labels || []) { const a = eo(seg(t, l.at, l.at + 0.35)); if (a <= 0) continue; g.globalAlpha = a; T(g, l.text, l.x, l.y, `700 ${l.size || 38}px IB`, l.red ? C.red : th.text, l.align || 'center', TX); if (l.sub) T(g, l.sub, l.x, l.y + 40, '500 28px JM', th.sub, l.align || 'center', TX); g.globalAlpha = 1; }

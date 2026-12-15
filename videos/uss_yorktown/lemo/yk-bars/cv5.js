@@ -85,7 +85,7 @@ export const GUNS5 = [104, 132, 660, 690];   // single 5-inch mounts on the near
 export const CARGO = {};
 // hits (APPROXIMATE). Bombs: entry point on the flight deck, burst point inside (y). Torpedoes: below the waterline.
 export const HITS = [
-  { id: 'c1', x: 505, y: 0, w: 0, y0: -8, y1: 8, deck: true, label: 'BOMB · 8 MAY 1942', side: 'any' },
+  { id: 'c1', x: 505, y: 6, w: 0, y0: -8, y1: 8, deck: true, label: 'BOMB · 8 MAY 1942', side: 'any' },
   { id: 'b1', x: 395, y: 52, w: 0, y0: 46, y1: 58, deck: true, label: 'BOMB 1 · FLIGHT DECK AFT', side: 'any' },
   { id: 'b2', x: 476, y: 40, w: 0, y0: 34, y1: 46, deck: true, label: 'BOMB 2 · FUNNEL UPTAKES', side: 'any' },
   { id: 'b3', x: 640, y: -4, w: 0, y0: -10, y1: 2, deck: true, label: 'BOMB 3 · FORWARD ELEVATOR', side: 'any' },
@@ -176,13 +176,14 @@ export function hole(g, x0, y0, s, k, { id = null, x = HOLE.x, w = HOLE.w, y0h =
 }
 // a bomb's path from above the flight deck down to its burst point (red dashed line with an arrowhead, drawn with k 0..1), an entry
 // ring on the flight deck (a ring, never an X) and a red burst at the end. id: a bomb hit ('c1', 'b1', 'b2', 'b3') or explicit x / bot.
-export function through(g, x0, y0, s, k, { id = null, x = 476, top = 110, deck = 60, bot = 40, o = null } = {}) {
+export function through(g, x0, y0, s, k, { id = null, x = 476, top = 110, deck = 60, bot = 40, o = null, decks = null } = {}) {
   if (k <= 0) return; if (id) { const h = hit(id); x = h.x; bot = h.y; }
   const P = (yy) => pt(x0, y0, s, x, yy, o); const [px, ya] = P(top), [qx, yb] = P(bot), [, yd] = P(deck); const y = ya + (yb - ya) * k, xx = px + (qx - px) * k;
   g.save(); g.strokeStyle = C.red; g.fillStyle = C.red; g.lineWidth = 5; g.shadowColor = C.red; g.shadowBlur = 14; g.setLineDash([16, 10]);
   g.beginPath(); g.moveTo(px, ya); g.lineTo(xx, y); g.stroke(); g.setLineDash([]);
   if (k < 1) { g.beginPath(); g.moveTo(xx - 14, y - 22); g.lineTo(xx, y); g.lineTo(xx + 14, y - 22); g.stroke(); }
   if (y > yd) { g.lineWidth = 4; g.beginPath(); g.ellipse(px, yd, 18, 8, 0, 0, 7); g.stroke(); }
+  if (decks) { g.setLineDash([]); g.shadowBlur = 0; decks.forEach((dy, i) => { const [, yy] = P(dy); if (y < yy) return; g.strokeStyle = '#CFE8F2'; g.lineWidth = 3; g.beginPath(); g.moveTo(px - 46, yy); g.lineTo(px - 18, yy); g.stroke(); g.fillStyle = '#CFE8F2'; g.font = '700 26px IB'; g.textAlign = 'right'; g.fillText(String(i + 1), px - 54, yy + 9); g.textAlign = 'left'; }); g.strokeStyle = C.red; g.fillStyle = C.red; g.lineWidth = 5; g.shadowBlur = 14; }
   if (k >= 1) { g.beginPath(); for (let i = 0; i <= 16; i++) { const a = i / 16 * Math.PI * 2, r = (i % 2 ? 9 : 20); const ex = qx + Math.cos(a) * r, ey = yb + Math.sin(a) * r; i ? g.lineTo(ex, ey) : g.moveTo(ex, ey); } g.closePath(); g.fillStyle = 'rgba(217,87,43,0.85)'; g.fill(); }
   g.restore();
 }

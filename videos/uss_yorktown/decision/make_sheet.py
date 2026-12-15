@@ -5,7 +5,7 @@ H = os.path.dirname(os.path.abspath(__file__))
 M = json.load(open(os.path.join(H, "moments.json")))
 C1 = {p["id"]: p for p in json.load(open(os.path.join(H, "critic1.json")))["picks"]}
 C2 = {p["id"]: p for p in json.load(open(os.path.join(H, "critic2.json")))["picks"]}
-LOOK = {"line": "Line-art plan (cyan on navy)", "paper": "Paper chart / drafting sheet", "cut": "Line-art cutaway (cyan on navy)",
+LOOK = {"chart": "Paper chart (Natural Earth)", "depth": "Depth section to scale", "list": "Cross-section from astern (list)", "silhouettes": "Silhouettes on a dark horizon", "periscope": "Periscope view", "top": "Top view (line art)", "case": "Case file card", "line": "Line-art plan (cyan on navy)", "paper": "Paper chart / drafting sheet", "cut": "Line-art cutaway (cyan on navy)",
         "board": "Evidence board over photo", "case": "Case file (dated cards)", "tele": "Telestrator over a real photo", "light": "Archive light table",
         "count": "Memorial count over photo", "bars": "Paper bar chart over photo", "route": "Paper Pacific chart (route)",
         "top": "Night chart from above", "top-paper": "Paper chart from above",

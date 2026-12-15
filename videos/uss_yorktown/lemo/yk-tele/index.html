@@ -51,7 +51,7 @@ window.render = (t) => {
     g.globalAlpha = 1; });
   if (P.note) { const a = eo(seg(t, P.note.at ?? 0, (P.note.at ?? 0) + 0.35)); if (a > 0) { g.globalAlpha = a; label('note', P.note.text, W / 2, P.note.y ?? 930, P.note.size || 46, P.note.red ? '#D9572B' : '#FFFFFF'); g.globalAlpha = 1; } }
   if (P.span) { const k = eo(seg(t, P.span.at, P.span.at + 0.6)); if (k > 0) { const a = XS(P.span.from), b = a + (XS(P.span.to) - a) * k, yb = Y + 170;
-    pen([[a, yb - 20], [a + 10, yb], [b - 10, yb + 4], [b, yb - 18]], 1, 6);
+    pen([[a, yb - 20], [a + 10, yb], [b - 10, yb + 4], [b, yb - 18]], 1, 6, 'rgba(207,232,242,0.85)');
     if (k >= 1) label('s', P.span.text, (a + b) / 2, yb + 96, 88, '#D9572B'); } }
 };
 window.TEXTS = (t) => { window.render(t); return TX; };

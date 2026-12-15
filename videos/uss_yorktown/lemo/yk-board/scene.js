@@ -30,7 +30,7 @@ window.render = (t) => {
   for (let i = 0; i < K.length - 1; i++) { const [t0, x0, y0, z0] = K[i], [t1, x1, y1, z1] = K[i + 1]; if (t >= t0 && t < t1) { const k = eo(seg(t, t0, t1)); cam = [t, lerp(x0, x1, k), lerp(y0, y1, k), lerp(z0, z1, k)]; break; } if (t >= t1) cam = [t, x1, y1, z1]; }
   g.save(); g.translate(960, 560); g.scale(cam[3], cam[3]); g.translate(-cam[1], -cam[2]);
   P.cards.forEach((c, i) => { if (t < c.at) return; const a = clamp((t - c.at) / 0.1), x = CX[i];
-    g.globalAlpha = a; g.fillStyle = COL.red; g.fillRect(x, CY - 34, 8, 18); g.font = '30px JM'; g.fillStyle = '#E4E6EA'; g.fillText(c.tag.toUpperCase(), x + 18, CY - 17);
+    g.globalAlpha = a; g.fillStyle = '#7FA6BA'; g.fillRect(x, CY - 34, 8, 18); g.font = '30px JM'; g.fillStyle = '#E4E6EA'; g.fillText(c.tag.toUpperCase(), x + 18, CY - 17);
     const ch = c.kind === 'number' ? CH : Math.min(CH + 80, 78 + (c.lines.length - 1) * 60 + 40 + (c.small ? 50 : 0) + (c.stamp ? 70 : 0));
     g.fillStyle = COL.paper; g.fillRect(x, CY, CW, ch); g.fillStyle = COL.ink;
     if (c.kind === 'number') { g.font = '700 120px IB'; const nw = g.measureText(c.lines[0]).width; if (nw > CW - 64) g.font = `700 ${Math.floor(120 * (CW - 64) / nw)}px IB`; g.fillStyle = c.red ? COL.red : COL.ink; g.fillText(c.lines[0], x + 34, CY + 160); g.font = '34px JM'; g.fillStyle = '#3a3a36'; (c.lines.slice(1)).forEach((l, j) => g.fillText(l, x + 36, CY + 220 + j * 44)); }

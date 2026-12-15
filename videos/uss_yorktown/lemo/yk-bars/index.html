@@ -31,7 +31,7 @@ window.render = (t) => {
   g.fillStyle = 'rgba(11,26,44,0.35)'; g.fillRect(0, 0, W, H);
   g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 40; g.fillStyle = '#F4F1EA'; g.fillRect(SX, SY, SW, SH); g.restore();
   txt('t', P.title, XA, 175, '700 64px IB', INK); txt('k', P.kicker, XA, 225, '500 30px JM', GREY);
-  g.fillStyle = RED; g.fillRect(XA, 250, XB - XA, 4);
+  g.fillStyle = '#7FA6BA'; g.fillRect(XA, 250, XB - XA, 4);
   // day grid
   const ga = eo(seg(t, 0, 0.5));
   if (P.max) (P.ticks || []).forEach((v, i) => { const x = DX(v); g.globalAlpha = ga; g.strokeStyle = 'rgba(11,26,44,0.18)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x, 330); g.lineTo(x, GB); g.stroke();

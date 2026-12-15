@@ -42,14 +42,14 @@ window.render = (t) => {
   if (from !== P.focus) photo(IMG[from], 1 - k, t); photo(IMG[P.focus], from === P.focus ? 1 : k, t);
   if (c.ph) txt('ph', c.ph, 90, 830, '28px JM', C.steel, 1);
   const X = 1040, dy = 30 * (1 - a);
-  txt('tag', c.tag, X, 250 + dy, '30px JM', C.red, a); txt('date', c.date, X, 340 + dy, '700 72px IB', C.ice, a);
-  g.save(); g.globalAlpha = a; g.fillStyle = C.red; g.fillRect(X, 390 + dy, 8, 60 + 90 * c.lines.length); g.restore();
+  txt('tag', c.tag, X, 250 + dy, '30px JM', C.steel, a); txt('date', c.date, X, 340 + dy, '700 72px IB', C.ice, a);
+  g.save(); g.globalAlpha = a; g.fillStyle = C.steel; g.fillRect(X, 390 + dy, 8, 60 + 90 * c.lines.length); g.restore();
   { const q = c.quote, f0 = q ? 76 : 80; g.font = q ? `italic ${f0}px SI` : `700 ${f0}px IB`; const mw = Math.max(...c.lines.map((l) => g.measureText(l).width)); const fs = Math.floor(f0 * Math.min(1, 780 / mw));
     c.lines.forEach((l, j) => txt('l' + j, l, X + 40, 470 + j * 92 + dy, q ? `italic ${fs}px SI` : `700 ${fs}px IB`, q ? C.paper : ((c.red && j === 0) ? C.red : C.ice), a)); }
   if (c.small) txt('sm', c.small, X + 40, 470 + c.lines.length * 92 + 10 + dy, '30px JM', C.steel, a);
   // the dated strip
   const n = P.cards.length, x0 = 160, x1 = 1760, ys = 888; if (P.strip !== false) { g.save(); g.strokeStyle = 'rgba(127,166,186,0.5)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x0, ys); g.lineTo(x1, ys); g.stroke(); g.restore();
-  P.cards.forEach((cc, i) => { if (i > P.focus) return; const x = n > 1 ? x0 + (x1 - x0) * i / (n - 1) : (x0 + x1) / 2, on = i === P.focus; g.save(); g.fillStyle = on ? C.red : C.steel; g.beginPath(); g.arc(x, ys, on ? 12 : 8, 0, 7); g.fill(); g.restore();
+  P.cards.forEach((cc, i) => { if (i > P.focus) return; const x = n > 1 ? x0 + (x1 - x0) * i / (n - 1) : (x0 + x1) / 2, on = i === P.focus; g.save(); g.fillStyle = on ? C.ice : C.steel; g.beginPath(); g.arc(x, ys, on ? 12 : 8, 0, 7); g.fill(); g.restore();
     txt('sd' + i, cc.date, x, ys + 44, on ? '700 28px IB' : '28px JM', on ? C.ice : C.steel, 1, 'center'); }); }
   if (P.stamp && t >= P.stamp_at) { const sa = clamp((t - P.stamp_at) / 0.12), sc = 1 + 0.35 * (1 - eo(seg(t, P.stamp_at, P.stamp_at + 0.3)));
     g.save(); g.globalAlpha = sa; g.translate(1440, 760); g.rotate(-0.1); g.scale(sc, sc); g.strokeStyle = P.stamp_red ? C.red : C.ice; g.lineWidth = 6; g.font = '700 66px IB';
