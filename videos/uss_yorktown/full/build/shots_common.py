@@ -46,7 +46,7 @@ SMOKE1 = "cm_USS_Yorktown_CV_5_burning_after_first_Japanese_a"; SMOKE2 = "cm_USS
 TORPHIT = "cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June_c"
 ABANDON1 = "cm_Sinking_of_the_USS_Yorktown_CV_5_01"; LISTING2 = "cm_Sinking_of_the_USS_Yorktown_CV_5_02"
 ABANDON2 = "cm_USS_Yorktown_CV_5_being_abandonded_4_June_1942"; ABANDONED = "cm_USS_Yorktown_CV_5_listing_and_abandoned_on_4_Jun"
-HORIZON = "cm_USS_Yorktown_CV_5_burning_and_listing_on_4_June"; CAPSIZED = "cm_USS_Yorktown_CV_5_sinking_7_June_1942"
+HORIZON = "cm_USS_Yorktown_CV_5_burning_and_listing_on_4_June"; CAPSIZED = "cm_USS_Yorktown_CV_5_sinking_7_June_1942_c"
 FULTON = "nara_404794435"; HAMMANN_SINKING = "cm_USS_Hammann_sinking_1942_06_06_seen_from_USS_Yor"; HAMMANN_SUNK = "cm_USS_Hammann_sunk_1942_06_06_seen_from_USS_Yorkto"
 HAMMANN39 = "nara_496084531_c"; HAMMANN39B = "cm_USS_Hammann_DD_412_completed_1939"; HAMMANN_FIT = "nara_496084533"; HAMMANN_SURV = "cm_80_G_312064"
 BUCKMASTER = "cm_80_G_33174"; FLETCHER = "nara_213259666_c"; I68 = "cm_I_68_2"; HIRYU_B17 = "cm_Japanese_aircraft_carrier_Hiryu_maneuvers_to_avo"

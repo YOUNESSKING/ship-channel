@@ -7,7 +7,7 @@ TOW0 = [-176.3, 31.3]; TOW1 = [-175.6, 31.0]
 SHOTS = [
  ("It looked like the end", K(P(HORIZON, "YORKTOWN (FAR LEFT) LISTING AND TRAILING SMOKE, SKY FULL OF ANTI-AIRCRAFT BURSTS, 4 JUNE 1942 · U.S. NAVY (NHHC)", "in", [0.2, 0.55]),
      [{"text": "IT LOOKED LIKE THE END", "at": 0.05, "size": 92}, {"text": "IT WASN'T.", "at": "@wasn't", "size": 130, "color": "#D9572B"}], dim=0.5)),
- ("Late that afternoon, Yorktown dive", [F(OPS, 537.0, FR("AN SBD DAUNTLESS IN FLIGHT")), F(ENT, 153.0, FR("AN SBD LANDS ON USS ENTERPRISE, EARLY 1942")),
+ ("Late that afternoon, Yorktown dive", [F(COL14, 229.0, FR("AN SBD DAUNTLESS IN FLIGHT")), F(ENT, 153.0, FR("AN SBD LANDS ON USS ENTERPRISE, EARLY 1942")),
      P(HIRYU_BURN, "THE HIRYU, WRECKED AND BURNING AT SUNRISE, 5 JUNE 1942 · JAPANESE NAVY PHOTO (NHHC, NH 73064)", "in", [0.45, 0.5])]),
  ("All four carriers of the Japanese", L("yk-board", head="4 JUNE 1942", head_red="", kicker="THE JAPANESE STRIKE FORCE",
      cards=[{"tag": "WRECKED", "kind": "number", "lines": ["4", "OF 4 CARRIERS"], "at": "@four"}], assets={"bg.jpg": PH(TRACK)})),
@@ -16,7 +16,7 @@ SHOTS = [
      assets={"bg.jpg": PH(TRACK)})),
  ("And the Yorktown did not sink", L("yk-eras", title="THE NIGHT OF 4 JUNE 1942", kicker="ANIMATION · SCHEMATIC · NOT THE REAL VIEW", moon={"at": 0.2, "dur": 1.6, "x": 1380, "y": 300},
      labels=[{"text": "ALL NIGHT · LISTING, BUT AFLOAT", "at": "@listing", "x": 120, "y": 330}])),
- ("Next morning, the one destroyer", LT(F(RAW56, 234.0, FR("A DESTROYER ON THE HORIZON (NOT HUGHES)")), "THE DESTROYER LEFT TO GUARD HER", "USS HUGHES", at=0.3)),
+ ("Next morning, the one destroyer", LT(F(F81737, 44.0, FR("A LOOKOUT SCANS THE SEA (NOT ON HUGHES)")), "THE DESTROYER LEFT TO GUARD HER", "USS HUGHES", at=0.3)),
  ("Two men, left behind", K(F(MN84, 85.0, FR("A MARINE SCANS THE SKY")), [{"text": "TWO MEN, LEFT BEHIND", "at": 0.05, "size": 92}, {"text": "STILL ALIVE ABOARD", "at": "@alive", "size": 108, "color": "#D9572B"}], dim=0.55)),
  ("Think about that", P(ABANDONED, "YORKTOWN LISTING AND ABANDONED, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-21666)", "in", [0.5, 0.5])),
  ("They were taken off", K(F(COL14, 116.0, FR("A WARSHIP FOLLOWING ASTERN")), [{"text": "AND SHE WAS STILL AFLOAT", "at": "@still", "size": 88}, {"text": "MAYBE SHE COULD BE SAVED", "at": "@Maybe", "size": 100, "color": "#D9572B"}], dim=0.55)),

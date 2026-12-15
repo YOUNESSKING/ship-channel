@@ -449,6 +449,33 @@
   }
  },
  {
+  "file": "l_c03_s09.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.4,
+   "zoom_at": -2,
+   "fx": 430,
+   "title": "PATCHED",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "ghost": 0.7,
+   "holes": [
+    {
+     "id": "t1",
+     "at": -3,
+     "text": ""
+    }
+   ],
+   "labels": [
+    {
+     "id": "engine",
+     "at": 0.74,
+     "text": "PLATES WELDED OVER THE HOLES"
+    }
+   ],
+   "dur": 3.1
+  }
+ },
+ {
   "file": "l_c03_s10.mp4",
   "scene": "yk-cut",
   "p": {
@@ -527,7 +554,7 @@
   }
  },
  {
-  "file": "l_c03_s22.mp4",
+  "file": "l_c03_s21.mp4",
   "scene": "yk-route",
   "p": {
    "title": "PEARL HARBOR TO MIDWAY",
@@ -575,19 +602,8 @@
      "dy": 60
     }
    ],
-   "notes": [
-    {
-     "text": "72 HOURS OF REPAIRS",
-     "sub": "THE YARD'S COUNT",
-     "x": 120,
-     "y": 330,
-     "at": 2.96,
-     "red": true,
-     "size": 80,
-     "align": "left"
-    }
-   ],
-   "dur": 4.86
+   "notes": [],
+   "dur": 4.57
   }
  },
  {

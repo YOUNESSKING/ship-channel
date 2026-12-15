@@ -39,13 +39,28 @@ def vignette(W, H, amt=0.32):
 
 
 def label_layer(text, W, H):
+    """lower-third source label; a label wider than the safe width shrinks (down to 32 px) and then wraps onto two lines
+    (Yorktown critic r1, 2026-12-15: long ILLUSTRATIVE labels ran off the right edge)"""
     s = H / 1080
-    f = ImageFont.truetype(FONT, int(40 * s))
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    tw = d.textlength(text, font=f); x, y = int(70 * s), int(H * 0.9 - 70 * s - 12 * s)   # box ends above the bottom 10 % (YouTube player bar)
-    d.rectangle([x - 18 * s, y - 12 * s, x + tw + 22 * s, y + 58 * s], fill=(18, 16, 12, 205))
-    d.rectangle([x - 18 * s, y - 12 * s, x - 10 * s, y + 58 * s], fill=(201, 180, 138, 255))
-    d.text((x, y - 2 * s), text, font=f, fill=(247, 243, 234, 255))
+    x = int(70 * s); maxw = W - x - int(110 * s)
+    lines, size = [text], 40
+    for sz in (40, 37, 34, 32):
+        if d.textlength(text, font=ImageFont.truetype(FONT, int(sz * s))) <= maxw: lines, size = [text], sz; break
+    else:
+        parts = text.split(" · "); best = None
+        for k in range(1, len(parts)):
+            a, b = " · ".join(parts[:k]), " · ".join(parts[k:]); w = max(len(a), len(b))
+            if best is None or w < best[0]: best = (w, a, b)
+        lines = [best[1], best[2]] if best else [text]; size = 34
+        f0 = ImageFont.truetype(FONT, int(size * s))
+        while size > 28 and max(d.textlength(l, font=f0) for l in lines) > maxw: size -= 2; f0 = ImageFont.truetype(FONT, int(size * s))
+    f = ImageFont.truetype(FONT, int(size * s)); lh = int(size * 1.45 * s)
+    tw = max(d.textlength(l, font=f) for l in lines)
+    y = int(H * 0.9 - 70 * s - 12 * s) - lh * (len(lines) - 1)   # box ends above the bottom 10 % (YouTube player bar)
+    d.rectangle([x - 18 * s, y - 12 * s, x + tw + 22 * s, y + lh * (len(lines) - 1) + 58 * s], fill=(18, 16, 12, 205))
+    d.rectangle([x - 18 * s, y - 12 * s, x - 10 * s, y + lh * (len(lines) - 1) + 58 * s], fill=(201, 180, 138, 255))
+    for i, l in enumerate(lines): d.text((x, y - 2 * s + i * lh), l, font=f, fill=(247, 243, 234, 255))
     return im
 
 

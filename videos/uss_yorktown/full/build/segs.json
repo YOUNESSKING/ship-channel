@@ -22,10 +22,14 @@
   "dur": 4.27
  },
  {
-  "kind": "film",
-  "src": "nara_81737.mp4",
-  "ss": 213.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER BURNING ON THE HORIZON (SHIP NOT IDENTIFIED) (NARA)",
+  "kind": "photo",
+  "src": "cm_Japanese_dive_bombers_attack_USS_Yorktown_CV_5_a.jpg",
+  "label": "YORKTOWN UNDER ATTACK BY DIVE BOMBERS, MIDWAY, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-32355)",
+  "move": "in",
+  "focus": [
+   0.45,
+   0.5
+  ],
   "grade": "ship",
   "file": "c01_s09.mp4",
   "dur": 4.22
@@ -122,8 +126,8 @@
  {
   "kind": "film",
   "src": "nara_79079.mp4",
-  "ss": 533.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · JAPANESE PLANES OVERHEAD, MIDWAY, JUNE 1942 (NOT THE CORAL SEA) (NARA)",
+  "ss": 532.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · JAPANESE PLANES OVERHEAD, MIDWAY (NOT THE CORAL SEA) (NARA)",
   "grade": "ship",
   "file": "c02_s07.mp4",
   "dur": 4.79
@@ -131,11 +135,11 @@
  {
   "kind": "photo",
   "src": "cm_80_G_33174.jpg",
-  "label": "ELLIOTT BUCKMASTER (RIGHT, READING), LATER IN THE WAR AS A REAR ADMIRAL · U.S. NAVY (NHHC)",
+  "label": "ELLIOTT BUCKMASTER (RIGHT, READING), LATER AS A REAR ADMIRAL · U.S. NAVY (NHHC)",
   "move": "in",
   "focus": [
-   0.72,
-   0.4
+   0.74,
+   0.35
   ],
   "grade": "ship",
   "file": "c02_s08.mp4",
@@ -171,7 +175,7 @@
  {
   "kind": "film",
   "src": "nara_79156.mp4",
-  "ss": 153.0,
+  "ss": 154.2,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CARRIER AT SPEED (NOT YORKTOWN) (NARA)",
   "grade": "ship",
   "file": "c02_s15.mp4",
@@ -343,21 +347,12 @@
  },
  {
   "kind": "film",
-  "src": "nara_80313.mp4",
-  "ss": 338.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · YARD WORKERS ALONG A DAMAGED HULL, PEARL HARBOR NAVY YARD (NOT YORKTOWN) (NARA)",
+  "src": "nara_79080.mp4",
+  "ss": 106.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · YARD WORKERS AND A CRANE, PEARL HARBOR (NOT YORKTOWN) (NARA)",
   "grade": "ship",
   "file": "c03_s08.mp4",
   "dur": 2.3
- },
- {
-  "kind": "film",
-  "src": "nara_80313.mp4",
-  "ss": 178.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · YARD CREWS AT WORK, PEARL HARBOR NAVY YARD (NOT YORKTOWN) (NARA)",
-  "grade": "ship",
-  "file": "c03_s09.mp4",
-  "dur": 3.1
  },
  {
   "kind": "photo",
@@ -374,9 +369,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_79080.mp4",
-  "ss": 178.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · THE PEARL HARBOR NAVY YARD: HAMMERHEAD CRANE AND DOCKS (NARA)",
+  "src": "ia_gov_archives_arc_13196.mp4",
+  "ss": 1453.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER AT THE PEARL HARBOR NAVY YARD (NOT IDENTIFIED) (NARA)",
   "grade": "ship",
   "file": "c03_s12.mp4",
   "dur": 4.73
@@ -403,7 +398,7 @@
   "kind": "film",
   "src": "nara_81714.mp4",
   "ss": 150.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A 5-INCH GUN CREW AT SEA (NARA)",
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN ANTI-AIRCRAFT GUN CREW AT SEA (NARA)",
   "grade": "ship",
   "file": "c03_s16.mp4",
   "dur": 3.38
@@ -437,12 +432,12 @@
  },
  {
   "kind": "film",
-  "src": "ia_gov_archives_arc_13196.mp4",
-  "ss": 1489.0,
-  "label": "TASK FORCE 17 SAILS FROM PEARL HARBOR, 30 MAY 1942 · ANIMATED CHART, U.S. NAVY TRAINING FILM, 1950 (NARA)",
+  "src": "nara_79080.mp4",
+  "ss": 149.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · PEARL HARBOR FROM THE AIR (NARA)",
   "grade": "ship",
-  "file": "c03_s21.mp4",
-  "dur": 4.57
+  "file": "c03_s22.mp4",
+  "dur": 4.86
  },
  {
   "kind": "film",
@@ -513,9 +508,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_77484.mp4",
-  "ss": 405.0,
-  "label": "JAPANESE PLANES OVER MIDWAY ISLAND, THE MORNING RAID, 4 JUNE 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)",
+  "src": "nara_79079.mp4",
+  "ss": 536.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · JAPANESE PLANES IN THE SKY, MIDWAY (NARA)",
   "grade": "ship",
   "file": "c04_s06.mp4",
   "dur": 3.3
@@ -570,8 +565,8 @@
   "label": "FRANK JACK FLETCHER, THREE MONTHS AFTER MIDWAY, AS A VICE ADMIRAL, 17 SEPT 1942 · U.S. NAVY (NARA, 80-G-14193)",
   "move": "in",
   "focus": [
-   0.5,
-   0.3
+   0.55,
+   0.18
   ],
   "grade": "ship",
   "file": "c04_s16.mp4",
@@ -693,9 +688,9 @@
  },
  {
   "kind": "film",
-  "src": "ia_NPC_11588.mp4",
-  "ss": 176.4,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER AT SPEED, SEEN FROM A CRUISER (NOT IDENTIFIED) (NARA)",
+  "src": "nara_79079.mp4",
+  "ss": 431.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CARRIER AT SEA IN HAZE (NOT IDENTIFIED) (NARA)",
   "grade": "ship",
   "file": "c04_s28.mp4",
   "dur": 3.83
@@ -728,8 +723,8 @@
   "label": "A TORPEDO HITS YORKTOWN, 4 JUNE 1942, PHOTOGRAPHED FROM USS PENSACOLA · U.S. NAVY (NHHC, 80-G-414423)",
   "move": "in",
   "focus": [
-   0.85,
-   0.85
+   0.2,
+   0.82
   ],
   "grade": "ship",
   "file": "c05_s04.mp4",
@@ -868,8 +863,8 @@
  },
  {
   "kind": "film",
-  "src": "nara_79158.mp4",
-  "ss": 537.0,
+  "src": "nara_81714.mp4",
+  "ss": 229.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS IN FLIGHT (NARA)",
   "grade": "ship",
   "file": "c06_s02.mp4",
@@ -899,9 +894,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_79156.mp4",
-  "ss": 234.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DESTROYER ON THE HORIZON (NOT HUGHES) (NARA)",
+  "src": "nara_81737.mp4",
+  "ss": 44.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A LOOKOUT SCANS THE SEA (NOT ON HUGHES) (NARA)",
   "grade": "ship",
   "file": "c06_s08.mp4",
   "dur": 6.32
@@ -1054,7 +1049,7 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Yorktown_CV_5_sinking_7_June_1942.jpg",
+  "src": "cm_USS_Yorktown_CV_5_sinking_7_June_1942_c.jpg",
   "label": "YORKTOWN CAPSIZED TO PORT AND SINKING, JUST AFTER DAWN, 7 JUNE 1942, SEEN FROM A DESTROYER · U.S. NAVY (NHHC, NH 95575)",
   "move": "in",
   "focus": [
@@ -1301,7 +1296,7 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Yorktown_CV_5_sinking_7_June_1942.jpg",
+  "src": "cm_USS_Yorktown_CV_5_sinking_7_June_1942_c.jpg",
   "label": "YORKTOWN CAPSIZED TO PORT, JUST AFTER DAWN, 7 JUNE 1942 · U.S. NAVY (NHHC, NH 95575)",
   "move": "in",
   "focus": [
@@ -1420,7 +1415,7 @@
   ],
   "grade": "ship",
   "file": "c09_s42.mp4",
-  "dur": 2.09
+  "dur": 4.41
  },
  {
   "kind": "photo",
@@ -1433,7 +1428,7 @@
   ],
   "grade": "ship",
   "file": "c09_s43.mp4",
-  "dur": 6.17
+  "dur": 4.04
  },
  {
   "kind": "photo",
@@ -1446,19 +1441,19 @@
   ],
   "grade": "ship",
   "file": "c09_s44.mp4",
-  "dur": 4.13
+  "dur": 4.04
  },
  {
   "kind": "photo",
   "src": "cm_USS_Yorktown_CV_5_loading_planes_at_Naval_Air_St.jpg",
   "label": "YORKTOWN EMBARKS HER AIR GROUP, NAS NORTH ISLAND, SAN DIEGO, 29 MARCH 1940 · U.S. NAVY (NHHC)",
-  "move": "out",
+  "move": "in",
   "focus": [
-   0.5,
-   0.3
+   0.42,
+   0.14
   ],
   "grade": "ship",
   "file": "c09_s45.mp4",
-  "dur": 4.13
+  "dur": 4.04
  }
 ]

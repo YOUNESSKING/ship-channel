@@ -199,14 +199,98 @@
    "id": "s12",
    "start": "t50.16",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c06_s12.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "UNDER TOW<small>5-6 JUNE 1942 · ABOUT 2 KNOTS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN · TUG VIREO",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -175.9,
+       "lat": 30.57,
+       "alt": 420,
+       "look": [
+        -176.0,
+        31.2
+       ],
+       "fov": 33
+      },
+      {
+       "t": 5.0,
+       "lon": -175.8,
+       "lat": 30.66,
+       "alt": 360,
+       "look": [
+        -175.9,
+        31.2
+       ],
+       "fov": 33
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -176.3,
+       "lat": 31.3,
+       "at": 0.3
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -176.3,
+         31.3
+        ],
+        [
+         -175.6,
+         31.0
+        ]
+       ],
+       "color": 10476784,
+       "at": 0.6,
+       "dur": 4.0
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s13",

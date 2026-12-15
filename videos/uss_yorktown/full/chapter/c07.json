@@ -17,14 +17,90 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c07_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "I-168<small>DAWN, 6 JUNE 1942</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "USS YORKTOWN",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>I-168 · JAPANESE SUBMARINE",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -175.4,
+       "lat": 30.02,
+       "alt": 520,
+       "look": [
+        -175.9,
+        30.8
+       ],
+       "fov": 33
+      },
+      {
+       "t": 5.0,
+       "lon": -175.6,
+       "lat": 30.27,
+       "alt": 420,
+       "look": [
+        -175.9,
+        30.9
+       ],
+       "fov": 33
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -175.9,
+       "lat": 31.1,
+       "at": 0.2
+      },
+      {
+       "lon": -175.6,
+       "lat": 30.0,
+       "at": 0.8
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",
