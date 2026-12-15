@@ -9,7 +9,7 @@ SHOTS = [
      assets={"bg.jpg": PH(TRACK)})),
  ("The ocean north of Midway", [mapshot("central_pacific",
        [{"t": 0, "lon": -176.8, "lat": 29.36, "alt": 560, "look": [-176.8, 30.2], "fov": 33}, {"t": 4.2, "lon": -176.8, "lat": 29.68, "alt": 480, "look": [-176.7, 30.4], "fov": 33}],
-       [banner("NORTH OF MIDWAY", "MORE THAN THREE MILES DEEP"), pin("MIDWAY ATOLL"), pin("SOMEWHERE HERE · 1942 POSITIONS ROUGH", red=True)],
+       [banner("NORTH OF MIDWAY", "MORE THAN THREE MILES DEEP"), pin("MIDWAY ATOLL"), pin("SOMEWHERE HERE", red=True)],
        [{"fixed": [36, 78], "at": 0}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "at": 0.1}, {"lon": WRECK[0], "lat": WRECK[1], "at": 0.6}],
        rings=[{"lon": WRECK[0], "lat": WRECK[1], "color": STEEL, "radius": 22, "at": 0.6}]),
      P(TRACK, "TRACK OF THE BATTLE OF MIDWAY, 3-6 JUNE 1942 · U.S. NAVY CHART (NARA)", "in", [0.45, 0.4])]),

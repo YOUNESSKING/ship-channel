@@ -31,7 +31,7 @@ SHOTS = [
  ("They cut loose a five inch gun", L("yk-plan", draw=0.3, hl="guns5", hl_at="@five", title="6 JUNE 1942 · LIGHTENING HER", kicker=SCH + " · STARBOARD SIDE",
      callouts=[{"x": 690, "y": 56, "text": "A 5-INCH GUN CUT LOOSE", "at": "@gun", "up": 300}])),
  ("They pushed planes over", F(OPS, 337.0, FR("DECK CREWS AND SBDs ON A CARRIER DECK"))),
- ("They pumped and fought", F(SALV, 394.0, FR("PUMPS DISCHARGE WATER FROM A DAMAGED HULL, PEARL HARBOR (NOT YORKTOWN)"))),
+ ("They pumped and fought", F(SALV, 397.0, FR("PUMPS DISCHARGE WATER FROM A DAMAGED HULL, PEARL HARBOR (NOT YORKTOWN)"))),
  ("And to help them, a destroyer", [L("yk-top", title="6 JUNE 1942 · ALONGSIDE", kicker="ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE", sub=None, spread=None, screen=True, labels=[{"text": "POWER · PUMPS · WATER", "x": 960, "y": 820, "at": "@help+0.6", "red": True}]),
      F(YARD2, 481.0, FR("A WARSHIP'S ANTI-AIRCRAFT MOUNT (NOT HAMMANN)"))]),
  ("It was the Hammann", P(HAMMANN39, "USS HAMMANN AT SEA, 10 AUGUST 1939 · U.S. NAVY (NARA, 19-N-20769)", "in", [0.5, 0.55])),

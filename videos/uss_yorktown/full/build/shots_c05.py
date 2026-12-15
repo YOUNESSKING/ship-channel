@@ -9,7 +9,7 @@ SHOTS = [
      "TORPEDO PLANES", "10", "@Ten", None, "LOW OVER THE WATER")),
  ("Two torpedoes hit her", L("yk-plan", draw=0.3, side="port", title="TWO TORPEDOES · PORT SIDE", kicker=SCH + " · PORT SIDE · 4 JUNE 1942, MID-AFTERNOON",
      hits=[{"id": "t1", "at": "@torpedoes", "hole": True, "text": ""}, {"id": "t2", "at": "@seconds", "hole": True, "text": "TWO TORPEDOES", "sub": "ABOUT 30 SECONDS APART", "dx": -25}])),
- ("A photographer on the cruiser", [P(TORPHIT, "A TORPEDO HITS YORKTOWN, 4 JUNE 1942, PHOTOGRAPHED FROM USS PENSACOLA · U.S. NAVY (NHHC, 80-G-414423)", "in", [0.2, 0.82]),
+ ("A photographer on the cruiser", [P(TORPHIT, "A TORPEDO HITS YORKTOWN, 4 JUNE 1942, PHOTOGRAPHED FROM USS PENSACOLA · U.S. NAVY (NHHC, 80-G-414423)", "in", [0.33, 0.9]),
      P(KATES2, "TWO HIRYU TORPEDO PLANES PASS YORKTOWN AFTER DROPPING, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-32242)", "in", [0.5, 0.5])]),
  ("Every light went out", F(DCT, 437.0, f"{ILL}U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · A MAN IN BREATHING GEAR (NARA)")),
  ("Her rudder jammed", F(DCT, 198.0, f"{ILL}U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · A DAMAGE PARTY DOGS A HATCH (NARA)")),

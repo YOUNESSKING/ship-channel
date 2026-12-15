@@ -17,14 +17,99 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c03_s01.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "PEARL HARBOR<small>27 MAY 1942</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "OAHU",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>PEARL HARBOR",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "hawaii",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -157.7,
+       "lat": 20.3,
+       "alt": 400,
+       "look": [
+        -157.95,
+        21.35
+       ],
+       "fov": 33
+      },
+      {
+       "t": 4.3,
+       "lon": -157.8,
+       "lat": 20.55,
+       "alt": 330,
+       "look": [
+        -157.95,
+        21.36
+       ],
+       "fov": 33
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -158.05,
+       "lat": 21.55,
+       "at": 0.2
+      },
+      {
+       "lon": -157.95,
+       "lat": 21.35,
+       "at": 0.5
+      }
+     ],
+     "rings": [
+      {
+       "lon": -157.95,
+       "lat": 21.35,
+       "color": 14243627,
+       "radius": 3,
+       "at": 0.5
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s02",

@@ -352,14 +352,81 @@
    "id": "s17",
    "start": "t67.02",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c09_s17.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "HER GRAVE<small>A SITE OF EXTRAORDINARY CHARACTER · U.S. NAVY, 2023</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -176.5,
+       "lat": 30.03,
+       "alt": 380,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 33
+      },
+      {
+       "t": 4.0,
+       "lon": -176.55,
+       "lat": 30.11,
+       "alt": 330,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 33
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.2
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s18",
@@ -425,14 +492,90 @@
    "id": "s20",
    "start": "t78.23",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c09_s20.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "PAPAHĀNAUMOKUĀKEA<small>NORTHWESTERN HAWAIIAN ISLANDS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MIDWAY ATOLL",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -175.6,
+       "lat": 27.66,
+       "alt": 760,
+       "look": [
+        -176.3,
+        28.8
+       ],
+       "fov": 33
+      },
+      {
+       "t": 4.5,
+       "lon": -175.8,
+       "lat": 27.98,
+       "alt": 680,
+       "look": [
+        -176.4,
+        29.0
+       ],
+       "fov": 33
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -177.37,
+       "lat": 28.21,
+       "at": 0.3
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 1.0
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s21",
@@ -482,7 +625,7 @@
       "size": 88
      }
     ],
-    "dim": 0.78
+    "dim": 0.6
    }
   },
   {
@@ -509,7 +652,7 @@
       "color": "#D9572B"
      }
     ],
-    "dim": 0.78
+    "dim": 0.6
    }
   },
   {
@@ -711,7 +854,7 @@
      },
      {
       "text": "SHOULD BE LEFT IN PEACE",
-      "at": "@peace",
+      "at": "@should",
       "size": 100
      }
     ],
@@ -749,14 +892,99 @@
    "id": "s40",
    "start": "t153.60",
    "sfx": false,
-   "template": "clip_plain",
-   "variant": "push",
-   "clip": {
-    "file": "p_c09_s40.mp4",
-    "push": null
-   },
-   "params": {},
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NORTH OF MIDWAY<small>TODAY</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MIDWAY ATOLL",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN · 3 MILES DOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -176.2,
+       "lat": 28.35,
+       "alt": 540,
+       "look": [
+        -176.55,
+        29.35
+       ],
+       "fov": 32
+      },
+      {
+       "t": 3.6,
+       "lon": -176.2,
+       "lat": 28.15,
+       "alt": 600,
+       "look": [
+        -176.55,
+        29.3
+       ],
+       "fov": 32
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -177.37,
+       "lat": 28.21,
+       "at": 0.1
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "color": 10476784,
+       "radius": 6,
+       "at": 0.2
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s41",

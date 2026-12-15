@@ -1,0 +1,468 @@
+# Material for review: 0-846 s of a YouTube documentary (draft)
+
+Channel: Fleet's End, faceless naval-history documentaries (14-24 min), AI narration, public-domain imagery only. Video: USS Yorktown (CV-5), title "Nobody Is Allowed to Touch This Aircraft Carrier. Here's Why" (14:06). Story: one bomb at the Coral Sea (8 May 1942), patched at Pearl Harbor in about 72 hours, three bombs and two torpedoes at Midway (4 June), abandoned, a salvage party went back, I-168 torpedoed her and the destroyer Hammann alongside (6 June; 81 of Hammann's 241 men died), she sank 7 June; found 1998 more than three miles down; 2025 NOAA robot looked into her hangar; protected by the Sunken Military Craft Act (2004), a site of extraordinary character, inside Papahanaumokuakea. Rules: NO wreck imagery of any kind (the present day is animation + official documents); stand-in film labelled ILLUSTRATIVE / NOT IDENTIFIED; Ford's film shows Midway island / Hornet, never claimed as Yorktown; no photos of the dead; no explosion or sinking sound; the Hammann loss and the sinking get music silences; red never marks the dead.
+House style (owner-locked, do not critique the style itself, only how well it is executed): Oswald type, navy/cyan line art with one red accent, documentary 3D maps pre-rendered, labels on every film/photo (ILLUSTRATIVE when not this ship/event), neutral B&W grade on archive film. Sound rules (owner): NO sound effect on every cut (that is short-form style), effects only on moments that earn one; no drone or waves bed; projector bed under archive film only; one quiet music bed under the whole film with 2-3 planned silences.
+
+## Narration (start s, sentence)
+
+-    0.3  Three miles under the Pacific, north of Midway, lies an American aircraft carrier that no one is allowed to touch.
+-    7.7  Not salvage crews.
+-    9.2  Not souvenir hunters.
+-   10.9  Not even scientists, unless the Navy signs a permit.
+-   14.4  She is the USS Yorktown.
+-   16.4  In May 1942, one bomb punched down through four of her decks, and experts said she needed at least three months in a shipyard.
+-   24.8  Pearl Harbor patched her in about three days.
+-   27.5  Days later, at Midway, three bombs and two torpedoes hit her.
+-   31.4  Her crew abandoned her.
+-   33.0  Some went back aboard to save her.
+-   35.2  And while they worked, a Japanese submarine was closing in.
+-   39.0  So why is no one allowed to touch the USS Yorktown?
+-   42.8  Most people know Midway turned the Pacific war.
+-   45.8  Almost nobody knows that one of the carriers that won it should still have been in dry dock.
+-   51.4  The answer runs through seventy two hours in Pearl Harbor, a destroyer tied alongside her, and a law that says finders are not keepers.
+-   61.1  To understand why she was there at all, start a month earlier, on the other side of the Pacific.
+-   67.1  On the eighth of May 1942, in the Coral Sea, American and Japanese carriers fought the first battle in history in which the two fleets never saw each other.
+-   77.9  Planes did all the fighting, flying far out of sight of the ships that sent them.
+-   82.7  Late that morning, Japanese dive bombers came down on the Yorktown.
+-   87.1  Her captain, Elliott Buckmaster, threw her into hard turns, and most of the bombs missed.
+-   92.9  One did not.
+-   94.4  It was a delayed action bomb of about a quarter of a ton.
+-   98.0  It hit her flight deck near the island and punched down through four decks before it went off.
+-  103.2  About forty men were killed.
+-  105.3  Twenty six more were badly wounded.
+-  107.8  A near miss burst alongside her and sprang her hull plating below the waterline.
+-  112.8  She kept steaming, at twenty four knots or better.
+-  116.1  She kept flying her planes.
+-  118.1  But she was leaking oil, and the blast had knocked out three of her boilers for about an hour.
+-  123.4  And the other American carrier in that fight, the Lexington, was lost that day.
+-  128.3  Most of her crew got off before she went down.
+-  131.2  The Yorktown came out of the Coral Sea alone.
+-  134.3  Think about what that left.
+-  136.3  The Lexington was gone.
+-  138.2  The Saratoga, just out of repair, was still on the West Coast, too far away to make it in time.
+-  144.5  And American code breakers at Pearl Harbor had read enough Japanese messages to know what was coming next.
+-  151.3  Japan was going for Midway, with four big carriers, in early June.
+-  155.8  Against that, the Pacific Fleet had two undamaged carriers, the Enterprise and the Hornet.
+-  161.3  And one damaged one, leaking oil, on her way to Hawaii.
+-  165.3  Nimitz needed every flight deck he could find.
+-  168.7  Even a broken one.
+-  171.1  The Yorktown limped into Pearl Harbor on the twenty seventh of May.
+-  175.1  Experts had said she needed at least three months in a shipyard.
+-  178.8  Admiral Chester Nimitz, who commanded the Pacific Fleet, is said to have told the yard they had three days.
+-  185.7  She went straight into dry dock.
+-  188.0  Once the water was pumped out, more than fourteen hundred workers went at her, around the clock.
+-  193.7  The shipyard says Oahu put up with rolling blackouts to feed the welders.
+-  198.3  They cut away torn steel.
+-  200.2  They welded plates over the holes in her hull.
+-  203.0  They shored up the decks the bomb had smashed, four levels deep.
+-  207.0  A Navy photographer caught her there on the twenty ninth of May, sitting high and dry in Dry Dock Number One, with men swarming over her hull.
+-  215.8  Think about the scale of it.
+-  217.6  More than eight hundred feet of ship, and a deadline counted in hours.
+-  222.0  By many accounts, some of the yard workers were still aboard when she sailed, finishing the job at sea.
+-  228.3  Here's the catch.
+-  229.7  They did not repair her.
+-  231.4  They patched her.
+-  232.8  Enough to fight.
+-  234.3  Not enough to call fixed.
+-  236.2  And her air group was patched too, filled out with pilots and planes from the Saratoga.
+-  242.0  On the morning of the thirtieth of May, the Yorktown sailed for Midway.
+-  246.2  The yard's own count for the whole job: about seventy two hours.
+-  250.8  Japan's commanders did not expect to see her again.
+-  254.2  As far as they knew, the Coral Sea had put her out of the war.
+-  257.9  They were about to find out otherwise.
+-  260.9  Five days later, on the fourth of June, the carrier battle at Midway began.
+-  265.8  That morning her own dive bombers set the Japanese carrier Soryu ablaze.
+-  271.0  By late morning, three of Japan's four carriers were burning.
+-  274.7  But the fourth, the Hiryu, was untouched.
+-  277.4  And her planes were already on their way.
+-  280.3  Just before noon, the Yorktown's radar picked them up.
+-  283.8  Eighteen dive bombers.
+-  285.6  Her fighters and her guns brought down most of them.
+-  289.0  Seven got through.
+-  290.6  Three bombs hit.
+-  292.1  The first tore a twelve foot hole in her flight deck and sprayed the gun crews nearby.
+-  297.2  The second went down her funnel and put out the fires in most of her boilers.
+-  302.0  Within about half an hour, the ship had coasted to a dead stop.
+-  305.8  The third went down through the forward elevator and started a fire right beside her magazines, so they flooded the magazines.
+-  313.6  The admiral aboard, Rear Admiral Frank Jack Fletcher, moved his flag to a cruiser.
+-  319.0  Smoke poured out of her.
+-  320.8  Photographs taken from the cruisers around her show her dead in the water, a black column climbing from her funnel.
+-  327.4  Most people would have called it over.
+-  329.9  Her crew did not.
+-  331.7  They covered the twelve foot hole in about twenty five minutes.
+-  335.4  Her engineers relit boilers.
+-  337.7  In about an hour and a half, she was under way again, ready to make twenty knots.
+-  342.5  Remember those three days in dry dock?
+-  345.4  This is what they bought.
+-  347.2  And it set a trap that nobody planned.
+-  349.7  When the Hiryu's second strike found her, the Japanese airmen believed they had found a second, undamaged carrier.
+-  357.4  This time it was torpedo planes.
+-  359.9  Ten of them, low over the water, mid afternoon.
+-  362.9  Two torpedoes hit her on the port side, about thirty seconds apart.
+-  367.5  A photographer on the cruiser Pensacola caught one of them, a column of water and smoke climbing her side.
+-  374.5  Every light went out.
+-  376.2  Her rudder jammed.
+-  377.8  Water poured into her side, and she began to lean to port.
+-  381.7  Six degrees.
+-  383.2  Then seventeen.
+-  384.8  Then more than twenty, with no power to pump.
+-  387.9  By her captain's own account, twenty six.
+-  390.7  Buckmaster believed she was about to capsize, with more than two thousand men aboard.
+-  396.0  Seventeen minutes after the torpedoes hit, he gave the order to abandon ship.
+-  401.0  On her slanting flight deck, men lined up at the edge and went down ropes into an oily sea.
+-  406.8  Destroyers moved in and picked them up, more than two thousand men.
+-  410.8  One of them, the Hammann, pulled Buckmaster himself out of the water.
+-  414.7  Remember that destroyer.
+-  416.7  He went over the side last, after checking her decks for anyone still alive.
+-  422.1  It looked like the end of the Yorktown.
+-  424.4  It wasn't.
+-  425.6  Late that afternoon, Yorktown dive bombers, flying from the Enterprise because they had no deck of their own to land on, helped find the Hiryu and wreck her.
+-  435.6  All four carriers of the Japanese strike force were lost.
+-  439.4  Four of the six carriers that had struck Pearl Harbor six months before, wrecked in a single day.
+-  445.2  And the Yorktown did not sink.
+-  447.3  She sat there all night, listing, but afloat.
+-  450.7  Next morning, the one destroyer left to guard her, the Hughes, heard machine gun fire from her.
+-  456.6  Two men, left behind in the confusion, were still alive aboard.
+-  461.0  Think about that.
+-  462.5  Two men, alone on a crippled carrier, through a whole night.
+-  466.3  They were taken off.
+-  467.7  And she was still afloat.
+-  469.5  Maybe she could be saved.
+-  471.9  A small tug, the Vireo, an old minesweeper, took her in tow, at about two knots.
+-  477.3  On the morning of the sixth of June, a salvage party went back aboard: twenty nine officers and a hundred and forty one men, picked by Buckmaster from his own crew.
+-  487.5  They cut loose a five inch gun.
+-  489.7  They pushed planes over the side.
+-  491.8  They pumped and fought the last fires.
+-  494.3  And to help them, a destroyer came and tied up alongside her starboard side, passing across power, pumps and water.
+-  501.6  It was the Hammann, the ship that had pulled Buckmaster out of the sea two days before.
+-  506.6  By early afternoon, the list was coming back, by two degrees.
+-  510.7  They were winning.
+-  512.6  They did not know that a Japanese submarine, the I 168, under Lieutenant Commander Yahachi Tanabe, had found the Yorktown at dawn.
+-  521.9  For hours he crept closer, and slipped inside the ring of destroyers guarding her.
+-  527.2  In the early afternoon, lookouts saw four torpedoes coming in from the starboard side.
+-  532.5  One hit the Hammann and broke her in two.
+-  535.1  Two more hit the Yorktown, one of them passing under the Hammann.
+-  538.9  The fourth missed.
+-  540.4  The Hammann was gone in about four minutes.
+-  543.1  About a minute after she went under, a heavy explosion went off beneath the men in the water, most likely her own depth charges.
+-  550.8  Of the Hammann's two hundred and forty one men, eighty one died.
+-  554.9  Think about that.
+-  556.3  The ship that came to save the Yorktown died before her.
+-  560.3  The submarine got away, after a long hunt by the destroyers above it.
+-  564.8  And the Yorktown, with two more holes in her side, was still afloat.
+-  568.9  She lasted one more night.
+-  570.9  Just after dawn on the seventh of June, three days after the first bombs hit her, she rolled over onto her port side and went down, with her flags still flying.
+-  580.9  Many of her men had died aboard her across those days.
+-  584.7  Most of her crew survived.
+-  586.8  Her captain had ordered them off while there was still time.
+-  590.6  For more than half a century, no one knew exactly where she lay.
+-  594.6  The ocean north of Midway is more than three miles deep, and the positions written down in 1942 were rough.
+-  602.7  Then, in May 1998, Robert Ballard, working with the Navy, found her more than three miles down.
+-  609.9  She was sitting upright on the sea floor, some of her guns still pointing at the sky.
+-  614.8  In September 2023, the research ship Nautilus went back, with NOAA's backing, and streamed the dives live.
+-  622.6  They were the deepest dives that team had ever made.
+-  625.7  Her flight deck and bow were slowly collapsing.
+-  628.7  And in April 2025, NOAA's own ship, the Okeanos Explorer, sent a robot to look into her hangar.
+-  636.8  What it found was still there.
+-  638.7  A hand painted mural, a chart of the Yorktown's cruises.
+-  642.7  What looks like a 1941 Ford station wagon.
+-  646.7  And at least three Dauntless dive bombers, one still carrying a five hundred pound bomb.
+-  652.2  NOAA called them the first aircraft that fought at Midway ever found on the battlefield.
+-  657.6  One of the bombers had come from the Enterprise, a plane that had landed on the Yorktown and never left.
+-  664.1  Eighty three years on, no one has salvaged her.
+-  667.2  The robot looked.
+-  668.7  It did not touch.
+-  670.9  Because nobody is allowed to.
+-  673.1  In 2004, Congress passed the Sunken Military Craft Act.
+-  677.7  It says American military wrecks remain the property of the United States, wherever they lie, no matter when they sank, unless the government expressly gives them up.
+-  687.9  Finders are not keepers.
+-  689.9  There are no salvage rights.
+-  691.9  Disturbing one, or taking anything from it, without a Navy permit is illegal, and the Navy grants those permits only for archaeology, history or education.
+-  702.3  The fines run to six figures, for every day of a violation.
+-  706.5  Why does that matter, three miles down?
+-  709.2  Because elsewhere it has already happened.
+-  711.5  In the Java Sea, the wrecks of Allied warships sunk in 1942 have been torn apart by illegal salvagers for their scrap metal, some of them almost completely gone from the sea floor.
+-  724.2  Graves, sold for steel.
+-  726.1  That is what the law is built to stop.
+-  728.7  Legally, the Yorktown is not a wreck someone lost.
+-  732.0  She still belongs to the Navy.
+-  734.0  In 2023 the Navy went further, and classed her grave as a site of extraordinary character.
+-  741.1  For a site like that, the only permits on offer are special ones.
+-  745.3  Look.
+-  746.3  Record.
+-  747.4  Leave.
+-  748.8  Her grave also lies inside Papahānaumokuākea, a vast ocean monument around the northwestern Hawaiian Islands, first declared in 2006, expanded over her in 2016, and made a national marine sanctuary in 2025.
+-  766.4  The rules for those waters keep changing.
+-  769.2  Her protection does not depend on them.
+-  771.7  And underneath every law is something simpler.
+-  774.7  Men died with her.
+-  776.3  Some of them are still inside.
+-  778.5  It is a war grave, and the Navy treats it as one.
+-  782.2  So why is no one allowed to touch the USS Yorktown?
+-  786.0  Because American law never lets the sea keep an American warship, and she still belongs to the Navy.
+-  792.3  Because she lies inside one of the largest protected areas on Earth.
+-  796.8  And underneath even that, because of what is down there: a ship patched in three days, sent into the battle that turned the war, the men who stayed with her, the men who went back for her, and the destroyer crew who died trying to save her.
+-  810.7  Some people say a wreck this important should be opened up, at least to cameras inside every deck.
+-  816.9  Others say her dead should be left in peace.
+-  819.5  What do you think?
+-  821.0  Should anyone ever be allowed to touch her?
+-  824.1  Three miles down, north of Midway, she is still sitting upright, some of her guns still pointing at the sky.
+-  830.9  And no one is allowed to touch her.
+
+## Shot list (start s, length s, type, label / what it is)
+
+-    0.0   3.5s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-    3.5   4.1s  ANIMATION/SCHEMATIC line-art scene 'yk-depth' {"title": "THREE MILES DOWN", "kicker": "ANIMATION · DEPTHS TO SCALE · SHIP ENLARGED · SCHEMATIC, NOT THE WRECK"} | 
+-    7.6   3.2s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "WHO MAY NOT TOUCH HER", "kicker": "NO ONE ALLOWED", "cards": [{"tag": "NOT", "kind": "text", "lines": ["SALVAGE", "CREWS"], "at": 0.1}, {"tag": "NOT", "kind": "text", "lines": ["SOUVENIR", "HUNTERS"], "at": 1.931}]} | 
+-   10.8   3.5s  archive/Navy film (moving) | 
+-   14.3   2.0s  still photo, slow push | USS YORKTOWN ON HER TRIALS, OFF ROCKLAND, MAINE, JULY 1937 · U.S. NAVY (NARA)
+-   16.3   4.5s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "ONE BOMB · MAY 1942", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE"} | 
+-   20.8   3.9s  archive/Navy film (moving) + big number 3 (EXPERTS SAID AT LEAST) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · THE PEARL HARBOR NAVY YARD, 1942 (NOT YORKTOWN) (NARA)
+-   24.7   2.6s  ANIMATION/SCHEMATIC line-art scene 'yk-bars' {"title": "THREE MONTHS, OR THREE DAYS", "kicker": "ANIMATION · MONTHS · DANFS AND PEARL HARBOR NAVAL SHIPYARD", "items": [{"label": "EXPERTS: AT LEAST THREE MONTHS", "from": 0, "to": 3.5, "soft": 3.0, "at": 0.1}, {"label": "PEARL HARBOR: ABOUT THREE DAYS", "from": 0, "to": 0.1, "at": 1.78, "hero":  | 
+-   27.4   3.9s  still photo, slow push + big number 3 (AT MIDWAY) landing on its word | YORKTOWN UNDER ATTACK BY DIVE BOMBERS, MIDWAY, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-32355)
+-   31.2   1.7s  still photo, slow push | YORKTOWN'S CREW ABANDON SHIP, 4 JUNE 1942 · U.S. NAVY (NHHC)
+-   32.9   2.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DECK CREW RUNS WITH FIRE BOTTLES (NOT YORKTOWN) (NARA)
+-   35.0   3.8s  ANIMATION/SCHEMATIC line-art scene 'yk-eras' {"title": "A JAPANESE SUBMARINE · I-168", "kicker": "ANIMATION · SCHEMATIC · NOT THE REAL VIEW"} | 
+-   38.9   3.8s  archive/Navy film (moving) + kinetic type: SO WHY IS NO ONE ALLOWED / TO TOUCH THE USS YORKTOWN? | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER AT SEA (NOT IDENTIFIED) (NARA)
+-   42.7   3.0s  archive/Navy film (moving) | MIDWAY ISLAND UNDER ATTACK, 4 JUNE 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)
+-   45.7   5.5s  archive/Navy film (moving) + kinetic type: ONE OF THE CARRIERS THAT WON IT / SHOULD STILL HAVE BEEN IN DRY DOCK | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DAMAGED BATTLESHIP UNDER REPAIR, PEARL HARBOR NAVY YARD (NOT YORKTOWN) (NARA)
+-   51.2   5.9s  ANIMATION/SCHEMATIC line-art scene 'yk-light' {"title": "THE ANSWER RUNS THROUGH", "kicker": "THREE THREADS", "cards": [{"label": "72 HOURS IN PEARL HARBOR", "cap": "PEARL HARBOR, 27 MAY 1942 (U.S. NAVY)"}, {"label": "A DESTROYER ALONGSIDE", "cap": "USS HAMMANN, 1939 (U.S. NAVY)"}, {"label": "FINDERS ARE NOT KEEPERS", "cap": "PUBLIC LAW 108-375 | 
+-   57.1   3.6s  archive/Navy film (moving) | 
+-   60.7   3.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · USS ENTERPRISE, YORKTOWN'S SISTER SHIP, AT SEA, EARLY 1942 (NARA)
+-   63.7   3.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-   66.9   5.4s  still photo, slow push | THE OILER NEOSHO REFUELS YORKTOWN A WEEK BEFORE THE BATTLE, 1 MAY 1942 · U.S. NAVY (NHHC)
+-   72.3   5.5s  ANIMATION/SCHEMATIC line-art scene 'yk-route' {"title": "CORAL SEA · 8 MAY 1942", "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-   77.8   2.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS TAKES OFF FROM A U.S. CARRIER (NARA)
+-   80.3   2.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS IN FLIGHT (NARA)
+-   82.5   4.4s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · JAPANESE PLANES OVERHEAD, MIDWAY (NOT THE CORAL SEA) (NARA)
+-   87.0   2.8s  still photo, slow push | ELLIOTT BUCKMASTER (RIGHT, READING), LATER AS A REAR ADMIRAL · U.S. NAVY (NHHC)
+-   89.7   3.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A WARSHIP'S WAKE AT SPEED (NARA)
+-   92.8   1.5s  archive/Navy film (moving) + kinetic type: ONE DID NOT. | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · FLAK BURSTS OVER THE SEA (NARA)
+-   94.3   3.5s  archive/Navy film (moving) + big number ¼ (A DELAYED-ACTION BOMB OF ABOUT) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · FLAK FILLS THE SKY (NARA)
+-   97.8   5.3s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "DOWN THROUGH FOUR DECKS", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · CORAL SEA, 8 MAY 1942"} | 
+-  103.1   4.5s  ANIMATION/SCHEMATIC line-art scene 'yk-count' {"title": "CORAL SEA · 8 MAY 1942", "kicker": "ANIMATION · ONE MARK PER MAN · WAR DAMAGE REPORT · NUMBERS APPROXIMATE"} | 
+-  107.6   5.1s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "A NEAR MISS", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE"} | 
+-  112.7   3.3s  archive/Navy film (moving) + big number 24 (SHE KEPT STEAMING AT) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CARRIER AT SPEED (NOT YORKTOWN) (NARA)
+-  115.9   2.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD LANDS ON A YORKTOWN-CLASS CARRIER, EARLY 1942 (SHIP NOT IDENTIFIED) (NARA)
+-  118.0   5.3s  still photo, slow push | THE CORAL SEA BOMB'S HOLE, SEEN FROM BELOW HER FLIGHT DECK · U.S. NAVY (NHHC, NH 95572)
+-  123.2   5.0s  still photo, slow push | USS LEXINGTON AFTER THE GREAT EXPLOSION, CORAL SEA, 8 MAY 1942 · U.S. NAVY (NHHC)
+-  128.2   2.9s  archive/Navy film (moving) + kinetic type: MOST OF HER CREW / GOT OFF | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A SHIP AT SUNSET (NARA)
+-  131.1   3.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  134.2   2.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A LOOKOUT SCANS THE SKY (NARA)
+-  136.2   5.9s  ANIMATION/SCHEMATIC line-art scene 'yk-route' {"title": "WHAT WAS LEFT · MAY 1942", "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  142.1   2.3s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CARRIER AT SEA IN HAZE (NOT IDENTIFIED) (NARA)
+-  144.4   3.4s  still photo, slow push + lower third CODEBREAKERS / PEARL HARBOR | U.S. NAVY TRACK CHART OF THE BATTLE OF MIDWAY, JUNE 1942 (NARA)
+-  147.8   3.4s  archive/Navy film (moving) | THE JAPANESE PLAN, ANIMATED MAP · U.S. NAVY TRAINING FILM 'THE BATTLE OF MIDWAY', 1950 (NARA)
+-  151.2   4.5s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  155.6   5.6s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "MIDWAY, EARLY JUNE 1942", "kicker": "THE ODDS", "cards": [{"tag": "JAPAN", "kind": "number", "lines": ["4", "BIG CARRIERS"], "at": 0.1}, {"tag": "UNDAMAGED", "kind": "number", "lines": ["2", "ENTERPRISE · HORNET"], "at": 1.9}]} | 
+-  161.2   4.0s  still photo, slow push | BOMB DAMAGE DEEP INSIDE HER, PHOTOGRAPHED ON 20 MAY 1942 · U.S. NAVY (NHHC, NH 95573)
+-  165.2   3.4s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD LANDS PAST A YORKTOWN-CLASS ISLAND, EARLY 1942 (SHIP NOT IDENTIFIED) (NARA)
+-  168.6   2.0s  archive/Navy film (moving) + kinetic type: EVEN A BROKEN ONE. | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · PEARL HARBOR AND FORD ISLAND (NARA)
+-  170.6   4.4s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  175.0   3.7s  still photo, slow push | YORKTOWN ENTERS PEARL HARBOR, 27 MAY 1942, CREW IN WHITES ON DECK · U.S. NAVY (NHHC, 80-G-21931)
+-  178.7   3.7s  archive/Navy film (moving) | ADM. CHESTER NIMITZ PINS A MEDAL, PEARL HARBOR, 1942 · U.S. NAVY FILM (NARA)
+-  182.4   3.2s  archive/Navy film (moving) + kinetic type: THE YARD HAD / THREE DAYS | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YARD GANTRY CRANE, PEARL HARBOR NAVY YARD (NARA)
+-  185.6   2.3s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A NAVY YARD DRY DOCK, PEARL HARBOR (A SUBMARINE, NOT YORKTOWN) (NARA)
+-  187.9   5.7s  ANIMATION/SCHEMATIC line-art scene 'yk-count' {"title": "PEARL HARBOR NAVY YARD · MAY 1942", "kicker": "ANIMATION · ONE MARK PER WORKER · PEARL HARBOR NAVAL SHIPYARD · APPROXIMATE"} | 
+-  193.6   4.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · HONOLULU ON A WAR FOOTING (NARA)
+-  198.1   2.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · YARD WORKERS AND A CRANE, PEARL HARBOR (NOT YORKTOWN) (NARA)
+-  200.1   2.7s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "PATCHED", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  202.8   4.0s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "WHAT THE YARD DID", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  206.9   4.4s  still photo, slow push | YORKTOWN IN DRY DOCK NO. 1, PEARL HARBOR NAVY YARD, 29 MAY 1942 · U.S. NAVY (NHHC, 80-G-13065)
+-  211.3   4.4s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER AT THE PEARL HARBOR NAVY YARD (NOT IDENTIFIED) (NARA)
+-  215.6   3.1s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "MORE THAN 800 FEET OF SHIP", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE"} | 
+-  218.8   3.1s  archive/Navy film (moving) + kinetic type: A DEADLINE / COUNTED IN HOURS | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · THE PEARL HARBOR NAVY YARD FROM A CRANE (NARA)
+-  221.9   3.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · YARD PAINTERS ON A HANGING STAGE, PEARL HARBOR (NARA)
+-  225.1   3.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN ANTI-AIRCRAFT GUN CREW AT SEA (NARA)
+-  228.2   4.5s  ANIMATION/SCHEMATIC line-art scene 'yk-case' {"title": "REPAIRED, OR PATCHED?", "kicker": "SOURCES: DANFS · PEARL HARBOR NAVAL SHIPYARD", "cards": [{"date": "27-30 MAY 1942", "tag": "PEARL HARBOR NAVY YARD", "lines": ["NOT REPAIRED.", "PATCHED."], "cap": "PHOTO: DRY DOCK NO. 1, 29 MAY 1942 (U.S. NAVY)"}]} | 
+-  232.7   3.4s  archive/Navy film (moving) + kinetic type: ENOUGH TO FIGHT. / NOT ENOUGH TO CALL FIXED. | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CROWDED WARSHIP AT PEARL HARBOR (NARA)
+-  236.1   2.9s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · SBDs WITH FOLDED WINGS ON A CARRIER DECK (NARA)
+-  238.9   3.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · SBDs ON A CARRIER DECK (NARA)
+-  241.9   4.2s  ANIMATION/SCHEMATIC line-art scene 'yk-route' {"title": "PEARL HARBOR TO MIDWAY", "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  246.1   4.5s  archive/Navy film (moving) + big number 72 (THE YARD'S OWN COUNT) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · PEARL HARBOR FROM THE AIR (NARA)
+-  250.6   3.5s  archive/Navy film (moving) | THE JAPANESE ESTIMATE, ANIMATED · U.S. NAVY TRAINING FILM 'THE BATTLE OF MIDWAY', 1950 (NARA)
+-  254.1   3.7s  archive/Navy film (moving) + kinetic type: THE CORAL SEA HAD PUT HER / OUT OF THE WAR | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER ON THE HORIZON (NOT IDENTIFIED) (NARA)
+-  257.8   2.6s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER AT SEA (NOT IDENTIFIED) (NARA)
+-  260.4   5.3s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  265.7   2.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS CLIMBS AWAY (NARA)
+-  268.2   2.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS WHEELS OVERHEAD (NARA)
+-  270.9   3.7s  archive/Navy film (moving) | THE JAPANESE CARRIER FORCE: KAGA, AKAGI, SORYU, HIRYU · ANIMATED CHART, U.S. NAVY TRAINING FILM, 1950 (NARA)
+-  274.6   2.7s  still photo, slow push | THE JAPANESE CARRIER HIRYU TURNS UNDER B-17 BOMBS, 4 JUNE 1942 · U.S. ARMY AIR FORCES (NARA)
+-  277.3   2.9s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · JAPANESE PLANES IN THE SKY, MIDWAY (NARA)
+-  280.2   3.4s  ANIMATION/SCHEMATIC line-art scene 'yk-route' {"title": "HIRYU'S FIRST STRIKE · JUST BEFORE NOON", "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  283.6   5.2s  ANIMATION/SCHEMATIC line-art scene 'yk-count' {"title": "HIRYU'S FIRST STRIKE · 4 JUNE 1942", "kicker": "ANIMATION · ONE MARK PER PLANE · APPROXIMATE"} | 
+-  288.9   1.6s  archive/Navy film (moving) + big number 7 (GOT THROUGH) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · FLAK BURSTS OVER THE SEA (NARA)
+-  290.5   1.5s  still photo, slow push | HIRYU'S DIVE BOMBERS ATTACK YORKTOWN JUST AFTER NOON, 4 JUNE 1942, SEEN FROM USS ASTORIA · U.S. NAVY (NHHC)
+-  292.0   5.1s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "BOMB 1 · JUST AFTER NOON", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE · 4 JUNE 1942"} | 
+-  297.1   4.8s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "BOMB 2 · DOWN HER FUNNEL", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE"} | 
+-  301.8   3.8s  still photo, slow push + big number 30 (WITHIN ABOUT) landing on its word | YORKTOWN AFIRE AND STOPPED, ESCORTS AROUND HER, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-32221)
+-  305.7   3.8s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "BOMB 3 · FORWARD ELEVATOR", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE"} | 
+-  309.5   4.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · MEN RUN THROUGH A WATERTIGHT DOOR (NARA)
+-  313.4   5.5s  still photo, slow push + lower third THE ADMIRAL ABOARD / REAR ADM. FRANK JACK FLETCHER | FRANK JACK FLETCHER, THREE MONTHS AFTER MIDWAY, AS A VICE ADMIRAL, 17 SEPT 1942 · U.S. NAVY (NARA, 80-G-14193)
+-  318.9   1.7s  still photo, slow push | YORKTOWN'S ISLAND IN DENSE SMOKE, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-23978)
+-  320.6   3.3s  still photo, slow push | BLACK SMOKE POURS FROM YORKTOWN, 4 JUNE 1942, SEEN FROM AN ESCORT · U.S. NAVY (NHHC, 80-G-32300)
+-  323.9   3.4s  still photo, slow push | YORKTOWN BURNING AFTER THE FIRST ATTACK, 4 JUNE 1942, SEEN FROM AN ESCORT · U.S. NAVY (NHHC, 80-G-32301)
+-  327.3   2.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · FLAK FILLS THE SKY (NARA)
+-  329.8   1.7s  still photo, slow push | DAMAGE-CONTROL PARTIES FIGHT FIRES ON A CARRIER'S FLIGHT DECK, IDENTIFIED AS YORKTOWN, 4 JUNE 1942 · NATIONAL NAVAL AVIATION MUSEUM
+-  331.6   3.7s  still photo, slow push + big number 25 (THE 12-FT HOLE COVERED IN ABOUT) landing on its word | MEN ON YORKTOWN'S FLIGHT DECK JUST AFTER THE BOMB HITS, 4 JUNE 1942 · PHOTO: WILLIAM G. ROY, U.S. NAVY (NHHC)
+-  335.3   2.3s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · A SAILOR CLIMBS THROUGH A HATCH (NARA)
+-  337.6   4.8s  archive/Navy film (moving) + big number 1½ (UNDER WAY AGAIN IN ABOUT) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A WARSHIP UNDER WAY, WAKE (NARA)
+-  342.3   4.8s  ANIMATION/SCHEMATIC line-art scene 'yk-tele' {"title": "WHAT THE THREE DAYS BOUGHT", "items": [{"year": 27, "text": "27 MAY", "label": "ARRIVES PEARL HARBOR", "at": 0.2}, {"year": 30, "text": "30 MAY", "label": "SAILS", "at": 0.6}, {"year": 35, "text": "4 JUNE", "label": "FIGHTING AGAIN", "at": 4.065, "red": true}]} | 
+-  347.1   2.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER AT SPEED, SEEN FROM A PLANE (NOT IDENTIFIED) (NARA)
+-  349.6   3.9s  still photo, slow push | HIRYU'S TORPEDO PLANES PASS YORKTOWN, MID-AFTERNOON, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-32241)
+-  353.5   3.5s  archive/Navy film (moving) + kinetic type: THEY THOUGHT THEY HAD FOUND / A SECOND, UNDAMAGED CARRIER | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A U.S. CARRIER AT SEA IN HAZE (NOT IDENTIFIED) (NARA)
+-  357.0   2.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · LOW-FLYING PLANES PASS THE SMOKE (NOT IDENTIFIED) (NARA)
+-  359.8   3.0s  still photo, slow push + big number 10 (TORPEDO PLANES) landing on its word | HIRYU'S TORPEDO PLANES IN HEAVY ANTI-AIRCRAFT FIRE, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-11639)
+-  362.8   4.5s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "TWO TORPEDOES · PORT SIDE", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · PORT SIDE · 4 JUNE 1942, MID-AFTERNOON"} | 
+-  367.4   3.8s  still photo, slow push | A TORPEDO HITS YORKTOWN, 4 JUNE 1942, PHOTOGRAPHED FROM USS PENSACOLA · U.S. NAVY (NHHC, 80-G-414423)
+-  371.1   3.3s  still photo, slow push | TWO HIRYU TORPEDO PLANES PASS YORKTOWN AFTER DROPPING, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-32242)
+-  374.4   1.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · A MAN IN BREATHING GEAR (NARA)
+-  376.1   1.6s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY DAMAGE-CONTROL TRAINING FILM, 1953 · A DAMAGE PARTY DOGS A HATCH (NARA)
+-  377.7   3.9s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "WATER POURS IN · PORT SIDE", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE"} | 
+-  381.6   3.1s  ANIMATION/SCHEMATIC line-art scene 'yk-list' {"title": "SHE LEANS TO PORT", "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 4 JUNE 1942, MID-AFTERNOON"} | 
+-  384.7   5.9s  ANIMATION/SCHEMATIC line-art scene 'yk-list' {"title": "SHE LEANS TO PORT", "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 4 JUNE 1942, MID-AFTERNOON"} | 
+-  390.6   5.3s  still photo, slow push + big number 2,000 (WITH MORE THAN) landing on its word | YORKTOWN LISTING HEAVILY TO PORT, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-17062)
+-  395.9   5.0s  ANIMATION/SCHEMATIC line-art scene 'yk-tele' {"title": "", "items": [{"year": 0, "text": "0 MIN", "label": "TORPEDOES", "at": 0.2}, {"year": 17, "text": "17 MIN", "label": "ABANDON SHIP", "at": 3.82, "red": true}]} | 
+-  400.9   2.9s  still photo, slow push | YORKTOWN'S CREW ABANDON SHIP, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-21694)
+-  403.7   2.9s  still photo, slow push | YORKTOWN BEING ABANDONED, 4 JUNE 1942, OIL AND LIFERAFTS ON THE WATER · U.S. NAVY (NHHC, 80-G-17061)
+-  406.7   4.0s  archive/Navy film (moving) + big number 2,000+ (DESTROYERS PICKED UP) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A DESTROYER AT SEA (NARA)
+-  410.7   4.0s  still photo, slow push + lower third A DESTROYER / USS HAMMANN (DD-412) | USS HAMMANN (DD-412), NEWLY COMPLETED, 1939 · U.S. NAVY (NHHC)
+-  414.6   1.9s  still photo, slow push + kinetic type: REMEMBER / THAT DESTROYER | USS HAMMANN AT SEA, 10 AUGUST 1939 · U.S. NAVY (NARA, 19-N-20768)
+-  416.5   5.1s  still photo, slow push | ELLIOTT BUCKMASTER (RIGHT), LATER IN THE WAR AS A REAR ADMIRAL · U.S. NAVY (NHHC, 80-G-33174)
+-  421.6   3.9s  still photo, slow push + kinetic type: IT LOOKED LIKE THE END / IT WASN'T. | YORKTOWN (FAR LEFT) LISTING AND TRAILING SMOKE, SKY FULL OF ANTI-AIRCRAFT BURSTS, 4 JUNE 1942 · U.S. NAVY (NHHC)
+-  425.5   3.4s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS IN FLIGHT (NARA)
+-  429.0   3.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD LANDS ON USS ENTERPRISE, EARLY 1942 (NARA)
+-  432.2   3.3s  still photo, slow push | THE HIRYU, WRECKED AND BURNING AT SUNRISE, 5 JUNE 1942 · JAPANESE NAVY PHOTO (NHHC, NH 73064)
+-  435.5   3.8s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "4 JUNE 1942", "kicker": "THE JAPANESE STRIKE FORCE", "cards": [{"tag": "WRECKED", "kind": "number", "lines": ["4", "OF 4 CARRIERS"], "at": 0.32}]} | 
+-  439.3   5.8s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "4 JUNE 1942", "kicker": "THE JAPANESE STRIKE FORCE", "cards": [{"tag": "WRECKED", "kind": "number", "lines": ["4", "OF 4 CARRIERS"], "at": -1}, {"tag": "OF THE PEARL HARBOR RAIDERS", "kind": "number", "lines": ["4", "OF 6 CARRIERS"], "at": 0.64}]} | 
+-  445.1   5.4s  ANIMATION/SCHEMATIC line-art scene 'yk-eras' {"title": "THE NIGHT OF 4 JUNE 1942", "kicker": "ANIMATION · SCHEMATIC · NOT THE REAL VIEW"} | 
+-  450.6   6.0s  archive/Navy film (moving) + lower third THE DESTROYER LEFT TO GUARD HER / USS HUGHES | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A LOOKOUT SCANS THE SEA (NOT ON HUGHES) (NARA)
+-  456.5   4.4s  archive/Navy film (moving) + kinetic type: TWO MEN, LEFT BEHIND / STILL ALIVE ABOARD | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A MARINE SCANS THE SKY (NARA)
+-  460.9   5.3s  still photo, slow push | YORKTOWN LISTING AND ABANDONED, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-21666)
+-  466.2   5.6s  archive/Navy film (moving) + kinetic type: AND SHE WAS STILL AFLOAT / MAYBE SHE COULD BE SAVED | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A WARSHIP FOLLOWING ASTERN (NARA)
+-  471.8   5.4s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  477.2   4.9s  ANIMATION/SCHEMATIC line-art scene 'yk-count' {"title": "THE SALVAGE PARTY · 6 JUNE 1942", "kicker": "ANIMATION · ONE MARK PER MAN · DANFS"} | 
+-  482.1   5.2s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER'S CREW MASSED ON THE FLIGHT DECK (NOT YORKTOWN) (NARA)
+-  487.4   2.2s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "6 JUNE 1942 · LIGHTENING HER", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE"} | 
+-  489.5   2.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · DECK CREWS AND SBDs ON A CARRIER DECK (NARA)
+-  491.7   2.5s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · PUMPS DISCHARGE WATER FROM A DAMAGED HULL, PEARL HARBOR (NOT YORKTOWN) (NARA)
+-  494.1   3.7s  ANIMATION/SCHEMATIC line-art scene 'yk-top' {"title": "6 JUNE 1942 · ALONGSIDE", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE"} | 
+-  497.8   3.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A WARSHIP'S ANTI-AIRCRAFT MOUNT (NOT HAMMANN) (NARA)
+-  501.5   5.0s  still photo, slow push | USS HAMMANN AT SEA, 10 AUGUST 1939 · U.S. NAVY (NARA, 19-N-20769)
+-  506.5   5.7s  ANIMATION/SCHEMATIC line-art scene 'yk-list' {"title": "THE LIST COMING BACK", "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 6 JUNE 1942"} | 
+-  512.2   4.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  517.1   4.7s  ANIMATION/SCHEMATIC line-art scene 'yk-top' {"title": "I-168 · UNDER LT. CDR. YAHACHI TANABE", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE"} | 
+-  521.8   5.3s  ANIMATION/SCHEMATIC line-art scene 'yk-eras' {"title": "I-168 · 6 JUNE 1942", "kicker": "ANIMATION · SCHEMATIC · NOT THE REAL VIEW"} | 
+-  527.1   5.3s  ANIMATION/SCHEMATIC line-art scene 'yk-top' {"title": "6 JUNE 1942 · I-168", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE"} | 
+-  532.4   2.6s  ANIMATION/SCHEMATIC line-art scene 'yk-top' {"title": "6 JUNE 1942 · I-168", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE"} | 
+-  535.0   5.3s  ANIMATION/SCHEMATIC line-art scene 'yk-top' {"title": "6 JUNE 1942 · I-168", "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE"} | 
+-  540.3   2.7s  still photo, slow push | USS HAMMANN GOING DOWN, 6 JUNE 1942, SEEN FROM YORKTOWN'S DECK · U.S. NAVY
+-  543.0   3.9s  still photo, slow push | WHERE HAMMANN WENT DOWN, 6 JUNE 1942, SEEN FROM YORKTOWN · U.S. NAVY
+-  546.9   3.8s  archive/Navy film (moving) + kinetic type: AN EXPLOSION BENEATH THE MEN IN THE WATER / MOST LIKELY HER OWN DEPTH CHARGES | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A SHIP AT DUSK (NARA)
+-  550.7   4.1s  ANIMATION/SCHEMATIC line-art scene 'yk-count' {"title": "USS HAMMANN · 6 JUNE 1942", "kicker": "ANIMATION · ONE MARK PER MAN · HAMMANN LOSS REPORT, 1942"} | 
+-  554.8   5.4s  still photo, slow push + kinetic type: THE SHIP THAT CAME TO SAVE HER / DIED BEFORE HER | USS HAMMANN FITTING OUT, KEARNY, NEW JERSEY, 1939 · U.S. NAVY (NARA, 19-N-26592)
+-  560.1   4.6s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN OFFICER WITH BINOCULARS ON A BRIDGE (NOT FROM THE HUNT) (NARA)
+-  564.7   4.1s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "TWO MORE HOLES · STILL AFLOAT", "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE · 6 JUNE 1942"} | 
+-  568.8   1.9s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A LOOKOUT AT SUNSET (NARA)
+-  570.8   5.2s  ANIMATION/SCHEMATIC line-art scene 'yk-list' {"title": "ROLLED OVER TO PORT", "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 7 JUNE 1942, JUST AFTER DAWN"} | 
+-  575.9   4.9s  still photo, slow push | YORKTOWN CAPSIZED TO PORT AND SINKING, JUST AFTER DAWN, 7 JUNE 1942, SEEN FROM A DESTROYER · U.S. NAVY (NHHC, NH 95575)
+-  580.8   3.8s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · SAILORS IN RANKS SALUTE, PEARL HARBOR (NARA)
+-  584.6   5.6s  still photo, slow push + kinetic type: MOST OF HER CREW SURVIVED / ORDERED OFF WHILE THERE WAS STILL TIME | YORKTOWN SURVIVORS PACK THE DECKS OF USS FULTON, PEARL HARBOR, 8 JUNE 1942 · U.S. NAVY (NARA, 80-G-312058)
+-  590.2   4.3s  ANIMATION/SCHEMATIC line-art scene 'yk-tele' {"title": "WHERE WAS SHE?", "items": [{"year": 1942, "label": "SHE SANK", "at": 0.2}, {"year": 1998, "label": "", "at": 0.6}]} | 
+-  594.5   4.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  598.6   4.0s  still photo, slow push | TRACK OF THE BATTLE OF MIDWAY, 3-6 JUNE 1942 · U.S. NAVY CHART (NARA)
+-  602.6   3.5s  ANIMATION/SCHEMATIC line-art scene 'yk-depth' {"title": "FOUND · MAY 1998", "kicker": "ANIMATION · DEPTHS TO SCALE · SHIP ENLARGED · SCHEMATIC, NOT THE WRECK"} | 
+-  606.1   3.7s  archive/Navy film (moving) | 
+-  609.7   5.0s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "UPRIGHT ON THE SEA FLOOR", "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · AFTER THE 1998 AND 2023 SURVEYS"} | 
+-  614.7   3.8s  ANIMATION/SCHEMATIC line-art scene 'yk-tele' {"title": "GOING BACK", "items": [{"year": 1998, "label": "FOUND", "at": 0.1}, {"year": 2023, "label": ["NAUTILUS", "LIVE DIVES"], "at": 0.32, "red": true}]} | 
+-  618.5   4.0s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  622.5   3.1s  ANIMATION/SCHEMATIC line-art scene 'yk-depth' {"title": "THE DEEPEST DIVES THAT TEAM HAD EVER MADE", "kicker": "ANIMATION · DEPTHS TO SCALE · SCHEMATIC, NOT THE WRECK"} | 
+-  625.6   3.0s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "SLOWLY COLLAPSING", "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · OCEAN EXPLORATION TRUST / NOAA, 2023"} | 
+-  628.6   3.9s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  632.4   4.3s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "INSIDE HER HANGAR", "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · NOAA OCEAN EXPLORATION (EX2503)"} | 
+-  636.7   5.9s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "INSIDE HER HANGAR, APRIL 2025", "kicker": "ANIMATION · NOAA OKEANOS EXPLORER · FOUND", "cards": [{"tag": "FOUND", "kind": "text", "lines": ["A HAND-PAINTED", "MURAL"], "small": "A CHART OF THE YORKTOWN'S CRUISES", "at": 2.757}]} | 
+-  642.6   4.0s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "INSIDE HER HANGAR, APRIL 2025", "kicker": "ANIMATION · NOAA OKEANOS EXPLORER · FOUND", "cards": [{"tag": "FOUND", "kind": "text", "lines": ["A HAND-PAINTED", "MURAL"], "small": "A CHART OF THE YORKTOWN'S CRUISES", "at": -1}, {"tag": "FOUND", "kind": "text", "lines": ["WHAT LOOKS LIKE", "A  | 
+-  646.6   5.5s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "INSIDE HER HANGAR, APRIL 2025", "kicker": "ANIMATION · NOAA OKEANOS EXPLORER · FOUND", "cards": [{"tag": "FOUND", "kind": "text", "lines": ["WHAT LOOKS LIKE", "A 1941 FORD"], "small": "STATION WAGON (TENTATIVE)", "at": -1}, {"tag": "FOUND · AT LEAST", "kind": "number", "lines": ["3", "DAUN | 
+-  652.1   5.5s  archive/Navy film (moving) + kinetic type: THE FIRST AIRCRAFT THAT FOUGHT AT MIDWAY / EVER FOUND ON THE BATTLEFIELD | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD DAUNTLESS TOUCHES DOWN (NARA)
+-  657.5   3.3s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD LANDS ON USS ENTERPRISE, EARLY 1942 (NARA)
+-  660.9   3.1s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN SBD LANDS ON A YORKTOWN-CLASS CARRIER, EARLY 1942 (SHIP NOT IDENTIFIED) (NARA)
+-  664.0   3.1s  archive/Navy film (moving) + kinetic type: 83 YEARS ON · APRIL 2025 / NO ONE HAS SALVAGED HER | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CARRIER'S DECK PARK AND CREW (NOT YORKTOWN) (NARA)
+-  667.0   3.4s  still photo, slow push + kinetic type: THE ROBOT LOOKED. / IT DID NOT TOUCH. | USS YORKTOWN, BOW-ON, 1 APRIL 1937 · U.S. NAVY (NARA, 19-N-16446)
+-  670.4   2.6s  archive/Navy film (moving) + kinetic type: BECAUSE NOBODY / IS ALLOWED TO | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER SEEN FROM A PLANE (NOT IDENTIFIED) (NARA)
+-  673.0   4.6s  ANIMATION/SCHEMATIC line-art scene 'yk-case' {"title": "THE SUNKEN MILITARY CRAFT ACT", "kicker": "SOURCE: PUBLIC LAW 108-375, TITLE XIV (28 OCT 2004)", "cards": [{"date": "28 OCT 2004", "tag": "U.S. CONGRESS", "lines": ["THE SUNKEN", "MILITARY CRAFT ACT"], "cap": "PAGE: PUBLIC LAW 108-375, 118 STAT. 2094"}]} | 
+-  677.6   5.1s  archive/Navy film (moving) | 
+-  682.7   5.1s  still photo, slow push + kinetic type: WHEREVER THEY LIE / NO MATTER WHEN THEY SANK | USS YORKTOWN UNDER WAY, 21 JULY 1937 · U.S. NAVY (NARA)
+-  687.8   4.0s  archive/Navy film (moving) | 
+-  691.8   5.1s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "SUNKEN MILITARY CRAFT ACT, 2004", "kicker": "WHAT THE LAW SAYS", "cards": [{"tag": "SEC. 1402", "kind": "text", "lines": ["NO DISTURBING IT", "WITHOUT A PERMIT"], "at": 3.44, "red": true}]} | 
+-  696.9   5.2s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "SUNKEN MILITARY CRAFT ACT, 2004", "kicker": "WHAT THE LAW SAYS", "cards": [{"tag": "SEC. 1402", "kind": "text", "lines": ["NO DISTURBING IT", "WITHOUT A PERMIT"], "at": -1, "red": true}, {"tag": "NAVY PERMITS ONLY FOR", "kind": "text", "lines": ["ARCHAEOLOGY", "HISTORY · EDUCATION"], "at": | 
+-  702.1   4.2s  archive/Navy film (moving) + big number 6 (FINES RUN TO) landing on its word | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A PATROL BOAT AT SPEED (NARA)
+-  706.4   2.7s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CRUISER'S TURRETS IN SPRAY (NARA)
+-  709.0   2.4s  archive/Navy film (moving) + kinetic type: ELSEWHERE / IT HAS ALREADY HAPPENED | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A HARBOUR WITH HAMMERHEAD CRANES (NARA)
+-  711.4   5.1s  ANIMATION/SCHEMATIC line-art scene 'yk-route' {"title": "THE JAVA SEA", "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH"} | 
+-  716.5   3.4s  ANIMATION/SCHEMATIC line-art scene 'yk-board' {"head": "THE JAVA SEA", "kicker": "WHAT THE LAW IS BUILT TO STOP", "cards": [{"tag": "SUNK IN 1942", "kind": "text", "lines": ["ALLIED", "WARSHIPS"], "at": 0.1}, {"tag": "SINCE THEN", "kind": "text", "lines": ["TORN APART", "FOR SCRAP"], "at": 3.12, "red": true}]} | 
+-  719.9   4.1s  still photo, slow push + kinetic type: SOME ALMOST COMPLETELY / GONE FROM THE SEA FLOOR | ANIMATION · THE JAVA SEA · MAP: NATURAL EARTH · POSITIONS APPROXIMATE
+-  724.1   4.5s  archive/Navy film (moving) + kinetic type: GRAVES, SOLD FOR STEEL. / THAT IS WHAT THE LAW IS BUILT TO STOP | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A CRUISER IN HEAVY SEAS (NOT A JAVA SEA WRECK) (NARA)
+-  728.6   5.3s  still photo, slow push + lower third LEGALLY / SHE STILL BELONGS TO THE NAVY | USS YORKTOWN LYING OFF ROCKLAND, MAINE, JULY 1937 · U.S. NAVY (NARA, 19-N-17193)
+-  733.9   3.5s  ANIMATION/SCHEMATIC line-art scene 'yk-case' {"title": "A SITE OF EXTRAORDINARY CHARACTER", "kicker": "SOURCE: U.S. NAVY · NAVAL HISTORY AND HERITAGE COMMAND (VIA NOAA, 2025)", "cards": [{"date": "2023", "tag": "U.S. NAVY", "lines": ["HER GRAVE: A SITE OF", "EXTRAORDINARY", "CHARACTER"], "cap": "PHOTO: USS YORKTOWN, 1937 (U.S. NAVY)"}]} | 
+-  737.4   3.6s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  741.0   4.2s  archive/Navy film (moving) + kinetic type: THE ONLY PERMITS ON OFFER / ARE SPECIAL ONES | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · OFFICERS ON A BRIDGE WING (NOT IDENTIFIED) (NARA)
+-  745.2   3.5s  archive/Navy film (moving) + kinetic type: LOOK. / RECORD. / LEAVE. | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · AN OFFICER AT THE RAIL SHADES HIS EYES (NARA)
+-  748.7   4.1s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  752.7   4.3s  archive/Navy film (moving) | LAYSAN ALBATROSSES ON MIDWAY, 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)
+-  757.0   5.2s  ANIMATION/SCHEMATIC line-art scene 'yk-tele' {"title": "PAPAHĀNAUMOKUĀKEA", "items": [{"year": 2006, "label": "MONUMENT", "at": 0.1}, {"year": 2016, "label": ["EXPANDED", "OVER HER"], "at": 3.7, "red": true}]} | 
+-  762.3   4.1s  still photo, slow push + kinetic type: 2025 / A NATIONAL MARINE SANCTUARY | PAPAHĀNAUMOKUĀKEA, 2016 BOUNDARY · NOAA MAP (WIKIMEDIA COMMONS)
+-  766.3   5.3s  still photo, slow push + kinetic type: THE RULES KEEP CHANGING / HER PROTECTION DOES NOT DEPEND ON THEM | MIDWAY ATOLL FROM THE AIR, 2008 · U.S. FISH AND WILDLIFE SERVICE
+-  771.6   3.0s  still photo, slow push | TBD DEVASTATORS OF HER TORPEDO SQUADRON ON YORKTOWN'S FLIGHT DECK, JUNE 1940 · U.S. NAVY (NHHC)
+-  774.6   3.8s  still photo, slow push | YORKTOWN CAPSIZED TO PORT, JUST AFTER DAWN, 7 JUNE 1942 · U.S. NAVY (NHHC, NH 95575)
+-  778.4   3.8s  archive/Navy film (moving) + kinetic type: A WAR GRAVE | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · SAILORS IN RANKS ON A CARRIER'S FLIGHT DECK, PEARL HARBOR (NARA)
+-  782.1   3.8s  archive/Navy film (moving) + kinetic type: SO WHY IS NO ONE ALLOWED / TO TOUCH HER? | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS CARRIER ON THE HORIZON (NOT IDENTIFIED) (NARA)
+-  785.9   3.2s  ANIMATION/SCHEMATIC line-art scene 'yk-light' {"title": "WHY NO ONE MAY TOUCH HER", "kicker": "THE ANSWER", "cards": [{"label": "SHE STILL BELONGS TO THE NAVY", "cap": "PUBLIC LAW 108-375, 2004", "red": true}, {"label": "INSIDE A VAST PROTECTED OCEAN", "cap": "NOAA MAP, 2016"}, {"label": "A WAR GRAVE", "cap": "USS YORKTOWN, 1937 (U.S. NAVY)"}]} | 
+-  789.2   3.0s  archive/Navy film (moving) | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A YORKTOWN-CLASS ISLAND, CREW AND A WILDCAT ON DECK (SHIP NOT IDENTIFIED) (NARA)
+-  792.2   4.5s  ANIMATION/SCHEMATIC line-art scene 'yk-light' {"title": "WHY NO ONE MAY TOUCH HER", "kicker": "THE ANSWER", "cards": [{"label": "SHE STILL BELONGS TO THE NAVY", "cap": "PUBLIC LAW 108-375, 2004", "red": true}, {"label": "INSIDE A VAST PROTECTED OCEAN", "cap": "NOAA MAP, 2016"}, {"label": "A WAR GRAVE", "cap": "USS YORKTOWN, 1937 (U.S. NAVY)"}]} | 
+-  796.7   2.4s  ANIMATION/SCHEMATIC line-art scene 'yk-light' {"title": "WHY NO ONE MAY TOUCH HER", "kicker": "THE ANSWER", "cards": [{"label": "SHE STILL BELONGS TO THE NAVY", "cap": "PUBLIC LAW 108-375, 2004", "red": true}, {"label": "INSIDE A VAST PROTECTED OCEAN", "cap": "NOAA MAP, 2016"}, {"label": "A WAR GRAVE", "cap": "USS YORKTOWN, 1937 (U.S. NAVY)"}]} | 
+-  799.0   3.1s  still photo, slow push | YORKTOWN IN DRY DOCK NO. 1, PEARL HARBOR, 29 MAY 1942 · U.S. NAVY (NHHC, 80-G-13065)
+-  802.2   3.0s  archive/Navy film (moving) | MIDWAY ISLAND UNDER ATTACK, 4 JUNE 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)
+-  805.1   2.7s  still photo, slow push | DAMAGE-CONTROL PARTIES ON A CARRIER'S FLIGHT DECK, IDENTIFIED AS YORKTOWN, 4 JUNE 1942 · NATIONAL NAVAL AVIATION MUSEUM
+-  807.9   2.8s  still photo, slow push | USS HAMMANN (DD-412), 1939 · U.S. NAVY (NHHC)
+-  810.6   5.9s  ANIMATION/SCHEMATIC line-art scene 'yk-cut' {"title": "CAMERAS INSIDE EVERY DECK?", "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · ONE SIDE OF THE DEBATE"} | 
+-  816.5   2.9s  still photo, slow push + kinetic type: OTHERS SAY HER DEAD / SHOULD BE LEFT IN PEACE | USS YORKTOWN IN THE STREAM, ROCKLAND, MAINE, 14 JULY 1937 · U.S. NAVY (NARA, 19-N-17192)
+-  819.4   4.6s  archive/Navy film (moving) + kinetic type: SHOULD ANYONE EVER BE / ALLOWED TO TOUCH HER? | ILLUSTRATIVE · U.S. NAVY FILM, 1942 · A SAILOR SCANS THE SEA (NARA)
+-  824.0   3.2s  3D documentary map flight (NASA satellite terrain, banner, pins, dashed track) | MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE
+-  827.2   3.6s  ANIMATION/SCHEMATIC line-art scene 'yk-plan' {"title": "STILL SITTING UPRIGHT", "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK"} | 
+-  830.7   4.1s  still photo, slow push + kinetic type: AND NO ONE IS ALLOWED / TO TOUCH HER. | USS YORKTOWN ON HER TRIALS, OFF ROCKLAND, MAINE, JULY 1937 · U.S. NAVY (NARA, 19-N-17415)
+-  834.8   3.7s  still photo, slow push | ELEANOR ROOSEVELT CHRISTENS YORKTOWN, NEWPORT NEWS, 4 APRIL 1936 · U.S. NAVY (NHHC, 80-CF-80301-1)
+-  838.5   3.7s  still photo, slow push | YORKTOWN AFLOAT JUST AFTER HER LAUNCH, 4 APRIL 1936 · U.S. NAVY (NHHC, 80-G-462850)
+-  842.2   3.7s  still photo, slow push | YORKTOWN EMBARKS HER AIR GROUP, NAS NORTH ISLAND, SAN DIEGO, 29 MARCH 1940 · U.S. NAVY (NHHC)
+
+Screen time by type: animation 35%, film 34%, still photo 25%, map 7%
+
+## Sound effects placed (time s, role, note)
+
+-   13.8  tick  pen: the law's own words (SEC. 1402)
+-   40.9  hit  the title question lands
+-   58.7  tick  page turn: the law page (marker on FINDERS)
+-  100.3  whoosh  falling bomb on the schematic cutaway (no impact sound)
+-  148.4  tick  typewriter: the Japanese messages
+-  184.2  hit  THREE DAYS lands
+-  231.7  hit  PATCHED stamp
+-  249.1  tick  pen: 72 hours on the route chart
+-  282.2  tick  radar contact on the chart
+-  289.0  pop  7 lands
+-  346.4  tick  typewriter: FIGHTING AGAIN on the timeline
+-  399.7  tick  shutter: 17 MIN / ABANDON SHIP
+-  415.5  boom  sub thud: REMEMBER THAT DESTROYER
+-  424.7  boom  sub thud: IT WASN'T
+-  439.9  pop  4 OF 6 card
+-  529.5  whoosh  compressed-air launch on the top-view schematic
+-  607.5  tick  sonar ping: the depth
+-  639.5  tick  shutter: the mural card
+-  644.4  tick  shutter: the Ford card
+-  676.9  tick  page turn: the Act
+-  690.3  tick  pen: the law of salvage line
+-  747.3  hit  LEAVE lands
+-  782.1  riser  into the answer
+-  786.7  tick  answer card 1
+-  794.4  tick  answer card 2
+-  798.9  tick  answer card 3
+
+Frame sheets: sheet_NN_*.jpg, one frame per second, time stamped top-left (m:ss). The video file itself is uss_yorktown_full_v2.mp4.

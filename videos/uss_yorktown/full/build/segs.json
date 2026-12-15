@@ -509,7 +509,7 @@
  {
   "kind": "film",
   "src": "nara_79079.mp4",
-  "ss": 536.0,
+  "ss": 539.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · JAPANESE PLANES IN THE SKY, MIDWAY (NARA)",
   "grade": "ship",
   "file": "c04_s06.mp4",
@@ -723,8 +723,8 @@
   "label": "A TORPEDO HITS YORKTOWN, 4 JUNE 1942, PHOTOGRAPHED FROM USS PENSACOLA · U.S. NAVY (NHHC, 80-G-414423)",
   "move": "in",
   "focus": [
-   0.2,
-   0.82
+   0.33,
+   0.9
   ],
   "grade": "ship",
   "file": "c05_s04.mp4",
@@ -953,7 +953,7 @@
  {
   "kind": "film",
   "src": "nara_80313.mp4",
-  "ss": 394.0,
+  "ss": 397.0,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1942 · PUMPS DISCHARGE WATER FROM A DAMAGED HULL, PEARL HARBOR (NOT YORKTOWN) (NARA)",
   "grade": "ship",
   "file": "c06_s17.mp4",
@@ -1249,34 +1249,26 @@
  {
   "kind": "film",
   "src": "nara_77484.mp4",
-  "ss": 150.0,
+  "ss": 155.0,
   "label": "LAYSAN ALBATROSSES ON MIDWAY, 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c09_s21.mp4",
   "dur": 4.67
  },
  {
-  "kind": "photo",
-  "src": "derived_pmnm16_bright.jpg",
-  "label": "PAPAHĀNAUMOKUĀKEA, 2016 BOUNDARY · NOAA MAP (WIKIMEDIA COMMONS)",
-  "move": "in",
-  "focus": [
-   0.45,
-   0.45
-  ],
-  "grade": "none",
+  "kind": "film",
+  "src": "nara_77484.mp4",
+  "ss": 88.0,
+  "label": "THE SEA NEAR MIDWAY FROM A PATROL PLANE, 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)",
+  "grade": "ship",
   "file": "c09_s23.mp4",
   "dur": 4.41
  },
  {
-  "kind": "photo",
-  "src": "cm_Midway_Atoll_aerial_photo_2008.jpg",
-  "label": "MIDWAY ATOLL FROM THE AIR, 2008 · U.S. FISH AND WILDLIFE SERVICE",
-  "move": "in",
-  "focus": [
-   0.5,
-   0.5
-  ],
+  "kind": "film",
+  "src": "nara_77484.mp4",
+  "ss": 96.0,
+  "label": "MIDWAY ATOLL SEEN FROM THE SEA, 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)",
   "grade": "ship",
   "file": "c09_s24.mp4",
   "dur": 5.66
@@ -1445,12 +1437,12 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Yorktown_CV_5_loading_planes_at_Naval_Air_St.jpg",
-  "label": "YORKTOWN EMBARKS HER AIR GROUP, NAS NORTH ISLAND, SAN DIEGO, 29 MARCH 1940 · U.S. NAVY (NHHC)",
+  "src": "cm_CXAM_radar_on_USS_Yorktown_CV_5_in_June_1942.jpg",
+  "label": "YORKTOWN'S FLAG AND RADAR, 4 JUNE 1942 · U.S. NAVY (NHHC, 80-G-312018-A)",
   "move": "in",
   "focus": [
-   0.42,
-   0.14
+   0.4,
+   0.3
   ],
   "grade": "ship",
   "file": "c09_s45.mp4",
