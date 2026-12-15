@@ -1254,6 +1254,17 @@
   {
    "role": "projector",
    "file": "projector_b__5648e70b.wav",
+   "start": 762.257,
+   "end": 771.627,
+   "level_db": -29,
+   "fade": 0.25,
+   "shot": "c09:s23",
+   "end_shot": "c09:s24",
+   "note": "projector loop under archive film"
+  },
+  {
+   "role": "projector",
+   "file": "projector_b__5648e70b.wav",
    "start": 778.367,
    "end": 785.927,
    "level_db": -29,

@@ -719,14 +719,15 @@
  },
  {
   "kind": "photo",
-  "src": "cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June_c.jpg",
+  "src": "cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June_b.jpg",
   "label": "A TORPEDO HITS YORKTOWN, 4 JUNE 1942, PHOTOGRAPHED FROM USS PENSACOLA · U.S. NAVY (NHHC, 80-G-414423)",
   "move": "in",
   "focus": [
    0.33,
-   0.9
+   0.82
   ],
   "grade": "ship",
+  "label_top": true,
   "file": "c05_s04.mp4",
   "dur": 4.11
  },
