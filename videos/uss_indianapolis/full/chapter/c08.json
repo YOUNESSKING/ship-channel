@@ -253,161 +253,27 @@
    "id": "s15",
    "start": "t52.50",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "SEPTEMBER 1999<small>THE SURVIVORS AND A SCHOOLBOY GO TO WASHINGTON</small>",
-      "cls": "banner"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "chesapeake",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -76.5,
-       "lat": 37.6,
-       "alt": 190,
-       "look": [
-        -76.95,
-        38.5
-       ],
-       "fov": 36
-      },
-      {
-       "t": 5.0,
-       "lon": -76.65,
-       "lat": 37.85,
-       "alt": 155,
-       "look": [
-        -77.0,
-        38.65
-       ],
-       "fov": 35
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s15.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s16",
    "start": "t57.33",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "U.S. SENATE ARMED SERVICES COMMITTEE<small>14 SEPTEMBER 1999 · A HEARING</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>U.S. CAPITOL",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "chesapeake",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -76.9,
-       "lat": 38.2,
-       "alt": 140,
-       "look": [
-        -77.009,
-        38.89
-       ],
-       "fov": 36
-      },
-      {
-       "t": 5.0,
-       "lon": -76.95,
-       "lat": 38.42,
-       "alt": 100,
-       "look": [
-        -77.009,
-        38.89
-       ],
-       "fov": 34
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -77.009,
-       "lat": 38.89,
-       "at": "@Senate"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -77.009,
-       "lat": 38.89,
-       "color": 14243627,
-       "radius": 4,
-       "at": "@Senate"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s16.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s17",

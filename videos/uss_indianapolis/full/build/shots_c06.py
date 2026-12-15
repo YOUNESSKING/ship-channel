@@ -29,7 +29,7 @@ SHOTS = [
            {"lon": FOUND[0], "lat": FOUND[1], "text": "AN OIL SLICK", "sub": "THEN MEN IN THE WATER", "at": "@oil", "red": True, "dy": 50}],
      xs=[{"lon": SINK[0], "lat": SINK[1], "text": "SUNK 30 JULY", "sub": "POSITION APPROXIMATE", "at": 0.2, "dy": -60}])),
  ("Then he saw men", F("nara_79321", 360.5, ILL + "U.S. NAVY FILM, 1945 · A MAN IN A RAFT, SEEN FROM A PATROL PLANE")),
- ("He had found them", K(F("nara_79321", 386.0, ILL + "U.S. NAVY FILM, 1945 · A MAN IN A RAFT BELOW A FLYING BOAT"),   # same-picture check: not the flat-horizon shot of c05
+ ("He had found them", K(F("nara_79321", 345.0, ILL + "U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A FLYING BOAT"),   # v5: the raft swap failed the blank gate
      [{"text": "FOUND", "at": "@found", "size": 110}, {"text": "BY ACCIDENT", "at": "@accident", "size": 120, "color": "#D9572B"}], dim=0.5)),
  ("Help came in the order", F("ia_NPC_2649", 72.5, ILL + "U.S. NAVY FILM · A PBY CATALINA TAKES OFF, 1944", crop=CROP_TC)),
  ("A seaplane", [P("nara_520976", ILL + "A PBY-5A CATALINA, THE TYPE MARKS FLEW, ALEUTIANS, MAR 1943 (U.S. NAVY / NARA)", "in", [0.58, 0.5]),

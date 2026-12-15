@@ -29,90 +29,14 @@
    "id": "s02",
    "start": "t3.98",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "72 YEARS<small>NOBODY KNEW EXACTLY WHERE SHE LAY · 1945–2017</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "THE 1945 POSITION",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 134.8,
-       "lat": 8.4,
-       "alt": 950,
-       "look": [
-        134.8,
-        12.03
-       ],
-       "fov": 40
-      },
-      {
-       "t": 3.8,
-       "lon": 134.8,
-       "lat": 8.9,
-       "alt": 820,
-       "look": [
-        134.8,
-        12.03
-       ],
-       "fov": 39
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "at": "@nobody"
-      }
-     ],
-     "rings": [
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "color": 10476784,
-       "radius": 10,
-       "at": "@nobody"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c09_s02.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s03",
@@ -159,90 +83,14 @@
    "id": "s06",
    "start": "t20.40",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "AUGUST 2017<small>A RESEARCH TEAM FINDS HER · THE WRECK'S POSITION IS NOT PUBLISHED</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>THE 1945 POSITION",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 136.2,
-       "lat": 9.0,
-       "alt": 700,
-       "look": [
-        134.8,
-        12.03
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.5,
-       "lon": 135.8,
-       "lat": 9.8,
-       "alt": 560,
-       "look": [
-        134.8,
-        12.03
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "at": 0.4
-      }
-     ],
-     "rings": [
-      {
-       "lon": 134.8,
-       "lat": 12.03,
-       "color": 14243627,
-       "radius": 8,
-       "at": 0.4
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c09_s06.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s07",
@@ -497,241 +345,40 @@
    "id": "s22",
    "start": "t82.93",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "JUNE 2026<small>HAROLD BRAY TURNS 99 · NHHC</small>",
-      "cls": "banner"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -120.6,
-       "lat": 35.2,
-       "alt": 650,
-       "look": [
-        -122.2,
-        37.9
-       ],
-       "fov": 40
-      },
-      {
-       "t": 3.0,
-       "lon": -120.9,
-       "lat": 35.7,
-       "alt": 560,
-       "look": [
-        -122.2,
-        37.95
-       ],
-       "fov": 39
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c09_s22.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s23",
    "start": "t85.11",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "BENICIA, CALIFORNIA<small>HIS HOME FOR MORE THAN 70 YEARS</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>BENICIA",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -121.7,
-       "lat": 37.0,
-       "alt": 280,
-       "look": [
-        -122.16,
-        38.05
-       ],
-       "fov": 37
-      },
-      {
-       "t": 4.0,
-       "lon": -121.85,
-       "lat": 37.3,
-       "alt": 220,
-       "look": [
-        -122.16,
-        38.05
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -122.16,
-       "lat": 38.05,
-       "at": "@town"
-      }
-     ],
-     "rings": [
-      {
-       "lon": -122.16,
-       "lat": 38.05,
-       "color": 14243627,
-       "radius": 4,
-       "at": "@town"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c09_s23.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s24",
    "start": "t89.31",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "BENICIA, JUNE 2026<small>A MONUMENT TO HIM · PRESS REPORT (MILITARY TIMES, 15 JUNE 2026)</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>BENICIA",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "california",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -122.0,
-       "lat": 37.55,
-       "alt": 190,
-       "look": [
-        -122.16,
-        38.05
-       ],
-       "fov": 35
-      },
-      {
-       "t": 3.5,
-       "lon": -122.05,
-       "lat": 37.65,
-       "alt": 160,
-       "look": [
-        -122.16,
-        38.05
-       ],
-       "fov": 34
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -122.16,
-       "lat": 38.05,
-       "at": "@monument"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c09_s24.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s25",

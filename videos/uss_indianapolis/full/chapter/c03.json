@@ -17,107 +17,14 @@
    "id": "s01",
    "start": "t0.00",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "TINIAN TO GUAM<small>JULY 1945</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "TINIAN",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>GUAM",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 144.9,
-       "lat": 12.3,
-       "alt": 560,
-       "look": [
-        145.0,
-        14.3
-       ],
-       "fov": 38
-      },
-      {
-       "t": 2.9,
-       "lon": 144.85,
-       "lat": 12.8,
-       "alt": 470,
-       "look": [
-        145.0,
-        14.3
-       ],
-       "fov": 36
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 145.63,
-       "lat": 15.0,
-       "at": 0.1
-      },
-      {
-       "lon": 144.79,
-       "lat": 13.44,
-       "at": "@Guam"
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         145.63,
-         15.0
-        ],
-        [
-         144.79,
-         13.44
-        ]
-       ],
-       "color": 14243627,
-       "at": 0.3,
-       "dur": 1.6
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c03_s01.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s02",
@@ -297,99 +204,14 @@
    "id": "s12",
    "start": "t35.32",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "USS UNDERHILL (DE-682)<small>SUNK 24 JULY 1945 · NORTH-EAST OF THE PHILIPPINES</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "UNDERHILL LOST HERE",
-      "cls": "place"
-     },
-     {
-      "text": "LUZON, PHILIPPINES",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 127.6,
-       "lat": 15.4,
-       "alt": 720,
-       "look": [
-        125.5,
-        19.6
-       ],
-       "fov": 40
-      },
-      {
-       "t": 3.0,
-       "lon": 126.7,
-       "lat": 16.4,
-       "alt": 560,
-       "look": [
-        125.1,
-        19.5
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 125.5,
-       "lat": 19.8,
-       "at": 0.3
-      },
-      {
-       "lon": 122.2,
-       "lat": 17.4,
-       "at": "@north"
-      }
-     ],
-     "rings": [
-      {
-       "lon": 125.5,
-       "lat": 19.8,
-       "color": 10476784,
-       "radius": 6,
-       "at": 0.3
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c03_s12.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s13",
@@ -443,107 +265,14 @@
    "id": "s17",
    "start": "t54.31",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "PHILIPPINE SEA<small>NIGHT OF 29 JULY 1945 · DARK, OVERCAST</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "GUAM",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>USS INDIANAPOLIS",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 137.4,
-       "lat": 9.4,
-       "alt": 620,
-       "look": [
-        136.0,
-        12.1
-       ],
-       "fov": 40
-      },
-      {
-       "t": 4.1,
-       "lon": 136.6,
-       "lat": 10.3,
-       "alt": 460,
-       "look": [
-        135.9,
-        12.15
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 144.79,
-       "lat": 13.44,
-       "at": 0.1
-      },
-      {
-       "lon": 135.9,
-       "lat": 12.15,
-       "at": "@twenty"
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         144.79,
-         13.44
-        ],
-        [
-         135.9,
-         12.15
-        ]
-       ],
-       "color": 10476784,
-       "at": 0.1,
-       "dur": 2.2
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c03_s17.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s18",
@@ -600,90 +329,14 @@
    "id": "s21",
    "start": "t67.47",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "29 JULY 1945<small>THE LAST CONTACT</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "USS INDIANAPOLIS",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>LST-779",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "west_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 138.0,
-       "lat": 10.0,
-       "alt": 520,
-       "look": [
-        136.7,
-        12.4
-       ],
-       "fov": 40
-      },
-      {
-       "t": 3.0,
-       "lon": 137.4,
-       "lat": 10.8,
-       "alt": 400,
-       "look": [
-        136.6,
-        12.45
-       ],
-       "fov": 38
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 136.8,
-       "lat": 12.2,
-       "at": 0.2
-      },
-      {
-       "lon": 136.6,
-       "lat": 12.9,
-       "at": "@small"
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c03_s21.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s22",

@@ -555,10 +555,11 @@
  },
  {
   "kind": "film",
-  "src": "ia_NPC_11755.mp4",
-  "ss": 259.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY COLOUR FILM, 1945 · THE SUN ON THE HORIZON AT SEA",
+  "src": "nara_79321.mp4",
+  "ss": 340.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE",
   "grade": "ship",
+  "crop": "704:396:8:60",
   "file": "c05_s05.mp4",
   "dur": 2.59
  },
@@ -690,8 +691,8 @@
  {
   "kind": "film",
   "src": "nara_79321.mp4",
-  "ss": 386.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN IN A RAFT BELOW A FLYING BOAT",
+  "ss": 345.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A FLYING BOAT",
   "grade": "ship",
   "file": "c06_s06.mp4",
   "dur": 2.81
