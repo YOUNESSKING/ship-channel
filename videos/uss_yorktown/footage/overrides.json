@@ -1,0 +1,596 @@
+{
+ "nara_496079769": {
+  "group": "A",
+  "shows": "19-N-17419: Yorktown on preliminary standardization trials, run 30 at 30 knots, off Rockland, Maine, July 1937 - starboard side, bow wave, new ship",
+  "not": "Mounted print with card, handwriting and colour bar - crop to the photo. No aircraft aboard."
+ },
+ "nara_496079765": {
+  "group": "A",
+  "shows": "19-N-17193: Yorktown lying in the stream off Rockland, Maine, July 1937 - full broadside, calm water, typed white caption on the print",
+  "not": "Card mount + colour bar; caption text burned into the print lower left (crop or keep as document). 1937, not wartime."
+ },
+ "nara_496079773": {
+  "group": "A",
+  "shows": "19-N-17192: Yorktown bow view lying in the stream, Rockland, Maine, 14 July 1937 - bow-on three-quarter, flight deck overhang, island",
+  "not": "Card mount + colour bar; burned-in caption lower left."
+ },
+ "nara_496079763": {
+  "group": "A",
+  "shows": "19-N-16445: Yorktown underway, 1 April 1937 (builder's trials) - distant starboard broadside",
+  "not": "Card mount; small ship in frame; pre-commissioning."
+ },
+ "nara_496079779": {
+  "group": "A",
+  "shows": "19-N-16446: Yorktown bow-on from low angle, 1 April 1937, fresh paint - dramatic bow and flight deck overhang",
+  "not": "Card mount + colour bar. Pre-commissioning, no air group."
+ },
+ "nara_496079775": {
+  "group": "A",
+  "shows": "19-N-17415: Yorktown on trials, run 20 at 22.5 knots, Rockland, Maine, July 1937 - bow three-quarter at speed",
+  "not": "Card mount + colour bar; burned-in caption."
+ },
+ "nara_404794250": {
+  "group": "C",
+  "shows": "80-G-21931: Yorktown returns to Pearl Harbor after the Coral Sea, 27 May 1942 - crew in whites along the deck edge (small print on a large catalog card)",
+  "not": "Photo is small within a big catalog card (about 900 px wide usable) - the Commons scan cm_USS_Yorktown_CV_5_entering_Pearl_Harbor_May_1942 is the same picture at higher quality: use that. No visible damage."
+ },
+ "nara_221949041": {
+  "group": "D",
+  "shows": "80-G-414423 (NARA print, caption \"Bombing of USS Yorktown\", 6 Jun 42 file date): Yorktown heeling, a white column of water/explosion at her side, the sky full of black AA bursts - per NHHC it is the TORPEDO HIT on the port side amidships in the mid-afternoon attack of 4 June, photographed from USS Pensacola",
+  "not": "The NARA caption says \"bombing\"; NHHC identifies the torpedo hit - narrate \"torpedo\". Same picture as cm_80_G_414423 and cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June (count once). Printed caption strip at the bottom."
+ },
+ "nara_496084531": {
+  "group": "F",
+  "shows": "19-N-20769: USS Hammann (DD-412) new, starboard broadside at sea, 10 August 1939, \"Released\" stamp",
+  "not": "Card mount + colour bar. 1939, not 1942 camouflage."
+ },
+ "nara_496084529": {
+  "group": "F",
+  "shows": "19-N-20768: USS Hammann (DD-412) at sea, 10 August 1939 (companion to 19-N-20769)",
+  "not": "Card mount + colour bar. 1939."
+ },
+ "nara_496084533": {
+  "group": "F",
+  "shows": "19-N-26592: USS Hammann (DD-412) fitting out alongside a shipyard pier (Federal Shipbuilding, Kearny NJ, 1939) - aerial view of the pier with cranes, smokestack, workers",
+  "not": "Card mount + colour bar. Yard view; ship partly hidden."
+ },
+ "nara_213259666": {
+  "group": "G",
+  "shows": "80-G-14193: Vice Admiral Frank Jack Fletcher in his cabin, dress blues, 17 September 1942",
+  "not": "Taken three months after Midway, as Vice Admiral (he was Rear Admiral at Midway). Catalog card frame - crop."
+ },
+ "nara_152914619": {
+  "group": "J",
+  "shows": "Battle of Midway track chart (blueprint), \"Track of the Battle of Midway 3-6 June 1942\" with force tracks and annotations",
+  "not": "Blueprint, hard to read at small size; detail crops only. Not a photograph."
+ },
+ "nara_158704916": {
+  "group": "J",
+  "shows": "Booklet of General Plans, USS Yorktown (CV-5), 21 July 1937 - second, main and forecastle decks (three deck outlines)",
+  "not": "Plan sheet with stains and tape marks; good for a technical \"deck plan\" insert."
+ },
+ "nara_204977031": {
+  "group": "H",
+  "shows": "342-FH 3725AC (USAF): Japanese carrier HIRYU turning hard under B-17 bombs, 4 June 1942 ~08:15, from 20,000 ft by the 431st Bomb Sq - white wake curling, bomb splashes ahead and astern, a destroyer nearby",
+  "not": "Print mount with typed headers (crop). The back of the print reads \"Identification AKAGI (?)\" - modern ID (NHHC) is Hiryu. B-17s missed: do not imply hits. Not Yorktown."
+ },
+ "nara_204976917": {
+  "group": "J",
+  "shows": "342-FH 26797AC: B-24 formation (Formation B-24, 7th AF) over the sea near Midway Island - four-engine bombers, gulls, barbed wire foreground",
+  "not": "Not 1942 battle-day (copied 1944); B-24s, not B-17s. Low value - Midway sky b-roll only."
+ },
+ "nara_280957396": {
+  "group": "I",
+  "shows": "80-G-11645: the new light cruiser USS Atlanta (CL-51) close up with USS Hornet in the distance during the Battle of Midway, June 1942",
+  "not": "ILLUSTRATIVE: Hornet task force (TF 16), not Yorktown."
+ },
+ "cm_USS_Yorktown_CV_5_Jul1937": {
+  "group": "A",
+  "shows": "Yorktown underway 21 July 1937 (NARA 513026 scan), starboard bow, fresh paint, no planes",
+  "not": "Same photo as cm_Yorktown_CV5_Starboard_bow_underway_07_21_1937_N (count once)."
+ },
+ "cm_Yorktown_CV5_Starboard_bow_underway_07_21_1937_N": {
+  "group": "A",
+  "shows": "Yorktown starboard bow underway, 21 July 1937 (NARA 513026)",
+  "not": "Duplicate of cm_USS_Yorktown_CV_5_Jul1937 - use one."
+ },
+ "cm_80_CF_80301_1_USS_Yorktown_CV_5": {
+  "group": "A",
+  "shows": "80-CF-80301-1: Eleanor Roosevelt christens Yorktown at Newport News, 4 April 1936",
+  "not": "Small original (1280 px)."
+ },
+ "cm_Christening_of_USS_Yorktown_CV_5_by_Eleanor_Roos": {
+  "group": "A",
+  "shows": "80-CF-80301-1 christening by Eleanor Roosevelt, 4 April 1936 (smaller copy)",
+  "not": "Duplicate (740 px) of cm_80_CF_80301_1 - use the larger."
+ },
+ "cm_USS_Yorktown_CV_5_just_after_launching_4_April_1": {
+  "group": "A",
+  "shows": "80-G-462850: Yorktown afloat just after launching, 4 April 1936, seen through the shipway gantry with the crowd in hats in the foreground",
+  "not": "Hull only - no island or deck yet."
+ },
+ "cm_USS_Yorktown_CV_5_and_USS_Enteprise_CV_6_fitting": {
+  "group": "A",
+  "shows": "Yorktown and Enterprise fitting out side by side at Newport News, 8 Feb 1937",
+  "not": "Tiny (450 px) - LOW, use small or not at all."
+ },
+ "cm_USS_Yorktown_CV_5_on_trials_May_1937": {
+  "group": "A",
+  "shows": "NH 42341: Yorktown underway on builder's trials, May 1937"
+ },
+ "cm_80_G_1007384": {
+  "group": "A",
+  "shows": "80-G-1007384: Yorktown underway on builder's trials, April 1937",
+  "not": "Small (740 px) - LOW."
+ },
+ "cm_USS_Yorktown_CV_5_heading_astern_during_sea_tria": {
+  "group": "A",
+  "shows": "19-N-17422: Yorktown running astern at 17.5 knots on trials off Rockland, July 1937 - big stern \"moustache\" wave"
+ },
+ "cm_USS_Yorktown_CV_5_being_commissioned_in_1937": {
+  "group": "A",
+  "shows": "80-G-463767: commissioning ceremony on the flight deck at Pier 7, Norfolk, 30 Sept 1937, crew massed on deck, destroyer Jacob Jones across the pier"
+ },
+ "cm_Yorktown_Commissioning": {
+  "group": "A",
+  "shows": "Crew lined up on the flight deck at the commissioning, Norfolk, 30 Sept 1937; Marine detachment lower left",
+  "not": "Small (740 px)."
+ },
+ "cm_USS_Yorktown_CV_5_anchored_in_Hampton_Roads_on_3": {
+  "group": "A",
+  "shows": "NH 50330: Yorktown anchored in Hampton Roads, 30 Oct 1937"
+ },
+ "cm_Overhead_view_of_USS_Yorktown_CV_5_in_the_Caribb": {
+  "group": "A",
+  "shows": "80-G-466153: overhead aerial of Yorktown anchored in the Caribbean, 17 Jan 1938 (shakedown) - the whole flight deck from above",
+  "not": "Good for a \"top view\" map-style shot."
+ },
+ "cm_TBDs_on_Yorktown_June_1940": {
+  "group": "A",
+  "shows": "NH 95314: VT-5 TBD Devastators parked on Yorktown's after flight deck at North Island, June 1940 (some in experimental colours), seen from above",
+  "not": "1940, pre-war markings."
+ },
+ "cm_USS_Yorktown_CV_5_loading_planes_at_Naval_Air_St": {
+  "group": "A",
+  "shows": "80-CF-2115-10: aerial of NAS North Island, San Diego, 29 March 1940 - Yorktown at the pier (top) embarking her air group; planes taxi through the station streets",
+  "not": "Ship is small at the top of the frame."
+ },
+ "cm_USS_Yorktown_CV_5_and_USS_Enterprise_CV_6_at_Nor": {
+  "group": "A",
+  "shows": "80-CF-37125-1: aerial of NAS North Island 28 June 1939 - Yorktown and Wright at the pier, Enterprise in mid-stream"
+ },
+ "cm_80_G_454535": {
+  "group": "A",
+  "shows": "80-G-454535: Yorktown at Pier 7, Norfolk, 9 Sept 1941 (Atlantic neutrality patrol period), aerial"
+ },
+ "cm_USS_Yorktown_CV_5_arrives_at_Pearl_Harbor_in_Feb": {
+  "group": "B",
+  "shows": "NH 95551: Yorktown returns to Pearl Harbor 6 Feb 1942 after the Marshalls-Gilberts raids, Measure 12 camouflage, degaussing cable"
+ },
+ "cm_USS_Yorktown_CV_5_during_the_Battle_of_the_Coral": {
+  "group": "B",
+  "shows": "80-G-640553: Yorktown from a TBD that just took off, Feb 1942 (Commons title says April / Coral Sea; caption says February) - TBDs and SBDs spotted aft, F4F",
+  "not": "Date conflict in the record (title April, caption February): do not caption as Coral Sea."
+ },
+ "cm_SBD_Dauntless_of_VS_5_fly_past_USS_Yorktown_CV_5": {
+  "group": "B",
+  "shows": "80-G-11664: two VS-5 SBD-3s fly past Yorktown, Coral Sea operations c. April 1942; VF-42 F4F-3s parked in the foreground"
+ },
+ "cm_SBDs_take_off_from_USS_Yorktown_CV_5_in_April_19": {
+  "group": "B",
+  "shows": "80-G-10152: SBD-3s preparing to take off from Yorktown, Coral Sea operations, 18 April 1942",
+  "not": "Small (740 px)."
+ },
+ "cm_USS_Neosho_refuel_USS_Yorktown": {
+  "group": "B",
+  "shows": "Oiler USS Neosho (AO-23) refuels Yorktown, 1 May 1942, heavy seas between the ships",
+  "not": "Small (740 px). Neosho was sunk on 7 May."
+ },
+ "cm_USS_Yorktown_Coral_Sea_Sunrise": {
+  "group": "B",
+  "shows": "80-G-464630: sunrise/sunset looking aft along Yorktown's flight deck, Coral Sea area, April 1942",
+  "not": "Small (740 px). Atmosphere."
+ },
+ "cm_20mm_battery_with_Marines_on_USS_Yorktown_CV_5": {
+  "group": "B",
+  "shows": "80-G-21929: Marines man Yorktown's forward port 20 mm battery, spring 1942",
+  "not": "Small (740 px)."
+ },
+ "cm_80_G_16569": {
+  "group": "B",
+  "shows": "80-G-16569: USS Lexington seen from Yorktown, morning of 8 May 1942 (Coral Sea), both decks crowded with planes before the strike; Yorktown SBDs in the foreground"
+ },
+ "cm_80_G_16566": {
+  "group": "I",
+  "shows": "80-G-16566: USS Lexington underway during the Coral Sea, seen from Yorktown, 8 May 1942",
+  "not": "Lexington, not Yorktown. Small (740 px)."
+ },
+ "cm_80_G_16651": {
+  "group": "I",
+  "shows": "80-G-16651: the great explosion aboard USS Lexington, 8 May 1942, mushroom of smoke (Yorktown at left in the original caption)",
+  "not": "Lexington, not Yorktown. 1205 px."
+ },
+ "cm_Yorktown_Coral_Sea_Bomb_damage": {
+  "group": "B",
+  "shows": "NH 95572: the underside of Yorktown's flight deck showing the hole made by the 8 May 1942 Coral Sea bomb, photographed 20 May 1942",
+  "not": "Small (740 px). Damage interior, no people."
+ },
+ "cm_Yorktown_Coral_Sea_Bomb_damage2": {
+  "group": "B",
+  "shows": "NH 95573: Coral Sea bomb damage on the third and fourth decks amidships (frame 110), 20 May 1942",
+  "not": "Small (740 px). Wreckage only."
+ },
+ "cm_USS_Yorktown_CV_5_entering_Pearl_Harbor_May_1942": {
+  "group": "C",
+  "shows": "80-G-21931: Yorktown enters Pearl Harbor 27 May 1942 after the Coral Sea, crew paraded in whites on deck, tug Hoga alongside",
+  "not": "Same picture as nara_404794250 (use this scan)."
+ },
+ "cm_80_G_13065": {
+  "group": "C",
+  "shows": "80-G-13065: Yorktown in Dry Dock No. 1, Pearl Harbor Navy Yard, 29 May 1942, receiving urgent repairs for Coral Sea damage; wrecked USS West Virginia in the background; yard cranes and a rail car on the dock side",
+  "not": "THE ONLY DRYDOCK PHOTO found. Same picture as nara_221949055 (NARA master on its catalog card) - count once; this Commons scan is the clean photo without the card."
+ },
+ "cm_USS_Yorktown_CV_5_underway_at_Midway_1942": {
+  "group": "D",
+  "shows": "80-G-21627: Yorktown under way with her air group spotted, 4 June 1942, about 06:30-07:30, before the strike launch",
+  "not": "Small-ish (1928 px)."
+ },
+ "cm_80_G_21668": {
+  "group": "D",
+  "shows": "80-G-21668: TBD-1 Devastator (probably VT-3 from Yorktown) carrying a torpedo en route to the Japanese carriers, morning 4 June 1942 - blurred against a pale sky",
+  "not": "Blurry, small subject. VT-3 lost 10 of 12."
+ },
+ "cm_NH_95557": {
+  "group": "D",
+  "shows": "NH 95557: an Enterprise VB-6 SBD-3 (damaged attacking Kaga) parked on Yorktown after landing, about 11:40 on 4 June 1942"
+ },
+ "cm_Japanese_dive_bombers_attack_USS_Yorktown_CV_5_a": {
+  "group": "D",
+  "shows": "80-G-32355: Yorktown under attack by Hiryu dive bombers just after noon, 4 June 1942, seen from USS Astoria; a Type 99 bomber falling, AA bursts",
+  "not": "Ship small in frame."
+ },
+ "cm_80_G_23978": {
+  "group": "D",
+  "shows": "80-G-23978: Yorktown's island shrouded in dense smoke from the bomb that punctured her uptakes, 4 June 1942",
+  "not": "Grainy."
+ },
+ "cm_Battle_of_Midway_June_1942_23902373581": {
+  "group": "D",
+  "shows": "80-G-312018 (William G. Roy): men on Yorktown's flight deck right after the three bomb hits, island and black smoke behind, a man kneeling with a hammer",
+  "not": "THE iconic deck photo. Same picture as cm_Yorktown_dive_bombing (smaller) and part of cm_Damaged_USS_Yorktown... (combined) - count once."
+ },
+ "cm_Yorktown_dive_bombing": {
+  "group": "D",
+  "shows": "80-G-312018 small copy (navsource)",
+  "not": "Duplicate of cm_Battle_of_Midway_June_1942_23902373581 - do not use."
+ },
+ "cm_Damaged_USS_Yorktown_CV_5_and_Astoria_CA_34_at_M": {
+  "group": "D",
+  "shows": "Combination of 80-G-312018 and 80-G-312019: Yorktown's smoking island and deck with USS Astoria in the distance, 4 June 1942",
+  "not": "Composite of two negatives (stitched by a Commons user). Same scene as 80-G-312018."
+ },
+ "cm_USS_Yorktown_during_the_Battle_of_Midway_3496692": {
+  "group": "D",
+  "shows": "COLOURISED version of 80-G-312018/312019 (Flickr, CC BY 2.0)",
+  "not": "Third-party colourisation - NOT a period colour photo; prefer the B&W; credit if used."
+ },
+ "cm_Flight_deck_of_USS_Yorktown_CV_5_after_damage_at": {
+  "group": "D",
+  "shows": "NMNA 2001.084.004.003: black smoke pours from Yorktown after the dive-bomber hits, about 14:00 on 4 June; a sailor in the foreground repairs the wooden flight deck"
+ },
+ "cm_CXAM_radar_on_USS_Yorktown_CV_5_in_June_1942": {
+  "group": "D",
+  "shows": "80-G-312018-A: Yorktown's CXAM radar and foretop with the US flag, 4 June 1942 (a crop of the 80-G-312018 negative)",
+  "not": "Small (650 px). Part of the same negative as 80-G-312018."
+ },
+ "cm_USS_Yorktown_CV_5_burning_after_first_Japanese_a": {
+  "group": "D",
+  "shows": "80-G-32300: black smoke pours from Yorktown about 14:00 on 4 June after the dive-bomber hits, seen from an escort - full broadside"
+ },
+ "cm_USS_Yorktown_CV_5_burning_after_the_first_attack": {
+  "group": "D",
+  "shows": "80-G-32301: Yorktown burning after the first (dive-bomber) attack, 4 June 1942, seen from an escort"
+ },
+ "cm_80_G_32221": {
+  "group": "D",
+  "shows": "80-G-32221: Yorktown afire, stopped, surrounded by escorts after the noon bomb hits - smoke on the horizon seen from a cruiser deck",
+  "not": "Distant, sepia; ship tiny."
+ },
+ "cm_80_G_32223": {
+  "group": "D",
+  "shows": "80-G-32223: aircraft from Yorktown, Battle of Midway, June 1942"
+ },
+ "cm_B5Ns_attacking_USS_Yorktown_CV_5_at_Midway_1942": {
+  "group": "D",
+  "shows": "80-G-11639: Hiryu Type 97 (B5N2 \"Kate\") torpedo planes amid heavy AA fire during the mid-afternoon attack on Yorktown, 4 June 1942 - at least three planes"
+ },
+ "cm_Japanese_torpedo_bombers_fly_past_USS_Yorktown_C": {
+  "group": "D",
+  "shows": "80-G-32241: two Hiryu Type 97s fly past Yorktown after dropping torpedoes, heavy AA fire, a destroyer in view"
+ },
+ "cm_80_G_32242": {
+  "group": "D",
+  "shows": "80-G-32242: two Hiryu Type 97s fly past Yorktown amid heavy AA fire after dropping their torpedoes; Yorktown heeling slightly to port"
+ },
+ "cm_80_G_414423": {
+  "group": "D",
+  "shows": "80-G-414423: Yorktown hit on the port side amidships by a Type 91 torpedo, mid-afternoon 4 June 1942, from USS Pensacola - a white column at her side, sky full of AA bursts",
+  "not": "Same picture as nara_221949041 and cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June - count once (the NARA master is the biggest)."
+ },
+ "cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June": {
+  "group": "D",
+  "shows": "80-G-414423 (another Commons scan): the torpedo hit, 4 June 1942",
+  "not": "Duplicate of nara_221949041 / cm_80_G_414423."
+ },
+ "cm_Japanese_B5N2_shot_down_near_USS_Yorktown_CV_5_i": {
+  "group": "D",
+  "shows": "A Type 97 (B5N2) shot down while attacking Yorktown, mid-afternoon 4 June 1942",
+  "not": "Small (960 px) web copy."
+ },
+ "cm_USS_Yorktown_CV_5_burning_and_listing_on_4_June": {
+  "group": "E",
+  "shows": "NHF-004: Yorktown burning and listing, probably just after the two torpedo hits and before abandonment, 4 June 1942"
+ },
+ "cm_USS_Yorktown_CV_5_being_abandonded_4_June_1942": {
+  "group": "E",
+  "shows": "80-G-21694: Yorktown listing heavily, crew abandoning ship, destroyers Benham, Russell, Balch and Anderson standing by, 4 June 1942",
+  "not": "Men in the water are distant specks - no identifiable people, no dead visible."
+ },
+ "cm_Sinking_of_the_USS_Yorktown_CV_5_01": {
+  "group": "E",
+  "shows": "80-G-17061: Yorktown being abandoned after the two torpedo hits, 4 June 1942, oil slick around her, liferafts, USS Balch at right",
+  "not": "Despite the Commons title \"Sinking\", it is 4 June (abandonment), not the 7 June sinking."
+ },
+ "cm_Sinking_of_the_USS_Yorktown_CV_5_02": {
+  "group": "E",
+  "shows": "80-G-17062: Yorktown listing heavily to port, smoke from her funnel, 4 June 1942",
+  "not": "Title says sinking - it is the 4 June list. 1656 px."
+ },
+ "cm_USS_Yorktown_CV_5_listing_and_abandoned_on_4_Jun": {
+  "group": "E",
+  "shows": "80-G-21666: Yorktown listing heavily after being abandoned, afternoon 4 June 1942; two VF-3 F4F-4s still parked aft of the island",
+  "not": "No people visible."
+ },
+ "cm_80_G_32390": {
+  "group": "E",
+  "shows": "80-G-32390: destroyer USS Benham, with 720 Yorktown survivors aboard, closes USS Portland about 19:00 on 4 June 1942 - decks packed with men"
+ },
+ "cm_80_G_32378": {
+  "group": "E",
+  "shows": "80-G-32378: Yorktown survivors crowd the decks of USS Benham, 4 June 1942"
+ },
+ "cm_80_G_32379": {
+  "group": "E",
+  "shows": "80-G-32379: Yorktown survivors aboard USS Benham, 4 June 1942"
+ },
+ "cm_80_G_32381": {
+  "group": "E",
+  "shows": "80-G-32381: a wounded Yorktown man high-lined from Benham to Portland, 4 June 1942",
+  "not": "Wounded man on a stretcher (alive)."
+ },
+ "cm_80_G_312028": {
+  "group": "E",
+  "shows": "80-G-312028: USS Portland transfers Yorktown survivors to the tender USS Fulton, 7 June 1942"
+ },
+ "cm_USS_Fulton_AS_11_arriving_at_Pearl_Harbor_with_U": {
+  "group": "E",
+  "shows": "80-G-312058: USS Fulton docks at Pearl Harbor 8 June 1942 with Yorktown survivors, tugs Hoga and Nokomis assisting"
+ },
+ "cm_USS_Hammann_alongside_USS_Yorktown": {
+  "group": "E",
+  "shows": "Hammann (DD-412) alongside the listing Yorktown during the salvage attempt, 6 June 1942",
+  "not": "Small (740 px); no caption on the Commons page - ID per file title and NHHC set (80-G-312019 series?) - check before captioning time."
+ },
+ "cm_USS_Hammann_alongside_USS_Yorktown_both_torpedoe": {
+  "group": "E",
+  "shows": "Hammann alongside Yorktown, 6 June 1942 (file title \"both torpedoed\")",
+  "not": "Small (740 px); no description on Commons - check the moment (before or after I-168) in NHHC before narrating."
+ },
+ "cm_USS_Hammann_sinking_1942_06_06_seen_from_USS_Yor": {
+  "group": "E",
+  "shows": "Hammann going down by the stern, seen from Yorktown's deck edge with men at the rail, 6 June 1942",
+  "not": "Small (740 px); no Commons description. Wreck debris only; no bodies visible."
+ },
+ "cm_USS_Hammann_sunk_1942_06_06_seen_from_USS_Yorkto": {
+  "group": "E",
+  "shows": "Sea where Hammann went down, seen from Yorktown's side, 6 June 1942 - disturbed water, men on Yorktown at right",
+  "not": "Small (740 px). No bodies visible."
+ },
+ "cm_USS_Hammann_DD_412_sunk_depth_charges_exploding": {
+  "group": "J",
+  "shows": "80-G-701902: Norman Bel Geddes DIORAMA of Hammann's depth charges exploding as she sank alongside Yorktown, 6 June 1942",
+  "not": "A MODEL, not a photo - label \"diorama\" on screen if used."
+ },
+ "cm_USS_Yorktown_CV_5_sinking_7_June_1942": {
+  "group": "E",
+  "shows": "NH 95575: Yorktown capsized to port and sinking just after dawn, 7 June 1942, seen from a destroyer - starboard bilge exposed with the torpedo hole amidships",
+  "not": "THE sinking photo. 2816 px."
+ },
+ "cm_80_G_312064": {
+  "group": "F",
+  "shows": "80-G-312064: Hammann survivors brought ashore at Pearl Harbor from USS Benham, 9 June 1942 - ambulance, crowds of sailors",
+  "not": "Living survivors and onlookers; no bodies."
+ },
+ "cm_USS_Hammann_DD_412_survivors_arrive_at_Pearl_Har": {
+  "group": "F",
+  "shows": "Hammann survivors arrive at Pearl Harbor (small copy)",
+  "not": "Probably the same event/photo as cm_80_G_312064 - check, count once."
+ },
+ "cm_USS_Hammann_DD_412_completed_1939": {
+  "group": "F",
+  "shows": "Hammann (DD-412) newly completed, 1939, starboard broadside",
+  "not": "Small (740 px)."
+ },
+ "cm_USS_Hammann_DD_412_January_1942": {
+  "group": "F",
+  "shows": "Hammann (DD-412) in January 1942",
+  "not": "Small (740 px)."
+ },
+ "cm_Elliott_Buckmaster": {
+  "group": "G",
+  "shows": "Capt Elliott Buckmaster, 6 Sept 1940 (NH 57377), four months before he took command of Yorktown",
+  "not": "Scanned from a book (Cressman 2004) - 1021 px."
+ },
+ "cm_80_G_33174": {
+  "group": "G",
+  "shows": "80-G-33174: Rear Admiral Elliott Buckmaster presents the Navy Cross to Capt W.N. Updegraff, NAS Norman, Oklahoma, 6 Jan 1943",
+  "not": "Buckmaster after Yorktown (1943)."
+ },
+ "cm_Frank_Jack_Fletcher_g14193": {
+  "group": "G",
+  "shows": "80-G-14193: Frank Jack Fletcher, September 1942 (Commons scan of the NARA photo)",
+  "not": "Same picture as nara_213259666."
+ },
+ "cm_80_G_10403": {
+  "group": "G",
+  "shows": "80-G-10403: Pacific Fleet flag officers at a Pearl Harbor awards ceremony, 17 June 1942 - Calhoun, Fletcher (TF 17), Kinkaid, Smith, Mitscher, English",
+  "not": "Group photo; Fletcher is second from left."
+ },
+ "cm_Admiral_Frank_Jack_Fletcher": {
+  "group": "G",
+  "shows": "Frank Jack Fletcher portrait",
+  "not": "Small (590 px), no source on Commons page."
+ },
+ "cm_80_G_32307": {
+  "group": "I",
+  "shows": "80-G-32307: LCdr Max Leslie (VB-3, Yorktown) ditches his SBD next to USS Astoria, 13:48 on 4 June 1942 after hitting Soryu",
+  "not": "Yorktown pilots, but the ship in frame is Astoria."
+ },
+ "cm_80_G_41686": {
+  "group": "I",
+  "shows": "80-G-41686: VT-6 TBDs spotted aboard USS Enterprise, 07:30-07:40 on 4 June 1942",
+  "not": "Enterprise, not Yorktown."
+ },
+ "cm_Hornet_Air_Group_morning_take_off_1942_06_04": {
+  "group": "I",
+  "shows": "Hornet's flight deck morning 4 June 1942, F4F-4s spotted",
+  "not": "Hornet, not Yorktown."
+ },
+ "cm_80_G_32225": {
+  "group": "I",
+  "shows": "80-G-32225: USS Enterprise at high speed, 07:25 on 4 June 1942, seen from Pensacola",
+  "not": "Enterprise, not Yorktown."
+ },
+ "cm_USS_Hornet_CV_8_underway_at_sea_in_May_1942": {
+  "group": "I",
+  "shows": "Hornet at sea, May 1942 (frame grab from Ford's film)",
+  "not": "Film frame, 1024 px; Hornet."
+ },
+ "cm_Task_Force_16_underway_May_1942": {
+  "group": "I",
+  "shows": "TF 16 (Enterprise, Hornet) at sea May 1942, frame grab from the film \"Torpedo Squadron 8\"",
+  "not": "Film frame 723 px; not Yorktown."
+ },
+ "cm_Kaga_Akagi_and_Soryu_under_attack": {
+  "group": "J",
+  "shows": "80-G-701869: Bel Geddes DIORAMA of Enterprise and Yorktown dive bombers attacking Akagi, Kaga and Soryu, 4 June 1942",
+  "not": "A MODEL - label \"diorama\"."
+ },
+ "cm_Battle_of_Midway_June_1942_23876676272": {
+  "group": "I",
+  "shows": "80-G-457861: the burning Japanese cruiser Mikuma, 6 June 1942",
+  "not": "Japanese cruiser, not Yorktown; bodies may be visible on deck at full size - CHECK before use."
+ },
+ "cm_Battle_of_Midway_June_1942_23902390691": {
+  "group": "G",
+  "shows": "80-G-17678: Ensign George Gay (VT-8, Hornet) in Pearl Harbor hospital with a nurse and the Star-Bulletin",
+  "not": "Hornet pilot, not Yorktown."
+ },
+ "cm_80_G_41543": {
+  "group": "G",
+  "shows": "80-G-41543: ARM1c Arthur M. Parker receives the DFC, Norfolk",
+  "not": "Peripheral."
+ },
+ "cm_Japanese_aircraft_carrier_Hiryu_maneuvers_to_avo": {
+  "group": "H",
+  "shows": "USAF-3725: Hiryu turning under B-17 bombs, 4 June 1942 (Commons scan)",
+  "not": "Same picture as nara_204977031 (NARA master is bigger)."
+ },
+ "cm_NH_73064": {
+  "group": "H",
+  "shows": "NH 73064: Hiryu burning at sunrise 5 June 1942, photographed by a Hosho aircraft - collapsed flight deck, forward elevator thrown up against the island",
+  "not": "Japanese photo; tags PD-Japan-oldphoto + PD US Navy."
+ },
+ "cm_NH_73065": {
+  "group": "H",
+  "shows": "NH 73065: Hiryu adrift and burning, 5 June 1942, from a Hosho aircraft",
+  "not": "Japanese photo."
+ },
+ "cm_I_68": {
+  "group": "H",
+  "shows": "NH 73504: Japanese submarine I-68 (renamed I-168 in May 1942) on trials, March 1934",
+  "not": "RIGHTS DOUBT: \"PD other reasons\" - Japanese photo; check US status before use. Not 1942."
+ },
+ "cm_I_68_2": {
+  "group": "H",
+  "shows": "Japanese submarine I-68 underway off a mountainous coast, hull number visible",
+  "not": "RIGHTS DOUBT / no source on page (tags PD US Navy); 625 px. Not 1942."
+ },
+ "cm_Survivors_of_Hiryu_USNA_80_G_79974_1": {
+  "group": "H",
+  "shows": "80-G-79974-1: Hiryu engineering survivors (POWs) aboard USS Ballard, two weeks after Midway",
+  "not": "Prisoners' faces visible - use with care."
+ },
+ "cm_80_G_451086": {
+  "group": "J",
+  "shows": "80-G-451086: aerial of Midway Atoll 24 Nov 1941, Eastern Island airfield in the foreground, Sand Island beyond"
+ },
+ "cm_Midway_Atoll_aerial_photo_2008": {
+  "group": "J",
+  "shows": "USFWS 2008 aerial of Midway Atoll with Sand, Eastern and Spit Islands labelled",
+  "not": "Modern; labels burned in."
+ },
+ "cm_Midway_Islands_satellite": {
+  "group": "J",
+  "shows": "NOAA satellite view of Midway Atoll",
+  "not": "Modern; 800 px."
+ },
+ "cm_Map_PMNM_2016": {
+  "group": "J",
+  "shows": "NOAA map of Papahanaumokuakea Marine National Monument (2016 boundary), Hawaiian names"
+ },
+ "cm_PMNM_OverviewMap": {
+  "group": "J",
+  "shows": "NOAA map of the monument (pre-2016 boundary) from Kure/Midway to Nihoa, with inset globe"
+ },
+ "cm_Midway_Atoll_Sand_Island_Visitor_Access_Map_2008": {
+  "group": "J",
+  "shows": "USFWS visitor access map, Sand Island, Midway (2008)",
+  "not": "Modern visitor map."
+ },
+ "cm_Map_30_177_Midway_Islands": {
+  "group": "J",
+  "shows": "Shaded-relief map of the Midway Islands area (Commons user, from ETOPO1/OSM)",
+  "not": "CC BY-SA 4.0 - credit and share-alike."
+ },
+ "cm_Ffs_map_lrg": {
+  "group": "J",
+  "shows": "NOAA bathymetric map of French Frigate Shoals",
+  "not": "Not Midway; 600 px."
+ },
+ "cm_Midway_map_lrg": {
+  "group": "J",
+  "shows": "NOAA bathymetric map of Midway Atoll",
+  "not": "600 px."
+ },
+ "cm_PMNM_Diver_Documenting_Structure_At_Midway_Atoll": {
+  "group": "J",
+  "shows": "NOAA/PMNM 2017: a diver documents a sunken WWII aircraft structure at Midway Atoll (75th anniversary survey)",
+  "not": "Aircraft wreck in the lagoon, NOT Yorktown. CC BY 2.0 (credit NOAA/PMNM)."
+ },
+ "cm_WWII_era_Pillbox_on_Midway_Atoll": {
+  "group": "J",
+  "shows": "WWII pillbox on Midway Atoll today (NOAA ONMS, Andy Collins)",
+  "not": "CC BY 2.0 + PD US FWS tags - credit."
+ },
+ "nara_221949055": {
+  "group": "C",
+  "shows": "80-G-13065 (NARA master, caption on the print \"ASBF 20402 5-42. USS Yorktown in dry dock, Pearl Harbor, T.H.\"): Yorktown in Dry Dock No. 1 at the Pearl Harbor Navy Yard, May 1942 - bow and island, yard crane, rail car and men on the dock floor, lines to the dock walls",
+  "not": "Catalog card around the photo (crop to the print; photo area ~2300 px wide). Same picture as cm_80_G_13065 (count once). The wrecked West Virginia mentioned in the Commons caption is not obvious at this crop. No close-up of workers or damage."
+ },
+ "nara_404794435": {
+  "group": "E",
+  "shows": "80-G-312058 (NARA negative scan): the submarine tender USS Fulton, decks packed with Yorktown survivors, docks at Pearl Harbor on 8 June 1942, tugs alongside, palms and Navy Yard buildings, seen from a launch",
+  "not": "NARA title is generic (\"Small vessels moored alongside a large ship filled with sailors\"); the ID 80-G-312058 matches NHHC caption for Fulton with Yorktown survivors. Same picture as cm_USS_Fulton_AS_11_arriving... if that downloads (count once). Negative edges visible."
+ }
+}

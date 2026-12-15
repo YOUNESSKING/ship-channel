@@ -61,7 +61,7 @@ def fetch_polite(u, tmp, tries=8):
         try:
             m = re.search(r"retry-after:\s*(\d+)", open(tmp + ".h").read(), re.I); ra = int(m.group(1)) if m else 10
         except Exception: pass
-        time.sleep(ra + 15 * (i + 1))
+        time.sleep(ra + 45 * (i + 1))
     if os.path.exists(tmp + ".h"): os.remove(tmp + ".h")
     time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
     return code
@@ -102,8 +102,9 @@ if __name__ == "__main__":
             r = INF.get(t)
             if not r or not r["ok"] or t in done: continue
             stem = stem_for(t); f = os.path.join(outdir, stem + ".jpg"); w = min(r["w"] or 3840, 3840)
+            if os.path.exists(f): print("have", stem, flush=True); continue  # same stem already fetched (same photo under another title)
             ok = False
-            for ww in ([1920] if w >= 1920 else []) + [1280]:  # Wikimedia serves only standard thumbnail widths; 1280 also works for smaller files (served at original size)
+            for ww in [int(os.environ.get('CM_W', 1280))] + ([1920] if w >= 1920 and os.environ.get('CM_W') == '1920' else []):  # Wikimedia serves only standard thumbnail widths; 1280 also works for smaller files (served at original size)
                 u = thumb_url(t, ww)
                 if not u: break
                 tmp = f + ".part"
