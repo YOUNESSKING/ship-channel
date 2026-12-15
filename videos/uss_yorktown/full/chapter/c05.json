@@ -1,0 +1,280 @@
+{
+ "key": "c05",
+ "title": "USS Yorktown · Seventeen Minutes",
+ "words": "../build/words.json",
+ "audio_offset": 356.961,
+ "clips_dir": "../segments",
+ "duration": 64.663,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t2.84",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s02.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "TORPEDO PLANES",
+    "number": "10",
+    "number_at": "@Ten",
+    "y": 285,
+    "subline": "LOW OVER THE WATER"
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t5.87",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t10.40",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t14.16",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t17.44",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s06.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "EVERY LIGHT",
+      "at": 0.05,
+      "size": 100
+     },
+     {
+      "text": "WENT OUT",
+      "at": "@out",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s07",
+   "start": "t19.13",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t20.76",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t24.63",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t27.71",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t33.65",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s11.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "WITH MORE THAN",
+    "number": "2,000",
+    "number_at": "@thousand",
+    "y": 285,
+    "unit": "MEN ABOARD"
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t38.91",
+   "sfx": false,
+   "clip": {
+    "file": "l_c05_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t43.90",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t46.76",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t49.69",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t53.69",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s16.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "A DESTROYER",
+    "text": "USS HAMMANN (DD-412)",
+    "at": 0.2,
+    "y": 465
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t57.64",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s17.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "REMEMBER",
+      "at": 0.05,
+      "size": 100
+     },
+     {
+      "text": "THAT DESTROYER",
+      "at": "@destroyer",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s18",
+   "start": "t59.58",
+   "sfx": false,
+   "clip": {
+    "file": "c05_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

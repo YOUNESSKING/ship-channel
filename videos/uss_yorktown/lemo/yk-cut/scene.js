@@ -19,7 +19,7 @@ window.render = (t) => {
   const fl = {}; for (const f of P.flood || []) fl[f.id] = Math.max(fl[f.id] || 0, (f.to ?? 1) * eio(seg(t, f.at, f.at + (f.dur || 2))));
   cutaway(g, th, X0, Y0, S, { k: eo(seg(t, 0.2, 0.8)), lit, flood: fl, only: P.only });
   for (const h of P.holes || []) hole(g, X0, Y0, S, eio(seg(t, h.at, h.at + (h.dur || 0.5))), { id: h.id });
-  if (P.through) through(g, X0, Y0, S, eio(seg(t, P.through.at, P.through.at + (P.through.dur || 0.8))), { x: P.through.x ?? 80 });
+  if (P.through) through(g, X0, Y0, S, eio(seg(t, P.through.at, P.through.at + (P.through.dur || 0.8))), { id: P.through.id || null, x: P.through.x ?? 80, decks: P.through.decks || null });
   g.restore();
   // labels drawn unscaled (phone readability): positions follow the zoomed geometry
   const map = ([x, y]) => [(x - fx) * z + fx + (W / 2 - fx) * kz, (y - fy) * z + fy + (CY - fy) * kz];

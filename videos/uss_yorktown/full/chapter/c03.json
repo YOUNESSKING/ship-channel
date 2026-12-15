@@ -1,0 +1,465 @@
+{
+ "key": "c03",
+ "title": "USS Yorktown · Three Days",
+ "words": "../build/words.json",
+ "audio_offset": 170.645,
+ "clips_dir": "../segments",
+ "duration": 89.769,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "PEARL HARBOR<small>27 MAY 1942</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "OAHU",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>PEARL HARBOR",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "hawaii",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -157.6,
+       "lat": 20.2,
+       "alt": 420,
+       "look": [
+        -157.95,
+        21.35
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.3,
+       "lon": -157.85,
+       "lat": 20.75,
+       "alt": 230,
+       "look": [
+        -157.95,
+        21.36
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -158.05,
+       "lat": 21.55,
+       "at": 0.2
+      },
+      {
+       "lon": -157.95,
+       "lat": 21.35,
+       "at": 0.5
+      }
+     ],
+     "rings": [
+      {
+       "lon": -157.95,
+       "lat": 21.35,
+       "color": 14243627,
+       "radius": 3,
+       "at": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t4.37",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t8.04",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t11.74",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s04.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE YARD HAD",
+      "at": 0.05,
+      "size": 92
+     },
+     {
+      "text": "THREE DAYS",
+      "at": "@three",
+      "size": 130,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "AS THE STORY IS TOLD"
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t14.93",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t17.27",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t22.94",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t27.49",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t29.44",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t32.19",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t36.22",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t40.62",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t45.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t48.13",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s14.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A DEADLINE",
+      "at": 0.05,
+      "size": 96
+     },
+     {
+      "text": "COUNTED IN HOURS",
+      "at": "@hours",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t51.28",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t54.48",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t57.51",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t62.05",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ENOUGH TO FIGHT.",
+      "at": 0.05,
+      "size": 100
+     },
+     {
+      "text": "NOT ENOUGH TO CALL FIXED.",
+      "at": "@Not",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t65.41",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t68.29",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t71.26",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t75.47",
+   "sfx": false,
+   "clip": {
+    "file": "l_c03_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t79.98",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t83.44",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s24.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE CORAL SEA HAD PUT HER",
+      "at": 0.05,
+      "size": 84
+     },
+     {
+      "text": "OUT OF THE WAR",
+      "at": "@out",
+      "size": 110,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "AS FAR AS JAPAN KNEW"
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t87.15",
+   "sfx": false,
+   "clip": {
+    "file": "c03_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "key": "c08",
+ "title": "USS Yorktown · Three Miles Down",
+ "words": "../build/words.json",
+ "audio_offset": 590.192,
+ "clips_dir": "../segments",
+ "duration": 80.235,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s01.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s02",
+   "start": "t4.30",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NORTH OF MIDWAY<small>MORE THAN THREE MILES DEEP</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MIDWAY ATOLL",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>SOMEWHERE HERE · 1942 POSITIONS ROUGH",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -177.0,
+       "lat": 27.0,
+       "alt": 900,
+       "look": [
+        -176.8,
+        30.2
+       ],
+       "fov": 40
+      },
+      {
+       "t": 4.2,
+       "lon": -176.9,
+       "lat": 27.6,
+       "alt": 760,
+       "look": [
+        -176.7,
+        30.4
+       ],
+       "fov": 40
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -177.37,
+       "lat": 28.21,
+       "at": 0.1
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.6
+      }
+     ],
+     "rings": [
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "color": 8365754,
+       "radius": 22,
+       "at": 0.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t8.44",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t12.39",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t15.88",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/docs/proc9478_p3.jpg",
+    "boxes": [
+     [
+      0.338,
+      0.269,
+      0.926,
+      0.281
+     ],
+     [
+      0.338,
+      0.283,
+      0.927,
+      0.295
+     ]
+    ],
+    "kicker": "PRESIDENTIAL PROCLAMATION 9478 · 26 AUGUST 2016 · FEDERAL REGISTER",
+    "at": 0.2,
+    "line_at": [
+     0.2,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t19.55",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t24.53",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t28.31",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s08.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WITH NOAA'S BACKING",
+      "at": 0.05,
+      "size": 84
+     },
+     {
+      "text": "STREAMED LIVE",
+      "at": "@live",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6,
+    "kicker": "SEPTEMBER 2023"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t32.28",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s09.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s10",
+   "start": "t35.36",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t38.37",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "APRIL 2025<small>NOAA SHIP OKEANOS EXPLORER</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN · MORE THAN 3 MILES DOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -176.5,
+       "lat": 29.1,
+       "alt": 360,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 38
+      },
+      {
+       "t": 4.0,
+       "lon": -176.55,
+       "lat": 29.5,
+       "alt": 300,
+       "look": [
+        -176.6,
+        30.6
+       ],
+       "fov": 36
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "color": 10476784,
+       "radius": 4,
+       "at": 0.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t42.22",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t46.53",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t52.39",
+   "sfx": false,
+   "clip": {
+    "file": "l_c08_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t56.38",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s15.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "AT LEAST",
+    "number": "3",
+    "number_at": "@three",
+    "y": 285,
+    "unit": "DAUNTLESS DIVE BOMBERS",
+    "subline": "ONE STILL CARRYING A 500-LB BOMB"
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t61.87",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s16.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE FIRST AIRCRAFT THAT FOUGHT AT MIDWAY",
+      "at": "@first",
+      "size": 76
+     },
+     {
+      "text": "EVER FOUND ON THE BATTLEFIELD",
+      "at": "@found",
+      "size": 90,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6,
+    "kicker": "NOAA, 2025"
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t67.34",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t70.66",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t73.76",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "83 YEARS ON",
+      "at": 0.05,
+      "size": 110
+     },
+     {
+      "text": "NO ONE HAS SALVAGED HER",
+      "at": "@salvaged",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t76.85",
+   "sfx": false,
+   "clip": {
+    "file": "c08_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE ROBOT LOOKED.",
+      "at": 0.05,
+      "size": 100
+     },
+     {
+      "text": "IT DID NOT TOUCH.",
+      "at": "@touch",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}

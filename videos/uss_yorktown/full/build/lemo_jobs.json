@@ -1,0 +1,2065 @@
+[
+ {
+  "file": "l_c01_s02.mp4",
+  "scene": "yk-depth",
+  "p": {
+   "title": "THREE MILES DOWN",
+   "kicker": "ANIMATION · DEPTHS TO SCALE · SHIP ENLARGED · SCHEMATIC, NOT THE WRECK",
+   "depth_ft": 16650,
+   "axis_ft": 20000,
+   "depth_text": "MORE THAN 3 MILES",
+   "depth_sub": "≈16,600 FT · NORTH OF MIDWAY",
+   "drop": {
+    "at": 0.2,
+    "dur": 1.4
+   },
+   "comps": [],
+   "found": {
+    "at": 3.54,
+    "text": "NO ONE ALLOWED TO TOUCH HER",
+    "sub": "PROTECTED BY U.S. LAW"
+   },
+   "floor_text": "FLOOR OF THE PACIFIC, NORTH OF MIDWAY",
+   "dur": 4.42
+  }
+ },
+ {
+  "file": "l_c01_s03.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "NO ONE ALLOWED TO TOUCH HER",
+   "head_red": "",
+   "kicker": "WHO MAY NOT",
+   "cards": [
+    {
+     "tag": "NOT",
+     "kind": "text",
+     "lines": [
+      "SALVAGE",
+      "CREWS"
+     ],
+     "at": 0.1
+    },
+    {
+     "tag": "NOT",
+     "kind": "text",
+     "lines": [
+      "SOUVENIR",
+      "HUNTERS"
+     ],
+     "at": 1.931
+    }
+   ],
+   "dur": 3.56
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_496079765_c.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s06.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.4,
+   "title": "ONE BOMB · MAY 1942",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE",
+   "zoom": 1.5,
+   "zoom_at": 0.1,
+   "fx": 505,
+   "bombs": [
+    {
+     "id": "c1",
+     "at": 2.44,
+     "dur": 1.6,
+     "text": "ONE BOMB · DOWN THROUGH FOUR DECKS",
+     "sub": "CORAL SEA · 8 MAY 1942",
+     "dx": 0,
+     "dy": -470,
+     "decks": [
+      46,
+      34,
+      20,
+      6
+     ]
+    }
+   ],
+   "dur": 4.87
+  }
+ },
+ {
+  "file": "l_c01_s08.mp4",
+  "scene": "yk-bars",
+  "p": {
+   "title": "THREE MONTHS, OR THREE DAYS",
+   "kicker": "ANIMATION · DAYS · DANFS AND PEARL HARBOR NAVAL SHIPYARD",
+   "max": 3.5,
+   "ticks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "tick_fmt": "{v} MO",
+   "sheet_h": 640,
+   "items": [
+    {
+     "label": "EXPERTS: AT LEAST THREE MONTHS",
+     "from": 0,
+     "to": 3.5,
+     "soft": 3.0,
+     "at": 0.1
+    },
+    {
+     "label": "PEARL HARBOR: ABOUT THREE DAYS",
+     "from": 0,
+     "to": 0.1,
+     "at": 1.78,
+     "hero": true
+    }
+   ],
+   "dur": 3.0
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_80_G_13065.jpg"
+  }
+ },
+ {
+  "file": "l_c01_s11.mp4",
+  "scene": "yk-top",
+  "p": {
+   "title": "6 JUNE 1942 · BACK ABOARD",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE",
+   "sub": null,
+   "spread": null,
+   "status": "LISTING · 6 JUNE 1942",
+   "labels": [
+    {
+     "text": "A SALVAGE PARTY GOES BACK ABOARD",
+     "x": 960,
+     "y": 760,
+     "at": 0.2
+    }
+   ],
+   "dur": 2.49
+  }
+ },
+ {
+  "file": "l_c01_s12.mp4",
+  "scene": "yk-eras",
+  "p": {
+   "title": "A JAPANESE SUBMARINE · I-168",
+   "kicker": "ANIMATION · SCHEMATIC · NOT THE REAL VIEW",
+   "periscope": true,
+   "moon": {
+    "at": 99,
+    "dur": 1,
+    "x": 1380,
+    "y": 300
+   },
+   "labels": [
+    {
+     "text": "CLOSING IN",
+     "at": 2.78,
+     "x": 120,
+     "y": 330
+    }
+   ],
+   "dur": 4.19
+  }
+ },
+ {
+  "file": "l_c01_s16.mp4",
+  "scene": "yk-light",
+  "p": {
+   "ticks": [
+    1.24,
+    4.04,
+    99
+   ],
+   "title": "THE ANSWER RUNS THROUGH",
+   "kicker": "THREE THREADS",
+   "cards": [
+    {
+     "label": "72 HOURS IN PEARL HARBOR",
+     "cap": "PEARL HARBOR, 27 MAY 1942 (U.S. NAVY)"
+    },
+    {
+     "label": "A DESTROYER ALONGSIDE",
+     "cap": "USS HAMMANN, 1939 (U.S. NAVY)"
+    },
+    {
+     "label": "FINDERS ARE NOT KEEPERS",
+     "cap": "PUBLIC LAW 108-375, 2004",
+     "red": true
+    }
+   ],
+   "dur": 6.21
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_USS_Yorktown_CV_5_entering_Pearl_Harbor_May_1942.jpg",
+   "img1.jpg": "footage/src/photos/nara_496084531_c.jpg",
+   "img2.jpg": "../../footage/docs/pl108_375_p287.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s04.mp4",
+  "scene": "yk-route",
+  "p": {
+   "title": "CORAL SEA · 8 MAY 1942",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 156,
+    "lat": -14,
+    "ppd": 40
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       157.5,
+       -15.6
+      ],
+      [
+       156.0,
+       -13.6
+      ]
+     ],
+     "at": 0.3,
+     "dur": 1.4
+    },
+    {
+     "pts": [
+      [
+       155.4,
+       -10.6
+      ],
+      [
+       156.6,
+       -12.8
+      ]
+     ],
+     "at": 0.6,
+     "dur": 1.4,
+     "red": true
+    }
+   ],
+   "pins": [
+    {
+     "lon": 157.8,
+     "lat": -15.9,
+     "text": "U.S. CARRIERS",
+     "at": 0.1,
+     "dy": 60
+    },
+    {
+     "lon": 156.0,
+     "lat": -10.2,
+     "text": "JAPANESE CARRIERS",
+     "at": 0.1,
+     "dy": -56
+    }
+   ],
+   "notes": [
+    {
+     "text": "THE FLEETS NEVER SAW EACH OTHER",
+     "sub": "ONLY THE PLANES MET",
+     "x": 120,
+     "y": 860,
+     "at": 4.04,
+     "align": "left"
+    }
+   ],
+   "dur": 5.81
+  }
+ },
+ {
+  "file": "l_c02_s12.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.5,
+   "zoom_at": -2,
+   "fx": 505,
+   "title": "DOWN THROUGH FOUR DECKS",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · CORAL SEA, 8 MAY 1942",
+   "through": {
+    "id": "c1",
+    "at": 2.48,
+    "dur": 1.4,
+    "decks": [
+     46,
+     34,
+     20,
+     6
+    ]
+   },
+   "lit": [
+    {
+     "id": "berth",
+     "at": 4.08,
+     "v": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "id": "berth",
+     "at": 4.68,
+     "text": "IT WENT OFF FOUR DECKS DOWN",
+     "red": true
+    }
+   ],
+   "dur": 5.62
+  }
+ },
+ {
+  "file": "l_c02_s13.mp4",
+  "scene": "yk-count",
+  "p": {
+   "n": 66,
+   "down": 40,
+   "saved": 26,
+   "rate": 160,
+   "title": "CORAL SEA · 8 MAY 1942",
+   "kicker": "ANIMATION · ONE MARK PER MAN · WAR DAMAGE REPORT · NUMBERS APPROXIMATE",
+   "phases": [
+    {
+     "at": 0.4,
+     "show": "all",
+     "big": "≈40",
+     "sub": "KILLED"
+    },
+    {
+     "at": 2.191,
+     "show": "saved",
+     "big": "26",
+     "sub": "BADLY WOUNDED"
+    }
+   ],
+   "dur": 4.88
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Yorktown_Coral_Sea_Bomb_damage2_c.jpg"
+  }
+ },
+ {
+  "file": "l_c02_s14.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.4,
+   "title": "A NEAR MISS",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE",
+   "callouts": [
+    {
+     "x": 330,
+     "y": -6,
+     "text": "HULL PLATING SPRUNG",
+     "sub": "BELOW THE WATERLINE",
+     "at": 2.4,
+     "up": 420,
+     "red": true
+    }
+   ],
+   "dur": 5.4
+  }
+ },
+ {
+  "file": "l_c02_s22.mp4",
+  "scene": "yk-route",
+  "p": {
+   "title": "WHAT WAS LEFT · MAY 1942",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": -175,
+    "lat": 8,
+    "ppd": 9.5
+   },
+   "pins": [
+    {
+     "lon": 155.5,
+     "lat": -15.0,
+     "text": "LEXINGTON LOST",
+     "sub": "CORAL SEA",
+     "at": 0.1,
+     "dy": 60
+    },
+    {
+     "lon": -117.2,
+     "lat": 32.7,
+     "text": "SARATOGA",
+     "sub": "WEST COAST",
+     "at": 2.139,
+     "dy": 60,
+     "align": "right"
+    },
+    {
+     "lon": -157.95,
+     "lat": 21.35,
+     "text": "PEARL HARBOR",
+     "at": 2.139,
+     "dy": 60
+    }
+   ],
+   "notes": [
+    {
+     "text": "TOO FAR AWAY",
+     "sub": "TO MAKE IT IN TIME",
+     "x": 1500,
+     "y": 820,
+     "at": 2.139,
+     "align": "center"
+    }
+   ],
+   "dur": 6.26
+  }
+ },
+ {
+  "file": "l_c02_s27.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "MIDWAY, EARLY JUNE 1942",
+   "head_red": "",
+   "kicker": "THE ODDS",
+   "cards": [
+    {
+     "tag": "JAPAN",
+     "kind": "number",
+     "lines": [
+      "4",
+      "BIG CARRIERS"
+     ],
+     "at": 0.1
+    },
+    {
+     "tag": "UNDAMAGED",
+     "kind": "number",
+     "lines": [
+      "2",
+      "ENTERPRISE · HORNET"
+     ],
+     "at": 1.9
+    }
+   ],
+   "dur": 5.92
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_TBDs_on_Yorktown_June_1940.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s06.mp4",
+  "scene": "yk-count",
+  "p": {
+   "n": 1400,
+   "down": 0,
+   "saved": 1400,
+   "rate": 700,
+   "at": 0.1,
+   "title": "PEARL HARBOR NAVY YARD · MAY 1942",
+   "kicker": "ANIMATION · ONE MARK PER WORKER · PEARL HARBOR NAVAL SHIPYARD · APPROXIMATE",
+   "phases": [
+    {
+     "at": 2.42,
+     "show": "all",
+     "big": "1,400+",
+     "sub": "WORKERS"
+    },
+    {
+     "at": 5.0,
+     "show": "all",
+     "big": "1,400+",
+     "sub": "AROUND THE CLOCK"
+    }
+   ],
+   "dur": 6.03
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_80_G_13065.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s10.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.3,
+   "zoom_at": -2,
+   "fx": 480,
+   "title": "WHAT THE YARD DID",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "ghost": 0.7,
+   "lit": [
+    {
+     "id": "hangar",
+     "at": 0.2,
+     "v": 0.5
+    },
+    {
+     "id": "berth",
+     "at": 0.94
+    }
+   ],
+   "labels": [
+    {
+     "id": "berth",
+     "at": 0.94,
+     "text": "DECKS SHORED UP"
+    },
+    {
+     "id": "hangar",
+     "at": 2.74,
+     "text": "FOUR LEVELS DEEP",
+     "dy": -140
+    }
+   ],
+   "dur": 4.38
+  }
+ },
+ {
+  "file": "l_c03_s13.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.6,
+   "title": "MORE THAN 800 FEET OF SHIP",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE",
+   "scale": {
+    "at": 2.409,
+    "text": "MORE THAN 800 FT"
+   },
+   "dur": 3.48
+  }
+ },
+ {
+  "file": "l_c03_s17.mp4",
+  "scene": "yk-case",
+  "p": {
+   "focus": 0,
+   "title": "REPAIRED, OR PATCHED?",
+   "kicker": "SOURCES: DANFS · PEARL HARBOR NAVAL SHIPYARD",
+   "stamp": "PATCHED",
+   "stamp_at": 3.488,
+   "strip": false,
+   "cards": [
+    {
+     "date": "27-30 MAY 1942",
+     "tag": "PEARL HARBOR NAVY YARD",
+     "lines": [
+      "NOT REPAIRED.",
+      "PATCHED."
+     ],
+     "cap": "PHOTO: DRY DOCK NO. 1, 29 MAY 1942 (U.S. NAVY)"
+    }
+   ],
+   "dur": 4.9
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/cm_80_G_13065.jpg"
+  }
+ },
+ {
+  "file": "l_c03_s22.mp4",
+  "scene": "yk-route",
+  "p": {
+   "title": "PEARL HARBOR TO MIDWAY",
+   "kicker": "ANIMATION · ROUTE APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": -167,
+    "lat": 26,
+    "ppd": 46
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       -157.95,
+       21.35
+      ],
+      [
+       -165,
+       27.5
+      ],
+      [
+       -173,
+       31.5
+      ]
+     ],
+     "at": 0.2,
+     "dur": 2.2
+    }
+   ],
+   "pins": [
+    {
+     "lon": -157.95,
+     "lat": 21.35,
+     "text": "PEARL HARBOR",
+     "sub": "SAILED 30 MAY",
+     "at": 0.1,
+     "dy": -60,
+     "align": "right"
+    },
+    {
+     "lon": -177.37,
+     "lat": 28.21,
+     "text": "MIDWAY",
+     "at": 0.2,
+     "dy": 60
+    }
+   ],
+   "notes": [
+    {
+     "text": "ABOUT 72 HOURS",
+     "sub": "THE YARD'S COUNT",
+     "x": 960,
+     "y": 820,
+     "at": 2.96,
+     "red": true,
+     "size": 90,
+     "align": "center"
+    }
+   ],
+   "dur": 4.86
+  }
+ },
+ {
+  "file": "l_c04_s07.mp4",
+  "scene": "yk-route",
+  "p": {
+   "title": "HIRYU'S FIRST STRIKE · JUST BEFORE NOON",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": -177.4,
+    "lat": 30.8,
+    "ppd": 140
+   },
+   "tracks": [
+    {
+     "pts": [
+      [
+       -179.3,
+       30.6
+      ],
+      [
+       -176.0,
+       32.2
+      ]
+     ],
+     "at": 0.2,
+     "dur": 2.4,
+     "red": true
+    }
+   ],
+   "pins": [
+    {
+     "lon": -179.3,
+     "lat": 30.6,
+     "text": "HIRYU",
+     "at": 0.1,
+     "dy": 60
+    },
+    {
+     "lon": -176.0,
+     "lat": 32.2,
+     "text": "USS YORKTOWN",
+     "at": 0.1,
+     "dy": -60
+    }
+   ],
+   "notes": [
+    {
+     "text": "RADAR CONTACT",
+     "x": 960,
+     "y": 860,
+     "at": 2.02,
+     "red": true,
+     "size": 70,
+     "align": "center"
+    }
+   ],
+   "dur": 3.77
+  }
+ },
+ {
+  "file": "l_c04_s08.mp4",
+  "scene": "yk-count",
+  "p": {
+   "n": 18,
+   "down": 11,
+   "saved": 7,
+   "rate": 40,
+   "at": 0.05,
+   "title": "HIRYU'S FIRST STRIKE · 4 JUNE 1942",
+   "kicker": "ANIMATION · ONE MARK PER PLANE · APPROXIMATE",
+   "phases": [
+    {
+     "at": 0.1,
+     "show": "all",
+     "big": "18",
+     "sub": "DIVE BOMBERS"
+    },
+    {
+     "at": 4.258,
+     "show": "down",
+     "big": "MOST",
+     "sub": "BROUGHT DOWN"
+    }
+   ],
+   "dur": 5.57
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Japanese_dive_bombers_attack_USS_Yorktown_CV_5_a.jpg"
+  }
+ },
+ {
+  "file": "l_c04_s11.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.1,
+   "zoom_at": -2,
+   "fx": 480,
+   "title": "BOMB 1 · JUST AFTER NOON",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE · 4 JUNE 1942",
+   "ghost": 0.6,
+   "holes": [
+    {
+     "id": "b1",
+     "at": 0.22,
+     "text": "A 12-FT HOLE IN THE FLIGHT DECK",
+     "dx": -120,
+     "dy": -140
+    }
+   ],
+   "dur": 5.4
+  }
+ },
+ {
+  "file": "l_c04_s12.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.6,
+   "zoom_at": -2,
+   "fx": 470,
+   "title": "BOMB 2 · DOWN HER FUNNEL",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE",
+   "through": {
+    "id": "b2",
+    "at": 1.28,
+    "dur": 1.0
+   },
+   "lit": [
+    {
+     "id": "uptake",
+     "at": 1.28
+    },
+    {
+     "id": "boiler",
+     "at": 2.58
+    }
+   ],
+   "labels": [
+    {
+     "id": "boiler",
+     "at": 3.959,
+     "text": "MOST BOILER FIRES OUT",
+     "red": true
+    }
+   ],
+   "dur": 5.13
+  }
+ },
+ {
+  "file": "l_c04_s14.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.3,
+   "zoom_at": -2,
+   "fx": 600,
+   "title": "BOMB 3 · FORWARD ELEVATOR",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE",
+   "through": {
+    "id": "b3",
+    "at": 1.48,
+    "dur": 1.0
+   },
+   "lit": [
+    {
+     "id": "fwdmag",
+     "at": 3.22
+    }
+   ],
+   "labels": [
+    {
+     "id": "fwdmag",
+     "at": 3.72,
+     "text": "FIRE BESIDE HER MAGAZINES",
+     "red": true
+    }
+   ],
+   "dur": 4.17
+  }
+ },
+ {
+  "file": "l_c04_s23.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.6,
+   "zoom_at": -2,
+   "fx": 470,
+   "title": "BOILERS RELIT",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · 4 JUNE 1942",
+   "lit": [
+    {
+     "id": "boiler",
+     "at": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "id": "boiler",
+     "at": 0.8,
+     "text": "BOILERS RELIT"
+    }
+   ],
+   "dur": 2.61
+  }
+ },
+ {
+  "file": "l_c04_s25.mp4",
+  "scene": "yk-tele",
+  "p": {
+   "title": "WHAT THE THREE DAYS BOUGHT",
+   "ph": "ANIMATION · PHOTO: YORKTOWN ENTERS PEARL HARBOR, 27 MAY 1942 (U.S. NAVY)",
+   "y0": 26,
+   "y1": 36,
+   "even": false,
+   "alt": false,
+   "items": [
+    {
+     "year": 27,
+     "text": "27 MAY",
+     "label": "INTO DRY DOCK",
+     "at": 0.2
+    },
+    {
+     "year": 30,
+     "text": "30 MAY",
+     "label": "SAILS",
+     "at": 0.6
+    },
+    {
+     "year": 35,
+     "text": "4 JUNE",
+     "label": "FIGHTING AGAIN",
+     "at": 4.065,
+     "red": true
+    }
+   ],
+   "dur": 5.13
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Yorktown_CV_5_entering_Pearl_Harbor_May_1942.jpg"
+  }
+ },
+ {
+  "file": "l_c05_s03.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.3,
+   "side": "port",
+   "title": "TWO TORPEDOES · PORT SIDE",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · PORT SIDE · 4 JUNE 1942, MID-AFTERNOON",
+   "hits": [
+    {
+     "id": "t1",
+     "at": 0.32,
+     "hole": true,
+     "text": ""
+    },
+    {
+     "id": "t2",
+     "at": 3.4,
+     "hole": true,
+     "text": "TWO TORPEDOES",
+     "sub": "ABOUT 30 SECONDS APART",
+     "dx": -25
+    }
+   ],
+   "dur": 4.88
+  }
+ },
+ {
+  "file": "l_c05_s08.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.3,
+   "zoom_at": -2,
+   "fx": 445,
+   "title": "WATER POURS IN · PORT SIDE",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE",
+   "holes": [
+    {
+     "id": "t1",
+     "at": 0.1,
+     "text": ""
+    },
+    {
+     "id": "t2",
+     "at": 0.3,
+     "text": ""
+    }
+   ],
+   "flood": [
+    {
+     "id": "boiler",
+     "at": 0.36,
+     "dur": 2.2
+    },
+    {
+     "id": "engine",
+     "at": 1.18,
+     "dur": 2.2
+    }
+   ],
+   "labels": [
+    {
+     "id": "boiler",
+     "at": 2.76,
+     "text": "SHE BEGINS TO LEAN TO PORT",
+     "red": true
+    }
+   ],
+   "dur": 4.21
+  }
+ },
+ {
+  "file": "l_c05_s09.mp4",
+  "scene": "yk-list",
+  "p": {
+   "title": "SHE LEANS TO PORT",
+   "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 4 JUNE 1942, MID-AFTERNOON",
+   "steps": [
+    {
+     "at": 0.12,
+     "deg": 6,
+     "dur": 0.6
+    },
+    {
+     "at": 1.912,
+     "deg": 17,
+     "dur": 0.7
+    }
+   ],
+   "num_at": 0.12,
+   "flood": {
+    "at": 0.2
+   },
+   "dur": 3.44
+  }
+ },
+ {
+  "file": "l_c05_s10.mp4",
+  "scene": "yk-list",
+  "p": {
+   "title": "SHE LEANS TO PORT",
+   "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 4 JUNE 1942, MID-AFTERNOON",
+   "steps": [
+    {
+     "at": 0.0,
+     "deg": 17,
+     "dur": 0.01
+    },
+    {
+     "at": 0.76,
+     "deg": 22,
+     "dur": 0.8
+    },
+    {
+     "at": 5.089,
+     "deg": 26,
+     "dur": 0.8
+    }
+   ],
+   "num_at": 0.0,
+   "flood": {
+    "at": 0.0
+   },
+   "labels": [
+    {
+     "text": "BY HER CAPTAIN'S OWN ACCOUNT",
+     "at": 5.089
+    }
+   ],
+   "dur": 6.29
+  }
+ },
+ {
+  "file": "l_c05_s12.mp4",
+  "scene": "yk-tele",
+  "p": {
+   "title": "",
+   "ph": "ANIMATION · PHOTO: YORKTOWN LISTING AND ABANDONED, 4 JUNE 1942 (U.S. NAVY, 80-G-21666)",
+   "y0": 0,
+   "y1": 20,
+   "even": false,
+   "alt": false,
+   "items": [
+    {
+     "year": 0,
+     "text": "0 MIN",
+     "label": "TORPEDOES",
+     "at": 0.2
+    },
+    {
+     "year": 17,
+     "text": "17 MIN",
+     "label": "ABANDON SHIP",
+     "at": 3.82,
+     "red": true
+    }
+   ],
+   "span": {
+    "from": 0,
+    "to": 17,
+    "at": 0.62,
+    "text": "17 MINUTES"
+   },
+   "dur": 5.35
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Yorktown_CV_5_listing_and_abandoned_on_4_Jun.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s05.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "4 JUNE 1942",
+   "head_red": "",
+   "kicker": "THE JAPANESE STRIKE FORCE",
+   "cards": [
+    {
+     "tag": "LOST",
+     "kind": "number",
+     "lines": [
+      "4",
+      "OF 4 CARRIERS"
+     ],
+     "at": 0.32,
+     "red": true
+    }
+   ],
+   "dur": 4.16
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_152914619.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s06.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "4 JUNE 1942",
+   "head_red": "",
+   "kicker": "THE JAPANESE STRIKE FORCE",
+   "cards": [
+    {
+     "tag": "LOST",
+     "kind": "number",
+     "lines": [
+      "4",
+      "OF 4 CARRIERS"
+     ],
+     "at": -1,
+     "red": true
+    },
+    {
+     "tag": "OF THE PEARL HARBOR RAIDERS",
+     "kind": "number",
+     "lines": [
+      "4",
+      "OF 6 CARRIERS"
+     ],
+     "at": 0.64
+    }
+   ],
+   "dur": 6.18
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_152914619.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s07.mp4",
+  "scene": "yk-eras",
+  "p": {
+   "title": "THE NIGHT OF 4 JUNE 1942",
+   "kicker": "ANIMATION · SCHEMATIC · NOT THE REAL VIEW",
+   "moon": {
+    "at": 0.2,
+    "dur": 1.6,
+    "x": 1380,
+    "y": 300
+   },
+   "labels": [
+    {
+     "text": "ALL NIGHT · LISTING, BUT AFLOAT",
+     "at": 3.333,
+     "x": 120,
+     "y": 330
+    }
+   ],
+   "dur": 5.8
+  }
+ },
+ {
+  "file": "l_c06_s13.mp4",
+  "scene": "yk-count",
+  "p": {
+   "n": 170,
+   "down": 29,
+   "saved": 141,
+   "rate": 200,
+   "at": 0.05,
+   "title": "THE SALVAGE PARTY · 6 JUNE 1942",
+   "kicker": "ANIMATION · ONE MARK PER MAN · DANFS",
+   "phases": [
+    {
+     "at": 2.22,
+     "show": "all",
+     "big": "170",
+     "sub": "29 OFFICERS · 141 MEN"
+    }
+   ],
+   "dur": 5.25
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Yorktown_CV_5_being_abandonded_4_June_1942.jpg"
+  }
+ },
+ {
+  "file": "l_c06_s15.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.3,
+   "hl": "guns5",
+   "hl_at": 1.02,
+   "title": "6 JUNE 1942 · LIGHTENING HER",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE",
+   "callouts": [
+    {
+     "x": 690,
+     "y": 56,
+     "text": "A 5-INCH GUN CUT LOOSE",
+     "at": 1.54,
+     "up": 300
+    }
+   ],
+   "dur": 2.54
+  }
+ },
+ {
+  "file": "l_c06_s18.mp4",
+  "scene": "yk-top",
+  "p": {
+   "title": "6 JUNE 1942 · ALONGSIDE",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
+   "sub": null,
+   "spread": null,
+   "screen": true,
+   "dur": 4.05
+  }
+ },
+ {
+  "file": "l_c06_s19.mp4",
+  "scene": "yk-top",
+  "p": {
+   "title": "6 JUNE 1942 · ALONGSIDE",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
+   "sub": null,
+   "spread": null,
+   "screen": true,
+   "zoom": {
+    "at": 0.0,
+    "dur": 1.2,
+    "k": 1.35,
+    "x": 760,
+    "y": 520
+   },
+   "labels": [
+    {
+     "text": "POWER · PUMPS · WATER",
+     "x": 960,
+     "y": 820,
+     "at": 1.66,
+     "red": true
+    }
+   ],
+   "dur": 4.04
+  }
+ },
+ {
+  "file": "l_c06_s21.mp4",
+  "scene": "yk-list",
+  "p": {
+   "title": "THE LIST COMING BACK",
+   "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 6 JUNE 1942",
+   "steps": [
+    {
+     "at": 0.0,
+     "deg": 24,
+     "dur": 0.01
+    },
+    {
+     "at": 2.98,
+     "deg": 22,
+     "dur": 1.4
+    }
+   ],
+   "num_at": 99,
+   "labels": [
+    {
+     "text": "BACK BY 2 DEGREES",
+     "at": 3.22,
+     "red": true
+    }
+   ],
+   "dur": 6.04
+  }
+ },
+ {
+  "file": "l_c07_s03.mp4",
+  "scene": "yk-eras",
+  "p": {
+   "title": "I-168 · 6 JUNE 1942",
+   "kicker": "ANIMATION · SCHEMATIC · NOT THE REAL VIEW",
+   "periscope": true,
+   "moon": {
+    "at": 99,
+    "dur": 1,
+    "x": 1380,
+    "y": 300
+   },
+   "labels": [
+    {
+     "text": "INSIDE THE RING OF DESTROYERS",
+     "at": 2.58,
+     "x": 120,
+     "y": 330
+    }
+   ],
+   "dur": 5.62
+  }
+ },
+ {
+  "file": "l_c07_s04.mp4",
+  "scene": "yk-top",
+  "p": {
+   "title": "6 JUNE 1942 · I-168",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
+   "status": "UNDER TOW · LISTING",
+   "spread": {
+    "at": 2.76,
+    "dur": 2.6,
+    "hits": {
+     "hm": [
+      0
+     ],
+     "yk": [
+      1,
+      2
+     ]
+    },
+    "text": ""
+   },
+   "dur": 5.62
+  }
+ },
+ {
+  "file": "l_c07_s05.mp4",
+  "scene": "yk-top",
+  "p": {
+   "title": "6 JUNE 1942 · I-168",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
+   "status": "UNDER TOW · LISTING",
+   "spread": {
+    "at": -4.0,
+    "dur": 2.6,
+    "hits": {
+     "hm": [
+      0
+     ],
+     "yk": [
+      1,
+      2
+     ]
+    },
+    "text": ""
+   },
+   "hit_text": [
+    {
+     "who": "hm",
+     "i": 0,
+     "text": "1 HIT HAMMANN",
+     "at": 0.76,
+     "dx": -60,
+     "dy": 70
+    }
+   ],
+   "dur": 2.97
+  }
+ },
+ {
+  "file": "l_c07_s06.mp4",
+  "scene": "yk-top",
+  "p": {
+   "title": "6 JUNE 1942 · I-168",
+   "kicker": "ANIMATION · SCHEMATIC · NOT TO SCALE · POSITIONS APPROXIMATE",
+   "status": "UNDER TOW · LISTING",
+   "spread": {
+    "at": -7.0,
+    "dur": 2.6,
+    "hits": {
+     "hm": [
+      0
+     ],
+     "yk": [
+      1,
+      2
+     ]
+    },
+    "text": ""
+   },
+   "hit_text": [
+    {
+     "who": "hm",
+     "i": 0,
+     "text": "1 HIT HAMMANN",
+     "at": -1,
+     "dx": -60,
+     "dy": 70
+    },
+    {
+     "who": "yk",
+     "i": 1,
+     "text": "2 HIT YORKTOWN",
+     "at": 0.92,
+     "dx": 420,
+     "dy": 230
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE FOURTH MISSED",
+     "x": 1500,
+     "y": 300,
+     "at": 4.077
+    }
+   ],
+   "dur": 5.69
+  }
+ },
+ {
+  "file": "l_c07_s10.mp4",
+  "scene": "yk-count",
+  "p": {
+   "n": 241,
+   "down": 81,
+   "saved": 160,
+   "rate": 600,
+   "at": 0.05,
+   "title": "USS HAMMANN · 6 JUNE 1942",
+   "kicker": "ANIMATION · ONE MARK PER MAN · NHHC",
+   "phases": [
+    {
+     "at": 0.1,
+     "show": "all",
+     "big": "241",
+     "sub": "ABOARD"
+    },
+    {
+     "at": 2.9,
+     "show": "down",
+     "big": "81",
+     "sub": "81 OF 241 · DIED"
+    }
+   ],
+   "dur": 4.44
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_USS_Hammann_DD_412_completed_1939.jpg"
+  }
+ },
+ {
+  "file": "l_c07_s13.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.3,
+   "title": "TWO MORE HOLES · STILL AFLOAT",
+   "kicker": "ANIMATION · SCHEMATIC · POSITIONS APPROXIMATE · STARBOARD SIDE · 6 JUNE 1942",
+   "hits": [
+    {
+     "id": "s1",
+     "at": 1.16,
+     "hole": true,
+     "text": ""
+    },
+    {
+     "id": "s2",
+     "at": 1.64,
+     "hole": true,
+     "text": "TWO MORE HOLES",
+     "sub": "STILL AFLOAT",
+     "dx": -25
+    }
+   ],
+   "dur": 4.48
+  }
+ },
+ {
+  "file": "l_c07_s15.mp4",
+  "scene": "yk-list",
+  "p": {
+   "title": "ROLLED OVER TO PORT",
+   "kicker": "ANIMATION · SCHEMATIC · SEEN FROM ASTERN · 7 JUNE 1942, JUST AFTER DAWN",
+   "arc_red": false,
+   "steps": [
+    {
+     "at": 0.0,
+     "deg": 24,
+     "dur": 0.01
+    },
+    {
+     "at": 2.96,
+     "deg": 90,
+     "dur": 2.0
+    }
+   ],
+   "num_at": 99,
+   "labels": [
+    {
+     "text": "JUST AFTER DAWN · 7 JUNE 1942",
+     "at": 0.2,
+     "x": 1400,
+     "y": 300
+    }
+   ],
+   "dur": 5.51
+  }
+ },
+ {
+  "file": "l_c08_s01.mp4",
+  "scene": "yk-tele",
+  "p": {
+   "title": "WHERE WAS SHE?",
+   "ph": "ANIMATION · PHOTO: TRACK OF THE BATTLE OF MIDWAY, U.S. NAVY CHART, 1942 (NARA)",
+   "y0": 1936,
+   "y1": 2004,
+   "even": false,
+   "alt": false,
+   "items": [
+    {
+     "year": 1942,
+     "label": "SHE SANK",
+     "at": 0.2
+    },
+    {
+     "year": 1998,
+     "label": "",
+     "at": 0.6
+    }
+   ],
+   "span": {
+    "from": 1942,
+    "to": 1998,
+    "at": 0.89,
+    "text": "MORE THAN HALF A CENTURY"
+   },
+   "dur": 4.65
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_152914619.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s04.mp4",
+  "scene": "yk-depth",
+  "p": {
+   "title": "FOUND · MAY 1998",
+   "kicker": "ANIMATION · DEPTHS TO SCALE · SHIP ENLARGED · SCHEMATIC, NOT THE WRECK",
+   "depth_ft": 16650,
+   "axis_ft": 20000,
+   "depth_text": "MORE THAN 3 MILES",
+   "depth_sub": "≈16,600 FT",
+   "drop": {
+    "at": 0.1,
+    "dur": 1.2
+   },
+   "comps": [],
+   "found": {
+    "at": 2.4,
+    "text": "FOUND · MAY 1998",
+    "sub": "ROBERT BALLARD, WITH THE NAVY"
+   },
+   "floor_text": "FLOOR OF THE PACIFIC, NORTH OF MIDWAY",
+   "dur": 3.83
+  }
+ },
+ {
+  "file": "l_c08_s06.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.6,
+   "hl": "guns5",
+   "hl_at": 2.84,
+   "title": "UPRIGHT ON THE SEA FLOOR",
+   "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · AFTER THE 1998 AND 2023 SURVEYS",
+   "callouts": [
+    {
+     "x": 690,
+     "y": 56,
+     "text": "SOME GUNS STILL POINTING AT THE SKY",
+     "at": 3.54,
+     "up": 300
+    }
+   ],
+   "dur": 5.33
+  }
+ },
+ {
+  "file": "l_c08_s07.mp4",
+  "scene": "yk-tele",
+  "p": {
+   "title": "GOING BACK",
+   "ph": "ANIMATION · PHOTO: MIDWAY ATOLL, 2008 (USFWS)",
+   "y0": 1994,
+   "y1": 2028,
+   "even": false,
+   "alt": false,
+   "items": [
+    {
+     "year": 1998,
+     "label": "FOUND",
+     "at": 0.1
+    },
+    {
+     "year": 2023,
+     "label": [
+      "NAUTILUS",
+      "LIVE DIVES"
+     ],
+     "at": 0.32,
+     "red": true
+    }
+   ],
+   "dur": 4.13
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Midway_Atoll_aerial_photo_2008.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s09.mp4",
+  "scene": "yk-depth",
+  "p": {
+   "title": "THE DEEPEST DIVES THAT TEAM HAD EVER MADE",
+   "kicker": "ANIMATION · DEPTHS TO SCALE · SCHEMATIC, NOT THE WRECK",
+   "depth_ft": 16650,
+   "axis_ft": 20000,
+   "depth_text": "MORE THAN 3 MILES",
+   "depth_sub": "≈16,600 FT",
+   "drop": {
+    "at": -3,
+    "dur": 0.5
+   },
+   "comps": [
+    {
+     "ft": 12500,
+     "text": "TITANIC",
+     "sub": "12,500 FT",
+     "at": 0.3
+    }
+   ],
+   "found": null,
+   "floor_text": "FLOOR OF THE PACIFIC, NORTH OF MIDWAY",
+   "dur": 3.43
+  }
+ },
+ {
+  "file": "l_c08_s10.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.3,
+   "hl": "deck",
+   "hl_at": 0.24,
+   "title": "SLOWLY COLLAPSING",
+   "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · OCEAN EXPLORATION TRUST / NOAA, 2023",
+   "callouts": [
+    {
+     "x": 760,
+     "y": 56,
+     "text": "FLIGHT DECK AND BOW",
+     "sub": "SLOWLY COLLAPSING",
+     "at": 1.0,
+     "up": 300,
+     "red": true
+    }
+   ],
+   "dur": 3.36
+  }
+ },
+ {
+  "file": "l_c08_s12.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.3,
+   "zoom_at": -2,
+   "fx": 430,
+   "title": "INSIDE HER HANGAR",
+   "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · NOAA OCEAN EXPLORATION (EX2503)",
+   "only": [
+    "hangar"
+   ],
+   "lit": [
+    {
+     "id": "hangar",
+     "at": 3.28,
+     "v": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "id": "hangar",
+     "at": 3.28,
+     "text": "A ROBOT LOOKS INTO HER HANGAR"
+    }
+   ],
+   "dur": 4.66
+  }
+ },
+ {
+  "file": "l_c08_s13.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "INSIDE HER HANGAR, APRIL 2025",
+   "head_red": "",
+   "kicker": "ANIMATION · NOAA OKEANOS EXPLORER · FOUND",
+   "cards": [
+    {
+     "tag": "FOUND",
+     "kind": "text",
+     "lines": [
+      "A HAND-PAINTED",
+      "MURAL"
+     ],
+     "small": "A CHART OF THE YORKTOWN'S CRUISES",
+     "at": 2.757
+    }
+   ],
+   "dur": 6.21
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_158704916.jpg"
+  }
+ },
+ {
+  "file": "l_c08_s14.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "INSIDE HER HANGAR, APRIL 2025",
+   "head_red": "",
+   "kicker": "ANIMATION · NOAA OKEANOS EXPLORER · FOUND",
+   "cards": [
+    {
+     "tag": "FOUND",
+     "kind": "text",
+     "lines": [
+      "A HAND-PAINTED",
+      "MURAL"
+     ],
+     "small": "A CHART OF THE YORKTOWN'S CRUISES",
+     "at": -1
+    },
+    {
+     "tag": "FOUND",
+     "kind": "text",
+     "lines": [
+      "WHAT LOOKS LIKE",
+      "A 1941 FORD"
+     ],
+     "small": "STATION WAGON (TENTATIVE)",
+     "at": 1.86
+    }
+   ],
+   "dur": 4.34
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_158704916.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s02.mp4",
+  "scene": "yk-case",
+  "p": {
+   "focus": 0,
+   "title": "THE SUNKEN MILITARY CRAFT ACT",
+   "kicker": "SOURCE: PUBLIC LAW 108-375, TITLE XIV (28 OCT 2004)",
+   "strip": false,
+   "cards": [
+    {
+     "date": "28 OCT 2004",
+     "tag": "U.S. CONGRESS",
+     "lines": [
+      "THE SUNKEN",
+      "MILITARY CRAFT ACT"
+     ],
+     "cap": "PAGE: PUBLIC LAW 108-375, 118 STAT. 2094"
+    }
+   ],
+   "dur": 4.96
+  },
+  "assets": {
+   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s06.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "SUNKEN MILITARY CRAFT ACT, 2004",
+   "head_red": "",
+   "kicker": "WHAT THE LAW SAYS",
+   "cards": [
+    {
+     "tag": "SEC. 1402",
+     "kind": "text",
+     "lines": [
+      "NO DISTURBING IT",
+      "WITHOUT A PERMIT"
+     ],
+     "at": 3.44,
+     "red": true
+    }
+   ],
+   "dur": 5.49
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_496079769_c.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s07.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "SUNKEN MILITARY CRAFT ACT, 2004",
+   "head_red": "",
+   "kicker": "WHAT THE LAW SAYS",
+   "cards": [
+    {
+     "tag": "SEC. 1402",
+     "kind": "text",
+     "lines": [
+      "NO DISTURBING IT",
+      "WITHOUT A PERMIT"
+     ],
+     "at": -1,
+     "red": true
+    },
+    {
+     "tag": "NAVY PERMITS ONLY FOR",
+     "kind": "text",
+     "lines": [
+      "ARCHAEOLOGY",
+      "HISTORY · EDUCATION"
+     ],
+     "at": 2.2
+    }
+   ],
+   "dur": 5.6
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_496079769_c.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s11.mp4",
+  "scene": "yk-route",
+  "p": {
+   "title": "THE JAVA SEA",
+   "kicker": "ANIMATION · POSITIONS APPROXIMATE · MAP: NATURAL EARTH",
+   "view0": {
+    "lon": 112,
+    "lat": -4.0,
+    "ppd": 60
+   },
+   "xs": [
+    {
+     "lon": 112.0,
+     "lat": -5.2,
+     "text": "ALLIED WARSHIPS SUNK IN 1942",
+     "sub": "POSITIONS APPROXIMATE",
+     "at": 0.34,
+     "dy": 90
+    }
+   ],
+   "dur": 5.45
+  }
+ },
+ {
+  "file": "l_c09_s12.mp4",
+  "scene": "yk-board",
+  "p": {
+   "head": "THE JAVA SEA",
+   "head_red": "",
+   "kicker": "WHAT THE LAW IS BUILT TO STOP",
+   "cards": [
+    {
+     "tag": "SUNK IN 1942",
+     "kind": "text",
+     "lines": [
+      "ALLIED",
+      "WARSHIPS"
+     ],
+     "at": 0.1
+    },
+    {
+     "tag": "SINCE THEN",
+     "kind": "text",
+     "lines": [
+      "TORN APART",
+      "FOR SCRAP"
+     ],
+     "at": 3.12,
+     "red": true
+    }
+   ],
+   "dur": 3.75
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/nara_280957396.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s16.mp4",
+  "scene": "yk-case",
+  "p": {
+   "focus": 0,
+   "title": "A SITE OF EXTRAORDINARY CHARACTER",
+   "kicker": "SOURCE: U.S. NAVY · NAVAL HISTORY AND HERITAGE COMMAND (VIA NOAA, 2025)",
+   "strip": false,
+   "stamp": "LOOK · RECORD · LEAVE",
+   "stamp_at": 99,
+   "cards": [
+    {
+     "date": "2023",
+     "tag": "U.S. NAVY",
+     "lines": [
+      "HER GRAVE: A SITE OF",
+      "EXTRAORDINARY",
+      "CHARACTER"
+     ],
+     "cap": "PHOTO: USS YORKTOWN, 1937 (U.S. NAVY)"
+    }
+   ],
+   "dur": 3.89
+  },
+  "assets": {
+   "img0.jpg": "footage/src/photos/nara_496079775_c.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s22.mp4",
+  "scene": "yk-tele",
+  "p": {
+   "title": "PAPAHĀNAUMOKUĀKEA",
+   "ph": "ANIMATION · PHOTO: MIDWAY ATOLL, 2008 (USFWS)",
+   "y0": 2003,
+   "y1": 2028,
+   "even": false,
+   "alt": false,
+   "items": [
+    {
+     "year": 2006,
+     "label": "MONUMENT",
+     "at": 0.1
+    },
+    {
+     "year": 2016,
+     "label": [
+      "EXPANDED",
+      "OVER HER"
+     ],
+     "at": 3.7,
+     "red": true
+    }
+   ],
+   "note": {
+    "text": "HER WRECK LIES FAR NORTH OF THE ATOLL",
+    "at": 0.3,
+    "size": 34
+   },
+   "dur": 5.57
+  },
+  "assets": {
+   "bg.jpg": "footage/src/photos/cm_Midway_Atoll_aerial_photo_2008.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s29.mp4",
+  "scene": "yk-light",
+  "p": {
+   "ticks": [
+    0.78,
+    99,
+    99
+   ],
+   "title": "WHY NO ONE MAY TOUCH HER",
+   "kicker": "THE ANSWER",
+   "cards": [
+    {
+     "label": "SHE STILL BELONGS TO THE NAVY",
+     "cap": "PUBLIC LAW 108-375, 2004",
+     "red": true
+    },
+    {
+     "label": "INSIDE A VAST PROTECTED OCEAN",
+     "cap": "NOAA MAP, 2016"
+    },
+    {
+     "label": "A WAR GRAVE",
+     "cap": "USS YORKTOWN, 1937 (U.S. NAVY)"
+    }
+   ],
+   "dur": 3.59
+  },
+  "assets": {
+   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg",
+   "img1.jpg": "footage/src/photos/cm_Map_PMNM_2016.jpg",
+   "img2.jpg": "footage/src/photos/nara_496079775_c.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s31.mp4",
+  "scene": "yk-light",
+  "p": {
+   "ticks": [
+    -1,
+    2.18,
+    99
+   ],
+   "title": "WHY NO ONE MAY TOUCH HER",
+   "kicker": "THE ANSWER",
+   "cards": [
+    {
+     "label": "SHE STILL BELONGS TO THE NAVY",
+     "cap": "PUBLIC LAW 108-375, 2004",
+     "red": true
+    },
+    {
+     "label": "INSIDE A VAST PROTECTED OCEAN",
+     "cap": "NOAA MAP, 2016"
+    },
+    {
+     "label": "A WAR GRAVE",
+     "cap": "USS YORKTOWN, 1937 (U.S. NAVY)"
+    }
+   ],
+   "dur": 4.88
+  },
+  "assets": {
+   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg",
+   "img1.jpg": "footage/src/photos/cm_Map_PMNM_2016.jpg",
+   "img2.jpg": "footage/src/photos/nara_496079775_c.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s32.mp4",
+  "scene": "yk-light",
+  "p": {
+   "ticks": [
+    -1,
+    -1,
+    2.18
+   ],
+   "title": "WHY NO ONE MAY TOUCH HER",
+   "kicker": "THE ANSWER",
+   "cards": [
+    {
+     "label": "SHE STILL BELONGS TO THE NAVY",
+     "cap": "PUBLIC LAW 108-375, 2004",
+     "red": true
+    },
+    {
+     "label": "INSIDE A VAST PROTECTED OCEAN",
+     "cap": "NOAA MAP, 2016"
+    },
+    {
+     "label": "A WAR GRAVE",
+     "cap": "USS YORKTOWN, 1937 (U.S. NAVY)"
+    }
+   ],
+   "dur": 2.71
+  },
+  "assets": {
+   "img0.jpg": "../../footage/docs/pl108_375_p284.jpg",
+   "img1.jpg": "footage/src/photos/cm_Map_PMNM_2016.jpg",
+   "img2.jpg": "footage/src/photos/nara_496079775_c.jpg"
+  }
+ },
+ {
+  "file": "l_c09_s37.mp4",
+  "scene": "yk-cut",
+  "p": {
+   "zoom": 1.0,
+   "zoom_at": -2,
+   "fx": 420,
+   "title": "CAMERAS INSIDE EVERY DECK?",
+   "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK · ONE SIDE OF THE DEBATE",
+   "ghost": 0.6,
+   "lit": [
+    {
+     "id": "hangar",
+     "at": 0.3,
+     "v": 0.4
+    },
+    {
+     "id": "berth",
+     "at": 0.7,
+     "v": 0.4
+    },
+    {
+     "id": "boiler",
+     "at": 1.1,
+     "v": 0.4
+    },
+    {
+     "id": "engine",
+     "at": 1.5,
+     "v": 0.4
+    },
+    {
+     "id": "fwdmag",
+     "at": 1.9,
+     "v": 0.4
+    }
+   ],
+   "dur": 6.27
+  }
+ },
+ {
+  "file": "l_c09_s41.mp4",
+  "scene": "yk-plan",
+  "p": {
+   "draw": 0.5,
+   "hl": "guns5",
+   "hl_at": 1.44,
+   "title": "STILL SITTING UPRIGHT",
+   "kicker": "ANIMATION · SCHEMATIC, NOT THE WRECK",
+   "callouts": [
+    {
+     "x": 690,
+     "y": 56,
+     "text": "SOME GUNS STILL POINTING AT THE SKY",
+     "at": 2.1,
+     "up": 300
+    }
+   ],
+   "dur": 3.89
+  }
+ }
+]

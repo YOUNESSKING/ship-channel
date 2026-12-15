@@ -1,0 +1,395 @@
+{
+ "key": "c01",
+ "title": "USS Yorktown · Hook",
+ "words": "../build/words.json",
+ "audio_offset": 0.0,
+ "clips_dir": "../segments",
+ "duration": 60.698,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NORTH OF MIDWAY<small>THE CENTRAL PACIFIC</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MIDWAY ATOLL",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN · MORE THAN 3 MILES DOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -176.4,
+       "lat": 25.6,
+       "alt": 1250,
+       "look": [
+        -176.7,
+        29.6
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.4,
+       "lon": -176.5,
+       "lat": 26.4,
+       "alt": 1050,
+       "look": [
+        -176.7,
+        29.8
+       ],
+       "fov": 40
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -177.37,
+       "lat": 28.21,
+       "at": 0.1
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.3
+      }
+     ],
+     "rings": [
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "color": 10476784,
+       "radius": 6,
+       "at": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t3.51",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.58",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t10.79",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/docs/pl108_375_p284.jpg",
+    "boxes": [
+     [
+      0.299,
+      0.818,
+      0.818,
+      0.83
+     ],
+     [
+      0.299,
+      0.83,
+      0.819,
+      0.842
+     ],
+     [
+      0.364,
+      0.856,
+      0.706,
+      0.867
+     ]
+    ],
+    "kicker": "PUBLIC LAW 108-375 · SUNKEN MILITARY CRAFT ACT, 2004 · SEC. 1402",
+    "at": 0.3,
+    "line_at": [
+     "@even",
+     "@unless",
+     "@permit"
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t14.31",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t16.29",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t20.81",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s07.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "EXPERTS SAID AT LEAST",
+    "number": "3",
+    "number_at": "@three",
+    "y": 285,
+    "unit": "MONTHS",
+    "subline": "IN A SHIPYARD"
+   }
+  },
+  {
+   "id": "s08",
+   "start": "t24.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t27.37",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s09.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "MIDWAY, 4 JUNE 1942",
+    "number": "3",
+    "number_at": "@three",
+    "y": 285,
+    "side": "left",
+    "unit": "BOMBS",
+    "subline": "AND TWO TORPEDOES"
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t31.24",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t32.89",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t35.04",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t38.87",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s13.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SO WHY IS NO ONE ALLOWED",
+      "at": 0.1,
+      "size": 86
+     },
+     {
+      "text": "TO TOUCH THE USS YORKTOWN?",
+      "at": "@touch",
+      "size": 104,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t42.69",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t45.69",
+   "sfx": false,
+   "clip": {
+    "file": "c01_s15.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ONE OF THE CARRIERS THAT WON IT",
+      "at": "@carriers",
+      "size": 80
+     },
+     {
+      "text": "SHOULD STILL HAVE BEEN IN DRY DOCK",
+      "at": "@dry",
+      "size": 92,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t51.23",
+   "sfx": false,
+   "clip": {
+    "file": "l_c01_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t57.09",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/docs/pl108_375_p287.jpg",
+    "boxes": [
+     [
+      0.214,
+      0.211,
+      0.636,
+      0.223
+     ],
+     [
+      0.247,
+      0.224,
+      0.701,
+      0.235
+     ]
+    ],
+    "kicker": "PUBLIC LAW 108-375 · SUNKEN MILITARY CRAFT ACT, 2004 · SEC. 1406",
+    "at": 0.3,
+    "line_at": [
+     "@finders",
+     "@keepers"
+    ]
+   }
+  }
+ ]
+}

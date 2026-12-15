@@ -1,0 +1,404 @@
+{
+ "key": "c06",
+ "title": "USS Yorktown · Going Back",
+ "words": "../build/words.json",
+ "audio_offset": 421.624,
+ "clips_dir": "../segments",
+ "duration": 90.557,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s01.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "IT LOOKED LIKE THE END",
+      "at": 0.05,
+      "size": 92
+     },
+     {
+      "text": "IT WASN'T.",
+      "at": "@wasn't",
+      "size": 130,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.5
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t3.89",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.33",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t10.53",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t13.85",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t17.66",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t23.49",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t28.93",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s08.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "THE DESTROYER LEFT TO GUARD HER",
+    "text": "USS HUGHES",
+    "at": 0.3,
+    "y": 465
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t34.90",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "TWO MEN, LEFT BEHIND",
+      "at": 0.05,
+      "size": 92
+     },
+     {
+      "text": "STILL ALIVE ABOARD",
+      "at": "@alive",
+      "size": 108,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t39.26",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t44.54",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s11.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AND SHE WAS STILL AFLOAT",
+      "at": "@still",
+      "size": 88
+     },
+     {
+      "text": "MAYBE SHE COULD BE SAVED",
+      "at": "@Maybe",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t50.16",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "UNDER TOW<small>5-6 JUNE 1942 · ABOUT 2 KNOTS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN · TUG VIREO",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -175.9,
+       "lat": 29.2,
+       "alt": 420,
+       "look": [
+        -176.0,
+        31.2
+       ],
+       "fov": 38
+      },
+      {
+       "t": 5.0,
+       "lon": -175.8,
+       "lat": 29.6,
+       "alt": 360,
+       "look": [
+        -175.9,
+        31.2
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -176.3,
+       "lat": 31.3,
+       "at": 0.3
+      }
+     ],
+     "dashed": [
+      {
+       "pts": [
+        [
+         -176.3,
+         31.3
+        ],
+        [
+         -175.6,
+         31.0
+        ]
+       ],
+       "color": 10476784,
+       "at": 0.6,
+       "dur": 4.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "start": "t55.59",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t60.49",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t65.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t67.92",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t70.05",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t72.51",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t76.21",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t79.89",
+   "sfx": false,
+   "clip": {
+    "file": "c06_s20.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s21",
+   "start": "t84.86",
+   "sfx": false,
+   "clip": {
+    "file": "l_c06_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

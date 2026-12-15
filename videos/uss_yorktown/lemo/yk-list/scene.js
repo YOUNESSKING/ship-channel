@@ -33,10 +33,10 @@ window.render = (t) => {
   g.save(); g.strokeStyle = th.line; g.globalAlpha = 0.7; g.lineWidth = 1.6; g.setLineDash([12, 10]); g.beginPath(); g.moveTo(80, WY); g.lineTo(W - 80, WY); g.stroke(); g.restore();
   // protractor: vertical reference + the mast line, arc between, number
   if (d > 0.3) { const top = P_([0, 70]), base = [CX, WY - 4 * S]; const r = 66 * S - 4 * S; g.save(); g.strokeStyle = th.soft; g.lineWidth = 2; g.setLineDash([8, 8]); g.beginPath(); g.moveTo(base[0], base[1]); g.lineTo(base[0], base[1] - r - 30); g.stroke(); g.setLineDash([]);
-    g.strokeStyle = C.red; g.lineWidth = 4; g.shadowColor = C.red; g.shadowBlur = 10; g.beginPath(); g.arc(base[0], base[1], r * 0.9, -Math.PI / 2 - a, -Math.PI / 2, false); g.stroke(); g.restore(); }
+    g.strokeStyle = P.arc_red === false ? C.ice : C.red; g.lineWidth = 4; g.shadowColor = P.arc_red === false ? C.ice : C.red; g.shadowBlur = 10; g.beginPath(); g.arc(base[0], base[1], r * 0.9, -Math.PI / 2 - a, -Math.PI / 2, false); g.stroke(); g.restore(); }
   { const na = eo(seg(t, P.num_at, P.num_at + 0.4)); if (na > 0) { g.globalAlpha = na; T(g, `${Math.round(d)}${P.unit}`, 400, 470, '700 150px IB', C.red, 'center', TX); T(g, 'LIST TO PORT', 400, 526, '500 30px JM', th.sub, 'center', TX); g.globalAlpha = 1; } }
   if (P.side_labels) { T(g, 'PORT', CX - 48 * S, WY + 190, '500 30px JM', th.sub, 'center', TX); T(g, 'STARBOARD', CX + 48 * S, WY + 190, '500 30px JM', th.sub, 'center', TX); }
-  for (const l of P.labels || []) { const la = eo(seg(t, l.at, l.at + 0.35)); if (la <= 0) continue; g.globalAlpha = la; T(g, l.text, l.x, l.y, '700 38px IB', l.red ? C.red : th.text, l.align || 'center', TX); if (l.sub) T(g, l.sub, l.x, l.y + 40, '500 28px JM', th.sub, l.align || 'center', TX); g.globalAlpha = 1; }
+  for (const l of P.labels || []) { const la = eo(seg(t, l.at, l.at + 0.35)); if (la <= 0) continue; g.globalAlpha = la; T(g, l.text, l.x ?? 400, l.y ?? 600, '700 38px IB', l.red ? C.red : th.text, l.align || 'center', TX); if (l.sub) T(g, l.sub, l.x ?? 400, (l.y ?? 600) + 40, '500 28px JM', th.sub, l.align || 'center', TX); g.globalAlpha = 1; }
   { const gr = g.createLinearGradient(0, 0, 0, 230); gr.addColorStop(0, th.name === 'paper' ? 'rgba(244,241,234,0.95)' : 'rgba(11,26,44,0.95)'); gr.addColorStop(1, 'rgba(11,26,44,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, 230); }
   T(g, P.title, 120, 130, '700 56px IB', th.text, 'left', TX); T(g, P.kicker, 120, 178, '500 28px JM', th.sub, 'left', TX);
 };

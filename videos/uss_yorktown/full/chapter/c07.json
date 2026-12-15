@@ -1,0 +1,357 @@
+{
+ "key": "c07",
+ "title": "USS Yorktown · Four Torpedoes",
+ "words": "../build/words.json",
+ "audio_offset": 512.181,
+ "clips_dir": "../segments",
+ "duration": 78.011,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "I-168<small>DAWN, 6 JUNE 1942</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "USS YORKTOWN",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>I-168 · JAPANESE SUBMARINE",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -175.4,
+       "lat": 28.4,
+       "alt": 520,
+       "look": [
+        -175.9,
+        30.8
+       ],
+       "fov": 38
+      },
+      {
+       "t": 5.0,
+       "lon": -175.6,
+       "lat": 28.9,
+       "alt": 420,
+       "look": [
+        -175.9,
+        30.9
+       ],
+       "fov": 38
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -175.9,
+       "lat": 31.1,
+       "at": 0.2
+      },
+      {
+       "lon": -175.6,
+       "lat": 30.0,
+       "at": 0.8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t4.93",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s02.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "UNDER LT. CDR. YAHACHI TANABE",
+    "text": "I-168",
+    "at": 0.2,
+    "y": 465
+   }
+  },
+  {
+   "id": "s03",
+   "start": "t9.62",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t14.90",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t20.17",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t22.78",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t28.13",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t30.81",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t34.73",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AN EXPLOSION BENEATH THE MEN IN THE WATER",
+      "at": 0.05,
+      "size": 70
+     },
+     {
+      "text": "MOST LIKELY HER OWN DEPTH CHARGES",
+      "at": "@depth",
+      "size": 80
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t38.48",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t42.57",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s11.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE SHIP THAT CAME TO SAVE HER",
+      "at": "@ship",
+      "size": 84
+     },
+     {
+      "text": "DIED BEFORE HER",
+      "at": "@died",
+      "size": 110
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s12",
+   "start": "t47.96",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t52.52",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s13.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s14",
+   "start": "t56.65",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t58.57",
+   "sfx": false,
+   "clip": {
+    "file": "l_c07_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t63.73",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t68.59",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t72.37",
+   "sfx": false,
+   "clip": {
+    "file": "c07_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "MOST OF HER CREW SURVIVED",
+      "at": 0.05,
+      "size": 92
+     },
+     {
+      "text": "ORDERED OFF WHILE THERE WAS STILL TIME",
+      "at": "@ordered",
+      "size": 70
+     }
+    ],
+    "dim": 0.6
+   }
+  }
+ ]
+}

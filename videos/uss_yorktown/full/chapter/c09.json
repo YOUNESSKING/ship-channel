@@ -1,0 +1,1020 @@
+{
+ "key": "c09",
+ "title": "USS Yorktown · Finders Are Not Keepers",
+ "words": "../build/words.json",
+ "audio_offset": 670.427,
+ "clips_dir": "../segments",
+ "duration": 175.433,
+ "fade_out": 0.6,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s01.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "BECAUSE NOBODY",
+      "at": 0.05,
+      "size": 96
+     },
+     {
+      "text": "IS ALLOWED TO",
+      "at": "@allowed",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t2.57",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.18",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/docs/pl108_375_p284.jpg",
+    "boxes": [
+     [
+      0.332,
+      0.706,
+      0.818,
+      0.718
+     ],
+     [
+      0.364,
+      0.731,
+      0.819,
+      0.743
+     ],
+     [
+      0.364,
+      0.757,
+      0.819,
+      0.769
+     ],
+     [
+      0.332,
+      0.769,
+      0.664,
+      0.781
+     ]
+    ],
+    "kicker": "PUBLIC LAW 108-375 · SUNKEN MILITARY CRAFT ACT, 2004 · SEC. 1401",
+    "at": 0.2,
+    "line_at": [
+     0.2,
+     "@property",
+     1.6,
+     2.4
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "start": "t12.28",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s04.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHEREVER THEY LIE",
+      "at": 0.05,
+      "size": 96
+     },
+     {
+      "text": "NO MATTER WHEN THEY SANK",
+      "at": "@when",
+      "size": 92,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s05",
+   "start": "t17.37",
+   "sfx": false,
+   "template": "doc_quote",
+   "variant": "page",
+   "params": {
+    "image": "../../footage/docs/pl108_375_p287.jpg",
+    "boxes": [
+     [
+      0.214,
+      0.211,
+      0.636,
+      0.223
+     ],
+     [
+      0.247,
+      0.224,
+      0.701,
+      0.235
+     ],
+     [
+      0.214,
+      0.274,
+      0.701,
+      0.285
+     ]
+    ],
+    "kicker": "PUBLIC LAW 108-375 · SUNKEN MILITARY CRAFT ACT, 2004 · SEC. 1406",
+    "at": 0.1,
+    "line_at": [
+     0.1,
+     0.8,
+     "@salvage"
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "start": "t21.33",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t26.47",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t31.72",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s08.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "FINES RUN TO",
+    "number": "6",
+    "number_at": "@six",
+    "y": 285,
+    "unit": "FIGURES",
+    "subline": "FOR EVERY DAY OF A VIOLATION"
+   }
+  },
+  {
+   "id": "s09",
+   "start": "t35.96",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s09.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "WHY DOES THAT MATTER,",
+      "at": 0.05,
+      "size": 92
+     },
+     {
+      "text": "THREE MILES DOWN?",
+      "at": "@three",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t38.62",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s10.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "ELSEWHERE",
+      "at": 0.05,
+      "size": 100
+     },
+     {
+      "text": "IT HAS ALREADY HAPPENED",
+      "at": "@already",
+      "size": 96,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s11",
+   "start": "t41.00",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t46.10",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t49.50",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s13.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SOME ALMOST COMPLETELY",
+      "at": 0.05,
+      "size": 90
+     },
+     {
+      "text": "GONE FROM THE SEA FLOOR",
+      "at": "@gone",
+      "size": 96
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t53.63",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s14.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "GRAVES, SOLD FOR STEEL.",
+      "at": 0.05,
+      "size": 104
+     },
+     {
+      "text": "THAT IS WHAT THE LAW IS BUILT TO STOP",
+      "at": "@law",
+      "size": 70,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s15",
+   "start": "t58.13",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s15.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "LEGALLY",
+    "text": "SHE STILL BELONGS TO THE NAVY",
+    "at": "@belongs",
+    "y": 465
+   }
+  },
+  {
+   "id": "s16",
+   "start": "t63.48",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s16.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s17",
+   "start": "t67.02",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t70.58",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s18.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE ONLY PERMITS ON OFFER",
+      "at": 0.05,
+      "size": 88
+     },
+     {
+      "text": "ARE SPECIAL ONES",
+      "at": "@special",
+      "size": 108,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s19",
+   "start": "t74.78",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s19.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "LOOK.",
+      "at": "@Look",
+      "size": 130
+     },
+     {
+      "text": "RECORD.",
+      "at": "@Record",
+      "size": 130
+     },
+     {
+      "text": "LEAVE.",
+      "at": "@Leave",
+      "size": 130,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s20",
+   "start": "t78.23",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "PAPAHĀNAUMOKUĀKEA<small>NORTHWESTERN HAWAIIAN ISLANDS</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MIDWAY ATOLL",
+      "cls": "place"
+     },
+     {
+      "text": "FRENCH FRIGATE SHOALS",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -168.5,
+       "lat": 15.5,
+       "alt": 2300,
+       "look": [
+        -168.5,
+        25.0
+       ],
+       "fov": 42
+      },
+      {
+       "t": 4.5,
+       "lon": -169.5,
+       "lat": 16.8,
+       "alt": 2100,
+       "look": [
+        -170.0,
+        25.4
+       ],
+       "fov": 42
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -177.37,
+       "lat": 28.21,
+       "at": 0.3
+      },
+      {
+       "lon": -166.2,
+       "lat": 23.8,
+       "at": 0.6
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 1.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t82.29",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t86.61",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s22.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s23",
+   "start": "t91.83",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s23.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "2025",
+      "at": 0.05,
+      "size": 120,
+      "color": "#D9572B"
+     },
+     {
+      "text": "A NATIONAL MARINE SANCTUARY",
+      "at": "@sanctuary",
+      "size": 88
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s24",
+   "start": "t95.89",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s24.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THE RULES KEEP CHANGING",
+      "at": 0.05,
+      "size": 92
+     },
+     {
+      "text": "HER PROTECTION DOES NOT DEPEND ON THEM",
+      "at": "@protection",
+      "size": 72,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t101.20",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t104.16",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t107.94",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s27.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "A WAR GRAVE",
+      "at": "@grave",
+      "size": 130
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s28",
+   "start": "t111.69",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s28.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SO WHY IS NO ONE ALLOWED",
+      "at": 0.05,
+      "size": 86
+     },
+     {
+      "text": "TO TOUCH HER?",
+      "at": "@touch",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s29",
+   "start": "t115.50",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s29.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s30",
+   "start": "t118.74",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s30.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s31",
+   "start": "t121.73",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s31.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s32",
+   "start": "t126.26",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s32.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s33",
+   "start": "t128.62",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s33.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s34",
+   "start": "t131.74",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s34.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s35",
+   "start": "t134.72",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s35.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s36",
+   "start": "t137.44",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s36.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s37",
+   "start": "t140.20",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s37.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s38",
+   "start": "t146.12",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s38.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "OTHERS SAY HER DEAD",
+      "at": 0.05,
+      "size": 96
+     },
+     {
+      "text": "SHOULD BE LEFT IN PEACE",
+      "at": "@peace",
+      "size": 100
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s39",
+   "start": "t148.98",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s39.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "SHOULD ANYONE EVER BE",
+      "at": "@anyone",
+      "size": 92
+     },
+     {
+      "text": "ALLOWED TO TOUCH HER?",
+      "at": "@touch",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.6
+   }
+  },
+  {
+   "id": "s40",
+   "start": "t153.60",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "NORTH OF MIDWAY<small>TODAY</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MIDWAY ATOLL",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN · MORE THAN 3 MILES DOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -176.5,
+       "lat": 26.4,
+       "alt": 1050,
+       "look": [
+        -176.7,
+        29.8
+       ],
+       "fov": 40
+      },
+      {
+       "t": 3.6,
+       "lon": -176.4,
+       "lat": 25.6,
+       "alt": 1250,
+       "look": [
+        -176.7,
+        29.6
+       ],
+       "fov": 40
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -177.37,
+       "lat": 28.21,
+       "at": 0.1
+      },
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "at": 0.2
+      }
+     ],
+     "rings": [
+      {
+       "lon": -176.6,
+       "lat": 30.6,
+       "color": 10476784,
+       "radius": 6,
+       "at": 0.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s41",
+   "start": "t156.76",
+   "sfx": false,
+   "clip": {
+    "file": "l_c09_s41.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s42",
+   "start": "t160.31",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s42.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "AND NO ONE IS ALLOWED",
+      "at": 0.05,
+      "size": 96
+     },
+     {
+      "text": "TO TOUCH HER.",
+      "at": "@touch",
+      "size": 120,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s43",
+   "start": "t162.05",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s43.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s44",
+   "start": "t167.87",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s44.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s45",
+   "start": "t171.65",
+   "sfx": false,
+   "clip": {
+    "file": "c09_s45.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  }
+ ]
+}

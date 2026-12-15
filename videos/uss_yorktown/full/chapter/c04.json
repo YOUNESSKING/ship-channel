@@ -1,0 +1,510 @@
+{
+ "key": "c04",
+ "title": "USS Yorktown · Noon",
+ "words": "../build/words.json",
+ "audio_offset": 260.414,
+ "clips_dir": "../segments",
+ "duration": 96.547,
+ "fade_out": 0.0,
+ "res": 1080,
+ "anim_theme": {
+  "hue": 205,
+  "sat": 0.85
+ },
+ "font": "oswald",
+ "shots": [
+  {
+   "id": "s01",
+   "start": "t0.00",
+   "sfx": false,
+   "template": "three_scene",
+   "variant": "scene",
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
+   "params": {
+    "scene": "map_flight",
+    "pins": [
+     {
+      "text": "MIDWAY<small>4 JUNE 1942</small>",
+      "cls": "banner"
+     },
+     {
+      "text": "MIDWAY ATOLL",
+      "cls": "place"
+     },
+     {
+      "text": "JAPANESE CARRIERS",
+      "cls": "place"
+     },
+     {
+      "text": "<i></i>USS YORKTOWN",
+      "cls": ""
+     }
+    ],
+    "opts": {
+     "exag": 4,
+     "sea": 0.6,
+     "seaColor": 3104634,
+     "exposure": 1.45,
+     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
+     "fog": [
+      5596527,
+      0.00025
+     ],
+     "sun": {
+      "az": 120,
+      "el": 35
+     },
+     "css_filter": "saturate(.8) contrast(1.08)",
+     "film": {
+      "grain": 0.0,
+      "vignette": 0.6
+     },
+     "map": "central_pacific",
+     "keys": [
+      {
+       "t": 0,
+       "lon": -177.2,
+       "lat": 24.8,
+       "alt": 1300,
+       "look": [
+        -177.6,
+        30.0
+       ],
+       "fov": 40
+      },
+      {
+       "t": 5.0,
+       "lon": -177.4,
+       "lat": 25.8,
+       "alt": 1050,
+       "look": [
+        -177.6,
+        30.4
+       ],
+       "fov": 40
+      }
+     ],
+     "pins": [
+      {
+       "fixed": [
+        36,
+        78
+       ],
+       "at": 0
+      },
+      {
+       "lon": -177.37,
+       "lat": 28.21,
+       "at": 0.1
+      },
+      {
+       "lon": -179.3,
+       "lat": 30.6,
+       "at": 0.5
+      },
+      {
+       "lon": -176.0,
+       "lat": 32.2,
+       "at": 0.9
+      }
+     ],
+     "rings": [
+      {
+       "lon": -176.0,
+       "lat": 32.2,
+       "color": 14243627,
+       "radius": 4,
+       "at": 0.9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": "t5.26",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s02.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s03",
+   "start": "t7.80",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s03.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s04",
+   "start": "t10.49",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s04.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s05",
+   "start": "t14.14",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s05.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s06",
+   "start": "t16.86",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s06.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s07",
+   "start": "t19.81",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s07.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s08",
+   "start": "t23.22",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s08.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s09",
+   "start": "t28.44",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s09.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "GOT THROUGH",
+    "number": "7",
+    "number_at": "@Seven",
+    "y": 285
+   }
+  },
+  {
+   "id": "s10",
+   "start": "t30.06",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s10.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s11",
+   "start": "t31.59",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s11.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s12",
+   "start": "t36.64",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s12.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s13",
+   "start": "t41.42",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s13.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "WITHIN ABOUT",
+    "number": "30",
+    "number_at": "@half",
+    "y": 285,
+    "side": "left",
+    "unit": "MINUTES",
+    "subline": "A DEAD STOP"
+   }
+  },
+  {
+   "id": "s14",
+   "start": "t45.25",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s14.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s15",
+   "start": "t49.07",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s15.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s16",
+   "start": "t53.03",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s16.mp4",
+    "push": null
+   },
+   "template": "lower_third",
+   "variant": "kicker_line",
+   "params": {
+    "kicker": "THE ADMIRAL ABOARD",
+    "text": "REAR ADM. FRANK JACK FLETCHER",
+    "at": 0.2,
+    "y": 465
+   }
+  },
+  {
+   "id": "s17",
+   "start": "t58.50",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s17.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s18",
+   "start": "t60.23",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s18.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s19",
+   "start": "t63.53",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s19.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s20",
+   "start": "t66.90",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s20.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "MOST PEOPLE WOULD HAVE",
+      "at": 0.05,
+      "size": 92
+     },
+     {
+      "text": "CALLED IT OVER",
+      "at": "@called",
+      "size": 116,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55
+   }
+  },
+  {
+   "id": "s21",
+   "start": "t69.41",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s21.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s22",
+   "start": "t71.14",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s22.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "THE 12-FT HOLE COVERED IN ABOUT",
+    "number": "25",
+    "number_at": "@twenty",
+    "y": 285,
+    "unit": "MINUTES"
+   }
+  },
+  {
+   "id": "s23",
+   "start": "t74.88",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s23.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s24",
+   "start": "t77.14",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s24.mp4",
+    "push": null
+   },
+   "template": "number_clip",
+   "variant": "right",
+   "params": {
+    "kicker": "UNDER WAY AGAIN IN ABOUT",
+    "number": "1½",
+    "number_at": "@hour",
+    "y": 285,
+    "unit": "HOURS",
+    "subline": "READY TO MAKE 20 KNOTS"
+   }
+  },
+  {
+   "id": "s25",
+   "start": "t81.92",
+   "sfx": false,
+   "clip": {
+    "file": "l_c04_s25.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s26",
+   "start": "t86.70",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s26.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s27",
+   "start": "t89.18",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s27.mp4",
+    "push": null
+   },
+   "template": "clip_plain",
+   "variant": "push",
+   "params": {}
+  },
+  {
+   "id": "s28",
+   "start": "t93.06",
+   "sfx": false,
+   "clip": {
+    "file": "c04_s28.mp4",
+    "push": null
+   },
+   "template": "kinetic",
+   "variant": "lines",
+   "params": {
+    "lines": [
+     {
+      "text": "THEY THOUGHT THEY HAD FOUND",
+      "at": 0.05,
+      "size": 84
+     },
+     {
+      "text": "A SECOND, UNDAMAGED CARRIER",
+      "at": "@second",
+      "size": 100,
+      "color": "#D9572B"
+     }
+    ],
+    "dim": 0.55,
+    "kicker": "HIRYU'S AIRMEN"
+   }
+  }
+ ]
+}
