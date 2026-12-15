@@ -1,0 +1,87 @@
+{
+ "duration": 833.86,
+ "fps": 30,
+ "chapters": [
+  {
+   "key": "c01",
+   "title": "Hook",
+   "start": 0.0,
+   "voice_end": 60.148,
+   "words": 164,
+   "end": 60.698,
+   "duration": 60.698
+  },
+  {
+   "key": "c02",
+   "title": "One Bomb",
+   "start": 60.698,
+   "voice_end": 170.095,
+   "words": 308,
+   "end": 170.645,
+   "duration": 109.947
+  },
+  {
+   "key": "c03",
+   "title": "Three Days",
+   "start": 170.645,
+   "voice_end": 259.864,
+   "words": 258,
+   "end": 260.414,
+   "duration": 89.769
+  },
+  {
+   "key": "c04",
+   "title": "Noon",
+   "start": 260.414,
+   "voice_end": 356.411,
+   "words": 263,
+   "end": 356.961,
+   "duration": 96.547
+  },
+  {
+   "key": "c05",
+   "title": "Seventeen Minutes",
+   "start": 356.961,
+   "voice_end": 421.074,
+   "words": 170,
+   "end": 421.624,
+   "duration": 64.663
+  },
+  {
+   "key": "c06",
+   "title": "Going Back",
+   "start": 421.624,
+   "voice_end": 511.631,
+   "words": 250,
+   "end": 512.181,
+   "duration": 90.557
+  },
+  {
+   "key": "c07",
+   "title": "Four Torpedoes",
+   "start": 512.181,
+   "voice_end": 589.642,
+   "words": 218,
+   "end": 590.192,
+   "duration": 78.011
+  },
+  {
+   "key": "c08",
+   "title": "Three Miles Down",
+   "start": 590.192,
+   "voice_end": 669.877,
+   "words": 206,
+   "end": 670.427,
+   "duration": 80.235
+  },
+  {
+   "key": "c09",
+   "title": "Finders Are Not Keepers",
+   "start": 670.427,
+   "voice_end": 832.86,
+   "words": 423,
+   "end": 833.86,
+   "duration": 163.433
+  }
+ ]
+}

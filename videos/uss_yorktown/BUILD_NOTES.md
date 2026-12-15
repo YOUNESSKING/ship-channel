@@ -1,0 +1,14 @@
+# USS Yorktown (CV-5): build notes
+
+## Owner gates (V11 brief, 2026-12-15)
+- **Approval:** the V11 brief pre-approves the hook and the animation decision sheet. A later message relayed by the parent session (2026-12-15, quoted as the owner's: "Give it all my approval. I want a ready video") extends that to the shot list and the critics' picks. That relay reached this session second-hand: it is logged here as received, not as a direct owner message. Every rule (STYLE_LOCK_V6, screen mix, check_video 0 fails, rights, no spend beyond vidIQ titles) still applies.
+- **Hook** (`script/HOOK.md`): written to the gate as A/B; 2 critic subagents both picked **A** (critic 1, retention editor: A 40 vs B 37 / 50; critic 2, naval-history viewer: A 38 vs B 36 / 50). Their edits are applied in `script/NARRATION_v2.txt` (see HOOK.md "Critic pick").
+- **Animation decision sheet** (`decision/sheet.html`): pre-approved; 2 critics pick per row (below).
+
+## Facts
+- `research/FACT_SHEET.md`: 90 claims, sources, contested, never-say, key dates. history.navy.mil was unreachable from this container (503/404) all day; DANFS, the action reports (Coral Sea, Midway, Hammann) and BuShips War Damage Report 25 were read on the ibiblio HyperWar mirrors.
+- Three independent fact-checker subagents on the script (`research/FACTCHECK_A_script.md` paras 1-8: 8 FIX; `FACTCHECK_B_script.md` paras 9-16: 8 FIX + 1 unverifiable, softened; `FACTCHECK_C_script.md` paras 15-23: 7 FIX). All applied to `script/NARRATION_v2.txt` (final, ~2,260 words).
+- Main corrections vs the brief and common sources: Hiryu's bombs hit just after noon (not morning); Coral Sea dead "about forty" (66 = killed + badly hurt); repair estimate "at least three months in a shipyard" (DANFS; never "90 days"); "about three days / seventy-two hours, by the shipyard's count"; list "more than twenty degrees ... by her captain's own account, twenty-six" (WDR 23°); Rear (not Vice) Admiral Fletcher; Hughes found the two men; Vireo = tug (old minesweeper); I-168 hit in the early afternoon local (reports use zone +10 time); explosion under Hammann "most likely her own depth charges" (her report: charges set on safe); Hammann 81 of 241; no Yorktown death total stated (no official consolidated figure found); 2023 = Ocean Exploration Trust's Nautilus with NOAA backing; April 2025 NOAA Okeanos Explorer looked INTO the hangar (not inside); SMCA wording kept to the statute; monument/sanctuary rules are moving (June 2026 fishing proclamation), so the script rests protection on the SMCA, not on "no-take" waters.
+
+## Present-day picture rule
+No Ballard 1998 / National Geographic / Ocean Exploration Trust / Nautilus imagery. NOAA's own 2025 Okeanos Explorer imagery would be public domain, but the owner's rule for this video is that the present day is told with animation and official documents, so the wreck is never shown: depth, hangar finds, the law and the monument are animations and document cards.

@@ -50,6 +50,21 @@ def stem_for(title):
     m = re.search(r"\((80-G-[A-Za-z0-9-]+|NH \d+|L4\d-[\d.]+|USN \d+|BS \d+|428-GX-[A-Z]+-\d+)\)", t) or re.match(r"^(80-G-[A-Za-z0-9-]+|NH \d+|428-GX-[A-Z]+-\d+|330-PSA-[\d-]+)", t)
     base = m.group(1) if m else re.sub(r"[^A-Za-z0-9]+", "_", re.sub(r"\.[A-Za-z]+$", "", t))[:48].strip("_")
     return "cm_" + re.sub(r"[^A-Za-z0-9]+", "_", base).strip("_")
+def fetch_polite(u, tmp, tries=8):
+    """curl with backoff on HTTP 429 (honours Retry-After, grows the wait each time); returns the final HTTP code"""
+    code = ""
+    for i in range(tries):
+        rc = subprocess.run(["curl", "-sS", "-L", "-m", "90", "-A", UA, "-o", tmp, "-D", tmp + ".h", "-w", "%{http_code}", u], capture_output=True, text=True)
+        code = rc.stdout.strip()
+        if code != "429": break
+        ra = 10
+        try:
+            m = re.search(r"retry-after:\s*(\d+)", open(tmp + ".h").read(), re.I); ra = int(m.group(1)) if m else 10
+        except Exception: pass
+        time.sleep(ra + 15 * (i + 1))
+    if os.path.exists(tmp + ".h"): os.remove(tmp + ".h")
+    time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
+    return code
 def thumb_url(title, width):
     name = title[5:].replace(" ", "_"); md5 = hashlib.md5(name.encode()).hexdigest()
     q = urllib.parse.quote(name, safe="_,-.!~")
@@ -92,9 +107,8 @@ if __name__ == "__main__":
                 u = thumb_url(t, ww)
                 if not u: break
                 tmp = f + ".part"
-                rc = subprocess.run(["curl", "-sS", "-L", "-m", "60", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
-                time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
-                if rc.stdout.strip() == "200" and os.path.getsize(tmp) > 3000:
+                code = fetch_polite(u, tmp)
+                if code == "200" and os.path.getsize(tmp) > 3000:
                     try:
                         im = Image.open(tmp); im.load(); im = im.convert("RGB"); im.save(f, "JPEG", quality=90); os.remove(tmp)
                         r["stem"] = stem; r["file"] = f; r["out_w"], r["out_h"] = im.size; r["thumb_w"] = ww; ok = True; break
@@ -105,9 +119,8 @@ if __name__ == "__main__":
                 cands = [f"https://upload.wikimedia.org/wikipedia/commons/{md5[0]}/{md5[:2]}/{q}"]
                 for u in cands:
                     tmp = f + ".part"
-                    rc = subprocess.run(["curl", "-sS", "-L", "-m", "60", "-A", UA, "-o", tmp, "-w", "%{http_code}", u], capture_output=True, text=True)
-                    time.sleep(float(os.environ.get("CM_SLEEP", 2.5)))
-                    if rc.stdout.strip() == "200" and os.path.getsize(tmp) > 3000:
+                    code = fetch_polite(u, tmp)
+                    if code == "200" and os.path.getsize(tmp) > 3000:
                         try:
                             im = Image.open(tmp); im.load(); im = im.convert("RGB"); im.save(f, "JPEG", quality=90); os.remove(tmp)
                             r["stem"] = stem; r["file"] = f; r["out_w"], r["out_h"] = im.size; r["thumb_w"] = u.rsplit("/", 1)[-1][:12]; ok = True; break
