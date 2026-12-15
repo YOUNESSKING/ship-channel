@@ -59,17 +59,17 @@
    "note": "the title question lands"
   },
   {
-   "event": 57.69,
+   "event": 58.657,
    "shot": "c01:s17",
-   "at": 0.6,
+   "at": 1.5667,
    "role": "tick",
    "file": "/home/user/ship-channel/assets/sfx/openverse/page_turn.wav",
    "src": 0.0,
-   "start": 57.09,
-   "end": 58.74,
-   "end_allowed": 59.19,
+   "start": 57.732,
+   "end": 59.707,
+   "end_allowed": 60.157,
    "ring_max": 1.5,
-   "audible_end": 58.308,
+   "audible_end": 59.274,
    "event_shot": "c01:s17",
    "cut": 60.698,
    "at_cut": false,
@@ -82,10 +82,10 @@
    "cut_fade": null,
    "sync": "peak",
    "punch": false,
-   "measured": 57.945,
-   "offset_frames": 7.65,
+   "measured": 58.657,
+   "offset_frames": 0.0,
    "pan": 0.0,
-   "note": "page turn: the law page"
+   "note": "page turn: the law page (marker on FINDERS)"
   },
   {
    "event": 100.305,
