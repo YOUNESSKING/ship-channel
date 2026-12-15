@@ -28,11 +28,50 @@ def shots_of(ch):
     return [(s, a, b) for s, a, b in zip(sh, st, st[1:] + [float(ch["duration"])])]
 
 
+def dhash(path, t):
+    """64-bit difference hash of one frame (what the picture SHOWS, so two scans or crops of one photo match)."""
+    import numpy as np
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", path, "-frames:v", "1", "-vf", "scale=9:8,format=gray",
+                        "-f", "rawvideo", "-"], capture_output=True)
+    if len(r.stdout) < 72: return None
+    a = np.frombuffer(r.stdout[:72], np.uint8).reshape(8, 9).astype(int)
+    return int("".join("1" if b else "0" for b in (a[:, 1:] > a[:, :-1]).flatten()), 2)
+
+
+def same_picture_check(uses):
+    """owner rule (CLAUDE.md): a picture is reused at most twice, 3+ min apart. uses = [(t, sid, file_path)] for film/photo shots.
+    Groups shots whose middle frames look alike (dHash distance <= 10 of 64), whatever their file names (the Indianapolis
+    v3 showed one 1945 photo 4 times from 3 different scans). Skipped when the clip files are not on this machine."""
+    hs = []
+    for t, sid, fp in uses:
+        if not os.path.exists(fp): continue
+        try: d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", fp], capture_output=True, text=True).stdout)
+        except ValueError: continue
+        h = dhash(fp, d / 2)
+        if h is not None: hs.append((t, sid, os.path.basename(fp), h))
+    if not hs: return 0
+    groups, seen = [], set()
+    for i, a in enumerate(hs):
+        if i in seen: continue
+        g = [a]; seen.add(i)
+        for j in range(i + 1, len(hs)):
+            if j not in seen and bin(a[3] ^ hs[j][3]).count("1") <= 10: g.append(hs[j]); seen.add(j)
+        if len(g) > 1: groups.append(sorted(g))
+    for g in groups:
+        files = {x[2] for x in g}
+        tag = " / ".join(f"{x[1]} {x[0]:.0f}s" for x in g)
+        if len(g) > 2: fail(f"same picture used {len(g)} times ({tag}; files {', '.join(sorted(files))}): max 2, 3+ min apart")
+        else:
+            gap = g[1][0] - g[0][0]
+            if gap < REUSE_GAP: fail(f"same picture twice {gap:.0f} s apart ({tag}; files {', '.join(sorted(files))}): needs 3+ min")
+    return len(hs)
+
+
 def main():
     vd = os.path.abspath(sys.argv[1]); listen = "--listen" in sys.argv
     chs = [json.load(open(p)) for p in sorted(glob.glob(os.path.join(vd, "chapter", "c*.json"))) if re.search(r"/c\d+\.json$", p)]
     segs = {j["file"]: j for j in json.load(open(os.path.join(vd, "build", "segs.json")))} if os.path.exists(os.path.join(vd, "build", "segs.json")) else {}
-    last_use = {}; mix = {}; tot = 0.0; looks = set()
+    last_use = {}; mix = {}; tot = 0.0; looks = set(); pic_uses = []
     for ch in chs:
         ch_anim = ch_n = 0
         off = float(ch.get("audio_offset", 0.0))
@@ -50,6 +89,8 @@ def main():
                 warn(f"{sid} still photo held {d:.1f} s ({f})")
             if j and j.get("kind") in ("film", "photo") and not j.get("label"):
                 fail(f"{sid} {f}: no burned-in label (stand-in film must say ILLUSTRATIVE)")
+            if f and not f.startswith(("l_", "p_")) and k in ("film", "photo", "text"):
+                pic_uses.append((off + (a + b) / 2, sid, os.path.normpath(os.path.join(vd, "chapter", ch.get("clips_dir", "../segments"), f))))
             if f and not f.startswith(("l_", "p_")):
                 t = off + a
                 if f in last_use and t - last_use[f] < REUSE_GAP: fail(f"{sid} {f} reused {t - last_use[f]:.0f} s after its last use (< {REUSE_GAP:.0f} s)")
@@ -69,6 +110,8 @@ def main():
         for src in re.findall(r'src:url\("fonts/([^"]+)"\)', h):
             if not re.search(r"oswald|Serif|serif", src): fail(f"{name}: font {src} (Oswald only, + document serif)")
         for col in re.findall(r"#(?:c9a45c|d4af37|ffd700|e6c35c|f2c94c|ffcc00)", h, re.I): fail(f"{name}: gold/yellow {col}")
+    n_h = same_picture_check(pic_uses)
+    print(f"same-picture check: {n_h} film/photo shots compared" if n_h else "same-picture check: skipped (clip files not on this machine)")
     # sound
     sp = os.path.join(vd, "build", "sfx_placed.json")
     if os.path.exists(sp):

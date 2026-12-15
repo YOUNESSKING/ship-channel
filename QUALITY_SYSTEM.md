@@ -69,6 +69,7 @@ Every scene renders frame-exactly with the Lemo renderer (`node core/render/vide
 - a shot over 6 s, or under 1.2 s; warns on 4+ s holds of a still picture;
 - a film or photo segment without a burned-in label (stand-in film must say ILLUSTRATIVE);
 - the same clip twice within 180 s;
+- the same PICTURE (compared by what it shows, so different scans / crops of one photo count) more than twice or twice within 3 min (added 2026-12-15 after the Indianapolis v3 used one 1945 photo 4 times from 3 scans);
 - a live three_scene (WebGL) shot left in the chapter (must be pre-rendered);
 - a Lemo scene page that loads any font except Oswald (+ the document serif) or uses gold / yellow;
 - a sound recording used more than 3 times, a drone or waves bed, effects on more than 60 % of cuts (short-form pattern);
