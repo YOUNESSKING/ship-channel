@@ -39,33 +39,39 @@ def dhash(path, t):
 
 
 def same_picture_check(uses):
-    """owner rule (CLAUDE.md): a picture is reused at most twice, 3+ min apart. uses = [(t, sid, file_path)] for film/photo shots.
-    Groups shots whose middle frames look alike (dHash distance <= 10 of 64), whatever their file names (the Indianapolis
-    v3 showed one 1945 photo 4 times from 3 different scans). Skipped when the clip files are not on this machine."""
-    hs = []
-    for t, sid, fp in uses:
+    """owner rule (CLAUDE.md): a picture is reused at most twice, 3+ min apart. uses = [(t, sid, file_path, seg)] for film /
+    photo shots (seg = the build/segs.json job, or None).
+    Film: compared by SOURCE reel + in-point (two cuts are the same footage when they come from one source file and their
+    windows overlap); an image hash cannot tell flat open-sea frames apart (Indianapolis v4: 6 different sea moments grouped).
+    Photos (and film without source data): middle frame dHash, complete linkage (every member within 10 bits of every other),
+    so different scans / crops of one photo match (Indianapolis v3: one 1945 photo 4 times from 3 scans) without chaining.
+    Skipped when the clip files are not on this machine."""
+    film, pics = [], []
+    for t, sid, fp, seg in uses:
+        if seg and seg.get("kind") == "film" and seg.get("src") and seg.get("ss") is not None:
+            film.append((t, sid, os.path.basename(fp), seg["src"], float(seg["ss"]), float(seg.get("dur", 3.0))))
+            continue
         if not os.path.exists(fp): continue
         try: d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", fp], capture_output=True, text=True).stdout)
         except ValueError: continue
         h = dhash(fp, d / 2)
-        if h is not None: hs.append((t, sid, os.path.basename(fp), h))
-    if not hs: return 0
-    groups, seen = [], set()
-    for i, a in enumerate(hs):
+        if h is not None: pics.append((t, sid, os.path.basename(fp), h))
+    groups = []
+    for i, a in enumerate(film):                      # film: same source, overlapping windows
+        g = [x for x in film if x[3] == a[3] and x[4] < a[4] + a[5] and a[4] < x[4] + x[5]]
+        if len(g) > 1 and min(g)[0] == a[0]: groups.append(sorted(g))
+    seen = set()
+    for i, a in enumerate(pics):                      # photos: complete-linkage image groups
         if i in seen: continue
-        g = [a]; seen.add(i)
-        for j in range(i + 1, len(hs)):
-            if j not in seen and bin(a[3] ^ hs[j][3]).count("1") <= 10: g.append(hs[j]); seen.add(j)
-        if len(g) > 1: groups.append(sorted(g))
+        g = [i]
+        for j in range(i + 1, len(pics)):
+            if j not in seen and all(bin(pics[k][3] ^ pics[j][3]).count("1") <= 10 for k in g): g.append(j)
+        if len(g) > 1: seen.update(g); groups.append(sorted(pics[k] for k in g))
     for g in groups:
-        files = {x[2] for x in g}
-        tag = " / ".join(f"{x[1]} {x[0]:.0f}s" for x in g)
-        if len(g) > 2: fail(f"same picture used {len(g)} times ({tag}; files {', '.join(sorted(files))}): max 2, 3+ min apart")
-        else:
-            gap = g[1][0] - g[0][0]
-            if gap < REUSE_GAP: fail(f"same picture twice {gap:.0f} s apart ({tag}; files {', '.join(sorted(files))}): needs 3+ min")
-    return len(hs)
-
+        files = sorted({x[2] for x in g}); tag = " / ".join(f"{x[1]} {x[0]:.0f}s" for x in g)
+        if len(g) > 2: fail(f"same picture used {len(g)} times ({tag}; files {', '.join(files)}): max 2, 3+ min apart")
+        elif g[1][0] - g[0][0] < REUSE_GAP: fail(f"same picture twice {g[1][0] - g[0][0]:.0f} s apart ({tag}; files {', '.join(files)}): needs 3+ min")
+    return len(film) + len(pics)
 
 def main():
     vd = os.path.abspath(sys.argv[1]); listen = "--listen" in sys.argv
@@ -90,7 +96,7 @@ def main():
             if j and j.get("kind") in ("film", "photo") and not j.get("label"):
                 fail(f"{sid} {f}: no burned-in label (stand-in film must say ILLUSTRATIVE)")
             if f and not f.startswith(("l_", "p_")) and k in ("film", "photo", "text"):
-                pic_uses.append((off + (a + b) / 2, sid, os.path.normpath(os.path.join(vd, "chapter", ch.get("clips_dir", "../segments"), f))))
+                pic_uses.append((off + (a + b) / 2, sid, os.path.normpath(os.path.join(vd, "chapter", ch.get("clips_dir", "../segments"), f)), j))
             if f and not f.startswith(("l_", "p_")):
                 t = off + a
                 if f in last_use and t - last_use[f] < REUSE_GAP: fail(f"{sid} {f} reused {t - last_use[f]:.0f} s after its last use (< {REUSE_GAP:.0f} s)")
