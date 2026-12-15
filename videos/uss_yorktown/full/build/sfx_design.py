@@ -41,7 +41,7 @@ CUES = [
  # c01 hook
  ("Not even scientists, unless the Navy signs a permit", "permit", "tick", "pen: the law's own words (SEC. 1402)", E("ov:pen")),
  ("So why is no one allowed to touch the USS Yorktown", "touch", "hit", "the title question lands", E("boom_a__2f0a40ab.wav")),
- ("and a law that says finders are not keepers", "law", "tick", "page turn: the law page", E("ov:page_turn")),
+ ("and a law that says finders are not keepers", "finders", "tick", "page turn: the law page (marker on FINDERS)", E("ov:page_turn")),
  # c02
  ("It hit her flight deck near the island and punched down", "punched", "whoosh", "falling bomb on the schematic cutaway (no impact sound)", E("ov:whistle")),
  ("And American code breakers at Pearl Harbor", "messages", "tick", "typewriter: the Japanese messages", E("ov:typewriter")),

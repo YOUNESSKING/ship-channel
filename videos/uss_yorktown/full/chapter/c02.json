@@ -29,81 +29,14 @@
    "id": "s02",
    "start": "t3.01",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "THE CORAL SEA<small>MAY 1942</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "CORAL SEA",
-      "cls": "place"
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "coral_sea",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 155.8,
-       "lat": -19.5,
-       "alt": 1500,
-       "look": [
-        155.0,
-        -14.5
-       ],
-       "fov": 40
-      },
-      {
-       "t": 3.4,
-       "lon": 155.6,
-       "lat": -18.8,
-       "alt": 1250,
-       "look": [
-        155.0,
-        -14.2
-       ],
-       "fov": 40
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 155.5,
-       "lat": -15.0,
-       "at": 0.5
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c02_s02.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s03",
@@ -355,102 +288,14 @@
    "id": "s20",
    "start": "t70.37",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "THE CORAL SEA<small>AFTER 8 MAY 1942</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>USS YORKTOWN · ALONE",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "coral_sea",
-     "keys": [
-      {
-       "t": 0,
-       "lon": 155.0,
-       "lat": -17.0,
-       "alt": 700,
-       "look": [
-        155.5,
-        -14.2
-       ],
-       "fov": 38
-      },
-      {
-       "t": 3.0,
-       "lon": 155.2,
-       "lat": -18.4,
-       "alt": 1100,
-       "look": [
-        156.5,
-        -13.0
-       ],
-       "fov": 40
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": 156.6,
-       "lat": -14.6,
-       "at": 0.2
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         156.6,
-         -14.6
-        ],
-        [
-         159.5,
-         -12.0
-        ],
-        [
-         163.0,
-         -9.5
-        ]
-       ],
-       "color": 10476784,
-       "at": 0.4,
-       "dur": 2.4
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c02_s20.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s21",
@@ -521,111 +366,14 @@
    "id": "s26",
    "start": "t90.47",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "MIDWAY<small>JAPAN'S NEXT TARGET · EARLY JUNE 1942</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>MIDWAY ATOLL",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "central_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -176.4,
-       "lat": 27.5,
-       "alt": 560,
-       "look": [
-        -176.9,
-        28.5
-       ],
-       "fov": 30
-      },
-      {
-       "t": 4.0,
-       "lon": -176.5,
-       "lat": 27.6,
-       "alt": 500,
-       "look": [
-        -176.95,
-        28.5
-       ],
-       "fov": 30
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -177.37,
-       "lat": 28.21,
-       "at": 0.2
-      }
-     ],
-     "dashed": [
-      {
-       "pts": [
-        [
-         -179.4,
-         30.0
-        ],
-        [
-         -178.5,
-         29.2
-        ],
-        [
-         -177.6,
-         28.5
-        ]
-       ],
-       "color": 14243627,
-       "at": "@four",
-       "dur": 1.2
-      }
-     ],
-     "rings": [
-      {
-       "lon": -177.37,
-       "lat": 28.21,
-       "color": 14243627,
-       "radius": 5,
-       "at": 0.4
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c02_s26.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s27",
