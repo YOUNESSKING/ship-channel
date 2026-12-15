@@ -6,7 +6,7 @@ from shots_common import *
 JCV = [-178.8, 30.4]; YKPOS = [-176.0, 32.2]
 SHOTS = [
  ("Five days later, on the fourth", mapshot("central_pacific",
-     [{"t": 0, "lon": -176.75, "lat": 29.64, "alt": 640, "look": [-177.4, 30.6], "fov": 33}, {"t": 5.0, "lon": -176.85, "lat": 29.96, "alt": 560, "look": [-177.4, 30.8], "fov": 33}],
+     [{"t": 0, "lon": -176.5, "lat": 29.75, "alt": 600, "look": [-177.0, 30.7], "fov": 30}, {"t": 5.0, "lon": -176.55, "lat": 30.0, "alt": 540, "look": [-177.0, 30.85], "fov": 30}],
      [banner("MIDWAY", "4 JUNE 1942"), pin("MIDWAY ATOLL"), pin("JAPANESE CARRIERS"), pin("USS YORKTOWN", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "at": 0.1}, {"lon": JCV[0], "lat": JCV[1], "at": 0.5}, {"lon": YKPOS[0], "lat": YKPOS[1], "at": 0.9}],
      rings=[{"lon": YKPOS[0], "lat": YKPOS[1], "color": RED, "radius": 4, "at": 0.9}])),

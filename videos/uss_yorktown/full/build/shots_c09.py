@@ -43,7 +43,7 @@ SHOTS = [
  ("Look. Record. Leave", K(F(COL14, 10.0, FR("AN OFFICER AT THE RAIL SHADES HIS EYES")), [{"text": "LOOK.", "at": "@Look", "size": 130}, {"text": "RECORD.", "at": "@Record", "size": 130}, {"text": "LEAVE.", "at": "@Leave", "size": 130, "color": "#D9572B"}], kicker="IN SHORT", dim=0.6)),
  ("Her grave also lies inside", mapshot("central_pacific",
      [{"t": 0, "lon": -175.6, "lat": 27.66, "alt": 760, "look": [-176.3, 28.8], "fov": 33}, {"t": 4.5, "lon": -175.8, "lat": 27.98, "alt": 680, "look": [-176.4, 29.0], "fov": 33}],
-     [banner("PAPAHĀNAUMOKUĀKEA", "NORTHWESTERN HAWAIIAN ISLANDS"), pin("MIDWAY ATOLL"), pin("USS YORKTOWN · INSIDE THE MONUMENT", red=True)],
+     [banner("PAPAHĀNAUMOKUĀKEA", "NORTHWESTERN HAWAIIAN ISLANDS"), pin("MIDWAY ATOLL"), pin("USS YORKTOWN", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": MIDWAY[0], "lat": MIDWAY[1], "at": 0.3}, {"lon": WRECK[0], "lat": WRECK[1], "at": 1.0}])),
  ("a vast ocean monument", F(FORD1, 150.0, "LAYSAN ALBATROSSES ON MIDWAY, 1942 · JOHN FORD, 'THE BATTLE OF MIDWAY' · U.S. NAVY FILM (NARA)")),
  ("first declared in", L("yk-tele", title="PAPAHĀNAUMOKUĀKEA", ph="ANIMATION · PHOTO: MIDWAY ATOLL, 2008 (USFWS)", y0=2003, y1=2028, even=False, alt=False,

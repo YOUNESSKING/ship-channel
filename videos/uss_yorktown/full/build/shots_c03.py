@@ -5,7 +5,7 @@ from shots_common import *
 
 SHOTS = [
  ("The Yorktown limped into Pearl", mapshot("hawaii",
-     [{"t": 0, "lon": -157.4, "lat": 19.3, "alt": 760, "look": [-157.95, 21.35], "fov": 40}, {"t": 4.3, "lon": -157.6, "lat": 19.8, "alt": 600, "look": [-157.95, 21.36], "fov": 40}],
+     [{"t": 0, "lon": -157.7, "lat": 20.3, "alt": 400, "look": [-157.95, 21.35], "fov": 33}, {"t": 4.3, "lon": -157.8, "lat": 20.55, "alt": 330, "look": [-157.95, 21.36], "fov": 33}],
      [banner("PEARL HARBOR", "27 MAY 1942"), pin("OAHU"), pin("PEARL HARBOR", red=True)],
      [{"fixed": [36, 78], "at": 0}, {"lon": -158.05, "lat": 21.55, "at": 0.2}, {"lon": PEARL[0], "lat": PEARL[1], "at": 0.5}],
      rings=[{"lon": PEARL[0], "lat": PEARL[1], "color": RED, "radius": 3, "at": 0.5}])),
