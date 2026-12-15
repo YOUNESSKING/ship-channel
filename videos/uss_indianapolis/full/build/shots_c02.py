@@ -24,7 +24,7 @@ SHOTS = [
      rings=[{"lon": SINK[0], "lat": SINK[1], "color": RED, "radius": 5, "at": 0.2}])),
  ("start with a crate", L("indy-plan", draw=1.0, zoom=1.25, zoom_at=0.2, fx=300, title="START WITH A CRATE",   # critic r1: the crate itself, no SPRING 1945 kicker
      callouts=[dict(CRATE, at="@crate", up=210)], **PLAN)),
- ("off Okinawa", F(OKI_AIR, 201.8, f"{ILL}U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, 16 APR 1945")),
+ ("off Okinawa", F(OKI_AIR, 142.0, f"{ILL}U.S. NAVY FILM · A TASK GROUP UNDER ATTACK OFF OKINAWA, 16 APR 1945")),   # same-picture check: the flak moment stays for c07 only
  ("Its bomb went straight", L("indy-cut", zoom=1, ghost=0.7, title="OFF OKINAWA, 31 MARCH 1945", kicker="ANIMATION · SCHEMATIC · POSITION APPROXIMATE",
      through=dict(x=80, at="@bomb", text="ITS BOMB WENT STRAIGHT THROUGH HER", sub="A SUICIDE PLANE · PORT QUARTER, AFT (THE HIDDEN SIDE)", dx=40, dy=380),
      labels=[{"id": "magaft", "at": "@nine", "text": "9 KILLED"}])),

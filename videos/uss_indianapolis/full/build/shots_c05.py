@@ -17,7 +17,7 @@ SHOTS = [
  ("The sea was covered", K(F("nara_79345", 232.8, ILL + "U.S. NAVY FILM, 1945 · SMALL RAFTS ON A DARK SEA AT DUSK"),
      [{"text": "FUEL OIL", "at": "@fuel", "size": 120, "color": "#D9572B"}, {"text": "IT BURNED THEIR EYES AND THROATS", "at": "@burned", "size": 72}],
      kicker="THE SEA WAS COVERED IN", dim=0.5)),
- ("When the sun came up", F("nara_79321", 340.0, ILL + "U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE", crop="704:396:8:60")),   # critic r1: horizon high, no white sky
+ ("When the sun came up", F("ia_NPC_11755", 259.0, ILL + "U.S. NAVY COLOUR FILM, 1945 · THE SUN ON THE HORIZON AT SEA")),   # same-picture check: one empty-sea shot fewer   # critic r1: horizon high, no white sky
  ("they could not see their ship", K(F("nara_79321", 328.5, ILL + "U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE"),
      [{"text": "NO SHIP", "at": "@ship", "size": 110}, {"text": "NO ONE IN SIGHT", "at": "@each-0.3", "size": 100, "color": "#D9572B"}], kicker="THE FIRST MORNING", dim=0.45)),
  ("The current had spread", L("indy-route", title="SPREAD BY THE CURRENT", kicker="ANIMATION · SCHEMATIC · GROUPS AND DRIFT ILLUSTRATIVE, NOT PLOTTED",

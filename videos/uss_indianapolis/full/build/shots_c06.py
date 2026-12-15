@@ -29,7 +29,7 @@ SHOTS = [
            {"lon": FOUND[0], "lat": FOUND[1], "text": "AN OIL SLICK", "sub": "THEN MEN IN THE WATER", "at": "@oil", "red": True, "dy": 50}],
      xs=[{"lon": SINK[0], "lat": SINK[1], "text": "SUNK 30 JULY", "sub": "POSITION APPROXIMATE", "at": 0.2, "dy": -60}])),
  ("Then he saw men", F("nara_79321", 360.5, ILL + "U.S. NAVY FILM, 1945 · A MAN IN A RAFT, SEEN FROM A PATROL PLANE")),
- ("He had found them", K(F("nara_79321", 345.0, ILL + "U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A FLYING BOAT"),
+ ("He had found them", K(F("nara_79321", 386.0, ILL + "U.S. NAVY FILM, 1945 · A MAN IN A RAFT BELOW A FLYING BOAT"),   # same-picture check: not the flat-horizon shot of c05
      [{"text": "FOUND", "at": "@found", "size": 110}, {"text": "BY ACCIDENT", "at": "@accident", "size": 120, "color": "#D9572B"}], dim=0.5)),
  ("Help came in the order", F("ia_NPC_2649", 72.5, ILL + "U.S. NAVY FILM · A PBY CATALINA TAKES OFF, 1944", crop=CROP_TC)),
  ("A seaplane", [P("nara_520976", ILL + "A PBY-5A CATALINA, THE TYPE MARKS FLEW, ALEUTIANS, MAR 1943 (U.S. NAVY / NARA)", "in", [0.58, 0.5]),
@@ -38,7 +38,7 @@ SHOTS = [
  ("Marks saw men", F("nara_79321", 373.0, ILL + "U.S. NAVY FILM, 1945 · A MAN ALONE IN A RAFT ON THE OPEN SEA")),
  ("and he made a choice", K(F("ia_NPC_1940", 13.5, ILL + "U.S. NAVY FILM · A PBY'S WING FLOAT ON THE WATER, 1943", crop=CROP_TC),
      [{"text": "AGAINST", "at": "@against", "size": 110}, {"text": "STANDING ORDERS", "at": "@standing", "size": 110, "color": "#D9572B"}], dim=0.5)),
- ("He landed his plane", F("nara_79321", 177.0, ILL + "U.S. NAVY FILM · A PBM FLYING BOAT (NOT A PBY) LANDS ON THE OPEN SEA, 1945")),
+ ("He landed his plane", F("nara_79321", 250.0, ILL + "U.S. NAVY FILM · A PBM FLYING BOAT (NOT A PBY) COMES IN TO LAND ON THE SEA, 1945")),
  ("His crew pulled in", N(F("nara_79321", 405.0, ILL + "U.S. NAVY FILM, 1945 · A MAN HAULED TO A FLYING BOAT"),
      "MARKS' CREW PULLED IN", "50+", "@fifty", "MEN")),
  ("When the cabin was full", F("ia_NPC_16244", 217.0, ILL + "U.S. NAVY FILM · THE HULL OF A PBY CATALINA, 1942")),

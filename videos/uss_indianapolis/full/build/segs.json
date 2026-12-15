@@ -41,7 +41,7 @@
  {
   "kind": "film",
   "src": "nara_80214.mp4",
-  "ss": 124.0,
+  "ss": 107.5,
   "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TARGET HULK BREAKS UP AFTER A TORPEDO TEST, 1945",
   "grade": "ship",
   "file": "c01_s08.mp4",
@@ -49,9 +49,9 @@
  },
  {
   "kind": "film",
-  "src": "nara_79321.mp4",
-  "ss": 326.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · EMPTY OPEN SEA SEEN FROM A FLYING BOAT, 1945",
+  "src": "nara_79345.mp4",
+  "ss": 221.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · AN EMPTY SEA UNDER HEAVY CLOUD",
   "grade": "ship",
   "file": "c01_s10.mp4",
   "dur": 2.12
@@ -130,8 +130,8 @@
  {
   "kind": "film",
   "src": "ia_NPC_11755.mp4",
-  "ss": 201.8,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · FLAK OVER A TASK GROUP OFF OKINAWA, 16 APR 1945",
+  "ss": 142.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A TASK GROUP UNDER ATTACK OFF OKINAWA, 16 APR 1945",
   "grade": "ship",
   "file": "c02_s03.mp4",
   "dur": 4.96
@@ -555,11 +555,10 @@
  },
  {
   "kind": "film",
-  "src": "nara_79321.mp4",
-  "ss": 340.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE EMPTY OPEN SEA, SEEN FROM A PATROL PLANE",
+  "src": "ia_NPC_11755.mp4",
+  "ss": 259.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY COLOUR FILM, 1945 · THE SUN ON THE HORIZON AT SEA",
   "grade": "ship",
-  "crop": "704:396:8:60",
   "file": "c05_s05.mp4",
   "dur": 2.59
  },
@@ -691,8 +690,8 @@
  {
   "kind": "film",
   "src": "nara_79321.mp4",
-  "ss": 345.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · THE OPEN SEA FROM A FLYING BOAT",
+  "ss": 386.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM, 1945 · A MAN IN A RAFT BELOW A FLYING BOAT",
   "grade": "ship",
   "file": "c06_s06.mp4",
   "dur": 2.81
@@ -764,8 +763,8 @@
  {
   "kind": "film",
   "src": "nara_79321.mp4",
-  "ss": 177.0,
-  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBM FLYING BOAT (NOT A PBY) LANDS ON THE OPEN SEA, 1945",
+  "ss": 250.0,
+  "label": "ILLUSTRATIVE · U.S. NAVY FILM · A PBM FLYING BOAT (NOT A PBY) COMES IN TO LAND ON THE SEA, 1945",
   "grade": "ship",
   "file": "c06_s13.mp4",
   "dur": 2.85

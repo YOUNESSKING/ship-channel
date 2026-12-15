@@ -37,11 +37,11 @@ SHOTS = [
      rings=[{"lon": SINK[0], "lat": SINK[1], "color": CYAN, "radius": 5, "at": "@midnight"}])),
  ("two Japanese torpedoes", L("indy-plan", draw=0.4, title="TWO TORPEDOES · 30 JULY 1945", kicker="ANIMATION · SCHEMATIC · JUST AFTER MIDNIGHT · HIT POSITIONS APPROXIMATE",
      hits=[dict(id="t1", at="@Japanese", hole=True, text="TORPEDO 1"), dict(id="t2", at="@torpedoes", hole=True, text="TORPEDO 2")])),   # critic r1: both hits land before the cut
- ("and she sank in about", N(F(TORP, 124.0, f"{ILL}U.S. NAVY FILM · A TARGET HULK BREAKS UP AFTER A TORPEDO TEST, 1945"), "SHE SANK IN ABOUT", "12", "@twelve", "MINUTES")),
+ ("and she sank in about", N(F(TORP, 107.5, f"{ILL}U.S. NAVY FILM · A TARGET HULK BREAKS UP AFTER A TORPEDO TEST, 1945"), "SHE SANK IN ABOUT", "12", "@twelve", "MINUTES")),
  ("Close to nine hundred", L("indy-bars", max=1200, ticks=[0, 300, 600, 900, 1200], tick_fmt="{v}", title="CLOSE TO 900 INTO THE SEA", kicker="ANIMATION · MEN · NHHC FINAL ACCOUNTING (2018)",
      sheet_h=760, items=[dict(label="1,195 SAILED", **{"from": 0}, to=1195, at=0.1), dict(label="CLOSE TO 900 WENT INTO THE SEA", **{"from": 0}, to=900, soft=800, at="@nine")],
      assets={"bg.jpg": PH(GUAM_ARR)})),
- ("For days, nobody came", F(PBM, 326.0, f"{ILL}U.S. NAVY FILM · EMPTY OPEN SEA SEEN FROM A FLYING BOAT, 1945")),
+ ("For days, nobody came", F("nara_79345", 221.0, f"{ILL}U.S. NAVY FILM, 1945 · AN EMPTY SEA UNDER HEAVY CLOUD")),   # same-picture check: flat-horizon PBM shot used 3x
  ("Three hundred and sixteen", N(F(GUAMV, 117.95, "INDIANAPOLIS SURVIVORS COME ASHORE AT GUAM, AUG 1945 · U.S. NAVY FILM (NARA)"), "CAME HOME", "316", "@Three", "SURVIVORS")),
  ("In 1975", N(F(REUNION15, 18.05, "SAILORS GIVE ROSES TO INDIANAPOLIS SURVIVORS, 2015 REUNION · U.S. NAVY (DVIDS)"), "A HOLLYWOOD FILM", "1975", "@1975", None, "THE FILM JAWS MADE THIS STORY FAMOUS", side="left")),   # critic r1: number off the survivor's face
  ("and got parts of it wrong|-0.25", K(F(NHHC_V, 0.4, "THE USS INDIANAPOLIS MEMORIAL, INDIANAPOLIS · NHHC VIDEO, 2026 (DVIDS)"),   # critic r1: no survivor's face under WRONG
