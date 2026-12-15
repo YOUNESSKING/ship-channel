@@ -213,17 +213,17 @@
  "cm_Yorktown_Coral_Sea_Bomb_damage": {
   "group": "B",
   "shows": "NH 95572: the underside of Yorktown's flight deck showing the hole made by the 8 May 1942 Coral Sea bomb, photographed 20 May 1942",
-  "not": "Small (740 px). Damage interior, no people."
+  "not": "Typed header \"Photo # NH 95572 Underside of bomb entry hole on USS Yorktown, Battle of Coral Sea\" burned into the top - crop. Photographed 20 May 1942. No people."
  },
  "cm_Yorktown_Coral_Sea_Bomb_damage2": {
   "group": "B",
-  "shows": "NH 95573: Coral Sea bomb damage on the third and fourth decks amidships (frame 110), 20 May 1942",
-  "not": "Small (740 px). Wreckage only."
+  "shows": "NH 95573: Coral Sea bomb damage on the third and fourth decks amidships (frame 110), 20 May 1942 - torn steel, three men working in the wreckage",
+  "not": "Typed header \"Photo # NH 95573 ...\" at the top - crop. Living repair crew only."
  },
  "cm_USS_Yorktown_CV_5_entering_Pearl_Harbor_May_1942": {
   "group": "C",
   "shows": "80-G-21931: Yorktown enters Pearl Harbor 27 May 1942 after the Coral Sea, crew paraded in whites on deck, tug Hoga alongside",
-  "not": "Same picture as nara_404794250 (use this scan)."
+  "not": "Same picture as nara_404794250 (use this clean scan). Crew in whites visible as a line along the deck; no visible battle damage from outside."
  },
  "cm_80_G_13065": {
   "group": "C",
@@ -247,7 +247,7 @@
  "cm_Japanese_dive_bombers_attack_USS_Yorktown_CV_5_a": {
   "group": "D",
   "shows": "80-G-32355: Yorktown under attack by Hiryu dive bombers just after noon, 4 June 1942, seen from USS Astoria; a Type 99 bomber falling, AA bursts",
-  "not": "Ship small in frame."
+  "not": "Yorktown is small on the horizon; a falling Type 99 and AA bursts are specks - works as a slow push-in, not as a close shot."
  },
  "cm_80_G_23978": {
   "group": "D",
@@ -276,7 +276,8 @@
  },
  "cm_Flight_deck_of_USS_Yorktown_CV_5_after_damage_at": {
   "group": "D",
-  "shows": "NMNA 2001.084.004.003: black smoke pours from Yorktown after the dive-bomber hits, about 14:00 on 4 June; a sailor in the foreground repairs the wooden flight deck"
+  "shows": "NMNA 2001.084.004.003: damage-control parties fight fires on a wrecked, smoking flight deck with several hoses, men in helmets among debris - captioned as Yorktown about 14:00 on 4 June 1942 after the dive-bomber hits",
+  "not": "Identification rests on the National Naval Aviation Museum caption only (1280 px web copy) - cross-check with NHHC before narrating \"this is Yorktown\". No bodies visible in this copy; check at full size before use."
  },
  "cm_CXAM_radar_on_USS_Yorktown_CV_5_in_June_1942": {
   "group": "D",
@@ -285,11 +286,13 @@
  },
  "cm_USS_Yorktown_CV_5_burning_after_first_Japanese_a": {
   "group": "D",
-  "shows": "80-G-32300: black smoke pours from Yorktown about 14:00 on 4 June after the dive-bomber hits, seen from an escort - full broadside"
+  "shows": "80-G-32300: black smoke pours from Yorktown about 14:00 on 4 June after the dive-bomber hits, seen from an escort - full broadside",
+  "not": "Taken from an escort at a distance; no detail of damage. Two similar NHHC frames exist (80-G-32300 / 32301) - count as two pictures but do not cut them back to back."
  },
  "cm_USS_Yorktown_CV_5_burning_after_the_first_attack": {
   "group": "D",
-  "shows": "80-G-32301: Yorktown burning after the first (dive-bomber) attack, 4 June 1942, seen from an escort"
+  "shows": "80-G-32301: Yorktown burning after the first (dive-bomber) attack, 4 June 1942, seen from an escort",
+  "not": "Same scene as 80-G-32300 a moment apart; small ship, AA bursts."
  },
  "cm_80_G_32221": {
   "group": "D",
@@ -302,15 +305,18 @@
  },
  "cm_B5Ns_attacking_USS_Yorktown_CV_5_at_Midway_1942": {
   "group": "D",
-  "shows": "80-G-11639: Hiryu Type 97 (B5N2 \"Kate\") torpedo planes amid heavy AA fire during the mid-afternoon attack on Yorktown, 4 June 1942 - at least three planes"
+  "shows": "80-G-11639: Hiryu Type 97 (B5N2 \"Kate\") torpedo planes amid heavy AA fire during the mid-afternoon attack on Yorktown, 4 June 1942 - at least three planes",
+  "not": "Yorktown herself is NOT clearly in frame (planes and bursts over the sea); hazy print with a light streak at right."
  },
  "cm_Japanese_torpedo_bombers_fly_past_USS_Yorktown_C": {
   "group": "D",
-  "shows": "80-G-32241: two Hiryu Type 97s fly past Yorktown after dropping torpedoes, heavy AA fire, a destroyer in view"
+  "shows": "80-G-32241: two Hiryu Type 97s fly past Yorktown after dropping torpedoes, heavy AA fire, a destroyer in view",
+  "not": "Planes are small; Yorktown mid-distance. Not the hit itself (see nara_221949041 for the hit)."
  },
  "cm_80_G_32242": {
   "group": "D",
-  "shows": "80-G-32242: two Hiryu Type 97s fly past Yorktown amid heavy AA fire after dropping their torpedoes; Yorktown heeling slightly to port"
+  "shows": "80-G-32242: two Hiryu Type 97s fly past Yorktown amid heavy AA fire after dropping their torpedoes; Yorktown heeling slightly to port",
+  "not": "Yorktown is small at right; the planes are specks among the AA bursts; sepia print with a white light-leak circle lower right (crop). Not the moment of the hit."
  },
  "cm_80_G_414423": {
   "group": "D",
@@ -329,7 +335,8 @@
  },
  "cm_USS_Yorktown_CV_5_burning_and_listing_on_4_June": {
   "group": "E",
-  "shows": "NHF-004: Yorktown burning and listing, probably just after the two torpedo hits and before abandonment, 4 June 1942"
+  "shows": "NHF-004: Yorktown, small at left on the horizon, listing and trailing smoke, sky full of AA bursts - probably just after the two torpedo hits, 4 June 1942",
+  "not": "Ship is tiny at the far left - push-in only; the photo time is \"probably\" after the torpedo hits per the caption, not certain."
  },
  "cm_USS_Yorktown_CV_5_being_abandonded_4_June_1942": {
   "group": "E",
@@ -339,7 +346,7 @@
  "cm_Sinking_of_the_USS_Yorktown_CV_5_01": {
   "group": "E",
   "shows": "80-G-17061: Yorktown being abandoned after the two torpedo hits, 4 June 1942, oil slick around her, liferafts, USS Balch at right",
-  "not": "Despite the Commons title \"Sinking\", it is 4 June (abandonment), not the 7 June sinking."
+  "not": "Commons title says \"Sinking\" but it is 4 June (abandonment after the torpedo hits), not the 7 June sinking. Heavy list, destroyer Balch alongside at right. Men in the water not distinguishable."
  },
  "cm_Sinking_of_the_USS_Yorktown_CV_5_02": {
   "group": "E",
@@ -378,8 +385,8 @@
  },
  "cm_USS_Hammann_alongside_USS_Yorktown": {
   "group": "E",
-  "shows": "Hammann (DD-412) alongside the listing Yorktown during the salvage attempt, 6 June 1942",
-  "not": "Small (740 px); no caption on the Commons page - ID per file title and NHHC set (80-G-312019 series?) - check before captioning time."
+  "shows": "Aerial view: a destroyer heeled far over, broken and going down amid debris and oil, a second destroyer under way nearby (high-contrast copy)",
+  "not": "DOES NOT SHOW YORKTOWN despite the Commons file title \"Hammann alongside Yorktown\"; the Commons page has no description or source. Identity of the sinking destroyer UNVERIFIED (could be Hammann or another ship) - do not caption as Hammann without an NHHC/NARA match. Small, contrasty web copy."
  },
  "cm_USS_Hammann_alongside_USS_Yorktown_both_torpedoe": {
   "group": "E",
