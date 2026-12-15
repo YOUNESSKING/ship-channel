@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><title>3D shot pre-render</title>
+<!-- Frame-exact pre-render of a chapter's three_scene shots (owner 2026-12-03: "the maps are shaking").
+     The live WebGL canvas in the HyperFrames capture was sometimes grabbed before the new frame was drawn (uneven 0 / 1 px steps).
+     Here the Lemo-Opuscar renderer calls render(t) and waits for each frame, as for the skill's own scenes.
+     ?spec=<shot id> reads three_specs/<id>.json (written by templates/blocks/three_scene.py at build time). -->
+<link rel="stylesheet" href="lib/style.css">
+<style>
+@font-face{font-family:'Oswald';font-weight:500;src:url('assets/fonts/oswald-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Oswald';font-weight:700;src:url('assets/fonts/oswald-latin-700-normal.woff2') format('woff2')}
+html,body{margin:0;background:#05090c;overflow:hidden}
+#root{position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden;transform:scale(1.5);transform-origin:0 0}
+#root *{font-family:'Oswald',sans-serif !important;font-style:normal !important}
+#cv{position:absolute;left:0;top:0;width:1280px;height:720px}
+/* labels slide with sub-pixel precision instead of snapping to whole pixels each frame (that was the shake over a smooth map) */
+.pin3d{will-change:transform;backface-visibility:hidden}
+</style>
+<script type="importmap">{"imports":{"three":"./assets/lib3d/vendor/three/three.module.min.js"}}</script>
+</head><body><div id="root"><canvas id="cv"></canvas></div>
+<script type="module">
+const id = new URLSearchParams(location.search).get('spec');
+const spec = await (await fetch(`three_specs/${id}.json`)).json();
+const root = document.getElementById('root'), cv = document.getElementById('cv');
+if (spec.grade) cv.style.filter = spec.grade;
+const opts = spec.opts; opts.pr = 2;   // supersample 2x: the satellite texture and coastlines no longer shimmer as the camera moves
+(spec.pins || []).forEach((pi, k) => { const d = document.createElement('div'); d.className = 'pin3d ' + (pi.cls || ''); d.style.cssText = 'position:absolute;left:0;top:0;opacity:0;white-space:nowrap'; d.innerHTML = pi.text; root.appendChild(d);
+  (opts.pins = opts.pins || [])[k] = Object.assign(opts.pins[k] || {}, { el: d }); });
+await document.fonts.load("500 20px Oswald"); await document.fonts.load("700 20px Oswald");
+// the chapter's type floor (safe_area.js): every text at least 25.4 px in the 1280x720 stage
+root.querySelectorAll('.pin3d, .pin3d *').forEach((e) => { const fs = parseFloat(getComputedStyle(e).fontSize); if (fs && fs < 25.4 && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) e.style.fontSize = '25.4px'; });
+await Promise.all([...root.querySelectorAll('img')].map((i) => i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; })));
+const { setup } = await import(`./assets/lib3d/scenes/${spec.scene}.js`);
+const render = await setup({ canvas: cv, base: './assets/lib3d/', opts, dur: spec.dur });
+window.DUR = spec.dur;
+window.render = (t) => render(Math.min(t, spec.dur));
+window.render(0); window.READY = true;
+</script></body></html>
