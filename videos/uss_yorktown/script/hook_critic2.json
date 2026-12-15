@@ -1,0 +1,67 @@
+{
+  "critic": "critic 2 (naval-history viewer: Parshall & Tully reader, hates sloppy claims and clickbait)",
+  "pick": "A",
+  "timing_note": "At 150 wpm, A as written: 110 words before 'So why', question starts ~44.0 s and ends ~48.4 s (over). B: 97 words, question ends ~43.2 s. With the edits below A drops to ~102 words before the question: starts ~40.8 s, ends ~45 s.",
+  "scores": {
+    "A": {
+      "line1_pull": 9,
+      "shocks_45s": 9,
+      "title_question_by_045": 6,
+      "roadmap_curiosity": 8,
+      "accuracy_respect_risk": 6,
+      "total": 38
+    },
+    "B": {
+      "line1_pull": 8,
+      "shocks_45s": 6,
+      "title_question_by_045": 9,
+      "roadmap_curiosity": 7,
+      "accuracy_respect_risk": 6,
+      "total": 36
+    }
+  },
+  "proves_words_or_accuracy": {
+    "A": 6,
+    "B": 6
+  },
+  "reasons": {
+    "A": "Best escalation ladder in either hook: one bomb, 3-month estimate, ~3 days, bombs + torpedoes, abandoned, went back, submarine. Problems: (1) 'Not even the scientists who found her' is wrong in spirit: Ballard found her in 1998 in a joint expedition WITH the Navy (FS #63), so the finders were never shut out; a knowledgeable viewer calls this clickbait. (2) 'sent her back to sea in about three days' implies a repair; FS #19 says patched, not repaired. (3) 'A week later' is loose: she sailed 30 May, was hit 4 June (5 days). (4) 'that is when a Japanese submarine found her' compresses FS #50 (I-168 spotted her at dawn and crept in for hours while the party worked). (5) 'Her crew ... Then some of them went back' fine, but the question lands ~48 s. Gate table also cites 'the sea never gets to keep a warship' and 'written off a week before', which are not in hook A text.",
+    "B": "Accurate on the law ('disturbing her without a permit is against federal law', FS #73) and on time. But: 'They did it in about seventy-two hours' says the three-month job was done in 72 h; it was a patch (FS #19), exactly the overclaim a Midway reader jumps on. 'finished what the shipyard had undone' is muddled (the yard undid the damage, so nothing was 'undone' to finish) and lumps aircraft and I-168 together with no abandonment/reboarding beat, so fewer shocks. 'it isn't what she carried' teases cargo/treasure the video does not deliver as the answer. 'the sea never gets to keep a warship' is a poetic gloss of SMCA §1401 (title not lost by time unless expressly divested); acceptable but not the law's words."
+  },
+  "edits": [
+    {
+      "old": "Not even the scientists who found her, without a permit from the Navy.",
+      "new": "Not even scientists, unless the Navy signs a permit.",
+      "why": "Ballard found her in 1998 with the Navy (FS #63), so 'the scientists who found her' implies a ban on the finders that never existed. The new line also puts the permit qualifier on the whole ban (SMCA §1402-1403, FS #73-74: permits for archaeology, history, education). 3 words shorter."
+    },
+    {
+      "old": "In May 1942 a single bomb tore through her, and experts said she needed at least three months in a shipyard.",
+      "new": "In May 1942 one bomb punched through four decks, and experts said she needed at least three months in a shipyard.",
+      "why": "Concrete, checkable shock (FS #7: down through several decks, burst on the fourth deck) in place of a vague 'tore through'. The three-month wording stays exactly as DANFS has it (FS #11; never '90 days')."
+    },
+    {
+      "old": "Pearl Harbor sent her back to sea in about three days.",
+      "new": "Pearl Harbor patched her in about three days.",
+      "why": "FS #19: urgent repairs only, 'patched, not repaired'. The old line suggests the three-month job was done, and a Parshall & Tully reader will object. It also sets up the 'patched, not fixed' payoff (c03). 5 words shorter, which brings the title question back under 45 s."
+    },
+    {
+      "old": "A week later, three bombs and two torpedoes hit her at Midway.",
+      "new": "Five days after she sailed, three bombs and two torpedoes hit her at Midway.",
+      "why": "She sailed 30 May and was hit 4 June (FS #20, #28, #36). 'A week later' after 'three days' is loose. To save words, 'Days later,' also works."
+    },
+    {
+      "old": "Her crew abandoned her. Then some of them went back to save her.",
+      "new": "Her crew abandoned her. Some went back to save her.",
+      "why": "Same facts with less padding. Keep 'some': it was a party of 29 officers and 141 men (FS #46), not the crew, and the script should not call them 'volunteers' (unverified)."
+    },
+    {
+      "old": "And that is when a Japanese submarine found her.",
+      "new": "And while they worked, a Japanese submarine was closing in.",
+      "why": "FS #50: I-168 spotted her at dawn and crept in for hours while the salvage party worked. 'That is when it found her' compresses the timeline. The new line also keeps I-168 separate from the aircraft, as the Never-say list requires."
+    }
+  ],
+  "other_notes": [
+    "Update the gate table for A: its rule-4 row quotes 'written off a week before' and 'the sea never gets to keep a warship', which are not in hook A's text; A's strange roadmap noun is 'a law that says finders are not keepers' (FS #72, accurate).",
+    "'no one is allowed to touch' is absolute; the SMCA binds US persons and covers foreign nationals only under international law (FS #73). With edit 1, the permit clause covers this well enough for a hook. Keep the precise wording for c08."
+  ]
+}

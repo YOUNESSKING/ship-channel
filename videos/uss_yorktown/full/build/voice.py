@@ -1,4 +1,4 @@
-"""USS Enterprise narration (copied from the SBR full builder, itself from the Oriskany v8 builder): the designed voice "Archive" (owner pick 2026-11-10; CLAUDE.md "Voice").
+"""USS Yorktown narration (copied from the SBR full builder, itself from the Oriskany v8 builder): the designed voice "Archive" (owner pick 2026-11-10; CLAUDE.md "Voice").
 
   Kokoro style blend bm_fable 0.40 + am_michael 0.40 + bm_lewis 0.20 (tts/voices/archive_style.npy, passed as voice=<ndarray>),
   speed 0.92; question sentences at 0.92 * 0.88 / 0.95 = 0.852 (the same relative slowdown as the am_michael take: 0.88 vs 0.95).
@@ -34,11 +34,11 @@ PHON_FIX.update(json.load(open(os.path.join(HERE, "phon_fix.json"))) if os.path.
 # hook: the approved test-v4 phrase splits and pauses (speed None = SPEED, else the question speed). The SS United States
 # sentences of paragraph 5 are read from the narration file (they will be re-written after 12 November), so they are not here.
 HOOK = []
-CHAPTERS = [("c01", "Hook", "Nearly twelve hundred men sailed"), ("c02", "The Secret Cargo", "To understand those days in the water"),
-            ("c03", "Alone", "From Tinian she sailed to Guam"), ("c04", "Twelve Minutes", "Minutes later, Hashimoto fired six"),
-            ("c05", "The Water", "Very few of them had a raft"), ("c06", "Found by Accident", "On the fourth day"),
-            ("c07", "The Court-Martial", "Then came the question of blame"), ("c08", "Fifty-Five Years", "Seven years later came the film"),
-            ("c09", "The Last Man", "There was still one thing missing")]
+CHAPTERS = [("c01", "Hook", "Three miles under the Pacific"), ("c02", "One Bomb", "To understand why she was there"),
+            ("c03", "Three Days", "The Yorktown limped into Pearl Harbor"), ("c04", "Noon", "Five days later"),
+            ("c05", "Seventeen Minutes", "This time it was torpedo planes"), ("c06", "Going Back", "It looked like the end of the Yorktown"),
+            ("c07", "Four Torpedoes", "They did not know that a Japanese submarine"), ("c08", "Three Miles Down", "For more than half a century"),
+            ("c09", "Finders Are Not Keepers", "Because nobody is allowed to")]
 # real archive audio spoken by the person on film (not TTS): sentence -> (film, start s, end s). Iowa: President Bush at the
 # Norfolk memorial service, 24 Apr 1989 (NARA 636171244, White House TV, public domain), 579.15-582.25 s.
 CLIPS = {}

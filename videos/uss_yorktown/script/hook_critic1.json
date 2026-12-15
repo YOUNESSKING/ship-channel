@@ -1,0 +1,58 @@
+{
+  "critic": "critic 1 (retention editor)",
+  "timing_note": "At 150 wpm: Hook A has 110 words before the title question -> question starts ~44 s, ends ~48 s (slightly late; edits below cut ~8 words -> ends ~45 s). Hook B: 97 words -> question ends ~43 s.",
+  "pick": "A",
+  "scores": {
+    "A": {
+      "line1_pull": 9,
+      "shocks_45s": 9,
+      "title_question_by_045": 7,
+      "roadmap_curiosity": 8,
+      "accuracy_respect_risk": 7,
+      "total": 40,
+      "notes": "Present-tense ban + place in line 1, three-beat 'Not X. Not Y. Not even Z.' escalation, 7+ shocks incl. the abandon-then-reboard reversal and the sub. Has 'Most people know / Almost nobody knows'. Roadmap noun 'finders are not keepers' is the strange one. Risks: 'the scientists who found her' needed no permit (1998 find was a joint Navy expedition; government is exempt); 'A week later' after the May bomb reads as one week after Coral Sea (it was ~4 weeks; 5 days after sailing); 'that is when a submarine found her' is tight on timing (I-168 spotted her at dawn, about when the party boarded) - safer as 'already closing in'; 'should have been in a dry dock' is illogical (she was in one) - 'should still have been'. HOOK.md gate row 4 quotes B's lines ('written off a week before', 'the sea never gets to keep a warship') - fix the table to match A."
+    },
+    "B": {
+      "line1_pull": 8,
+      "shocks_45s": 7,
+      "title_question_by_045": 9,
+      "roadmap_curiosity": 7,
+      "accuracy_respect_risk": 6,
+      "total": 37,
+      "notes": "Belief-to-break line 1 is on-gate but abstract (no image, no ship yet). Fewer concrete shocks (no abandon/reboard, no 'not even' escalation). 'She almost never made it to that battle' - the battle is never named. 'They did it in about seventy-two hours' - 'they' has no antecedent. 'finished what the shipyard had undone' is muddled (the yard undid the damage; the line means the opposite). 'It isn't what she carried' teases cargo the video never pays off. 'The sea never gets to keep a warship' overstates: the SMCA covers US (and, by agreement, some foreign) craft, not all warships. Lumping the sub with the Midway aircraft is fine but hides the best reversal."
+    }
+  },
+  "proves_words_or_accuracy": {"A": 7, "B": 6},
+  "edits": [
+    {
+      "old": "Not even the scientists who found her, without a permit from the Navy.",
+      "new": "Not even scientists, without a Navy permit.",
+      "why": "Accuracy: Ballard's 1998 find was a joint Navy-National Geographic expedition and the 2025 visit was NOAA's (US government is exempt), so 'the scientists who found her' did not need a permit. Keeps the third beat of the escalation; saves 6 words (~2.4 s)."
+    },
+    {
+      "old": "In May 1942 a single bomb tore through her, and experts said she needed at least three months in a shipyard.",
+      "new": "In May 1942 one bomb punched down through four decks, and experts said she needed at least three months in a shipyard.",
+      "why": "Turns a vague verb into a concrete, provable shock (fact 7: exploded on the fourth deck); 'four decks' gives the cut-away diagram a number to land on. 'At least three months' kept exactly as the safe wording (never '90 days')."
+    },
+    {
+      "old": "A week later, three bombs and two torpedoes hit her at Midway.",
+      "new": "Days later, at Midway, three bombs and two torpedoes hit her.",
+      "why": "Accuracy: she sailed 30 May and was hit 4 June; 'a week later' after a May sentence sounds like one week after Coral Sea (it was four). Place first = map cue on the spoken word; the numbers land at the end of the sentence."
+    },
+    {
+      "old": "Then some of them went back to save her. And that is when a Japanese submarine found her.",
+      "new": "Then some of them went back aboard to save her. A Japanese submarine was already closing in.",
+      "why": "I-168 spotted her at dawn on 6 June and crept in for hours, roughly as the salvage party boarded; 'already closing in' is true either way and is a stronger cliffhanger than 'found her'. Net -1 word."
+    },
+    {
+      "old": "Most people know Midway as the battle that turned the Pacific war. Almost nobody knows that one of the carriers that won it should have been in a dry dock.",
+      "new": "Most people know Midway turned the Pacific war. Almost nobody knows that one of the carriers that won it should still have been in dry dock.",
+      "why": "Logic fix ('still': she had been in dry dock, but only for days) and a 4-word trim so the roadmap lands sooner after the title question."
+    },
+    {
+      "old": "The answer runs through three days in Pearl Harbor, a destroyer tied alongside, and a law that says finders are not keepers.",
+      "new": "The answer runs through seventy-two hours in Pearl Harbor, a destroyer tied alongside her, and a law that says finders are not keepers.",
+      "why": "'Three days' was already said 20 s earlier; 'seventy-two hours' (the shipyard's own count, safe wording) is a fresh number on screen and sounds like a ticking clock, setting up the c02-c03 blocker. 'Alongside her' makes the destroyer image unambiguous for the Hammann payoff."
+    }
+  ]
+}
