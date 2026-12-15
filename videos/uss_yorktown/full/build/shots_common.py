@@ -43,7 +43,7 @@ TBD = "cm_80_G_21668"; ISLANDSMOKE = "cm_80_G_23978"; AFIRE = "cm_80_G_32221"; K
 ROY = "cm_Battle_of_Midway_June_1942_23902373581"; DCPARTY = "cm_Flight_deck_of_USS_Yorktown_CV_5_after_damage_at"
 VALS = "cm_Japanese_dive_bombers_attack_USS_Yorktown_CV_5_a"; KATES3 = "cm_Japanese_torpedo_bombers_fly_past_USS_Yorktown_C"
 SMOKE1 = "cm_USS_Yorktown_CV_5_burning_after_first_Japanese_a"; SMOKE2 = "cm_USS_Yorktown_CV_5_burning_after_the_first_attack"
-TORPHIT = "cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June_c"
+TORPHIT = "cm_USS_Yorktown_CV_5_is_hit_by_a_torpedo_on_4_June_b"
 ABANDON1 = "cm_Sinking_of_the_USS_Yorktown_CV_5_01"; LISTING2 = "cm_Sinking_of_the_USS_Yorktown_CV_5_02"
 ABANDON2 = "cm_USS_Yorktown_CV_5_being_abandonded_4_June_1942"; ABANDONED = "cm_USS_Yorktown_CV_5_listing_and_abandoned_on_4_Jun"
 HORIZON = "cm_USS_Yorktown_CV_5_burning_and_listing_on_4_June"; CAPSIZED = "cm_USS_Yorktown_CV_5_sinking_7_June_1942_c"
