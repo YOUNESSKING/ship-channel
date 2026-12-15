@@ -1262,14 +1262,14 @@
  },
  {
   "kind": "photo",
-  "src": "cm_Map_PMNM_2016.jpg",
+  "src": "derived_pmnm16_bright.jpg",
   "label": "PAPAHĀNAUMOKUĀKEA, 2016 BOUNDARY · NOAA MAP (WIKIMEDIA COMMONS)",
   "move": "in",
   "focus": [
    0.45,
    0.45
   ],
-  "grade": "ship",
+  "grade": "none",
   "file": "c09_s23.mp4",
   "dur": 4.41
  },

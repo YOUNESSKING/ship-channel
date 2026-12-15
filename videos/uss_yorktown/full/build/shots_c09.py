@@ -49,7 +49,7 @@ SHOTS = [
  ("first declared in", L("yk-tele", title="PAPAHĀNAUMOKUĀKEA", ph="ANIMATION · PHOTO: MIDWAY ATOLL, 2008 (USFWS)", y0=2003, y1=2028, even=False, alt=False,
      items=[{"year": 2006, "label": "MONUMENT", "at": 0.1}, {"year": 2016, "label": ["EXPANDED", "OVER HER"], "at": "@2016", "red": True}],
      note={"text": "HER WRECK LIES FAR NORTH OF THE ATOLL", "at": 0.3, "size": 34}, assets={"bg.jpg": PH(ATOLL)})),
- ("and made a national marine", K(P(PMNM16, "PAPAHĀNAUMOKUĀKEA, 2016 BOUNDARY · NOAA MAP (WIKIMEDIA COMMONS)", "in", [0.45, 0.45]), [{"text": "2025", "at": 0.05, "size": 120, "color": "#D9572B"}, {"text": "A NATIONAL MARINE SANCTUARY", "at": "@sanctuary", "size": 88}], dim=0.6)),
+ ("and made a national marine", K(P("derived_pmnm16_bright", "PAPAHĀNAUMOKUĀKEA, 2016 BOUNDARY · NOAA MAP (WIKIMEDIA COMMONS)", "in", [0.45, 0.45], grade="none"), [{"text": "2025", "at": 0.05, "size": 120, "color": "#D9572B"}, {"text": "A NATIONAL MARINE SANCTUARY", "at": "@sanctuary", "size": 88}], dim=0.6)),
  ("The rules for those waters", K(P(ATOLL, "MIDWAY ATOLL FROM THE AIR, 2008 · U.S. FISH AND WILDLIFE SERVICE", "in", [0.5, 0.5]), [{"text": "THE RULES KEEP CHANGING", "at": 0.05, "size": 92},
      {"text": "HER PROTECTION DOES NOT DEPEND ON THEM", "at": "@protection", "size": 72, "color": "#D9572B"}], dim=0.6)),
  ("And underneath every law", P(TBDS40, "TBD DEVASTATORS OF HER TORPEDO SQUADRON ON YORKTOWN'S FLIGHT DECK, JUNE 1940 · U.S. NAVY (NHHC)", "in", [0.5, 0.5])),
