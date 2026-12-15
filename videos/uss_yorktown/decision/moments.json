@@ -1,0 +1,422 @@
+[
+ {
+  "id": "m01",
+  "ch": "c01 hook",
+  "words": "Three miles under the Pacific, north of Midway, lies an American aircraft carrier that no one is allowed to touch.",
+  "A": {
+   "scene": "yk-depth",
+   "look": "depth",
+   "t": 3.4
+  },
+  "B": {
+   "scene": "yk-route",
+   "look": "chart",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m02",
+  "ch": "c01 hook",
+  "words": "Not salvage crews. Not souvenir hunters. Not even scientists, unless the Navy signs a permit.",
+  "A": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 3.2
+  },
+  "B": {
+   "scene": "yk-light",
+   "look": "light",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m03",
+  "ch": "c01 hook",
+  "words": "In May 1942, one bomb punched down through four of her decks",
+  "A": {
+   "scene": "yk-plan",
+   "look": "line",
+   "t": 2.4
+  },
+  "B": {
+   "scene": "yk-cut",
+   "look": "cut",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m04",
+  "ch": "c01 hook",
+  "words": "experts said she needed at least three months in a shipyard. Pearl Harbor patched her in about three days.",
+  "A": {
+   "scene": "yk-bars",
+   "look": "bars",
+   "t": 3.0
+  },
+  "B": {
+   "scene": "yk-tele",
+   "look": "tele",
+   "t": 3.0
+  }
+ },
+ {
+  "id": "m05",
+  "ch": "c01 hook",
+  "words": "Days later, at Midway, three bombs and two torpedoes hit her.",
+  "A": {
+   "scene": "yk-plan",
+   "look": "line",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m06",
+  "ch": "c02 roadmap",
+  "words": "seventy-two hours in Pearl Harbor, a destroyer tied alongside her, and a law that says finders are not keepers",
+  "A": {
+   "scene": "yk-light",
+   "look": "light",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m07",
+  "ch": "c02 Coral Sea",
+  "words": "the first battle in history in which the two fleets never saw each other",
+  "A": {
+   "scene": "yk-route",
+   "look": "chart",
+   "t": 3.0
+  },
+  "B": {
+   "scene": "yk-top",
+   "look": "top",
+   "t": 2.4
+  }
+ },
+ {
+  "id": "m08",
+  "ch": "c02 Coral Sea",
+  "words": "About forty men were killed. Twenty-six more were badly wounded.",
+  "A": {
+   "scene": "yk-count",
+   "look": "count",
+   "t": 2.4
+  },
+  "B": {
+   "scene": "yk-bars",
+   "look": "bars",
+   "t": 2.4
+  }
+ },
+ {
+  "id": "m09",
+  "ch": "c02 odds",
+  "words": "Japan was going for Midway, with four big carriers. Against that, two undamaged carriers. And one damaged one.",
+  "A": {
+   "scene": "yk-eras",
+   "look": "silhouettes",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m10",
+  "ch": "c03 dry dock",
+  "words": "more than fourteen hundred workers went at her, around the clock",
+  "A": {
+   "scene": "yk-count",
+   "look": "count",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "yk-cut",
+   "look": "cut",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m11",
+  "ch": "c03 patched",
+  "words": "They did not repair her. They patched her.",
+  "A": {
+   "scene": "yk-case",
+   "look": "case",
+   "t": 2.0
+  },
+  "B": {
+   "scene": "yk-plan",
+   "look": "line",
+   "t": 2.4
+  }
+ },
+ {
+  "id": "m12",
+  "ch": "c03 sailed",
+  "words": "the Yorktown sailed for Midway. The yard's own count: about seventy-two hours.",
+  "A": {
+   "scene": "yk-route",
+   "look": "chart",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "yk-tele",
+   "look": "tele",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m13",
+  "ch": "c04 noon",
+  "words": "Three bombs hit.",
+  "A": {
+   "scene": "yk-cut",
+   "look": "cut",
+   "t": 3.0
+  },
+  "B": {
+   "scene": "yk-plan",
+   "look": "line",
+   "t": 2.8
+  }
+ },
+ {
+  "id": "m14",
+  "ch": "c04 funnel",
+  "words": "The second went down her funnel and put out the fires in most of her boilers. Within about half an hour, a dead stop.",
+  "A": {
+   "scene": "yk-cut",
+   "look": "cut",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-plan",
+   "look": "line",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m15",
+  "ch": "c05 torpedoes",
+  "words": "Two torpedoes hit her on the port side, about thirty seconds apart.",
+  "A": {
+   "scene": "yk-plan",
+   "look": "line",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-cut",
+   "look": "cut",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m16",
+  "ch": "c05 list",
+  "words": "Six degrees. Then seventeen. Then more than twenty. By her captain's own account, twenty-six.",
+  "A": {
+   "scene": "yk-list",
+   "look": "list",
+   "t": 3.4
+  },
+  "B": {
+   "scene": "yk-sink",
+   "look": "sink",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m17",
+  "ch": "c05 abandon",
+  "words": "Seventeen minutes after the torpedoes hit, he gave the order to abandon ship.",
+  "A": {
+   "scene": "yk-sink",
+   "look": "sink",
+   "t": 3.0
+  },
+  "B": {
+   "scene": "yk-tele",
+   "look": "tele",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m18",
+  "ch": "c06 Hiryu",
+  "words": "All four carriers of the Japanese strike force were lost.",
+  "A": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-eras",
+   "look": "silhouettes",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m19",
+  "ch": "c06 salvage",
+  "words": "a salvage party went back aboard: twenty-nine officers and a hundred and forty-one men",
+  "A": {
+   "scene": "yk-count",
+   "look": "count",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-top",
+   "look": "top",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m20",
+  "ch": "c06 Hammann alongside",
+  "words": "a destroyer came and tied up alongside her starboard side ... It was the Hammann",
+  "A": {
+   "scene": "yk-top",
+   "look": "top",
+   "t": 2.4
+  },
+  "B": {
+   "scene": "yk-list",
+   "look": "list",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m21",
+  "ch": "c07 I-168",
+  "words": "lookouts saw four torpedoes coming in from the starboard side. One hit the Hammann. Two more hit the Yorktown. The fourth missed.",
+  "A": {
+   "scene": "yk-top",
+   "look": "top",
+   "t": 3.6
+  },
+  "B": {
+   "scene": "yk-eras",
+   "look": "periscope",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m22",
+  "ch": "c07 Hammann dead",
+  "words": "Of the Hammann's two hundred and forty-one men, eighty-one died.",
+  "A": {
+   "scene": "yk-count",
+   "look": "count",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-bars",
+   "look": "bars",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m23",
+  "ch": "c07 last night",
+  "words": "Just after dawn on the seventh of June, she rolled over onto her port side and went down",
+  "A": {
+   "scene": "yk-sink",
+   "look": "sink",
+   "t": 3.2
+  },
+  "B": {
+   "scene": "yk-list",
+   "look": "list",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m24",
+  "ch": "c08 hangar",
+  "words": "a hand-painted mural ... a 1941 Ford station wagon ... three Dauntless dive bombers",
+  "A": {
+   "scene": "yk-cut",
+   "look": "cut",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m25",
+  "ch": "c09 law",
+  "words": "In 2004, Congress passed the Sunken Military Craft Act ... Finders are not keepers.",
+  "A": {
+   "scene": "yk-case",
+   "look": "case",
+   "t": 2.0
+  },
+  "B": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m26",
+  "ch": "c09 Java Sea",
+  "words": "In the Java Sea, the wrecks of Allied warships sunk in 1942 have been torn apart by illegal salvagers",
+  "A": {
+   "scene": "yk-route",
+   "look": "chart",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  }
+ },
+ {
+  "id": "m27",
+  "ch": "c09 monument",
+  "words": "first declared in 2006, expanded over her in 2016, and made a national marine sanctuary in 2025",
+  "A": {
+   "scene": "yk-tele",
+   "look": "tele",
+   "t": 2.8
+  },
+  "B": {
+   "scene": "yk-route",
+   "look": "chart",
+   "t": 2.8
+  }
+ },
+ {
+  "id": "m28",
+  "ch": "c09 answer",
+  "words": "Because American law never lets the sea keep an American warship ... largest protected areas ... what is down there",
+  "A": {
+   "scene": "yk-light",
+   "look": "light",
+   "t": 2.6
+  },
+  "B": {
+   "scene": "yk-board",
+   "look": "board",
+   "t": 2.6
+  }
+ }
+]
