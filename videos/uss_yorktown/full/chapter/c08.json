@@ -29,99 +29,14 @@
    "id": "s02",
    "start": "t4.30",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "NORTH OF MIDWAY<small>MORE THAN THREE MILES DEEP</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "MIDWAY ATOLL",
-      "cls": "place"
-     },
-     {
-      "text": "<i></i>SOMEWHERE HERE · 1942 POSITIONS ROUGH",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "central_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -176.8,
-       "lat": 29.36,
-       "alt": 560,
-       "look": [
-        -176.8,
-        30.2
-       ],
-       "fov": 33
-      },
-      {
-       "t": 4.2,
-       "lon": -176.8,
-       "lat": 29.68,
-       "alt": 480,
-       "look": [
-        -176.7,
-        30.4
-       ],
-       "fov": 33
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -177.37,
-       "lat": 28.21,
-       "at": 0.1
-      },
-      {
-       "lon": -176.6,
-       "lat": 30.6,
-       "at": 0.6
-      }
-     ],
-     "rings": [
-      {
-       "lon": -176.6,
-       "lat": 30.6,
-       "color": 8365754,
-       "radius": 22,
-       "at": 0.6
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s02.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s03",
@@ -205,81 +120,14 @@
    "id": "s08",
    "start": "t28.31",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "SEPTEMBER 2023<small>NAUTILUS · DIVES STREAMED LIVE · WITH NOAA'S BACKING</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>USS YORKTOWN",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "central_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -176.4,
-       "lat": 29.76,
-       "alt": 560,
-       "look": [
-        -176.6,
-        30.6
-       ],
-       "fov": 33
-      },
-      {
-       "t": 4.0,
-       "lon": -176.45,
-       "lat": 29.88,
-       "alt": 480,
-       "look": [
-        -176.6,
-        30.6
-       ],
-       "fov": 33
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -176.6,
-       "lat": 30.6,
-       "at": 0.2
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s08.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s09",
@@ -309,90 +157,14 @@
    "id": "s11",
    "start": "t38.37",
    "sfx": false,
-   "template": "three_scene",
-   "variant": "scene",
-   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE",
-   "params": {
-    "scene": "map_flight",
-    "pins": [
-     {
-      "text": "APRIL 2025<small>NOAA SHIP OKEANOS EXPLORER</small>",
-      "cls": "banner"
-     },
-     {
-      "text": "<i></i>USS YORKTOWN · MORE THAN 3 MILES DOWN",
-      "cls": ""
-     }
-    ],
-    "opts": {
-     "exag": 4,
-     "sea": 0.6,
-     "seaColor": 3104634,
-     "exposure": 1.45,
-     "sky": "linear-gradient(180deg,#2a3640 0%,#55656f 70%,#7d8a90 100%)",
-     "fog": [
-      5596527,
-      0.00025
-     ],
-     "sun": {
-      "az": 120,
-      "el": 35
-     },
-     "css_filter": "saturate(.8) contrast(1.08)",
-     "film": {
-      "grain": 0.0,
-      "vignette": 0.6
-     },
-     "map": "central_pacific",
-     "keys": [
-      {
-       "t": 0,
-       "lon": -176.5,
-       "lat": 30.06,
-       "alt": 360,
-       "look": [
-        -176.6,
-        30.6
-       ],
-       "fov": 33
-      },
-      {
-       "t": 4.0,
-       "lon": -176.55,
-       "lat": 30.15,
-       "alt": 300,
-       "look": [
-        -176.6,
-        30.6
-       ],
-       "fov": 33
-      }
-     ],
-     "pins": [
-      {
-       "fixed": [
-        36,
-        78
-       ],
-       "at": 0
-      },
-      {
-       "lon": -176.6,
-       "lat": 30.6,
-       "at": 0.2
-      }
-     ],
-     "rings": [
-      {
-       "lon": -176.6,
-       "lat": 30.6,
-       "color": 10476784,
-       "radius": 4,
-       "at": 0.2
-      }
-     ]
-    }
-   }
+   "template": "clip_plain",
+   "variant": "push",
+   "clip": {
+    "file": "p_c08_s11.mp4",
+    "push": null
+   },
+   "params": {},
+   "tag": "MAP: NASA BLUE MARBLE / AWS TERRAIN TILES · POSITIONS APPROXIMATE"
   },
   {
    "id": "s12",
