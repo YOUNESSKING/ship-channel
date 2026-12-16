@@ -30,4 +30,9 @@ Process: 2 concept agents (click-through, story) -> 3 generated (66 credits) -> 
 | vidiq/V1, V2, V3 | | | first drafts, rejected (dark sky; arrow + circle and a false hull breach; ghost text) |
 Pairing is swapped on purpose: each thumbnail adds a fact its title does not say. AI images: not shown as real photos in the video; "$1.3B" is the USNI headline (line items ~$1.43B), the video says so.
 
-**Owner decision 2026-12-16:** V3b is the main thumbnail; V1b goes into YouTube Test & Compare (mast nit accepted).
+**Owner decision 2026-12-16:** V3b is the main thumbnail; V1b goes into YouTube Test & Compare.
+
+**Critic round 2 (owner: "run the critics and fix the things"):** CTR critic: both PASS (8, 8.5). Accuracy critic: both FIX. Fixes (3 refines, 66 credits; 176 credits in total):
+- **vidiq/V3c_1p3b_then_now_final.png (MAIN)**: hulk's island moved forward off the stern edge, hull whole and weathered (no holes). Nit: the island now sits a little forward of where CVN-65's is; invisible at 168 px.
+- **vidiq/V1d_14_years_tow_final.png (Test & Compare)**: mast, yardarms and radomes removed, island ends at its roof like the real Nov 2026 tow photo; no number on the island.
+- vidiq/V1c_rejected_box_island.png: first try turned the island into a blank cube; rejected.
