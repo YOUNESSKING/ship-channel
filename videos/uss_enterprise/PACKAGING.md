@@ -29,3 +29,5 @@ Process: 2 concept agents (click-through, story) -> 3 generated (66 credits) -> 
 | **vidiq/V1b_14_years_tow_bright.png** | 14 YEARS | "8 Reactors, 14 Years, $1.3 Billion: The End of the USS Enterprise" (90) | bright blue sea, tow from the bow, box island; nit: a mast is still drawn on the island (the real tow photo shows it bare) |
 | vidiq/V1, V2, V3 | | | first drafts, rejected (dark sky; arrow + circle and a false hull breach; ghost text) |
 Pairing is swapped on purpose: each thumbnail adds a fact its title does not say. AI images: not shown as real photos in the video; "$1.3B" is the USNI headline (line items ~$1.43B), the video says so.
+
+**Owner decision 2026-12-16:** V3b is the main thumbnail; V1b goes into YouTube Test & Compare (mast nit accepted).
