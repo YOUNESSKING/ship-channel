@@ -4,7 +4,7 @@
 - **Altered or synthetic content: YES** (AI narration; maps and graphics are made for this channel).
 - Made for kids: No. Category: Education. Language: English.
 - Title: **The Navy Spent 14 Years Figuring Out How to Scrap This Carrier** (vidIQ 94). Test & Compare: *8 Reactors, 14 Years, $1.3 Billion: The End of the USS Enterprise* (90).
-- Thumbnails: main `thumbnails/vidiq/V3c_1p3b_then_now_final.png`; Test & Compare `thumbnails/vidiq/V1d_14_years_tow_final.png`.
+- Thumbnails: main `thumbnails/vidiq/V3d_1p3b_then_now_clean.png`; Test & Compare `thumbnails/vidiq/V1d_14_years_tow_final.png`.
 
 Paste everything between the two lines below into the description box. No links in the credits (channel rule).
 

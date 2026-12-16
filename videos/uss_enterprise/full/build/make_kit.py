@@ -25,7 +25,7 @@ for i, t in enumerate([1, 8, 15, 22, 30, 38, 45, 52]):   # key frames from the f
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(t), "-i", MASTER, "-frames:v", "1", "-vf", "scale=400:-2", "-q:v", "4", p], check=True)
     kf.append((t, p))
 T = os.path.join(V, "thumbnails", "vidiq")
-th = [("V3c_1p3b_then_now_final", "<b>MAIN, upload with this one</b> (owner pick). Pair: “The Navy Spent 14 Years Figuring Out How to Scrap This Carrier”"),
+th = [("V3d_1p3b_then_now_clean", "<b>MAIN, upload with this one</b> (owner pick). Pair: “The Navy Spent 14 Years Figuring Out How to Scrap This Carrier”"),
       ("V1d_14_years_tow_final", "Test &amp; Compare. Pair: “8 Reactors, 14 Years, $1.3 Billion: The End of the USS Enterprise”")]
 figs = "".join(f'<figure><img src="{b64(os.path.join(T, n + ".png"))}"><figcaption>{c}<br>{n}.png · phone size: '
                f'<img style="width:168px;vertical-align:middle" src="{b64(os.path.join(T, n + "_168.png"))}"></figcaption></figure>' for n, c in th)
@@ -55,7 +55,7 @@ H = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>USS En
 <h2>8. Facts to double-check before publishing</h2><p>{html.escape(facts)}</p>
 <h2>9. Before you press Publish</h2><table>
 <tr><td>☐</td><td>Watched the master once (the last 12 s: the music lifts +14 dB after the last word)</td></tr>
-<tr><td>☐</td><td>“Altered or synthetic content” = Yes</td></tr><tr><td>☐</td><td>Thumbnail V3c uploaded; V1d added in Test &amp; Compare with the second title</td></tr>
+<tr><td>☐</td><td>“Altered or synthetic content” = Yes</td></tr><tr><td>☐</td><td>Thumbnail V3d uploaded; V1d added in Test &amp; Compare with the second title</td></tr>
 <tr><td>☐</td><td>Description pasted; chapters show in the preview; exactly 3 hashtags; no links</td></tr><tr><td>☐</td><td>Tags pasted; first comment posted and pinned</td></tr></table>
 </body></html>"""
 out = os.path.join(OUT, "upload_kit.html"); open(out, "w").write(H)

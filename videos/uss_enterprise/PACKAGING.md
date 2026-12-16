@@ -36,3 +36,4 @@ Pairing is swapped on purpose: each thumbnail adds a fact its title does not say
 - **vidiq/V3c_1p3b_then_now_final.png (MAIN)**: hulk's island moved forward off the stern edge, hull whole and weathered (no holes). Nit: the island now sits a little forward of where CVN-65's is; invisible at 168 px.
 - **vidiq/V1d_14_years_tow_final.png (Test & Compare)**: mast, yardarms and radomes removed, island ends at its roof like the real Nov 2026 tow photo; no number on the island.
 - vidiq/V1c_rejected_box_island.png: first try turned the island into a blank cube; rejected.
+- **vidiq/V3d_1p3b_then_now_clean.png (MAIN, replaces V3c)**: owner saw artefacts on the AI-drawn "$1.3B" (halo behind the 1, orange smear around . and 3). The AI text was erased (OpenCV inpaint of the sky), the divider redrawn, and "$1.3B" set in Anton (white, #D9572B stroke, soft navy shadow). No credits.
