@@ -1,6 +1,7 @@
 # USS Enterprise (CVN-65): delivery
 
-**Download v2 (one Gofile folder):** https://gofile.io/d/DK75FWVy  
+**Download v2 (one Gofile folder, re-uploaded 2026-12-16):** https://gofile.io/d/fEaAGjkr  
+(first v2 upload, 2026-12-04: https://gofile.io/d/DK75FWVy)  
 (v1, before the animation pass: https://gofile.io/d/9zTcwo2E)
 
 | file | md5 (local = Gofile) |
