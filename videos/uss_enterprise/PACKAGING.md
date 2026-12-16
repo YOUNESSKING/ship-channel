@@ -20,3 +20,12 @@ None of these copies a Forgotten Fleet title or question.
 - T2 "14 YEARS WAITING": USACE photo of the tow into Mobile, 13 Nov 2026 (dvids_img_10094094).
 - T3 "8 REACTORS": NARA 330-CFD aerial, 1982 (nara_6372098).
 Not scored in vidIQ (score_thumbnail needs a public image URL). Upload T1-T3 to Test & Compare.
+
+## Thumbnails v2: vidIQ AI (owner 2026-12-16: "make them with vidIQ and use the agents")
+Process: 2 concept agents (click-through, story) -> 3 generated (66 credits) -> 2 critic agents (accuracy vs real CVN-65 photos, CTR at 168 px) + check against `research/thumbnails/THUMBNAIL_STUDY.md` -> 2 fixes (44 credits). Total 110 credits.
+| file | words | pair with title | status |
+|---|---|---|---|
+| **vidiq/V3b_1p3b_then_now_fixed.png** (main) | $1.3B | "The Navy Spent 14 Years Figuring Out How to Scrap This Carrier" (94) | then/now split (study's best layout), blue on both halves, ghost text removed, mast removed on the Mobile hulk; matches the real Mobile scene (blue APM cranes) |
+| **vidiq/V1b_14_years_tow_bright.png** | 14 YEARS | "8 Reactors, 14 Years, $1.3 Billion: The End of the USS Enterprise" (90) | bright blue sea, tow from the bow, box island; nit: a mast is still drawn on the island (the real tow photo shows it bare) |
+| vidiq/V1, V2, V3 | | | first drafts, rejected (dark sky; arrow + circle and a false hull breach; ghost text) |
+Pairing is swapped on purpose: each thumbnail adds a fact its title does not say. AI images: not shown as real photos in the video; "$1.3B" is the USNI headline (line items ~$1.43B), the video says so.
